@@ -1,0 +1,323 @@
+{
+  "$defs": {
+    "Author": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "external_ids": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "External Ids",
+          "type": "object"
+        },
+        "institutions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Institutions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "Author",
+      "type": "object"
+    },
+    "CitingPaper": {
+      "additionalProperties": false,
+      "properties": {
+        "paper_id": {
+          "minLength": 1,
+          "title": "Paper Id",
+          "type": "string"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "year": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Year"
+        },
+        "publication_date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Publication Date"
+        },
+        "publication_date_precision": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Publication Date Precision"
+        },
+        "authors": {
+          "items": {
+            "$ref": "#/$defs/Author"
+          },
+          "title": "Authors",
+          "type": "array"
+        },
+        "venue": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Venue"
+        },
+        "external_ids": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "External Ids",
+          "type": "object"
+        },
+        "cited_by_count": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cited By Count"
+        },
+        "abstract": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Abstract"
+        },
+        "full_text_candidates": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Full Text Candidates",
+          "type": "array"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "selection_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Selection Reason"
+        },
+        "contribution": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Contribution"
+        },
+        "missing_metadata": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Missing Metadata",
+          "type": "object"
+        },
+        "citing_id": {
+          "minLength": 1,
+          "title": "Citing Id",
+          "type": "string"
+        },
+        "target_paper_id": {
+          "minLength": 1,
+          "title": "Target Paper Id",
+          "type": "string"
+        },
+        "relation_status": {
+          "enum": [
+            "database_confirmed",
+            "needs_verification"
+          ],
+          "title": "Relation Status",
+          "type": "string"
+        },
+        "chronological_order": {
+          "default": "unknown",
+          "enum": [
+            "earlier",
+            "later",
+            "same_or_later",
+            "same_year_order_unknown",
+            "unknown"
+          ],
+          "title": "Chronological Order",
+          "type": "string"
+        },
+        "discovery_methods": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Discovery Methods",
+          "type": "array"
+        },
+        "candidate_selected": {
+          "default": false,
+          "title": "Candidate Selected",
+          "type": "boolean"
+        },
+        "selected_for_deep_read": {
+          "default": false,
+          "title": "Selected For Deep Read",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "paper_id",
+        "title",
+        "citing_id",
+        "target_paper_id",
+        "relation_status"
+      ],
+      "title": "CitingPaper",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "minLength": 1,
+          "title": "Source",
+          "type": "string"
+        },
+        "url": {
+          "minLength": 1,
+          "title": "Url",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "format": "date-time",
+          "title": "Retrieved At",
+          "type": "string"
+        },
+        "query": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Query"
+        },
+        "relation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Relation"
+        }
+      },
+      "required": [
+        "source",
+        "url",
+        "retrieved_at"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1",
+      "default": "0.1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "run_id": {
+      "minLength": 1,
+      "title": "Run Id",
+      "type": "string"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    },
+    "data": {
+      "additionalProperties": {
+        "items": {
+          "$ref": "#/$defs/CitingPaper"
+        },
+        "type": "array"
+      },
+      "title": "Data",
+      "type": "object"
+    }
+  },
+  "required": [
+    "run_id",
+    "created_at",
+    "data"
+  ],
+  "title": "Envelope[dict[str, list[CitingPaper]]]",
+  "type": "object"
+}

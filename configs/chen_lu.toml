@@ -1,0 +1,46 @@
+# Scope agreed by the team; cutoff is explicit and reproducible.
+name = "Lu Chen"
+institution = "Shanghai Jiao Tong University"
+homepage = "https://www.cs.sjtu.edu.cn/jiaoshiml/chenlu.html"
+personal_homepage = "https://coai-sjtu.github.io/"
+email = "chenlusz@sjtu.edu.cn"
+scholar_id = "Fb3jWaYAAAAJ"
+verified_orcid = "0000-0001-8687-4806"
+identity_publisher_doi = "10.1145/3616855.3635753"
+semantic_scholar_author_candidate = "1390833791"
+cutoff_date = "2026-12-05"
+representative_limit = 4
+representative_dois = ["10.18653/v1/2021.acl-long.198", "10.18653/v1/d18-1299", "10.1609/aaai.v34i05.6250", "10.18653/v1/2021.naacl-main.441"]
+candidate_limit = 20
+deep_read_limit = 10
+total_deep_read_limit = 30
+max_requests = 80
+max_seconds = 600
+max_author_pages = 30
+network_retries = 3
+
+[deep_read_limits]
+"10.18653/v1/2021.acl-long.198" = 10
+"10.18653/v1/d18-1299" = 10
+"10.1609/aaai.v34i05.6250" = 5
+"10.18653/v1/2021.naacl-main.441" = 5
+
+[representative_contributions]
+"10.18653/v1/2021.acl-long.198" = "Text-to-SQL: line-graph encoding of local and non-local schema relations."
+"10.18653/v1/d18-1299" = "StateNet: dialogue state tracking with parameters shared across slots and dynamic slot values."
+"10.1609/aaai.v34i05.6250" = "Dialogue: schema-guided multi-domain state tracking with graph attention neural networks."
+"10.18653/v1/2021.naacl-main.441" = "Text-to-SQL: graph projection and abstract schema representations for cross-domain generalization."
+
+[[anchors]]
+doi = "10.18653/v1/2021.acl-long.198"
+title = "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations"
+url = "https://aclanthology.org/2021.acl-long.198/"
+contribution = "Text-to-SQL relation modeling"
+aliases = ["LGESQL", "Line Graph Enhanced Text-to-SQL"]
+
+[[anchors]]
+doi = "10.18653/v1/D18-1299"
+title = "Towards Universal Dialogue State Tracking"
+url = "https://aclanthology.org/D18-1299/"
+contribution = "Dialogue state tracking (StateNet)"
+aliases = ["StateNet", "Towards Universal Dialogue State Tracking"]

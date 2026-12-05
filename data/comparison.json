@@ -1,0 +1,676 @@
+{
+  "schema_version": "0.1",
+  "run_id": "comparison",
+  "created_at": "2026-12-05T08:48:55.847678Z",
+  "data": {
+    "metric_definitions": {
+      "raw": "coverage.raw_records: normalized pre-deduplication pool records, not all raw API hits; null if unavailable.",
+      "unique": "Unique target-to-citing-paper relations after the project's conservative deduplication.",
+      "confirmed": "Relations marked database_confirmed, not full-text-confirmed citation intent.",
+      "selected": "Unique relations flagged candidate_selected, including any unresolved discovery leads.",
+      "selectedconfirmed": "Selected candidates whose relation is database_confirmed.",
+      "selectedfulltext": "Selected candidates with at least one supplied full-text link; accessibility is not verified.",
+      "deep": "Relations flagged selected_for_deep_read, not papers actually downloaded or read.",
+      "unknownchron": "Unique relations with unknown or same_year_order_unknown chronology.",
+      "unknownchron_selected": "Selected candidates with unresolved chronology.",
+      "selected_years": "Year distribution of selected candidates only; missing years remain unknown.",
+      "unique_across_target_papers": "All citing records converted to Paper and deduplicated across target boundaries."
+    },
+    "runs": {
+      "baseline": {
+        "run_id": "20261205-baseline",
+        "directory": "D:\\NLP\\NLP-Team-Project\\data\\20261205-baseline",
+        "created_at": "2026-12-05T08:48:47.759606+00:00",
+        "mode": "full",
+        "strategy": "baseline",
+        "cutoff_date": "2026-12-05",
+        "status": "ready_for_metadata_handoff",
+        "runtime": {
+          "network_attempts": 0,
+          "cache_hits": 21,
+          "duration_seconds": 0.567,
+          "request_budget": 80,
+          "time_budget_seconds": 600
+        },
+        "per_target": {
+          "doi:10.18653/v1/2021.acl-long.198": {
+            "raw": 20,
+            "unique": 20,
+            "confirmed": 20,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "selectedfulltext": 19,
+            "deep": 10,
+            "unknownchron": 1,
+            "unknownchron_selected": 1,
+            "selected_years": {
+              "2021": 1,
+              "2022": 2,
+              "2023": 9,
+              "2024": 5,
+              "2025": 3
+            }
+          },
+          "doi:10.18653/v1/d18-1299": {
+            "raw": 20,
+            "unique": 20,
+            "confirmed": 20,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "selectedfulltext": 20,
+            "deep": 10,
+            "unknownchron": 0,
+            "unknownchron_selected": 0,
+            "selected_years": {
+              "2019": 7,
+              "2020": 9,
+              "2021": 1,
+              "2022": 2,
+              "2023": 1
+            }
+          },
+          "doi:10.1609/aaai.v34i05.6250": {
+            "raw": 20,
+            "unique": 20,
+            "confirmed": 19,
+            "selected": 20,
+            "selectedconfirmed": 19,
+            "selectedfulltext": 20,
+            "deep": 5,
+            "unknownchron": 1,
+            "unknownchron_selected": 1,
+            "selected_years": {
+              "2019": 1,
+              "2020": 3,
+              "2021": 11,
+              "2022": 3,
+              "2023": 1,
+              "2024": 1
+            }
+          },
+          "doi:10.18653/v1/2021.naacl-main.441": {
+            "raw": 20,
+            "unique": 20,
+            "confirmed": 20,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "selectedfulltext": 19,
+            "deep": 5,
+            "unknownchron": 3,
+            "unknownchron_selected": 3,
+            "selected_years": {
+              "2021": 3,
+              "2022": 5,
+              "2023": 8,
+              "2024": 3,
+              "2026": 1
+            }
+          }
+        },
+        "totals": {
+          "unique": 80,
+          "confirmed": 79,
+          "selected": 80,
+          "selectedconfirmed": 79,
+          "selectedfulltext": 78,
+          "deep": 30,
+          "unknownchron": 5,
+          "unknownchron_selected": 5,
+          "raw": 80,
+          "selected_years": {
+            "2019": 8,
+            "2020": 12,
+            "2021": 16,
+            "2022": 12,
+            "2023": 19,
+            "2024": 9,
+            "2025": 3,
+            "2026": 1
+          },
+          "unique_across_target_papers": 73
+        },
+        "input_sha256": {
+          "manifest.json": "fd6247120c34b38e168edc10d39af26c82c5b1005cae208f058d3ba8e85336a2",
+          "coverage.json": "430eb472ac41ca0ae93911089de2741d03881fdc1711c2193fc67583a442a021",
+          "citing_papers.json": "5862acd7f5ba9a32dbce6661989d570dadf2422750b47f9e01c9459a7660997a"
+        },
+        "warnings": []
+      },
+      "multisource": {
+        "run_id": "20261205-multisource",
+        "directory": "D:\\NLP\\NLP-Team-Project\\data\\20261205-multisource",
+        "created_at": "2026-12-05T08:48:52.359775+00:00",
+        "mode": "full",
+        "strategy": "multisource",
+        "cutoff_date": "2026-12-05",
+        "status": "ready_for_metadata_handoff",
+        "runtime": {
+          "network_attempts": 0,
+          "cache_hits": 25,
+          "duration_seconds": 0.834,
+          "request_budget": 80,
+          "time_budget_seconds": 600
+        },
+        "per_target": {
+          "doi:10.18653/v1/2021.acl-long.198": {
+            "raw": 40,
+            "unique": 40,
+            "confirmed": 40,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "selectedfulltext": 20,
+            "deep": 10,
+            "unknownchron": 1,
+            "unknownchron_selected": 1,
+            "selected_years": {
+              "2021": 1,
+              "2022": 1,
+              "2023": 3,
+              "2024": 5,
+              "2025": 3,
+              "2026": 7
+            }
+          },
+          "doi:10.18653/v1/d18-1299": {
+            "raw": 40,
+            "unique": 40,
+            "confirmed": 40,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "selectedfulltext": 19,
+            "deep": 10,
+            "unknownchron": 0,
+            "unknownchron_selected": 0,
+            "selected_years": {
+              "2019": 3,
+              "2020": 7,
+              "2021": 1,
+              "2022": 2,
+              "2023": 4,
+              "2024": 1,
+              "2025": 1,
+              "2026": 1
+            }
+          },
+          "doi:10.1609/aaai.v34i05.6250": {
+            "raw": 40,
+            "unique": 40,
+            "confirmed": 39,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "selectedfulltext": 19,
+            "deep": 5,
+            "unknownchron": 1,
+            "unknownchron_selected": 0,
+            "selected_years": {
+              "2020": 1,
+              "2021": 7,
+              "2022": 3,
+              "2023": 1,
+              "2024": 6,
+              "2025": 1,
+              "2026": 1
+            }
+          },
+          "doi:10.18653/v1/2021.naacl-main.441": {
+            "raw": 40,
+            "unique": 39,
+            "confirmed": 39,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "selectedfulltext": 20,
+            "deep": 5,
+            "unknownchron": 3,
+            "unknownchron_selected": 1,
+            "selected_years": {
+              "2021": 1,
+              "2022": 1,
+              "2023": 5,
+              "2024": 6,
+              "2025": 3,
+              "2026": 4
+            }
+          }
+        },
+        "totals": {
+          "unique": 159,
+          "confirmed": 158,
+          "selected": 80,
+          "selectedconfirmed": 80,
+          "selectedfulltext": 78,
+          "deep": 30,
+          "unknownchron": 5,
+          "unknownchron_selected": 2,
+          "raw": 160,
+          "selected_years": {
+            "2019": 3,
+            "2020": 8,
+            "2021": 10,
+            "2022": 7,
+            "2023": 13,
+            "2024": 18,
+            "2025": 8,
+            "2026": 13
+          },
+          "unique_across_target_papers": 149
+        },
+        "input_sha256": {
+          "manifest.json": "aad58c5cb589ad50daa00744ee276326c29d555a48381d40e6012c2508a83dfd",
+          "coverage.json": "edeb3e9bac2a2522a3d715200e6ae2aa534b41f03fa3b21dd3257487f6b805a7",
+          "citing_papers.json": "532e80f9bb1fed6f6a41dd6af899b2fc9891f40bc253c48270987e80e034dab5"
+        },
+        "warnings": []
+      },
+      "enhanced": {
+        "run_id": "20261205-enhanced",
+        "directory": "D:\\NLP\\NLP-Team-Project\\data\\20261205-enhanced",
+        "created_at": "2026-12-05T08:48:06.992016+00:00",
+        "mode": "full",
+        "strategy": "enhanced",
+        "cutoff_date": "2026-12-05",
+        "status": "ready_for_metadata_handoff",
+        "runtime": {
+          "network_attempts": 9,
+          "cache_hits": 26,
+          "duration_seconds": 17.014,
+          "request_budget": 80,
+          "time_budget_seconds": 600
+        },
+        "per_target": {
+          "doi:10.18653/v1/2021.acl-long.198": {
+            "raw": 48,
+            "unique": 47,
+            "confirmed": 47,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "selectedfulltext": 20,
+            "deep": 10,
+            "unknownchron": 1,
+            "unknownchron_selected": 1,
+            "selected_years": {
+              "2021": 1,
+              "2022": 1,
+              "2023": 1,
+              "2024": 6,
+              "2025": 4,
+              "2026": 7
+            }
+          },
+          "doi:10.18653/v1/d18-1299": {
+            "raw": 49,
+            "unique": 47,
+            "confirmed": 41,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "selectedfulltext": 19,
+            "deep": 10,
+            "unknownchron": 0,
+            "unknownchron_selected": 0,
+            "selected_years": {
+              "2019": 2,
+              "2020": 7,
+              "2021": 2,
+              "2022": 2,
+              "2023": 4,
+              "2024": 1,
+              "2025": 1,
+              "2026": 1
+            }
+          },
+          "doi:10.1609/aaai.v34i05.6250": {
+            "raw": 44,
+            "unique": 44,
+            "confirmed": 41,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "selectedfulltext": 19,
+            "deep": 5,
+            "unknownchron": 2,
+            "unknownchron_selected": 0,
+            "selected_years": {
+              "2020": 1,
+              "2021": 6,
+              "2022": 4,
+              "2023": 1,
+              "2024": 6,
+              "2025": 1,
+              "2026": 1
+            }
+          },
+          "doi:10.18653/v1/2021.naacl-main.441": {
+            "raw": 44,
+            "unique": 39,
+            "confirmed": 39,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "selectedfulltext": 20,
+            "deep": 5,
+            "unknownchron": 3,
+            "unknownchron_selected": 1,
+            "selected_years": {
+              "2021": 1,
+              "2022": 1,
+              "2023": 5,
+              "2024": 6,
+              "2025": 3,
+              "2026": 4
+            }
+          }
+        },
+        "totals": {
+          "unique": 177,
+          "confirmed": 168,
+          "selected": 80,
+          "selectedconfirmed": 80,
+          "selectedfulltext": 78,
+          "deep": 30,
+          "unknownchron": 6,
+          "unknownchron_selected": 2,
+          "raw": 185,
+          "selected_years": {
+            "2019": 2,
+            "2020": 8,
+            "2021": 10,
+            "2022": 8,
+            "2023": 11,
+            "2024": 19,
+            "2025": 9,
+            "2026": 13
+          },
+          "unique_across_target_papers": 165
+        },
+        "input_sha256": {
+          "manifest.json": "3144f0d47c19b1d2151d218559d4b1291a34ecf660d6afbdc8497ba17a3b1ae5",
+          "coverage.json": "9b9c6c5ef49917e05af03ee37b090e885e1d652ea72472d03cb5bb147a0fa771",
+          "citing_papers.json": "f8c9eb977ad643d2d68510aaa1f08c67cf7390403b9e782065302c79bb37a61a"
+        },
+        "warnings": []
+      }
+    },
+    "comparisons": {
+      "baseline_to_multisource": {
+        "doi:10.1609/aaai.v34i05.6250": {
+          "present_before": true,
+          "present_after": true,
+          "confirmed_added": {
+            "count": 20,
+            "paper_ids": [
+              "arxiv:2403.17284",
+              "arxiv:2405.13037",
+              "arxiv:2406.14457",
+              "arxiv:2605.04449",
+              "doi:10.1007/s10489-024-05571-2",
+              "doi:10.1007/s10618-024-01039-6",
+              "doi:10.1007/s11227-025-07101-4",
+              "doi:10.1016/j.csl.2024.101741",
+              "doi:10.1016/j.eswa.2025.127516",
+              "doi:10.1016/j.knosys.2024.112754",
+              "doi:10.1016/j.knosys.2025.113521",
+              "doi:10.1109/cac67268.2025.11486934",
+              "doi:10.1109/icassp48485.2024.10447440",
+              "doi:10.1109/ickg63256.2024.00030",
+              "doi:10.1109/ictai66417.2025.00172",
+              "doi:10.1109/ijcnn60899.2024.10650239",
+              "doi:10.1109/ijcnn60899.2024.10650263",
+              "doi:10.1145/3664647.3681217",
+              "doi:10.1145/3675166",
+              "doi:10.3390/electronics13183587"
+            ]
+          },
+          "confirmed_lost": {
+            "count": 0,
+            "paper_ids": []
+          },
+          "selected_added": {
+            "count": 7,
+            "paper_ids": [
+              "arxiv:2605.04449",
+              "doi:10.1007/s10618-024-01039-6",
+              "doi:10.1016/j.knosys.2024.112754",
+              "doi:10.1109/ickg63256.2024.00030",
+              "doi:10.1109/ictai66417.2025.00172",
+              "doi:10.1145/3675166",
+              "doi:10.3390/electronics13183587"
+            ]
+          }
+        },
+        "doi:10.18653/v1/2021.acl-long.198": {
+          "present_before": true,
+          "present_after": true,
+          "confirmed_added": {
+            "count": 20,
+            "paper_ids": [
+              "arxiv:2607.03501",
+              "arxiv:2607.06799",
+              "arxiv:2607.10911",
+              "arxiv:2608.09588",
+              "arxiv:2608.26172",
+              "arxiv:2609.06527",
+              "arxiv:2610.33946",
+              "arxiv:2611.20979",
+              "doi:10.1002/hpm.70106",
+              "doi:10.1007/s42979-026-05292-y",
+              "doi:10.1016/j.autcon.2026.107064",
+              "doi:10.1109/cvaa71532.2026.11782303",
+              "doi:10.1109/smc63593.2026.11788598",
+              "doi:10.1109/tkde.2026.3716724",
+              "doi:10.1109/tse.2026.3702824",
+              "doi:10.1145/3847445.3847476",
+              "doi:10.3390/bdcc10080258",
+              "doi:10.3390/electronics15215003",
+              "doi:10.65091/icicset.v3i1.104",
+              "doi:10.70267/cai.v3n6.261276"
+            ]
+          },
+          "confirmed_lost": {
+            "count": 0,
+            "paper_ids": []
+          },
+          "selected_added": {
+            "count": 7,
+            "paper_ids": [
+              "doi:10.1002/hpm.70106",
+              "doi:10.1016/j.autcon.2026.107064",
+              "doi:10.1145/3847445.3847476",
+              "doi:10.3390/bdcc10080258",
+              "doi:10.3390/electronics15215003",
+              "doi:10.65091/icicset.v3i1.104",
+              "doi:10.70267/cai.v3n6.261276"
+            ]
+          }
+        },
+        "doi:10.18653/v1/2021.naacl-main.441": {
+          "present_before": true,
+          "present_after": true,
+          "confirmed_added": {
+            "count": 19,
+            "paper_ids": [
+              "arxiv:2509.04657",
+              "arxiv:2512.16083",
+              "doi:10.1002/hpm.70106",
+              "doi:10.1016/j.neucom.2025.131123",
+              "doi:10.1038/s41598-026-47693-2",
+              "doi:10.1109/aide69088.2026.11544926",
+              "doi:10.1109/eeiss69782.2026.11584552",
+              "doi:10.1109/iarce64300.2024.00075",
+              "doi:10.1109/icde65448.2025.00294",
+              "doi:10.1109/icde65706.2026.00235",
+              "doi:10.1109/icde65706.2026.00267",
+              "doi:10.1109/icmla61862.2024.00119",
+              "doi:10.1109/sceecs64059.2025.10941602",
+              "doi:10.1117/12.3051357",
+              "doi:10.14778/3750601.3750629",
+              "doi:10.18653/v1/2026.findings-eacl.134",
+              "doi:10.3390/app142210359",
+              "doi:10.5120/ijcaff3006d1ef8e",
+              "doi:10.62762/tacs.2025.497935"
+            ]
+          },
+          "confirmed_lost": {
+            "count": 0,
+            "paper_ids": []
+          },
+          "selected_added": {
+            "count": 9,
+            "paper_ids": [
+              "doi:10.1002/hpm.70106",
+              "doi:10.1038/s41598-026-47693-2",
+              "doi:10.1109/icde65706.2026.00267",
+              "doi:10.1109/icmla61862.2024.00119",
+              "doi:10.14778/3750601.3750629",
+              "doi:10.18653/v1/2026.findings-eacl.134",
+              "doi:10.3390/app142210359",
+              "doi:10.5120/ijcaff3006d1ef8e",
+              "doi:10.62762/tacs.2025.497935"
+            ]
+          }
+        },
+        "doi:10.18653/v1/d18-1299": {
+          "present_before": true,
+          "present_after": true,
+          "confirmed_added": {
+            "count": 20,
+            "paper_ids": [
+              "arxiv:2302.08220",
+              "arxiv:2307.09021",
+              "arxiv:2310.10492",
+              "arxiv:2311.05720",
+              "arxiv:2311.09593",
+              "arxiv:2311.16137",
+              "arxiv:2405.13037",
+              "arxiv:2407.15055",
+              "arxiv:2407.21712",
+              "arxiv:2603.10367",
+              "doi:10.1007/s00521-023-09328-9",
+              "doi:10.1007/s11227-023-05217-z",
+              "doi:10.1016/j.csl.2024.101741",
+              "doi:10.1109/icassp49357.2023.10095518",
+              "doi:10.1109/iccit60459.2023.10441070",
+              "doi:10.1109/icpeca63937.2025.10928912",
+              "doi:10.1109/tnnls.2025.3569168",
+              "doi:10.1145/3676956",
+              "doi:10.32473/flairs.36",
+              "doi:10.5210/dad.2025.305"
+            ]
+          },
+          "confirmed_lost": {
+            "count": 0,
+            "paper_ids": []
+          },
+          "selected_added": {
+            "count": 6,
+            "paper_ids": [
+              "arxiv:2302.08220",
+              "arxiv:2307.09021",
+              "arxiv:2603.10367",
+              "doi:10.1145/3676956",
+              "doi:10.32473/flairs.36",
+              "doi:10.5210/dad.2025.305"
+            ]
+          }
+        }
+      },
+      "multisource_to_enhanced": {
+        "doi:10.1609/aaai.v34i05.6250": {
+          "present_before": true,
+          "present_after": true,
+          "confirmed_added": {
+            "count": 2,
+            "paper_ids": [
+              "doi:10.18653/v1/2020.findings-emnlp.68",
+              "doi:10.18653/v1/2022.acl-long.10"
+            ]
+          },
+          "confirmed_lost": {
+            "count": 0,
+            "paper_ids": []
+          },
+          "selected_added": {
+            "count": 1,
+            "paper_ids": [
+              "doi:10.18653/v1/2022.acl-long.10"
+            ]
+          }
+        },
+        "doi:10.18653/v1/2021.acl-long.198": {
+          "present_before": true,
+          "present_after": true,
+          "confirmed_added": {
+            "count": 7,
+            "paper_ids": [
+              "arxiv:2503.23157",
+              "doi:10.1007/978-3-031-17189-5_1",
+              "doi:10.1109/icde60146.2024.00143",
+              "doi:10.1109/icmla58977.2023.00125",
+              "doi:10.1109/tpami.2023.3298895",
+              "doi:10.1145/3534678.3539294",
+              "doi:10.1145/3605098.3636065"
+            ]
+          },
+          "confirmed_lost": {
+            "count": 0,
+            "paper_ids": []
+          },
+          "selected_added": {
+            "count": 3,
+            "paper_ids": [
+              "arxiv:2503.23157",
+              "doi:10.1109/icde60146.2024.00143",
+              "doi:10.1145/3605098.3636065"
+            ]
+          }
+        },
+        "doi:10.18653/v1/2021.naacl-main.441": {
+          "present_before": true,
+          "present_after": true,
+          "confirmed_added": {
+            "count": 0,
+            "paper_ids": []
+          },
+          "confirmed_lost": {
+            "count": 0,
+            "paper_ids": []
+          },
+          "selected_added": {
+            "count": 0,
+            "paper_ids": []
+          }
+        },
+        "doi:10.18653/v1/d18-1299": {
+          "present_before": true,
+          "present_after": true,
+          "confirmed_added": {
+            "count": 1,
+            "paper_ids": [
+              "doi:10.1145/3442381.3449939"
+            ]
+          },
+          "confirmed_lost": {
+            "count": 0,
+            "paper_ids": []
+          },
+          "selected_added": {
+            "count": 1,
+            "paper_ids": [
+              "doi:10.1145/3442381.3449939"
+            ]
+          }
+        }
+      }
+    },
+    "comparability": {
+      "same_cutoff": true,
+      "same_target_ids": true,
+      "same_request_budget": true,
+      "same_time_budget": true,
+      "source_snapshot_equality_verified_by_this_script": false
+    },
+    "warnings": [
+      "These are descriptive database-metadata metrics, not positive citations, precision, recall, accuracy, or independent-team counts.",
+      "Deep-read counts are allocated slots, and full-text counts are supplied links; neither establishes successful reading or positive impact.",
+      "Cache hits and network attempts are reported separately. Different cache states cannot support a fair speed comparison; even warm-cache replay is not live API latency.",
+      "A shared source snapshot and matched budgets must be established separately. Artifact hashes identify inputs but do not by themselves prove that the three source snapshots are identical.",
+      "Set differences normalize existing paper_id namespaces. With a fixed cache and stable first IDs they are comparable; unmatched aliases across changing source records can otherwise appear as additions or losses."
+    ]
+  }
+}

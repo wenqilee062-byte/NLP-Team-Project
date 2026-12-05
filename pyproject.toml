@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "scholar-citation-a"
+version = "0.1.0"
+description = "Traceable scholar metadata and incoming-citation retrieval for member A"
+requires-python = ">=3.12,<3.13"
+dependencies = ["httpx>=0.28,<0.29", "pydantic>=2.10,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[project.scripts]
+scholar-a = "scholar_a.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scholar_a"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

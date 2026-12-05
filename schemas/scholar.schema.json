@@ -1,0 +1,159 @@
+{
+  "$defs": {
+    "Provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "minLength": 1,
+          "title": "Source",
+          "type": "string"
+        },
+        "url": {
+          "minLength": 1,
+          "title": "Url",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "format": "date-time",
+          "title": "Retrieved At",
+          "type": "string"
+        },
+        "query": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Query"
+        },
+        "relation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Relation"
+        }
+      },
+      "required": [
+        "source",
+        "url",
+        "retrieved_at"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "Scholar": {
+      "additionalProperties": false,
+      "properties": {
+        "author_id": {
+          "minLength": 1,
+          "title": "Author Id",
+          "type": "string"
+        },
+        "name": {
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "institution": {
+          "minLength": 1,
+          "title": "Institution",
+          "type": "string"
+        },
+        "homepage": {
+          "minLength": 1,
+          "title": "Homepage",
+          "type": "string"
+        },
+        "orcid": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Orcid"
+        },
+        "external_ids": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "External Ids",
+          "type": "object"
+        },
+        "identity_sources": {
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "title": "Identity Sources",
+          "type": "array"
+        },
+        "identity_status": {
+          "enum": [
+            "verified",
+            "needs_review"
+          ],
+          "title": "Identity Status",
+          "type": "string"
+        },
+        "identity_notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Identity Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "author_id",
+        "name",
+        "institution",
+        "homepage",
+        "identity_status"
+      ],
+      "title": "Scholar",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1",
+      "default": "0.1",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "run_id": {
+      "minLength": 1,
+      "title": "Run Id",
+      "type": "string"
+    },
+    "created_at": {
+      "format": "date-time",
+      "title": "Created At",
+      "type": "string"
+    },
+    "data": {
+      "$ref": "#/$defs/Scholar"
+    }
+  },
+  "required": [
+    "run_id",
+    "created_at",
+    "data"
+  ],
+  "title": "Envelope[Scholar]",
+  "type": "object"
+}

@@ -1,0 +1,214 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261205-multisource",
+  "created_at": "2026-12-05T08:48:52.359775Z",
+  "data": [
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works/https://doi.org/10.18653/v1/2021.acl-long.198",
+      "timestamp": "2026-12-05T08:48:52.359775Z",
+      "retrieved_at": "2026-12-05T08:34:51.481783Z",
+      "cache_key": "c83d30af7804578125dc36d54e4990c1625a5708f45368c3b0873e58a498967d"
+    },
+    {
+      "event": "offline_cache_miss",
+      "method": "GET",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2F2021.acl-long.198?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+      "timestamp": "2026-12-05T08:48:52.359775Z",
+      "cache_key": "132c1da544bf62c1ab408225620b1e2d10d0f9111896b56ee6d113af5c8da638"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works/https://doi.org/10.18653/v1/D18-1299",
+      "timestamp": "2026-12-05T08:48:52.359775Z",
+      "retrieved_at": "2026-12-05T08:35:05.701949Z",
+      "cache_key": "714dba755b3703144badc82fedf059be2f4bef0f758655a6c7d1aeea491d4e69"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2FD18-1299?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+      "timestamp": "2026-12-05T08:48:52.376636Z",
+      "retrieved_at": "2026-12-05T08:38:28.273717Z",
+      "cache_key": "31ec111a17dbef33e6ef76b5099544b850315b5fb79fe9ce451db50a652eb817"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://pub.orcid.org/v3.0/0000-0001-8687-4806/record",
+      "timestamp": "2026-12-05T08:48:52.378279Z",
+      "retrieved_at": "2026-12-05T08:35:20.940948Z",
+      "cache_key": "8af32221b964fc647287613e96a6dd82a57661879a82dd7c574f1df4b3be02fa"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1145/3616855.3635753",
+      "timestamp": "2026-12-05T08:48:52.379277Z",
+      "retrieved_at": "2026-12-05T08:48:19.493314Z",
+      "cache_key": "d9ef8fec96dc28a4a129c03a63652be9b6f5d903af6b1c1a87e70e0ad89baf7c"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.semanticscholar.org/graph/v1/author/1390833791?fields=authorId%2CexternalIds%2Curl%2Cname%2Caffiliations%2Chomepage%2CpaperCount%2CcitationCount%2ChIndex",
+      "timestamp": "2026-12-05T08:48:52.381823Z",
+      "retrieved_at": "2026-12-05T08:30:51.866836Z",
+      "cache_key": "558e1a575f1250466d8caa826fe18574c2e22aafb3c7c4e82049be9bf87b0a6d"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.semanticscholar.org/graph/v1/author/1390833791/papers?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf&limit=100&offset=0",
+      "timestamp": "2026-12-05T08:48:52.384880Z",
+      "retrieved_at": "2026-12-05T08:30:54.316968Z",
+      "cache_key": "97bf154dea7ae42581f1502c4363efc2741ca4131195fe67cc344c8299fac6a7"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.semanticscholar.org/graph/v1/author/1390833791?fields=authorId%2CexternalIds%2Curl%2Cname%2Caffiliations%2Chomepage%2CpaperCount%2CcitationCount%2ChIndex",
+      "timestamp": "2026-12-05T08:48:52.393348Z",
+      "retrieved_at": "2026-12-05T08:30:51.866836Z",
+      "cache_key": "558e1a575f1250466d8caa826fe18574c2e22aafb3c7c4e82049be9bf87b0a6d"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.semanticscholar.org/graph/v1/author/1390833791/papers?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf&limit=100&offset=0",
+      "timestamp": "2026-12-05T08:48:52.395438Z",
+      "retrieved_at": "2026-12-05T08:30:54.316968Z",
+      "cache_key": "97bf154dea7ae42581f1502c4363efc2741ca4131195fe67cc344c8299fac6a7"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1109/taslpro.2026.3705693",
+      "timestamp": "2026-12-05T08:48:52.404719Z",
+      "retrieved_at": "2026-12-05T08:48:20.672144Z",
+      "cache_key": "d46199e62b70940168b92fdd58dafcf082265c553dce4e706209f112c8f7f29e"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.aiopen.2025.04.001",
+      "timestamp": "2026-12-05T08:48:52.406720Z",
+      "retrieved_at": "2026-12-05T08:38:31.775909Z",
+      "cache_key": "b9a99f3364fb6b08cc9020f0ad5a52fe3f87709fa6dfa8a4c8ee8ee92634f0c2"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1109/taslpro.2025.3542294",
+      "timestamp": "2026-12-05T08:48:52.407720Z",
+      "retrieved_at": "2026-12-05T08:38:32.193949Z",
+      "cache_key": "487fa9dc865fe29ad444801b4762164c81c3be26f34af5b9c40be0e47ae76321"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1145/3616855.3635753",
+      "timestamp": "2026-12-05T08:48:52.408719Z",
+      "retrieved_at": "2026-12-05T08:38:32.563568Z",
+      "cache_key": "d37298cbe1e5894d2054281823c1902789682d67330a78bc864eb11143d39f02"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1109/tpami.2023.3298895",
+      "timestamp": "2026-12-05T08:48:52.408719Z",
+      "retrieved_at": "2026-12-05T08:38:33.049698Z",
+      "cache_key": "c7adb2ff89c4185dfa2582e0a31026b02fc1175fc80ac5a3029f41acb1349a99"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1109/taslp.2019.2919872",
+      "timestamp": "2026-12-05T08:48:52.411655Z",
+      "retrieved_at": "2026-12-05T08:38:33.448502Z",
+      "cache_key": "014fe2cfb8eb468abb1ad229d4a9415e49e5451c44b49a7e73d11305d130ab6d"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1609/aaai.v34i05.6250",
+      "timestamp": "2026-12-05T08:48:52.556535Z",
+      "retrieved_at": "2026-12-05T08:38:36.314763Z",
+      "cache_key": "54466e0027c1def7bf46b00b903e9139f8ff9c82959dcd76282bd17246750948"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works/https://doi.org/10.18653/v1/2021.naacl-main.441",
+      "timestamp": "2026-12-05T08:48:52.625651Z",
+      "retrieved_at": "2026-12-05T08:38:34.021616Z",
+      "cache_key": "3a300406f4acf4a2cbf6a2171184b0b17f47d3aa5e24087c733cddbea0376056"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=cites%3AW3175488485&page=1&per_page=20&sort=cited_by_count%3Adesc",
+      "timestamp": "2026-12-05T08:48:52.697343Z",
+      "retrieved_at": "2026-12-05T08:48:21.792920Z",
+      "cache_key": "9947e47ec8a95a2c5636bc38a13c731d20b17bb3f3c723a6592ea2c5fe6be3f1"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/50db74aa7e662b640ccbf37788af62cd8af3e930/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+      "timestamp": "2026-12-05T08:48:52.714109Z",
+      "retrieved_at": "2026-12-05T08:41:02.793448Z",
+      "cache_key": "428dbf6c1275bac358ac1b033bb0c1b09bc3519342b27a1ae975104873f3277a"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=cites%3AW2963641152&page=1&per_page=20&sort=cited_by_count%3Adesc",
+      "timestamp": "2026-12-05T08:48:52.797399Z",
+      "retrieved_at": "2026-12-05T08:38:35.777313Z",
+      "cache_key": "6a79af2a50ab6c82f8c44b3605e8619b06e26a52246f23d4e6138a4eeaa973f8"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/92aec98baa6ad60dd137f28b14fbb3aede32c739/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+      "timestamp": "2026-12-05T08:48:52.820641Z",
+      "retrieved_at": "2026-12-05T08:41:05.475354Z",
+      "cache_key": "9a2dc860e146ec1a2043ce221f95941c9ca953536862a253fd4864a680885c85"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=cites%3AW2998228050&page=1&per_page=20&sort=cited_by_count%3Adesc",
+      "timestamp": "2026-12-05T08:48:52.901555Z",
+      "retrieved_at": "2026-12-05T08:48:22.960744Z",
+      "cache_key": "f9b0db6ab691997f390803ce8b6fece204467e6a42074a32fdcee708d9f5bfde"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/713a4babdac190abb2fba619e449105b7f6f0fed/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+      "timestamp": "2026-12-05T08:48:52.923851Z",
+      "retrieved_at": "2026-12-05T08:41:20.741508Z",
+      "cache_key": "802e4d98448825a85bd813c40e39850d57008a93e771c19c9afad050672963c2"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=cites%3AW3170698273&page=1&per_page=20&sort=cited_by_count%3Adesc",
+      "timestamp": "2026-12-05T08:48:53.021198Z",
+      "retrieved_at": "2026-12-05T08:48:23.760970Z",
+      "cache_key": "6d466422d808809a772d68e1cb025ea81239b9b1fcad48ef3a5058e490e2388b"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/c114db5f1c38cbe6797bc74ef98072cac71f6cc6/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+      "timestamp": "2026-12-05T08:48:53.038153Z",
+      "retrieved_at": "2026-12-05T08:43:21.961476Z",
+      "cache_key": "a84e6dee7b157409ea4c5a497cc11fa95b471b29f5d88f4261c7fa03734a1ff3"
+    }
+  ]
+}
