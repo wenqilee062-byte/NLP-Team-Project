@@ -1,0 +1,48 @@
+{
+  "operation": "remaining_metadata_bounded_check",
+  "created_at": "2026-12-06T11:23:54.294111+00:00",
+  "source_run_id": "20261206-enriched",
+  "run_role": "audit",
+  "offline": false,
+  "max_requests": 30,
+  "max_seconds": 300,
+  "retries": 0,
+  "planned_operations": [
+    {
+      "source": "openalex",
+      "doi": "10.1016/j.autcon.2026.107064",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.autcon.2026.107064"
+    },
+    {
+      "source": "semantic_scholar",
+      "doi": "10.1016/j.autcon.2026.107064",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.autcon.2026.107064?fields=title,abstract,externalIds,authors,year,openAccessPdf"
+    },
+    {
+      "source": "crossref",
+      "doi": "10.2139/ssrn.5781602",
+      "url": "https://api.crossref.org/works/10.2139/ssrn.5781602"
+    },
+    {
+      "source": "openalex",
+      "doi": "10.1016/j.knosys.2024.112754",
+      "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.knosys.2024.112754"
+    },
+    {
+      "source": "semantic_scholar",
+      "doi": "10.1016/j.knosys.2024.112754",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.knosys.2024.112754?fields=title,abstract,externalIds,authors,year,openAccessPdf"
+    }
+  ],
+  "input_sha256": {
+    "data/20261206-metadata-continuation/identifier_proposals.json": "cda911c887ebac8d38a4bdf9ddcb2e7652045f43a51a28a5f51b58656e782120",
+    "data/20261206-metadata-continuation/source_snapshots.json": "da5966e04fd1f3612d6dab7b292c8ef0b9c4a9a16847011bb66725d5f48ac5be",
+    "data/20261206-prehandoff-metadata/source_snapshots.json": "3dbca46b83aaefd8db5499d62cd8a10512a363c51f2d6bd112a6318f446305fc",
+    "data/20261206-enriched/publication_records.json": "5d08eb7d986bb44c1a29d3ecf1f21d908142b48018ec5048e316dc8687f40c5d",
+    "data/20261206-enriched/citing_papers.json": "53bce4a011ed8cba44854d2f2acff0078c02a70a802f87b1a3ac5387896130f3"
+  },
+  "script_sha256": "575751623c76c1d66e207e9a72cc9aa3ca8355a9b3c59f20c24d7556eda98c06",
+  "formal_data_modified": false,
+  "human_gold_added": 0,
+  "llm_calls": 0
+}

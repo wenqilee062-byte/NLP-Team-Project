@@ -1,0 +1,1307 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_offline_experiment_replay",
+  "created_at": "2026-12-06T11:26:17.813147+00:00",
+  "status": "verified",
+  "trust_anchor_sha256": "5e1b56d8e0923a08576b90c4a82d2f49469e1e054b26919333df87e08dd1137d",
+  "replay_script_sha256": "cb1b698784368c6149986fa5b7404c6a446eb30127cfca8c143f462e5739acad",
+  "offline_processing": {
+    "network_attempts": 0,
+    "blocked_network_attempts": 0,
+    "cache_hits": 44,
+    "duration_seconds": 14.52785,
+    "environment_file_loaded": false,
+    "ambient_credentials_and_proxies_removed": true,
+    "socket_and_dns_blocked": true
+  },
+  "historical_live_observations": {
+    "original_collection_requests": 14,
+    "additional_page_requests": 4,
+    "total_unique_requests": 18,
+    "original_collection_wall_seconds": 12.886395,
+    "additional_collection_wall_seconds": 4.572844,
+    "strategy_attributed_costs": {
+      "baseline": {
+        "operation_ids": [
+          "C01",
+          "C04",
+          "C07",
+          "C14"
+        ],
+        "logical_operations": 4,
+        "successful_operations": 4,
+        "failed_operations": 0,
+        "network_attempts": 4,
+        "cache_hits": 0,
+        "elapsed_seconds": 5.93854,
+        "network_response_seconds": 4.938,
+        "wait_seconds": 0,
+        "time_definition": "sum of measured shared-operation durations, not end-to-end strategy runtime"
+      },
+      "multisource": {
+        "operation_ids": [
+          "C01",
+          "C02",
+          "C04",
+          "C05",
+          "C07",
+          "C08",
+          "C11",
+          "C14"
+        ],
+        "logical_operations": 8,
+        "successful_operations": 8,
+        "failed_operations": 0,
+        "network_attempts": 8,
+        "cache_hits": 0,
+        "elapsed_seconds": 8.602765,
+        "network_response_seconds": 7.548,
+        "wait_seconds": 0,
+        "time_definition": "sum of measured shared-operation durations, not end-to-end strategy runtime"
+      },
+      "enhanced": {
+        "operation_ids": [
+          "C01",
+          "C02",
+          "C03",
+          "C04",
+          "C05",
+          "C06",
+          "C07",
+          "C08",
+          "C09",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14"
+        ],
+        "logical_operations": 14,
+        "successful_operations": 14,
+        "failed_operations": 0,
+        "network_attempts": 14,
+        "cache_hits": 0,
+        "elapsed_seconds": 12.884541,
+        "network_response_seconds": 11.502,
+        "wait_seconds": 0,
+        "time_definition": "sum of measured shared-operation durations, not end-to-end strategy runtime"
+      }
+    },
+    "equal_budget_attributed_costs": {
+      "single_source": {
+        "requests": 8,
+        "operation_seconds": 10.510904
+      },
+      "multisource": {
+        "requests": 8,
+        "operation_seconds": 8.602765
+      }
+    },
+    "currency_cost": null,
+    "cost_was_remeasured": false
+  },
+  "logical_response_replays_equal": 18,
+  "live_strategy_counts": {
+    "baseline": {
+      "unique_relations": 80,
+      "database_confirmed": 79,
+      "candidate_selected": 80,
+      "deep_read_allocated": 30
+    },
+    "multisource": {
+      "unique_relations": 159,
+      "database_confirmed": 158,
+      "candidate_selected": 80,
+      "deep_read_allocated": 30
+    },
+    "enhanced": {
+      "unique_relations": 178,
+      "database_confirmed": 169,
+      "candidate_selected": 80,
+      "deep_read_allocated": 30
+    }
+  },
+  "live_strategy_exact_data_checks": {
+    "baseline": {
+      "all_fields_and_order_equal": true,
+      "canonical_data_sha256": "b7a4e90cd7f89bf6bd7122c82c3836c4925b09abc83b36214b07f96936579c22"
+    },
+    "multisource": {
+      "all_fields_and_order_equal": true,
+      "canonical_data_sha256": "0f1fac829a2fc53a0fd87ed4e43be46b0c30d440588e8030e42fbbfa680a08cd"
+    },
+    "enhanced": {
+      "all_fields_and_order_equal": true,
+      "canonical_data_sha256": "0341db2dc5870ea1cd7d6ceeef0821d86bfd1bbc3878784f03266bec45bf73a9"
+    }
+  },
+  "equal_budget_counts": {
+    "single_source": {
+      "unique_relations": 160,
+      "database_confirmed": 159,
+      "candidate_selected": 80,
+      "deep_read_allocated": 30
+    },
+    "multisource": {
+      "unique_relations": 159,
+      "database_confirmed": 158,
+      "candidate_selected": 80,
+      "deep_read_allocated": 30
+    }
+  },
+  "equal_budget_exact_data_checks": {
+    "single_source": {
+      "all_fields_and_order_equal": true,
+      "canonical_data_sha256": "42773451fb9cc53ca9378bc3e5d2f76e88b3894e7aedb48eab4569bfd27361fa"
+    },
+    "multisource": {
+      "all_fields_and_order_equal": true,
+      "canonical_data_sha256": "0f1fac829a2fc53a0fd87ed4e43be46b0c30d440588e8030e42fbbfa680a08cd"
+    }
+  },
+  "equal_budget_key_differences": {
+    "all": {
+      "shared": 83,
+      "single_source_only": [
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "arxiv:2010.12850"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "arxiv:2305.13657"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1007/978-3-031-52038-9_13"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1109/access.2022.3202554"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1162/tacl_a_00384"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1609/aaai.v35i15.17592"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1609/aaai.v38i16.29807"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2020.acl-main.547"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2020.findings-emnlp.68"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2021.acl-short.111"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2021.eacl-main.91"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2021.emnlp-main.620"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2021.naacl-main.441"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2021.sigdial-1.25"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2022.acl-long.10"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2022.acl-long.165"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2022.findings-acl.302"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2022.sigdial-1.33"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2024.acl-long.473"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.63317/4kmqkvuo7jy3"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2111.00653"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2208.10099"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2305.11853"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2408.07930"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2410.06011"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2503.23157"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1007/978-981-19-7596-7_14"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1007/978-981-99-7022-3_23"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1007/978-981-99-8076-5_25"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1109/case69030.2026.11704387"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1109/icde60146.2024.00009"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1109/tkde.2024.3400824"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1145/3511808.3557703"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1145/3534678.3539305"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1145/3589292"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1145/3626246.3653375"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.14778/3583140.3583165"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.14778/3681954.3681960"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.18653/v1/2022.findings-acl.99"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.18653/v1/2023.emnlp-main.99"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "arxiv:2209.06442"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "arxiv:2406.15936"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1007/s11042-023-16987-2"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1016/j.ipm.2024.103978"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/csci54926.2021.00086"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/icaiic57133.2023.10067134"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/icassp49357.2023.10096172"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/is61756.2024.10705186"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/syscon61195.2024.10553509"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/tpami.2023.3298895"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.17762/ijritcc.v11i6s.6947"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.18653/v1/2022.naacl-main.132"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.18653/v1/2023.findings-ijcnlp.1"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.18653/v1/2025.findings-emnlp.1031"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.24963/ijcai.2025/1172"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.3390/app12010369"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.3390/app13042262"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2005.02877"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1007/s10796-022-10295-0"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1109/icassp40776.2020.9053975"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1109/taslp.2019.2919872"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1145/3442381.3449939"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1561/9781680835533"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1613/jair.1.13083"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2020.acl-main.5"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2020.acl-main.563"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2020.emnlp-main.740"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2020.findings-emnlp.68"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2021.emnlp-main.593"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2021.nlp4convai-1.8"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2021.sigdial-1.25"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2022.findings-acl.41"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2023.acl-short.81"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2023.findings-emnlp.461"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2024.acl-long.473"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2025.findings-naacl.30"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/d19-1196"
+        ]
+      ],
+      "multisource_only": [
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "arxiv:2403.17284"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "arxiv:2405.13037"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "arxiv:2406.14457"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "arxiv:2605.04449"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1007/s10489-024-05571-2"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1007/s10618-024-01039-6"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1007/s11227-025-07101-4"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1016/j.csl.2024.101741"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1016/j.eswa.2025.127516"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1016/j.knosys.2024.112754"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1016/j.knosys.2025.113521"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1109/cac67268.2025.11486934"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1109/icassp48485.2024.10447440"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1109/ickg63256.2024.00030"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1109/ictai66417.2025.00172"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1109/ijcnn60899.2024.10650239"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1109/ijcnn60899.2024.10650263"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1145/3664647.3681217"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1145/3675166"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.3390/electronics13183587"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2607.03501"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2607.06799"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2607.10911"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2608.09588"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2608.26172"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2609.06527"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2610.33946"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2611.20979"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1002/hpm.70106"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1007/s42979-026-05292-y"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1016/j.autcon.2026.107064"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1109/cvaa71532.2026.11782303"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1109/smc63593.2026.11788598"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1109/tkde.2026.3716724"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1109/tse.2026.3702824"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1145/3847445.3847476"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.3390/bdcc10080258"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.3390/electronics15215003"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.65091/icicset.v3i1.104"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.70267/cai.v3n6.261276"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "arxiv:2509.04657"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "arxiv:2512.16083"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1002/hpm.70106"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1016/j.neucom.2025.131123"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1038/s41598-026-47693-2"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/aide69088.2026.11544926"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/eeiss69782.2026.11584552"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/iarce64300.2024.00075"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/icde65706.2026.00235"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/icmla61862.2024.00119"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/sceecs64059.2025.10941602"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1117/12.3051357"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.18653/v1/2026.findings-eacl.134"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.3390/app142210359"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.5120/ijcaff3006d1ef8e"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.62762/tacs.2025.497935"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2302.08220"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2307.09021"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2310.10492"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2311.05720"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2311.09593"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2311.16137"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2405.13037"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2407.15055"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2407.21712"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2603.10367"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1007/s00521-023-09328-9"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1007/s11227-023-05217-z"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1016/j.csl.2024.101741"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1109/icassp49357.2023.10095518"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1109/iccit60459.2023.10441070"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1109/icpeca63937.2025.10928912"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1109/tnnls.2025.3569168"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1145/3676956"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.32473/flairs.36"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.5210/dad.2025.305"
+        ]
+      ],
+      "note": "exact target-paper plus citing-paper keys; unmatched aliases may still occur across arms"
+    },
+    "selected": {
+      "shared": 38,
+      "single_source_only": [
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "arxiv:2010.12850"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "arxiv:2305.13657"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1007/978-3-031-52038-9_13"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1109/access.2022.3202554"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1609/aaai.v38i16.29807"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2022.acl-long.10"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2022.acl-long.165"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2022.findings-acl.302"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2022.sigdial-1.33"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2024.acl-long.473"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.63317/4kmqkvuo7jy3"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2408.07930"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2410.06011"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2503.23157"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1007/978-981-19-7596-7_14"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1109/case69030.2026.11704387"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1109/icde60146.2024.00009"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1109/tkde.2024.3400824"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1145/3626246.3653375"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "arxiv:2406.15936"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/icassp49357.2023.10096172"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/syscon61195.2024.10553509"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.17762/ijritcc.v11i6s.6947"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.18653/v1/2023.findings-ijcnlp.1"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.18653/v1/2025.findings-emnlp.1031"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.24963/ijcai.2025/1172"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1007/s10796-022-10295-0"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1109/icassp40776.2020.9053975"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1109/taslp.2019.2919872"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1145/3442381.3449939"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1613/jair.1.13083"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2020.acl-main.5"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2020.acl-main.563"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2020.emnlp-main.740"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2021.emnlp-main.593"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2021.nlp4convai-1.8"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2021.sigdial-1.25"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2022.findings-acl.41"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2023.acl-short.81"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2023.findings-emnlp.461"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2024.acl-long.473"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2025.findings-naacl.30"
+        ]
+      ],
+      "multisource_only": [
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "arxiv:2605.04449"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1007/s10618-024-01039-6"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1016/j.knosys.2024.112754"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1109/ickg63256.2024.00030"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1109/ictai66417.2025.00172"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1109/tcds.2021.3086565"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1145/3675166"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1162/tacl_a_00399"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2021.emnlp-main.404"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2021.naacl-main.448"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.3390/electronics13183587"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2208.13629"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1002/hpm.70106"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1016/j.autcon.2026.107064"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1145/3847445.3847476"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.3390/bdcc10080258"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.3390/electronics15215003"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.65091/icicset.v3i1.104"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.70267/cai.v3n6.261276"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1002/hpm.70106"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1038/s41598-026-47693-2"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1109/icmla61862.2024.00119"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.18653/v1/2026.findings-eacl.134"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.3390/app142210359"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.5120/ijcaff3006d1ef8e"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.62762/tacs.2025.497935"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:1911.06192"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2302.08220"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2307.09021"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2603.10367"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1007/s11431-020-1692-3"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1145/3676956"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1162/coli_a_00391"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1609/aaai.v34i05.6250"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2020.coling-main.118"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2020.emnlp-main.564"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2020.nlp4convai-1.13"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2020.sigdial-1.4"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.21437/interspeech.2019-1355"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.21437/interspeech.2019-1863"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.32473/flairs.36"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.5210/dad.2025.305"
+        ]
+      ],
+      "note": "exact target-paper plus citing-paper keys; unmatched aliases may still occur across arms"
+    },
+    "deep": {
+      "shared": 10,
+      "single_source_only": [
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "arxiv:2005.00796"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1007/978-3-031-52038-9_13"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/2022.acl-long.165"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.63317/4kmqkvuo7jy3"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2405.16755"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2410.01943"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2503.23157"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1007/978-981-19-7596-7_14"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1109/case69030.2026.11704387"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.14778/3749646.3749723"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "arxiv:2406.15936"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.17762/ijritcc.v11i6s.6947"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.18653/v1/2025.findings-emnlp.1031"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1109/taslp.2019.2919872"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1613/jair.1.13083"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2020.acl-main.563"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2023.acl-short.81"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2023.findings-emnlp.461"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2024.acl-long.473"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.18653/v1/2025.findings-naacl.30"
+        ]
+      ],
+      "multisource_only": [
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "arxiv:2206.11309"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1109/ickg63256.2024.00030"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1109/ictai66417.2025.00172"
+        ],
+        [
+          "doi:10.1609/aaai.v34i05.6250",
+          "doi:10.1561/9781638281436"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "arxiv:2208.13629"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1002/hpm.70106"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.1016/j.autcon.2026.107064"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.3390/bdcc10080258"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.65091/icicset.v3i1.104"
+        ],
+        [
+          "doi:10.18653/v1/2021.acl-long.198",
+          "doi:10.70267/cai.v3n6.261276"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "arxiv:2410.06011"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.1038/s42256-023-00729-y"
+        ],
+        [
+          "doi:10.18653/v1/2021.naacl-main.441",
+          "doi:10.62762/tacs.2025.497935"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2302.08220"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "arxiv:2307.09021"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1145/3676956"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.1162/coli_a_00391"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.21437/interspeech.2019-1355"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.32473/flairs.36"
+        ],
+        [
+          "doi:10.18653/v1/d18-1299",
+          "doi:10.5210/dad.2025.305"
+        ]
+      ],
+      "note": "exact target-paper plus citing-paper keys; unmatched aliases may still occur across arms"
+    }
+  },
+  "equal_budget_page_checks_equal": true,
+  "equal_budget_issues_equal": true,
+  "source_files_unchanged": true,
+  "quality_metrics_computed": false,
+  "limitations": [
+    "Historical request counts/time are recomputed from frozen logs, not observed again online.",
+    "The trust anchor identifies published bytes; it is not a third-party attestation of server truth.",
+    "The v1 replay requires its historical successful operations; errors are rejected, never invented as successful responses.",
+    "Exact relation keys may include cross-arm aliases; no semantic or human-quality inference is made.",
+    "Input hash checks concern experiment dependencies only; later document edits are allowed."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-12-06T11:25:48.745029+00:00",
+  "network_attempts": 0,
+  "cache_hits": 5,
+  "data_equal_files": [
+    "locator_supplements.json",
+    "abstract_checks.json",
+    "source_snapshots.json"
+  ],
+  "locator_status_counts": {
+    "accepted_locator": 9
+  },
+  "new_formal_api_abstracts": 0,
+  "original_live_requests": 5,
+  "original_source_hashes_verified": true,
+  "pending_human_labels_unchanged": true,
+  "note": "The replay regenerates API and locator evidence; web checks are separately recorded observations, not replayed browsing."
+}

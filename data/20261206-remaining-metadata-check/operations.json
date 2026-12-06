@@ -1,0 +1,172 @@
+[
+  {
+    "source": "openalex",
+    "doi": "10.1016/j.autcon.2026.107064",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.autcon.2026.107064",
+    "status": "retrieved",
+    "abstract_check": {
+      "status": "field_missing",
+      "doi_and_title_match": true,
+      "abstract": null,
+      "character_count": 0
+    },
+    "network_attempts": 1,
+    "cache_hits": 0,
+    "events": [
+      {
+        "event": "request",
+        "method": "GET",
+        "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.autcon.2026.107064",
+        "timestamp": "2026-12-06T11:23:55.869862Z",
+        "attempt": 1,
+        "request_count": 1
+      },
+      {
+        "event": "response",
+        "method": "GET",
+        "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.autcon.2026.107064",
+        "timestamp": "2026-12-06T11:23:56.791402Z",
+        "status_code": 200,
+        "attempt": 1,
+        "elapsed_seconds": 0.9210000000020955
+      }
+    ]
+  },
+  {
+    "source": "semantic_scholar",
+    "doi": "10.1016/j.autcon.2026.107064",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.autcon.2026.107064?fields=title,abstract,externalIds,authors,year,openAccessPdf",
+    "status": "retrieved",
+    "abstract_check": {
+      "status": "field_missing",
+      "doi_and_title_match": true,
+      "abstract": null,
+      "character_count": 0
+    },
+    "network_attempts": 1,
+    "cache_hits": 0,
+    "events": [
+      {
+        "event": "request",
+        "method": "GET",
+        "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.autcon.2026.107064?fields=title%2Cabstract%2CexternalIds%2Cauthors%2Cyear%2CopenAccessPdf",
+        "timestamp": "2026-12-06T11:23:56.802703Z",
+        "attempt": 1,
+        "request_count": 2
+      },
+      {
+        "event": "response",
+        "method": "GET",
+        "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.autcon.2026.107064?fields=title%2Cabstract%2CexternalIds%2Cauthors%2Cyear%2CopenAccessPdf",
+        "timestamp": "2026-12-06T11:23:59.496449Z",
+        "status_code": 200,
+        "attempt": 1,
+        "elapsed_seconds": 2.687999999994645
+      }
+    ]
+  },
+  {
+    "source": "crossref",
+    "doi": "10.2139/ssrn.5781602",
+    "url": "https://api.crossref.org/works/10.2139/ssrn.5781602",
+    "status": "retrieved",
+    "abstract_check": {
+      "status": "field_missing",
+      "doi_and_title_match": true,
+      "abstract": null,
+      "character_count": 0
+    },
+    "network_attempts": 1,
+    "cache_hits": 0,
+    "events": [
+      {
+        "event": "request",
+        "method": "GET",
+        "url": "https://api.crossref.org/works/10.2139/ssrn.5781602",
+        "timestamp": "2026-12-06T11:23:59.498944Z",
+        "attempt": 1,
+        "request_count": 3
+      },
+      {
+        "event": "response",
+        "method": "GET",
+        "url": "https://api.crossref.org/works/10.2139/ssrn.5781602",
+        "timestamp": "2026-12-06T11:24:00.421406Z",
+        "status_code": 200,
+        "attempt": 1,
+        "elapsed_seconds": 0.9210000000020955
+      }
+    ],
+    "relationship": "related_preprint_candidate",
+    "formal_paper_id": "doi:10.1016/j.autcon.2026.107064",
+    "formal_abstract_replaced": false,
+    "fulltext_or_version_equivalence_verified": false,
+    "limitation": "Search lead has matching title and author set but different order; a preprint abstract cannot fill a formal-version field."
+  },
+  {
+    "source": "openalex",
+    "doi": "10.1016/j.knosys.2024.112754",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.knosys.2024.112754",
+    "status": "retrieved",
+    "abstract_check": {
+      "status": "field_missing",
+      "doi_and_title_match": true,
+      "abstract": null,
+      "character_count": 0
+    },
+    "network_attempts": 1,
+    "cache_hits": 0,
+    "events": [
+      {
+        "event": "request",
+        "method": "GET",
+        "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.knosys.2024.112754",
+        "timestamp": "2026-12-06T11:24:00.424925Z",
+        "attempt": 1,
+        "request_count": 4
+      },
+      {
+        "event": "response",
+        "method": "GET",
+        "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.knosys.2024.112754",
+        "timestamp": "2026-12-06T11:24:00.820793Z",
+        "status_code": 200,
+        "attempt": 1,
+        "elapsed_seconds": 0.39100000000325963
+      }
+    ]
+  },
+  {
+    "source": "semantic_scholar",
+    "doi": "10.1016/j.knosys.2024.112754",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.knosys.2024.112754?fields=title,abstract,externalIds,authors,year,openAccessPdf",
+    "status": "retrieved",
+    "abstract_check": {
+      "status": "field_missing",
+      "doi_and_title_match": true,
+      "abstract": null,
+      "character_count": 0
+    },
+    "network_attempts": 1,
+    "cache_hits": 0,
+    "events": [
+      {
+        "event": "request",
+        "method": "GET",
+        "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.knosys.2024.112754?fields=title%2Cabstract%2CexternalIds%2Cauthors%2Cyear%2CopenAccessPdf",
+        "timestamp": "2026-12-06T11:24:00.829164Z",
+        "attempt": 1,
+        "request_count": 5
+      },
+      {
+        "event": "response",
+        "method": "GET",
+        "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.knosys.2024.112754?fields=title%2Cabstract%2CexternalIds%2Cauthors%2Cyear%2CopenAccessPdf",
+        "timestamp": "2026-12-06T11:24:01.896107Z",
+        "status_code": 200,
+        "attempt": 1,
+        "elapsed_seconds": 1.062999999994645
+      }
+    ]
+  }
+]

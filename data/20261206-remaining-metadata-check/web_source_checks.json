@@ -1,0 +1,65 @@
+{
+  "artifact_type": "bounded_primary_web_check",
+  "checked_on": "2026-12-06",
+  "human_reviewed": false,
+  "search_queries": 2,
+  "page_open_attempts": 4,
+  "direct_open_successes": 1,
+  "direct_open_failures": 3,
+  "web_operations_total": 6,
+  "web_operation_cap": 12,
+  "observations": [
+    {
+      "kind": "open",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0926580526003055",
+      "status": "tool_unavailable",
+      "abstract_stored": false
+    },
+    {
+      "kind": "open",
+      "url": "https://yonsei.elsevierpure.com/en/publications/multi-domain-dialogue-state-tracking-via-dual-dynamic-graph-with-/",
+      "status": "opened_institutional_page",
+      "locator": "Abstract section; DOI field; publication date",
+      "doi": "10.1016/j.knosys.2024.112754",
+      "abstract_section_present": true,
+      "abstract_stored": false,
+      "publication_date_shown": "2025-01-10",
+      "ai_summary_zh": "该工作按槽位特点组织信息选择，并结合动态关系图进行多领域对话状态跟踪。此文字为辅助概括，不是原文摘要。"
+    },
+    {
+      "kind": "search",
+      "query": "\"10.1016/j.autcon.2026.107064\"",
+      "status": "publisher_and_related_preprint_leads"
+    },
+    {
+      "kind": "search",
+      "query": "\"Agent-orchestrated domain-specific large language model\" abstract",
+      "status": "publisher_and_related_preprint_leads"
+    },
+    {
+      "kind": "open",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5781602",
+      "status": "tool_unavailable",
+      "abstract_stored": false
+    },
+    {
+      "kind": "open",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0926580526003055",
+      "status": "tool_unavailable",
+      "abstract_stored": false
+    }
+  ],
+  "new_related_preprint_lead": {
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5781602",
+    "doi": "10.2139/ssrn.5781602",
+    "source": "SSRN indexed page plus separately saved Crossref DOI response",
+    "indexed_posted_date": "2025-11-21",
+    "direct_page_opened": false,
+    "fulltext_downloaded": false,
+    "status": "related_preprint_candidate",
+    "ai_summary_zh": "该预印本线索描述结合领域文本到SQL模型与岩土分析工具的智能体框架。它可供B继续寻找版本证据，不替代正式出版版摘要。"
+  },
+  "stop_reason": "Exact DOI APIs returned no abstract; publisher/SSRN opens failed; institutional abstract-reading location retained. Finite source plan exhausted; no access bypass or unbounded search.",
+  "formal_abstract_counts_changed": false,
+  "human_gold_added": 0
+}

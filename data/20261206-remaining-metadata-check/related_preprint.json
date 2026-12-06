@@ -1,0 +1,38 @@
+{
+  "source": "crossref",
+  "doi": "10.2139/ssrn.5781602",
+  "url": "https://api.crossref.org/works/10.2139/ssrn.5781602",
+  "status": "retrieved",
+  "abstract_check": {
+    "status": "field_missing",
+    "doi_and_title_match": true,
+    "abstract": null,
+    "character_count": 0
+  },
+  "network_attempts": 1,
+  "cache_hits": 0,
+  "events": [
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.2139/ssrn.5781602",
+      "timestamp": "2026-12-06T11:23:59.498944Z",
+      "attempt": 1,
+      "request_count": 3
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.2139/ssrn.5781602",
+      "timestamp": "2026-12-06T11:24:00.421406Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.9210000000020955
+    }
+  ],
+  "relationship": "related_preprint_candidate",
+  "formal_paper_id": "doi:10.1016/j.autcon.2026.107064",
+  "formal_abstract_replaced": false,
+  "fulltext_or_version_equivalence_verified": false,
+  "limitation": "Search lead has matching title and author set but different order; a preprint abstract cannot fill a formal-version field."
+}

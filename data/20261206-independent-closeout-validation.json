@@ -1,0 +1,104 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_independent_closeout_validation",
+  "created_at": "2026-12-06T11:35:19.059446+00:00",
+  "base_commit": "80cbf004397f014d9ffe40f1b5abc5e27bf44f2c",
+  "scope": "three agreed independent closeout tasks, not all future project responsibilities",
+  "tests": {
+    "environment": "existing project virtual environment",
+    "passed": 431,
+    "duration_seconds": 48.79,
+    "new_targeted_tests": 42,
+    "log_sha256": "822030281e13a7803910e0f169d3e3f7dba64c119bf7357e7f635889854f02e6"
+  },
+  "previously_tracked_json_byte_identical_to_base": 357,
+  "core_src_files_unchanged": true,
+  "work_family_input_hashes_verified": 27,
+  "offline_replay_dependency_hashes_verified": 49,
+  "metadata_input_hashes_verified": 5,
+  "new_script_hashes_match_run_records": true,
+  "readiness": {
+    "schema_version": "0.1",
+    "artifact_type": "member_a_evaluation_readiness",
+    "reference_sha256": "639f4e571e6156869b406d3d31a001e43fe7fce549be28eeea4a4c4ab68e4009",
+    "source_run_id": "20261206-enriched",
+    "created_at": "2026-12-06T11:35:19.059446+00:00",
+    "ready": false,
+    "blockers": [
+      "human_annotations_pending"
+    ],
+    "counts": {
+      "reference_cases": 24,
+      "human_completed": 0,
+      "human_pending": 24,
+      "predictions_produced": 24,
+      "predictions_pending": 0
+    },
+    "split_counts": {
+      "development": 18,
+      "holdout": 6
+    },
+    "quality_metrics_computed": false,
+    "limitations": [
+      "Readiness counts are workflow state, not accuracy, precision, recall or ranking quality.",
+      "Structural checks cannot prove the truth of human judgments or verify remote URL contents; primary-source review remains a human responsibility."
+    ]
+  },
+  "new_live_api_requests_this_turn": 5,
+  "web_operations_this_turn": {
+    "search": 2,
+    "open": 4
+  },
+  "no_paid_model_calls": true,
+  "currency_cost_measured": false,
+  "changed_and_new_files_scanned": 37,
+  "actual_configured_credential_matches": 0,
+  "local_markdown_links_checked": 216,
+  "broken_local_links": 0,
+  "artifact_sha256": {
+    "README.md": "b5ccec30326f9c6a347f4f61283175cd38353e2bdcd6a1f026d6bf2718428f7c",
+    "data/20261206-offline-experiment-replay/input-manifest.json": "97fd0646fb1d93b321769e75294816c9fbda6706f4d3ebb82451ad977c932de0",
+    "data/20261206-offline-experiment-replay/replay.json": "415b9316859bab3c3bae0f0b477a3bd3f05d5fb5ffc8a86d0b1952669f8e6d4a",
+    "data/20261206-remaining-metadata-check/abstract_checks.json": "c3d887356cd0d2d0949e6f8b88c8941f88ebd40b21add3b6fbcf97aead9342a7",
+    "data/20261206-remaining-metadata-check/cache_hashes.json": "104e8b32e456c1466a36639f11b7eb9ffeaa57361d318ac399599c14e123bd1f",
+    "data/20261206-remaining-metadata-check/http-cache/36c32ae644aa3d5e6a92d89ca2282f36db77c9b51c5cb09bc9cad49280e61162.json": "2bd07be6c6ecc44dd25c5e53b0019e8f4d4d69a594c5623603ab043370c535df",
+    "data/20261206-remaining-metadata-check/http-cache/62e96ec18163bd433c17f76a03489883055cd72cb9f859578d11b0f24dc607de.json": "907d80023bd627e3ec4ed1b526b91b6ae68e8360076709ae95277b2ac67a425f",
+    "data/20261206-remaining-metadata-check/http-cache/748f7c708d2f46a182c67446b667f6b6bda90a3d26b8b25d4605f42b1f67025c.json": "35ef82a9c0e22ef76e9e02f957fc2e912929b2d48f06b54371198e85f298d619",
+    "data/20261206-remaining-metadata-check/http-cache/ae0e5ef8aac4b98cbaeed83e7cc925d6d641bb5c3047de35b66218da68087a0d.json": "8597aea9478f25c37b142acea774e4f18bd58ceff81195d548e74648ef0fa7fa",
+    "data/20261206-remaining-metadata-check/http-cache/babfdc2b9d903dbcfd7b64ac530af70b2806986d6c828d2c9ba1c913fdd9b1be.json": "27b46042195cc1f6c0e29dce62a1f58d627da2e85b4457b20432505f4c0c3714",
+    "data/20261206-remaining-metadata-check/locator_supplements.json": "0c0651a8e193bdfc842152e33dfd0f1000c707edc0413b45e04734eaf9abd78a",
+    "data/20261206-remaining-metadata-check/offline_validation.json": "f681433bd50412fe575864b4cc83fadcf2acf64bd4bffbaab7294d1a53a836b3",
+    "data/20261206-remaining-metadata-check/operations.json": "77df5530545e7da821ce06de2fdee8be07a360e95a6869d6f975262aa1417699",
+    "data/20261206-remaining-metadata-check/preprint_comparison.json": "c58627ef03a9e8c0dc3fbd3646161e300923d91a11e9650872c1896017557f5e",
+    "data/20261206-remaining-metadata-check/protocol.json": "450c4e81bb3bca88677e2044fdb7f3b6eed64c8bf765a53cf0bf7e7c9d23f552",
+    "data/20261206-remaining-metadata-check/related_preprint.json": "15c09e62165b4b54daf39e3f2737757a2cf9758b0b8c5760b7daa08785a42cfa",
+    "data/20261206-remaining-metadata-check/report.json": "3e4cce73d608e611d4dd767d8c7b9a605c1de798415d2f9b09faa8874e60fece",
+    "data/20261206-remaining-metadata-check/source_snapshots.json": "e12dec8f760f321103c63a1656fdc2a5fa8de569dd5082a1d00bbf8a22369a45",
+    "data/20261206-remaining-metadata-check/web_source_checks.json": "4acab381b477c3c63bfa563a8fd1582f49a7710ee06a4126664206f4e25a9bce",
+    "data/20261206-work-family-analysis/family-mapping.json": "fd9dd6a33c3e6b5b89edb838fc69ea418bf38a89bb743cd9410b5fadc522d901",
+    "data/20261206-work-family-analysis/report.json": "32844eb55367fa85d281f1008336c83884d6e5cd5c8520c3f2862677fea40520",
+    "data/README.md": "89ad30261d21d79e543d5baebfeb77bce505b6048b923c2936cd1bd4557c665e",
+    "docs/成员A作品族与来源互补分析.md": "18863ad657e786e223062102a936e686f59a8173a621d6b8f9941d13ed535141",
+    "docs/成员A剩余资料核查说明.md": "64ff4ab3efb6da27953e29124cff0989c3de071791096e4dbbc94d9c3453d7cb",
+    "docs/成员A实施计划.md": "f9b63464fc3b6c1296248b118736d417b0679defe3c769ab091463f25db0c7af",
+    "docs/成员A新实验离线复算说明.md": "dfb3f11d3911fcf667ac033ff818f90d45c716be42a2df378a4399170d777bcd",
+    "docs/成员A独立收尾报告.md": "a890b61032d7b1fe48c68af0032959c2f25bf681ee2560239509d4d8605ee4bf",
+    "docs/成员A等请求预算对照报告.md": "38aab5707fc39b5e332d739e632f18dfebaa1f1799202bb5d0cec19506adf707",
+    "docs/成员A统一交接说明.md": "9df22addcf76fc7ce347c67a7f4682acdd8522f6da4e248567fcbf027acb69d1",
+    "docs/成员A评测与实验进展报告.md": "82949706384e217e864777db3ee329fa846524b1a58fe83a61f93b10bc6baf6c",
+    "handoff/20261206-member-b/README.md": "cda65fc3aef0d47879361a1e8567a8427f6697c211c2b3693b28c8a5e3deaa85",
+    "scripts/analyze_work_families.py": "77793ede23c927b3222221105db6b9beab328cc850d3e4e3d671a340d5cda940",
+    "scripts/replay_member_a_experiments.py": "cb1b698784368c6149986fa5b7404c6a446eb30127cfca8c143f462e5739acad",
+    "scripts/resolve_remaining_metadata.py": "575751623c76c1d66e207e9a72cc9aa3ca8355a9b3c59f20c24d7556eda98c06",
+    "tests/test_remaining_metadata.py": "be2d64fb17847b8e519d699d8342127dfca190efa6413fd736467ddf7041233a",
+    "tests/test_replay_member_a_experiments.py": "6fd1cab05db9cf16584e76622276d9d4b69ca32f7054b6a8b6eb451a92569c2f",
+    "tests/test_work_families.py": "4a5ee0bc6d0644b0acd7455c00ff750158aebb71a0989003793ba5d991d0ec5f"
+  },
+  "limitations": [
+    "This generated summary is excluded from its own hashes and credential scan.",
+    "Unresolved formal abstracts remain missing; source links and preprint candidates are not formal-version substitutes.",
+    "Locators and work families are metadata-supported results, not human gold or full-text version equivalence.",
+    "Current-environment tests do not claim a new clean installation or B/C acceptance.",
+    "Historical byte/hash checks identify frozen inputs; web page availability and source truth are separate."
+  ]
+}

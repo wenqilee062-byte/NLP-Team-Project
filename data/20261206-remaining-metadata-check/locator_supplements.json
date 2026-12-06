@@ -1,0 +1,625 @@
+[
+  {
+    "paper_id": "arxiv:2305.15891",
+    "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset",
+    "proposed_doi": "10.18653/v1/2023.findings-acl.435",
+    "status": "accepted_locator",
+    "locator_url": "https://doi.org/10.18653/v1/2023.findings-acl.435",
+    "arxiv": "2305.15891",
+    "original_id_changed": false,
+    "human_reviewed": false,
+    "title_match": true,
+    "complete_author_sequence_match": true,
+    "original_author_names": [
+      "Hanchong Zhang",
+      "Jieyu Li",
+      "Lu Chen",
+      "Ruisheng Cao",
+      "Yun-Yan Zhang",
+      "Yu Huang",
+      "Yefeng Zheng",
+      "Kai Yu"
+    ],
+    "publisher_author_names": [
+      "Hanchong Zhang",
+      "Jieyu Li",
+      "Lu Chen",
+      "Ruisheng Cao",
+      "Yunyan Zhang",
+      "Yu Huang",
+      "Yefeng Zheng",
+      "Kai Yu"
+    ],
+    "repository_author_names": [
+      "Hanchong Zhang",
+      "Jieyu Li",
+      "Lu Chen",
+      "Ruisheng Cao",
+      "Yunyan Zhang",
+      "Yu Huang",
+      "Yefeng Zheng",
+      "Kai Yu"
+    ],
+    "original_author_name_disagreement": false,
+    "publisher_type": "proceedings-article",
+    "publisher_published": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "repository_publication_year": 2023,
+    "publisher_relations": {},
+    "repository_related_identifiers": [],
+    "version_equivalence": "not_asserted",
+    "target_scholar_identity": "not_independently_verified",
+    "reasons": [
+      "same normalized title and full ordered author list in two primary metadata records"
+    ],
+    "scope": "additional work locator only; no canonical merge, authorship certification or citation judgment",
+    "stop_reason": "finite proposal evidence checked; version/fulltext and independent authorship remain out of this locator task",
+    "primary_evidence": [
+      {
+        "file": "data/20261206-metadata-continuation/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.18653~1v1~12023.findings-acl.435",
+        "url": "https://api.crossref.org/works/10.18653/v1/2023.findings-acl.435"
+      },
+      {
+        "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.datacite.org~1dois~110.48550~1arXiv.2305.15891",
+        "url": "https://api.datacite.org/dois/10.48550/arXiv.2305.15891"
+      }
+    ]
+  },
+  {
+    "paper_id": "arxiv:2308.13149",
+    "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "proposed_doi": "10.1609/aaai.v38i17.29872",
+    "status": "accepted_locator",
+    "locator_url": "https://doi.org/10.1609/aaai.v38i17.29872",
+    "arxiv": "2308.13149",
+    "original_id_changed": false,
+    "human_reviewed": false,
+    "title_match": true,
+    "complete_author_sequence_match": true,
+    "original_author_names": [
+      "Liangtai Sun",
+      "Yang Han",
+      "Zihan Zhao",
+      "Da Ma",
+      "Zhe-Wei Shen",
+      "Bao-Cai Chen",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "publisher_author_names": [
+      "Liangtai Sun",
+      "Yang Han",
+      "Zihan Zhao",
+      "Da Ma",
+      "Zhennan Shen",
+      "Baocai Chen",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "repository_author_names": [
+      "Liangtai Sun",
+      "Yang Han",
+      "Zihan Zhao",
+      "Da Ma",
+      "Zhennan Shen",
+      "Baocai Chen",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "original_author_name_disagreement": true,
+    "publisher_type": "journal-article",
+    "publisher_published": {
+      "date-parts": [
+        [
+          2024,
+          3,
+          24
+        ]
+      ]
+    },
+    "repository_publication_year": 2023,
+    "publisher_relations": {},
+    "repository_related_identifiers": [],
+    "version_equivalence": "not_asserted",
+    "target_scholar_identity": "not_independently_verified",
+    "reasons": [
+      "same normalized title and full ordered author list in two primary metadata records"
+    ],
+    "scope": "additional work locator only; no canonical merge, authorship certification or citation judgment",
+    "stop_reason": "finite proposal evidence checked; version/fulltext and independent authorship remain out of this locator task",
+    "primary_evidence": [
+      {
+        "file": "data/20261206-metadata-continuation/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.1609~1aaai.v38i17.29872",
+        "url": "https://api.crossref.org/works/10.1609/aaai.v38i17.29872"
+      },
+      {
+        "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.datacite.org~1dois~110.48550~1arXiv.2308.13149",
+        "url": "https://api.datacite.org/dois/10.48550/arXiv.2308.13149"
+      }
+    ]
+  },
+  {
+    "paper_id": "arxiv:2310.17342",
+    "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+    "proposed_doi": "10.18653/v1/2023.findings-emnlp.227",
+    "status": "accepted_locator",
+    "locator_url": "https://doi.org/10.18653/v1/2023.findings-emnlp.227",
+    "arxiv": "2310.17342",
+    "original_id_changed": false,
+    "human_reviewed": false,
+    "title_match": true,
+    "complete_author_sequence_match": true,
+    "original_author_names": [
+      "Hanchong Zhang",
+      "Ruisheng Cao",
+      "Lu Chen",
+      "Hong-Shen Xu",
+      "Kai Yu"
+    ],
+    "publisher_author_names": [
+      "Hanchong Zhang",
+      "Ruisheng Cao",
+      "Lu Chen",
+      "Hongshen Xu",
+      "Kai Yu"
+    ],
+    "repository_author_names": [
+      "Hanchong Zhang",
+      "Ruisheng Cao",
+      "Lu Chen",
+      "Hongshen Xu",
+      "Kai Yu"
+    ],
+    "original_author_name_disagreement": false,
+    "publisher_type": "proceedings-article",
+    "publisher_published": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "repository_publication_year": 2023,
+    "publisher_relations": {},
+    "repository_related_identifiers": [],
+    "version_equivalence": "not_asserted",
+    "target_scholar_identity": "not_independently_verified",
+    "reasons": [
+      "same normalized title and full ordered author list in two primary metadata records"
+    ],
+    "scope": "additional work locator only; no canonical merge, authorship certification or citation judgment",
+    "stop_reason": "finite proposal evidence checked; version/fulltext and independent authorship remain out of this locator task",
+    "primary_evidence": [
+      {
+        "file": "data/20261206-metadata-continuation/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.18653~1v1~12023.findings-emnlp.227",
+        "url": "https://api.crossref.org/works/10.18653/v1/2023.findings-emnlp.227"
+      },
+      {
+        "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.datacite.org~1dois~110.48550~1arXiv.2310.17342",
+        "url": "https://api.datacite.org/dois/10.48550/arXiv.2310.17342"
+      }
+    ]
+  },
+  {
+    "paper_id": "arxiv:2102.12671",
+    "title": "LET: Linguistic Knowledge Enhanced Graph Transformer for Chinese Short Text Matching",
+    "proposed_doi": "10.1609/aaai.v35i15.17592",
+    "status": "accepted_locator",
+    "locator_url": "https://doi.org/10.1609/aaai.v35i15.17592",
+    "arxiv": "2102.12671",
+    "original_id_changed": false,
+    "human_reviewed": false,
+    "title_match": true,
+    "complete_author_sequence_match": true,
+    "original_author_names": [
+      "Boer Lyu",
+      "Lu Chen",
+      "Su Zhu",
+      "Kai Yu"
+    ],
+    "publisher_author_names": [
+      "Boer Lyu",
+      "Lu Chen",
+      "Su Zhu",
+      "Kai Yu"
+    ],
+    "repository_author_names": [
+      "Boer Lyu",
+      "Lu Chen",
+      "Su Zhu",
+      "Kai Yu"
+    ],
+    "original_author_name_disagreement": false,
+    "publisher_type": "journal-article",
+    "publisher_published": {
+      "date-parts": [
+        [
+          2021,
+          5,
+          18
+        ]
+      ]
+    },
+    "repository_publication_year": 2021,
+    "publisher_relations": {},
+    "repository_related_identifiers": [],
+    "version_equivalence": "not_asserted",
+    "target_scholar_identity": "not_independently_verified",
+    "reasons": [
+      "same normalized title and full ordered author list in two primary metadata records"
+    ],
+    "scope": "additional work locator only; no canonical merge, authorship certification or citation judgment",
+    "stop_reason": "finite proposal evidence checked; version/fulltext and independent authorship remain out of this locator task",
+    "primary_evidence": [
+      {
+        "file": "data/20261206-metadata-continuation/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.1609~1aaai.v35i15.17592",
+        "url": "https://api.crossref.org/works/10.1609/aaai.v35i15.17592"
+      },
+      {
+        "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.datacite.org~1dois~110.48550~1arXiv.2102.12671",
+        "url": "https://api.datacite.org/dois/10.48550/arXiv.2102.12671"
+      }
+    ]
+  },
+  {
+    "paper_id": "arxiv:2009.10321",
+    "title": "Deep Reinforcement Learning for On-line Dialogue State Tracking",
+    "proposed_doi": "10.1007/978-981-99-2401-1_25",
+    "status": "accepted_locator",
+    "locator_url": "https://doi.org/10.1007/978-981-99-2401-1_25",
+    "arxiv": "2009.10321",
+    "original_id_changed": false,
+    "human_reviewed": false,
+    "title_match": true,
+    "complete_author_sequence_match": true,
+    "original_author_names": [
+      "Zhi Chen",
+      "Lu Chen",
+      "Xiang Zhou",
+      "Kai Yu"
+    ],
+    "publisher_author_names": [
+      "Zhi Chen",
+      "Lu Chen",
+      "Xiang Zhou",
+      "Kai Yu"
+    ],
+    "repository_author_names": [
+      "Zhi Chen",
+      "Lu Chen",
+      "Xiang Zhou",
+      "Kai Yu"
+    ],
+    "original_author_name_disagreement": false,
+    "publisher_type": "book-chapter",
+    "publisher_published": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "repository_publication_year": 2020,
+    "publisher_relations": {
+      "is-part-of": [
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1007/978-981-99-2401-1",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "repository_related_identifiers": [],
+    "version_equivalence": "not_asserted",
+    "target_scholar_identity": "not_independently_verified",
+    "reasons": [
+      "same normalized title and full ordered author list in two primary metadata records"
+    ],
+    "scope": "additional work locator only; no canonical merge, authorship certification or citation judgment",
+    "stop_reason": "finite proposal evidence checked; version/fulltext and independent authorship remain out of this locator task",
+    "primary_evidence": [
+      {
+        "file": "data/20261206-metadata-continuation/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.1007~1978-981-99-2401-1_25",
+        "url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_25"
+      },
+      {
+        "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.datacite.org~1dois~110.48550~1arXiv.2009.10321",
+        "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.10321"
+      }
+    ]
+  },
+  {
+    "paper_id": "arxiv:2009.03095",
+    "title": "Robust Spoken Language Understanding with RL-based Value Error Recovery",
+    "proposed_doi": "10.1007/978-3-030-60450-9_7",
+    "status": "accepted_locator",
+    "locator_url": "https://doi.org/10.1007/978-3-030-60450-9_7",
+    "arxiv": "2009.03095",
+    "original_id_changed": false,
+    "human_reviewed": false,
+    "title_match": true,
+    "complete_author_sequence_match": true,
+    "original_author_names": [
+      "Chen Liu",
+      "Su Zhu",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "publisher_author_names": [
+      "Chen Liu",
+      "Su Zhu",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "repository_author_names": [
+      "Chen Liu",
+      "Su Zhu",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "original_author_name_disagreement": false,
+    "publisher_type": "book-chapter",
+    "publisher_published": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "repository_publication_year": 2020,
+    "publisher_relations": {
+      "is-part-of": [
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1007/978-3-030-60450-9",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "repository_related_identifiers": [],
+    "version_equivalence": "not_asserted",
+    "target_scholar_identity": "not_independently_verified",
+    "reasons": [
+      "same normalized title and full ordered author list in two primary metadata records"
+    ],
+    "scope": "additional work locator only; no canonical merge, authorship certification or citation judgment",
+    "stop_reason": "finite proposal evidence checked; version/fulltext and independent authorship remain out of this locator task",
+    "primary_evidence": [
+      {
+        "file": "data/20261206-metadata-continuation/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.1007~1978-3-030-60450-9_7",
+        "url": "https://api.crossref.org/works/10.1007/978-3-030-60450-9_7"
+      },
+      {
+        "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.datacite.org~1dois~110.48550~1arXiv.2009.03095",
+        "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.03095"
+      }
+    ]
+  },
+  {
+    "paper_id": "arxiv:2009.10355",
+    "title": "Structured Hierarchical Dialogue Policy with Graph Neural Networks",
+    "proposed_doi": "10.1007/978-981-99-2401-1_24",
+    "status": "accepted_locator",
+    "locator_url": "https://doi.org/10.1007/978-981-99-2401-1_24",
+    "arxiv": "2009.10355",
+    "original_id_changed": false,
+    "human_reviewed": false,
+    "title_match": true,
+    "complete_author_sequence_match": true,
+    "original_author_names": [
+      "Zhi Chen",
+      "Xiao-Yuan Liu",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "publisher_author_names": [
+      "Zhi Chen",
+      "Xiaoyuan Liu",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "repository_author_names": [
+      "Zhi Chen",
+      "Xiaoyuan Liu",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "original_author_name_disagreement": false,
+    "publisher_type": "book-chapter",
+    "publisher_published": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "repository_publication_year": 2020,
+    "publisher_relations": {
+      "is-part-of": [
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1007/978-981-99-2401-1",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "repository_related_identifiers": [],
+    "version_equivalence": "not_asserted",
+    "target_scholar_identity": "not_independently_verified",
+    "reasons": [
+      "same normalized title and full ordered author list in two primary metadata records"
+    ],
+    "scope": "additional work locator only; no canonical merge, authorship certification or citation judgment",
+    "stop_reason": "finite proposal evidence checked; version/fulltext and independent authorship remain out of this locator task",
+    "primary_evidence": [
+      {
+        "file": "data/20261206-metadata-continuation/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.1007~1978-981-99-2401-1_24",
+        "url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_24"
+      },
+      {
+        "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.datacite.org~1dois~110.48550~1arXiv.2009.10355",
+        "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.10355"
+      }
+    ]
+  },
+  {
+    "paper_id": "arxiv:2009.10430",
+    "title": "Dual Learning for Dialogue State Tracking",
+    "proposed_doi": "10.1007/978-981-99-2401-1_26",
+    "status": "accepted_locator",
+    "locator_url": "https://doi.org/10.1007/978-981-99-2401-1_26",
+    "arxiv": "2009.10430",
+    "original_id_changed": false,
+    "human_reviewed": false,
+    "title_match": true,
+    "complete_author_sequence_match": true,
+    "original_author_names": [
+      "Zhi Chen",
+      "Lu Chen",
+      "Yanbin Zhao",
+      "Su Zhu",
+      "Kai Yu"
+    ],
+    "publisher_author_names": [
+      "Zhi Chen",
+      "Lu Chen",
+      "Yanbin Zhao",
+      "Su Zhu",
+      "Kai Yu"
+    ],
+    "repository_author_names": [
+      "Zhi Chen",
+      "Lu Chen",
+      "Yanbin Zhao",
+      "Su Zhu",
+      "Kai Yu"
+    ],
+    "original_author_name_disagreement": false,
+    "publisher_type": "book-chapter",
+    "publisher_published": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "repository_publication_year": 2020,
+    "publisher_relations": {
+      "is-part-of": [
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.1007/978-981-99-2401-1",
+          "asserted-by": "object"
+        }
+      ]
+    },
+    "repository_related_identifiers": [],
+    "version_equivalence": "not_asserted",
+    "target_scholar_identity": "not_independently_verified",
+    "reasons": [
+      "same normalized title and full ordered author list in two primary metadata records"
+    ],
+    "scope": "additional work locator only; no canonical merge, authorship certification or citation judgment",
+    "stop_reason": "finite proposal evidence checked; version/fulltext and independent authorship remain out of this locator task",
+    "primary_evidence": [
+      {
+        "file": "data/20261206-metadata-continuation/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.1007~1978-981-99-2401-1_26",
+        "url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_26"
+      },
+      {
+        "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.datacite.org~1dois~110.48550~1arXiv.2009.10430",
+        "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.10430"
+      }
+    ]
+  },
+  {
+    "paper_id": "arxiv:2005.11640",
+    "title": "Jointly Encoding Word Confusion Network and Dialogue Context with BERT for Spoken Language Understanding",
+    "proposed_doi": "10.21437/interspeech.2020-1632",
+    "status": "accepted_locator",
+    "locator_url": "https://doi.org/10.21437/interspeech.2020-1632",
+    "arxiv": "2005.11640",
+    "original_id_changed": false,
+    "human_reviewed": false,
+    "title_match": true,
+    "complete_author_sequence_match": true,
+    "original_author_names": [
+      "Chen Liu",
+      "Su Zhu",
+      "Zi-Jian Zhao",
+      "Ruisheng Cao",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "publisher_author_names": [
+      "Chen Liu",
+      "Su Zhu",
+      "Zijian Zhao",
+      "Ruisheng Cao",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "repository_author_names": [
+      "Chen Liu",
+      "Su Zhu",
+      "Zijian Zhao",
+      "Ruisheng Cao",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "original_author_name_disagreement": false,
+    "publisher_type": "proceedings-article",
+    "publisher_published": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          25
+        ]
+      ]
+    },
+    "repository_publication_year": 2020,
+    "publisher_relations": {},
+    "repository_related_identifiers": [],
+    "version_equivalence": "not_asserted",
+    "target_scholar_identity": "not_independently_verified",
+    "reasons": [
+      "same normalized title and full ordered author list in two primary metadata records"
+    ],
+    "scope": "additional work locator only; no canonical merge, authorship certification or citation judgment",
+    "stop_reason": "finite proposal evidence checked; version/fulltext and independent authorship remain out of this locator task",
+    "primary_evidence": [
+      {
+        "file": "data/20261206-metadata-continuation/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.21437~1interspeech.2020-1632",
+        "url": "https://api.crossref.org/works/10.21437/interspeech.2020-1632"
+      },
+      {
+        "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+        "json_pointer": "/data/https:~1~1api.datacite.org~1dois~110.48550~1arXiv.2005.11640",
+        "url": "https://api.datacite.org/dois/10.48550/arXiv.2005.11640"
+      }
+    ]
+  }
+]

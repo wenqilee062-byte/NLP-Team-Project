@@ -1,0 +1,29 @@
+{
+  "source_run_id": "20261206-enriched",
+  "offline": false,
+  "network_attempts": 5,
+  "cache_hits": 0,
+  "planned_operations": 5,
+  "operation_status_counts": {
+    "retrieved": 5
+  },
+  "locator_status_counts": {
+    "accepted_locator": 9
+  },
+  "original_author_name_disagreements": [
+    "arxiv:2308.13149"
+  ],
+  "new_formal_api_abstracts": 0,
+  "human_gold_added": 0,
+  "canonical_ids_changed": 0,
+  "formal_queue_changed": false,
+  "currency_cost": null,
+  "llm_calls": 0,
+  "limitations": [
+    "Accepted locators establish matching work metadata, not exact text versions or target identity.",
+    "Cached inputs retain earlier timestamps; they were not requested anew.",
+    "This run uses a finite five-operation plan below the 30 request cap; unavailable sources are not retried.",
+    "Offline misses are not re-executed live failures; report the original observation separately.",
+    "New files are standalone supplements; the existing handoff exporter does not auto-merge them."
+  ]
+}

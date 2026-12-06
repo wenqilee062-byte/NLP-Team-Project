@@ -1,0 +1,43 @@
+{
+  "formal_doi": "10.1016/j.autcon.2026.107064",
+  "preprint_doi": "10.2139/ssrn.5781602",
+  "formal_author_names": [
+    "Qiujing Pan",
+    "Guangcan Sun",
+    "Zehang Qian",
+    "Xiaosong Tang",
+    "Mingfei Lei",
+    "Chao Shi"
+  ],
+  "preprint_author_names": [
+    "Guangcan Sun",
+    "Qiujing Pan",
+    "Zehang Qian",
+    "Xiaosong Tang",
+    "Mingfei Lei",
+    "Chao Shi"
+  ],
+  "author_sets_equal": true,
+  "author_order_equal": false,
+  "formal_title": [
+    "Agent-orchestrated domain-specific large language model for large-scale database-driven geotechnical site characterizations"
+  ],
+  "preprint_title": [
+    "Agent-Orchestrated Domain-Specific Large Language Model for Large-Scale Database-Driven Geotechnical Site Characterizations"
+  ],
+  "formal_relation_field": {},
+  "preprint_relation_field": {},
+  "status": "related_preprint_candidate",
+  "version_equivalence_verified": false,
+  "formal_abstract_replaced": false,
+  "evidence_files": [
+    {
+      "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+      "sha256": "3dbca46b83aaefd8db5499d62cd8a10512a363c51f2d6bd112a6318f446305fc"
+    },
+    {
+      "file": "data/20261206-remaining-metadata-check/source_snapshots.json",
+      "sha256": "e12dec8f760f321103c63a1656fdc2a5fa8de569dd5082a1d00bbf8a22369a45"
+    }
+  ]
+}

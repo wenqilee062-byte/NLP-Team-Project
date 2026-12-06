@@ -1,0 +1,26 @@
+[
+  {
+    "paper_id": "doi:10.1016/j.autcon.2026.107064",
+    "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+    "selected_for_deep_read": true,
+    "status": "formal_api_abstract_unresolved",
+    "abstract": null,
+    "source_url": null,
+    "earlier_crossref_abstract_present": false,
+    "human_reviewed": false,
+    "formal_data_modified": false,
+    "stop_reason": "finite exact-DOI source plan exhausted; do not infer absent abstract or access entitlement"
+  },
+  {
+    "paper_id": "doi:10.1016/j.knosys.2024.112754",
+    "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+    "selected_for_deep_read": false,
+    "status": "formal_api_abstract_unresolved",
+    "abstract": null,
+    "source_url": null,
+    "earlier_crossref_abstract_present": false,
+    "human_reviewed": false,
+    "formal_data_modified": false,
+    "stop_reason": "finite exact-DOI source plan exhausted; do not infer absent abstract or access entitlement"
+  }
+]

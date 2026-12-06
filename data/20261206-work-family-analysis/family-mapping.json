@@ -1,0 +1,1012 @@
+{
+  "schema_version": "0.1",
+  "pairs": [
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "single_source_id": "doi:10.18653/v1/2025.findings-naacl.30",
+      "multisource_id": "arxiv:2407.21712",
+      "decision": "metadata_supported_family",
+      "reasons": [],
+      "shared_arxiv": [
+        "2407.21712"
+      ],
+      "publisher_dois": [
+        "10.18653/v1/2025.findings-naacl.30"
+      ],
+      "title_equal_after_normalization": true,
+      "authors": {
+        "compatible": true,
+        "left_count": 4,
+        "right_count": 4,
+        "exact_names_in_order": 4,
+        "pairs": [
+          {
+            "left": "Xi Wang",
+            "right": "Xi Wang",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Procheta Sen",
+            "right": "Procheta Sen",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Ruizhe Li",
+            "right": "Rui-Zhe Li",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Emine Yilmaz",
+            "right": "Emine Yilmaz",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          }
+        ],
+        "meaning": "bibliographic consistency only; initial compatibility does not establish person identity"
+      },
+      "human_reviewed": false,
+      "citation_version_equivalence_verified": false,
+      "family_id": "work-family:arxiv:2407.21712",
+      "members": {
+        "single_source": {
+          "paper_id": "doi:10.18653/v1/2025.findings-naacl.30",
+          "title": "Adaptive Retrieval-Augmented Generation for Conversational Systems",
+          "authors": [
+            "Xi Wang",
+            "Procheta Sen",
+            "Ruizhe Li",
+            "Emine Yilmaz"
+          ],
+          "external_ids": {
+            "openalex": "W4411113434",
+            "doi": "10.18653/v1/2025.findings-naacl.30",
+            "arxiv": "2407.21712"
+          },
+          "year": 2025,
+          "publication_date": "2025-01-01",
+          "publication_date_precision": "year",
+          "raw_source_locators": [
+            {
+              "file": "data/20261206-equal-request-experiment/http-cache/45a5074d39ff966ab96ca781c102fbaa8c3c1381de964c159156365fc7963aa2.json",
+              "file_sha256": "7b4bb5aae8f079868625f7360e37a2628a24690c7b406e7e0ebc9d28cd88a17d",
+              "json_pointer": "/response/results/16",
+              "source": "openalex",
+              "retrieved_at": "2026-12-06T10:46:52.697948Z",
+              "request_url": "https://api.openalex.org/works?filter=cites%3AW2963641152&page=2&per_page=20&sort=cited_by_count%3Adesc",
+              "source_title": "Adaptive Retrieval-Augmented Generation for Conversational Systems",
+              "source_authors": [
+                "Xi Wang",
+                "Procheta Sen",
+                "Ruizhe Li",
+                "Emine Yilmaz"
+              ],
+              "source_external_ids": {
+                "openalex": "W4411113434",
+                "doi": "10.18653/v1/2025.findings-naacl.30",
+                "arxiv": "2407.21712"
+              },
+              "source_year": 2025,
+              "source_publication_date": "2025-01-01",
+              "source_publication_date_precision": "year",
+              "source_full_text_candidates": [
+                "https://aclanthology.org/2025.findings-naacl.30.pdf",
+                "https://doi.org/10.18653/v1/2025.findings-naacl.30",
+                "https://arxiv.org/pdf/2407.21712",
+                "http://arxiv.org/abs/2407.21712",
+                "https://aura.abdn.ac.uk/bitstream/2164/25834/1/Wang_etal_NAACL25_Adaptive_Retreval-Augmented_VOR.pdf",
+                "https://aclanthology.org/2025.findings-naacl.30/",
+                "https://pure-oai.bham.ac.uk/ws/files/314804199/WangX2025Adaptive.pdf",
+                "https://research.birmingham.ac.uk/en/publications/472bf3ce-6de8-4676-b7db-cb555801ae1b"
+              ]
+            }
+          ],
+          "version_scope": "publisher/preprint metadata association; exact v-number and full-text identity not verified"
+        },
+        "multisource": {
+          "paper_id": "arxiv:2407.21712",
+          "title": "Adaptive Retrieval-Augmented Generation for Conversational Systems",
+          "authors": [
+            "Xi Wang",
+            "Procheta Sen",
+            "Rui-Zhe Li",
+            "Emine Yilmaz"
+          ],
+          "external_ids": {
+            "semantic_scholar": "66a3bc8d77c5e1883ab293c8398872e982b5fbe2",
+            "dblp": "journals/corr/abs-2407-21712",
+            "arxiv": "2407.21712",
+            "corpusid": "271571372",
+            "arxiv_doi": "10.48550/arxiv.2407.21712"
+          },
+          "year": 2024,
+          "publication_date": null,
+          "publication_date_precision": null,
+          "raw_source_locators": [
+            {
+              "file": "data/20261206-api-cost-experiment/http-cache/9a2dc860e146ec1a2043ce221f95941c9ca953536862a253fd4864a680885c85.json",
+              "file_sha256": "dd2eec65bad9ad1d0e15b8a84e18ca14f560c3191204f27ca137d79174df62d6",
+              "json_pointer": "/response/data/6/citingPaper",
+              "source": "semantic_scholar",
+              "retrieved_at": "2026-12-06T10:38:41.601825Z",
+              "request_url": "https://api.semanticscholar.org/graph/v1/paper/92aec98baa6ad60dd137f28b14fbb3aede32c739/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+              "source_title": "Adaptive Retrieval-Augmented Generation for Conversational Systems",
+              "source_authors": [
+                "Xi Wang",
+                "Procheta Sen",
+                "Rui-Zhe Li",
+                "Emine Yilmaz"
+              ],
+              "source_external_ids": {
+                "semantic_scholar": "66a3bc8d77c5e1883ab293c8398872e982b5fbe2",
+                "dblp": "journals/corr/abs-2407-21712",
+                "arxiv": "2407.21712",
+                "corpusid": "271571372",
+                "arxiv_doi": "10.48550/arxiv.2407.21712"
+              },
+              "source_year": 2024,
+              "source_publication_date": null,
+              "source_publication_date_precision": null,
+              "source_full_text_candidates": []
+            }
+          ],
+          "version_scope": "publisher/preprint metadata association; exact v-number and full-text identity not verified"
+        }
+      }
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "single_source_id": "doi:10.18653/v1/2024.acl-long.473",
+      "multisource_id": "arxiv:2405.13037",
+      "decision": "metadata_supported_family",
+      "reasons": [],
+      "shared_arxiv": [
+        "2405.13037"
+      ],
+      "publisher_dois": [
+        "10.18653/v1/2024.acl-long.473"
+      ],
+      "title_equal_after_normalization": true,
+      "authors": {
+        "compatible": true,
+        "left_count": 5,
+        "right_count": 5,
+        "exact_names_in_order": 5,
+        "pairs": [
+          {
+            "left": "Cheng Niu",
+            "right": "Cheng Niu",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Xingguang Wang",
+            "right": "Xingguang Wang",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Xuxin Cheng",
+            "right": "Xuxin Cheng",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Juntong Song",
+            "right": "Juntong Song",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Tong Zhang",
+            "right": "Tong Zhang",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          }
+        ],
+        "meaning": "bibliographic consistency only; initial compatibility does not establish person identity"
+      },
+      "human_reviewed": false,
+      "citation_version_equivalence_verified": false,
+      "family_id": "work-family:arxiv:2405.13037",
+      "members": {
+        "single_source": {
+          "paper_id": "doi:10.18653/v1/2024.acl-long.473",
+          "title": "Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation",
+          "authors": [
+            "Cheng Niu",
+            "Xingguang Wang",
+            "Xuxin Cheng",
+            "Juntong Song",
+            "Tong Zhang"
+          ],
+          "external_ids": {
+            "openalex": "W4402683963",
+            "doi": "10.18653/v1/2024.acl-long.473",
+            "arxiv": "2405.13037"
+          },
+          "year": 2024,
+          "publication_date": "2024-01-01",
+          "publication_date_precision": "year",
+          "raw_source_locators": [
+            {
+              "file": "data/20261206-equal-request-experiment/http-cache/45a5074d39ff966ab96ca781c102fbaa8c3c1381de964c159156365fc7963aa2.json",
+              "file_sha256": "7b4bb5aae8f079868625f7360e37a2628a24690c7b406e7e0ebc9d28cd88a17d",
+              "json_pointer": "/response/results/18",
+              "source": "openalex",
+              "retrieved_at": "2026-12-06T10:46:52.697948Z",
+              "request_url": "https://api.openalex.org/works?filter=cites%3AW2963641152&page=2&per_page=20&sort=cited_by_count%3Adesc",
+              "source_title": "Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation",
+              "source_authors": [
+                "Cheng Niu",
+                "Xingguang Wang",
+                "Xuxin Cheng",
+                "Juntong Song",
+                "Tong Zhang"
+              ],
+              "source_external_ids": {
+                "openalex": "W4402683963",
+                "doi": "10.18653/v1/2024.acl-long.473",
+                "arxiv": "2405.13037"
+              },
+              "source_year": 2024,
+              "source_publication_date": "2024-01-01",
+              "source_publication_date_precision": "year",
+              "source_full_text_candidates": [
+                "https://aclanthology.org/2024.acl-long.473.pdf",
+                "https://doi.org/10.18653/v1/2024.acl-long.473",
+                "https://arxiv.org/pdf/2405.13037",
+                "http://arxiv.org/abs/2405.13037"
+              ]
+            },
+            {
+              "file": "data/20261206-equal-request-experiment/http-cache/f7cb647a06a86bfd50a35eb12d5e67efdcfa5ab8e22bc1c607527c4f421599da.json",
+              "file_sha256": "bc87ecccaf2f4272c8dd03621bd0824fd3e96178fc20e68b49b1fb933496a151",
+              "json_pointer": "/response/results/17",
+              "source": "openalex",
+              "retrieved_at": "2026-12-06T10:46:53.726879Z",
+              "request_url": "https://api.openalex.org/works?filter=cites%3AW2998228050&page=2&per_page=20&sort=cited_by_count%3Adesc",
+              "source_title": "Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation",
+              "source_authors": [
+                "Cheng Niu",
+                "Xingguang Wang",
+                "Xuxin Cheng",
+                "Juntong Song",
+                "Tong Zhang"
+              ],
+              "source_external_ids": {
+                "openalex": "W4402683963",
+                "doi": "10.18653/v1/2024.acl-long.473",
+                "arxiv": "2405.13037"
+              },
+              "source_year": 2024,
+              "source_publication_date": "2024-01-01",
+              "source_publication_date_precision": "year",
+              "source_full_text_candidates": [
+                "https://aclanthology.org/2024.acl-long.473.pdf",
+                "https://doi.org/10.18653/v1/2024.acl-long.473",
+                "https://arxiv.org/pdf/2405.13037",
+                "http://arxiv.org/abs/2405.13037"
+              ]
+            }
+          ],
+          "version_scope": "publisher/preprint metadata association; exact v-number and full-text identity not verified"
+        },
+        "multisource": {
+          "paper_id": "arxiv:2405.13037",
+          "title": "Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation",
+          "authors": [
+            "Cheng Niu",
+            "Xingguang Wang",
+            "Xuxin Cheng",
+            "Juntong Song",
+            "Tong Zhang"
+          ],
+          "external_ids": {
+            "semantic_scholar": "e9c1998bbb1cf8e46a469817294b9740213504d4",
+            "arxiv": "2405.13037",
+            "dblp": "journals/corr/abs-2405-13037",
+            "corpusid": "269982904",
+            "arxiv_doi": "10.48550/arxiv.2405.13037"
+          },
+          "year": 2024,
+          "publication_date": null,
+          "publication_date_precision": null,
+          "raw_source_locators": [
+            {
+              "file": "data/20261206-api-cost-experiment/http-cache/802e4d98448825a85bd813c40e39850d57008a93e771c19c9afad050672963c2.json",
+              "file_sha256": "abe1a914625bad905507f00bef1e5b84b8714e24c6ff3a39fc88a9cefa2327b4",
+              "json_pointer": "/response/data/17/citingPaper",
+              "source": "semantic_scholar",
+              "retrieved_at": "2026-12-06T10:38:48.064305Z",
+              "request_url": "https://api.semanticscholar.org/graph/v1/paper/713a4babdac190abb2fba619e449105b7f6f0fed/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+              "source_title": "Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation",
+              "source_authors": [
+                "Cheng Niu",
+                "Xingguang Wang",
+                "Xuxin Cheng",
+                "Juntong Song",
+                "Tong Zhang"
+              ],
+              "source_external_ids": {
+                "semantic_scholar": "e9c1998bbb1cf8e46a469817294b9740213504d4",
+                "arxiv": "2405.13037",
+                "dblp": "journals/corr/abs-2405-13037",
+                "corpusid": "269982904",
+                "arxiv_doi": "10.48550/arxiv.2405.13037"
+              },
+              "source_year": 2024,
+              "source_publication_date": null,
+              "source_publication_date_precision": null,
+              "source_full_text_candidates": []
+            },
+            {
+              "file": "data/20261206-api-cost-experiment/http-cache/9a2dc860e146ec1a2043ce221f95941c9ca953536862a253fd4864a680885c85.json",
+              "file_sha256": "dd2eec65bad9ad1d0e15b8a84e18ca14f560c3191204f27ca137d79174df62d6",
+              "json_pointer": "/response/data/8/citingPaper",
+              "source": "semantic_scholar",
+              "retrieved_at": "2026-12-06T10:38:41.601825Z",
+              "request_url": "https://api.semanticscholar.org/graph/v1/paper/92aec98baa6ad60dd137f28b14fbb3aede32c739/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+              "source_title": "Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation",
+              "source_authors": [
+                "Cheng Niu",
+                "Xingguang Wang",
+                "Xuxin Cheng",
+                "Juntong Song",
+                "Tong Zhang"
+              ],
+              "source_external_ids": {
+                "semantic_scholar": "e9c1998bbb1cf8e46a469817294b9740213504d4",
+                "arxiv": "2405.13037",
+                "dblp": "journals/corr/abs-2405-13037",
+                "corpusid": "269982904",
+                "arxiv_doi": "10.48550/arxiv.2405.13037"
+              },
+              "source_year": 2024,
+              "source_publication_date": null,
+              "source_publication_date_precision": null,
+              "source_full_text_candidates": []
+            }
+          ],
+          "version_scope": "publisher/preprint metadata association; exact v-number and full-text identity not verified"
+        }
+      }
+    },
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "single_source_id": "doi:10.63317/4kmqkvuo7jy3",
+      "multisource_id": "arxiv:2403.17284",
+      "decision": "metadata_supported_family",
+      "reasons": [],
+      "shared_arxiv": [
+        "2403.17284"
+      ],
+      "publisher_dois": [
+        "10.63317/4kmqkvuo7jy3"
+      ],
+      "title_equal_after_normalization": true,
+      "authors": {
+        "compatible": true,
+        "left_count": 11,
+        "right_count": 11,
+        "exact_names_in_order": 6,
+        "pairs": [
+          {
+            "left": "Ibrahim Khalil Khebour",
+            "right": "Ibrahim Khebour",
+            "exact_name": false,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Kenneth Lai",
+            "right": "Kenneth Lai",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Mariah Bradford",
+            "right": "Mariah Bradford",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Yifan Zhu",
+            "right": "Yi-Fan Zhu",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Richard A. Brutti",
+            "right": "Richard Brutti",
+            "exact_name": false,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Christopher Tam",
+            "right": "Christopher Tam",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Jingxuan Tu",
+            "right": "Jingxuan Tu",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Benjamin A. Ibarra",
+            "right": "Benjamin Ibarra",
+            "exact_name": false,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Nathaniel Blanchard",
+            "right": "Nathaniel Blanchard",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Nikhil Krishnaswamy",
+            "right": "N. Krishnaswamy",
+            "exact_name": false,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "James Pustejovsky",
+            "right": "J. Pustejovsky",
+            "exact_name": false,
+            "surname_and_first_initial_match": true
+          }
+        ],
+        "meaning": "bibliographic consistency only; initial compatibility does not establish person identity"
+      },
+      "human_reviewed": false,
+      "citation_version_equivalence_verified": false,
+      "family_id": "work-family:arxiv:2403.17284",
+      "members": {
+        "single_source": {
+          "paper_id": "doi:10.63317/4kmqkvuo7jy3",
+          "title": "Common Ground Tracking in Multimodal Dialogue",
+          "authors": [
+            "Ibrahim Khalil Khebour",
+            "Kenneth Lai",
+            "Mariah Bradford",
+            "Yifan Zhu",
+            "Richard A. Brutti",
+            "Christopher Tam",
+            "Jingxuan Tu",
+            "Benjamin A. Ibarra",
+            "Nathaniel Blanchard",
+            "Nikhil Krishnaswamy",
+            "James Pustejovsky"
+          ],
+          "external_ids": {
+            "openalex": "W7131791692",
+            "doi": "10.63317/4kmqkvuo7jy3",
+            "arxiv": "2403.17284"
+          },
+          "year": 2024,
+          "publication_date": "2024-05-01",
+          "publication_date_precision": "month",
+          "raw_source_locators": [
+            {
+              "file": "data/20261206-equal-request-experiment/http-cache/f7cb647a06a86bfd50a35eb12d5e67efdcfa5ab8e22bc1c607527c4f421599da.json",
+              "file_sha256": "bc87ecccaf2f4272c8dd03621bd0824fd3e96178fc20e68b49b1fb933496a151",
+              "json_pointer": "/response/results/16",
+              "source": "openalex",
+              "retrieved_at": "2026-12-06T10:46:53.726879Z",
+              "request_url": "https://api.openalex.org/works?filter=cites%3AW2998228050&page=2&per_page=20&sort=cited_by_count%3Adesc",
+              "source_title": "Common Ground Tracking in Multimodal Dialogue",
+              "source_authors": [
+                "Ibrahim Khalil Khebour",
+                "Kenneth Lai",
+                "Mariah Bradford",
+                "Yifan Zhu",
+                "Richard A. Brutti",
+                "Christopher Tam",
+                "Jingxuan Tu",
+                "Benjamin A. Ibarra",
+                "Nathaniel Blanchard",
+                "Nikhil Krishnaswamy",
+                "James Pustejovsky"
+              ],
+              "source_external_ids": {
+                "openalex": "W7131791692",
+                "doi": "10.63317/4kmqkvuo7jy3",
+                "arxiv": "2403.17284"
+              },
+              "source_year": 2024,
+              "source_publication_date": "2024-05-01",
+              "source_publication_date_precision": "month",
+              "source_full_text_candidates": [
+                "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.318.pdf",
+                "https://doi.org/10.63317/4kmqkvuo7jy3",
+                "https://arxiv.org/pdf/2403.17284",
+                "http://arxiv.org/abs/2403.17284"
+              ]
+            }
+          ],
+          "version_scope": "publisher/preprint metadata association; exact v-number and full-text identity not verified"
+        },
+        "multisource": {
+          "paper_id": "arxiv:2403.17284",
+          "title": "Common Ground Tracking in Multimodal Dialogue",
+          "authors": [
+            "Ibrahim Khebour",
+            "Kenneth Lai",
+            "Mariah Bradford",
+            "Yi-Fan Zhu",
+            "Richard Brutti",
+            "Christopher Tam",
+            "Jingxuan Tu",
+            "Benjamin Ibarra",
+            "Nathaniel Blanchard",
+            "N. Krishnaswamy",
+            "J. Pustejovsky"
+          ],
+          "external_ids": {
+            "semantic_scholar": "a21cd2f6db9668e28ea96a0c0be469d243934a6b",
+            "acl": "2024.lrec-main.318",
+            "arxiv": "2403.17284",
+            "dblp": "journals/corr/abs-2403-17284",
+            "corpusid": "268691406",
+            "arxiv_doi": "10.48550/arxiv.2403.17284"
+          },
+          "year": 2024,
+          "publication_date": null,
+          "publication_date_precision": null,
+          "raw_source_locators": [
+            {
+              "file": "data/20261206-api-cost-experiment/http-cache/802e4d98448825a85bd813c40e39850d57008a93e771c19c9afad050672963c2.json",
+              "file_sha256": "abe1a914625bad905507f00bef1e5b84b8714e24c6ff3a39fc88a9cefa2327b4",
+              "json_pointer": "/response/data/19/citingPaper",
+              "source": "semantic_scholar",
+              "retrieved_at": "2026-12-06T10:38:48.064305Z",
+              "request_url": "https://api.semanticscholar.org/graph/v1/paper/713a4babdac190abb2fba619e449105b7f6f0fed/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+              "source_title": "Common Ground Tracking in Multimodal Dialogue",
+              "source_authors": [
+                "Ibrahim Khebour",
+                "Kenneth Lai",
+                "Mariah Bradford",
+                "Yi-Fan Zhu",
+                "Richard Brutti",
+                "Christopher Tam",
+                "Jingxuan Tu",
+                "Benjamin Ibarra",
+                "Nathaniel Blanchard",
+                "N. Krishnaswamy",
+                "J. Pustejovsky"
+              ],
+              "source_external_ids": {
+                "semantic_scholar": "a21cd2f6db9668e28ea96a0c0be469d243934a6b",
+                "acl": "2024.lrec-main.318",
+                "arxiv": "2403.17284",
+                "dblp": "journals/corr/abs-2403-17284",
+                "corpusid": "268691406",
+                "arxiv_doi": "10.48550/arxiv.2403.17284"
+              },
+              "source_year": 2024,
+              "source_publication_date": null,
+              "source_publication_date_precision": null,
+              "source_full_text_candidates": []
+            }
+          ],
+          "version_scope": "publisher/preprint metadata association; exact v-number and full-text identity not verified"
+        }
+      }
+    },
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "single_source_id": "doi:10.18653/v1/2024.acl-long.473",
+      "multisource_id": "arxiv:2405.13037",
+      "decision": "metadata_supported_family",
+      "reasons": [],
+      "shared_arxiv": [
+        "2405.13037"
+      ],
+      "publisher_dois": [
+        "10.18653/v1/2024.acl-long.473"
+      ],
+      "title_equal_after_normalization": true,
+      "authors": {
+        "compatible": true,
+        "left_count": 5,
+        "right_count": 5,
+        "exact_names_in_order": 5,
+        "pairs": [
+          {
+            "left": "Cheng Niu",
+            "right": "Cheng Niu",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Xingguang Wang",
+            "right": "Xingguang Wang",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Xuxin Cheng",
+            "right": "Xuxin Cheng",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Juntong Song",
+            "right": "Juntong Song",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Tong Zhang",
+            "right": "Tong Zhang",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          }
+        ],
+        "meaning": "bibliographic consistency only; initial compatibility does not establish person identity"
+      },
+      "human_reviewed": false,
+      "citation_version_equivalence_verified": false,
+      "family_id": "work-family:arxiv:2405.13037",
+      "members": {
+        "single_source": {
+          "paper_id": "doi:10.18653/v1/2024.acl-long.473",
+          "title": "Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation",
+          "authors": [
+            "Cheng Niu",
+            "Xingguang Wang",
+            "Xuxin Cheng",
+            "Juntong Song",
+            "Tong Zhang"
+          ],
+          "external_ids": {
+            "openalex": "W4402683963",
+            "doi": "10.18653/v1/2024.acl-long.473",
+            "arxiv": "2405.13037"
+          },
+          "year": 2024,
+          "publication_date": "2024-01-01",
+          "publication_date_precision": "year",
+          "raw_source_locators": [
+            {
+              "file": "data/20261206-equal-request-experiment/http-cache/45a5074d39ff966ab96ca781c102fbaa8c3c1381de964c159156365fc7963aa2.json",
+              "file_sha256": "7b4bb5aae8f079868625f7360e37a2628a24690c7b406e7e0ebc9d28cd88a17d",
+              "json_pointer": "/response/results/18",
+              "source": "openalex",
+              "retrieved_at": "2026-12-06T10:46:52.697948Z",
+              "request_url": "https://api.openalex.org/works?filter=cites%3AW2963641152&page=2&per_page=20&sort=cited_by_count%3Adesc",
+              "source_title": "Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation",
+              "source_authors": [
+                "Cheng Niu",
+                "Xingguang Wang",
+                "Xuxin Cheng",
+                "Juntong Song",
+                "Tong Zhang"
+              ],
+              "source_external_ids": {
+                "openalex": "W4402683963",
+                "doi": "10.18653/v1/2024.acl-long.473",
+                "arxiv": "2405.13037"
+              },
+              "source_year": 2024,
+              "source_publication_date": "2024-01-01",
+              "source_publication_date_precision": "year",
+              "source_full_text_candidates": [
+                "https://aclanthology.org/2024.acl-long.473.pdf",
+                "https://doi.org/10.18653/v1/2024.acl-long.473",
+                "https://arxiv.org/pdf/2405.13037",
+                "http://arxiv.org/abs/2405.13037"
+              ]
+            },
+            {
+              "file": "data/20261206-equal-request-experiment/http-cache/f7cb647a06a86bfd50a35eb12d5e67efdcfa5ab8e22bc1c607527c4f421599da.json",
+              "file_sha256": "bc87ecccaf2f4272c8dd03621bd0824fd3e96178fc20e68b49b1fb933496a151",
+              "json_pointer": "/response/results/17",
+              "source": "openalex",
+              "retrieved_at": "2026-12-06T10:46:53.726879Z",
+              "request_url": "https://api.openalex.org/works?filter=cites%3AW2998228050&page=2&per_page=20&sort=cited_by_count%3Adesc",
+              "source_title": "Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation",
+              "source_authors": [
+                "Cheng Niu",
+                "Xingguang Wang",
+                "Xuxin Cheng",
+                "Juntong Song",
+                "Tong Zhang"
+              ],
+              "source_external_ids": {
+                "openalex": "W4402683963",
+                "doi": "10.18653/v1/2024.acl-long.473",
+                "arxiv": "2405.13037"
+              },
+              "source_year": 2024,
+              "source_publication_date": "2024-01-01",
+              "source_publication_date_precision": "year",
+              "source_full_text_candidates": [
+                "https://aclanthology.org/2024.acl-long.473.pdf",
+                "https://doi.org/10.18653/v1/2024.acl-long.473",
+                "https://arxiv.org/pdf/2405.13037",
+                "http://arxiv.org/abs/2405.13037"
+              ]
+            }
+          ],
+          "version_scope": "publisher/preprint metadata association; exact v-number and full-text identity not verified"
+        },
+        "multisource": {
+          "paper_id": "arxiv:2405.13037",
+          "title": "Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation",
+          "authors": [
+            "Cheng Niu",
+            "Xingguang Wang",
+            "Xuxin Cheng",
+            "Juntong Song",
+            "Tong Zhang"
+          ],
+          "external_ids": {
+            "semantic_scholar": "e9c1998bbb1cf8e46a469817294b9740213504d4",
+            "arxiv": "2405.13037",
+            "dblp": "journals/corr/abs-2405-13037",
+            "corpusid": "269982904",
+            "arxiv_doi": "10.48550/arxiv.2405.13037"
+          },
+          "year": 2024,
+          "publication_date": null,
+          "publication_date_precision": null,
+          "raw_source_locators": [
+            {
+              "file": "data/20261206-api-cost-experiment/http-cache/802e4d98448825a85bd813c40e39850d57008a93e771c19c9afad050672963c2.json",
+              "file_sha256": "abe1a914625bad905507f00bef1e5b84b8714e24c6ff3a39fc88a9cefa2327b4",
+              "json_pointer": "/response/data/17/citingPaper",
+              "source": "semantic_scholar",
+              "retrieved_at": "2026-12-06T10:38:48.064305Z",
+              "request_url": "https://api.semanticscholar.org/graph/v1/paper/713a4babdac190abb2fba619e449105b7f6f0fed/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+              "source_title": "Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation",
+              "source_authors": [
+                "Cheng Niu",
+                "Xingguang Wang",
+                "Xuxin Cheng",
+                "Juntong Song",
+                "Tong Zhang"
+              ],
+              "source_external_ids": {
+                "semantic_scholar": "e9c1998bbb1cf8e46a469817294b9740213504d4",
+                "arxiv": "2405.13037",
+                "dblp": "journals/corr/abs-2405-13037",
+                "corpusid": "269982904",
+                "arxiv_doi": "10.48550/arxiv.2405.13037"
+              },
+              "source_year": 2024,
+              "source_publication_date": null,
+              "source_publication_date_precision": null,
+              "source_full_text_candidates": []
+            },
+            {
+              "file": "data/20261206-api-cost-experiment/http-cache/9a2dc860e146ec1a2043ce221f95941c9ca953536862a253fd4864a680885c85.json",
+              "file_sha256": "dd2eec65bad9ad1d0e15b8a84e18ca14f560c3191204f27ca137d79174df62d6",
+              "json_pointer": "/response/data/8/citingPaper",
+              "source": "semantic_scholar",
+              "retrieved_at": "2026-12-06T10:38:41.601825Z",
+              "request_url": "https://api.semanticscholar.org/graph/v1/paper/92aec98baa6ad60dd137f28b14fbb3aede32c739/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+              "source_title": "Enhancing Dialogue State Tracking Models through LLM-backed User-Agents Simulation",
+              "source_authors": [
+                "Cheng Niu",
+                "Xingguang Wang",
+                "Xuxin Cheng",
+                "Juntong Song",
+                "Tong Zhang"
+              ],
+              "source_external_ids": {
+                "semantic_scholar": "e9c1998bbb1cf8e46a469817294b9740213504d4",
+                "arxiv": "2405.13037",
+                "dblp": "journals/corr/abs-2405-13037",
+                "corpusid": "269982904",
+                "arxiv_doi": "10.48550/arxiv.2405.13037"
+              },
+              "source_year": 2024,
+              "source_publication_date": null,
+              "source_publication_date_precision": null,
+              "source_full_text_candidates": []
+            }
+          ],
+          "version_scope": "publisher/preprint metadata association; exact v-number and full-text identity not verified"
+        }
+      }
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "single_source_id": "doi:10.18653/v1/2025.findings-emnlp.1031",
+      "multisource_id": "arxiv:2509.04657",
+      "decision": "metadata_supported_family",
+      "reasons": [],
+      "shared_arxiv": [
+        "2509.04657"
+      ],
+      "publisher_dois": [
+        "10.18653/v1/2025.findings-emnlp.1031"
+      ],
+      "title_equal_after_normalization": true,
+      "authors": {
+        "compatible": true,
+        "left_count": 3,
+        "right_count": 3,
+        "exact_names_in_order": 3,
+        "pairs": [
+          {
+            "left": "Mohammadtaher Safarzadeh",
+            "right": "Mohammadtaher Safarzadeh",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Afshin Oroojlooy",
+            "right": "Afshin Oroojlooy",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          },
+          {
+            "left": "Dan Roth",
+            "right": "Dan Roth",
+            "exact_name": true,
+            "surname_and_first_initial_match": true
+          }
+        ],
+        "meaning": "bibliographic consistency only; initial compatibility does not establish person identity"
+      },
+      "human_reviewed": false,
+      "citation_version_equivalence_verified": false,
+      "family_id": "work-family:arxiv:2509.04657",
+      "members": {
+        "single_source": {
+          "paper_id": "doi:10.18653/v1/2025.findings-emnlp.1031",
+          "title": "Evaluating NL2SQL via SQL2NL",
+          "authors": [
+            "Mohammadtaher Safarzadeh",
+            "Afshin Oroojlooy",
+            "Dan Roth"
+          ],
+          "external_ids": {
+            "openalex": "W4416034261",
+            "doi": "10.18653/v1/2025.findings-emnlp.1031",
+            "arxiv": "2509.04657"
+          },
+          "year": 2025,
+          "publication_date": "2025-01-01",
+          "publication_date_precision": "year",
+          "raw_source_locators": [
+            {
+              "file": "data/20261206-equal-request-experiment/http-cache/ad0d504c1a3173a987798c329227c5d77827b6fbc001a6322edf32aeecda8385.json",
+              "file_sha256": "773219f6bf8fc33b54e4ed8a2c0863edcb7afbd3d286dd06cedf5f0ecd4688e6",
+              "json_pointer": "/response/results/7",
+              "source": "openalex",
+              "retrieved_at": "2026-12-06T10:46:54.609269Z",
+              "request_url": "https://api.openalex.org/works?filter=cites%3AW3170698273&page=2&per_page=20&sort=cited_by_count%3Adesc",
+              "source_title": "Evaluating NL2SQL via SQL2NL",
+              "source_authors": [
+                "Mohammadtaher Safarzadeh",
+                "Afshin Oroojlooy",
+                "Dan Roth"
+              ],
+              "source_external_ids": {
+                "openalex": "W4416034261",
+                "doi": "10.18653/v1/2025.findings-emnlp.1031",
+                "arxiv": "2509.04657"
+              },
+              "source_year": 2025,
+              "source_publication_date": "2025-01-01",
+              "source_publication_date_precision": "year",
+              "source_full_text_candidates": [
+                "https://aclanthology.org/2025.findings-emnlp.1031.pdf",
+                "https://doi.org/10.18653/v1/2025.findings-emnlp.1031",
+                "https://arxiv.org/pdf/2509.04657",
+                "http://arxiv.org/abs/2509.04657"
+              ]
+            }
+          ],
+          "version_scope": "publisher/preprint metadata association; exact v-number and full-text identity not verified"
+        },
+        "multisource": {
+          "paper_id": "arxiv:2509.04657",
+          "title": "Evaluating NL2SQL via SQL2NL",
+          "authors": [
+            "Mohammadtaher Safarzadeh",
+            "Afshin Oroojlooy",
+            "Dan Roth"
+          ],
+          "external_ids": {
+            "semantic_scholar": "0a17347000436cabc457319d27e744eeef7b884b",
+            "dblp": "conf/emnlp/SafarzadehOR25",
+            "arxiv": "2509.04657",
+            "corpusid": "281194853",
+            "arxiv_doi": "10.48550/arxiv.2509.04657"
+          },
+          "year": 2025,
+          "publication_date": null,
+          "publication_date_precision": null,
+          "raw_source_locators": [
+            {
+              "file": "data/20261206-api-cost-experiment/http-cache/a84e6dee7b157409ea4c5a497cc11fa95b471b29f5d88f4261c7fa03734a1ff3.json",
+              "file_sha256": "1efaf6c42f927a518ec3fa340f5ca27737d0255d1fa98d07cfdd37d0a036eee9",
+              "json_pointer": "/response/data/10/citingPaper",
+              "source": "semantic_scholar",
+              "retrieved_at": "2026-12-06T10:38:46.071125Z",
+              "request_url": "https://api.semanticscholar.org/graph/v1/paper/c114db5f1c38cbe6797bc74ef98072cac71f6cc6/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+              "source_title": "Evaluating NL2SQL via SQL2NL",
+              "source_authors": [
+                "Mohammadtaher Safarzadeh",
+                "Afshin Oroojlooy",
+                "Dan Roth"
+              ],
+              "source_external_ids": {
+                "semantic_scholar": "0a17347000436cabc457319d27e744eeef7b884b",
+                "dblp": "conf/emnlp/SafarzadehOR25",
+                "arxiv": "2509.04657",
+                "corpusid": "281194853",
+                "arxiv_doi": "10.48550/arxiv.2509.04657"
+              },
+              "source_year": 2025,
+              "source_publication_date": null,
+              "source_publication_date_precision": null,
+              "source_full_text_candidates": []
+            }
+          ],
+          "version_scope": "publisher/preprint metadata association; exact v-number and full-text identity not verified"
+        }
+      }
+    }
+  ],
+  "relation_mapping": [
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "original_paper_id": "arxiv:2403.17284",
+      "family_id": "work-family:arxiv:2403.17284"
+    },
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "original_paper_id": "arxiv:2405.13037",
+      "family_id": "work-family:arxiv:2405.13037"
+    },
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "original_paper_id": "doi:10.18653/v1/2024.acl-long.473",
+      "family_id": "work-family:arxiv:2405.13037"
+    },
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "original_paper_id": "doi:10.63317/4kmqkvuo7jy3",
+      "family_id": "work-family:arxiv:2403.17284"
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "original_paper_id": "arxiv:2509.04657",
+      "family_id": "work-family:arxiv:2509.04657"
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "original_paper_id": "doi:10.18653/v1/2025.findings-emnlp.1031",
+      "family_id": "work-family:arxiv:2509.04657"
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "original_paper_id": "arxiv:2405.13037",
+      "family_id": "work-family:arxiv:2405.13037"
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "original_paper_id": "arxiv:2407.21712",
+      "family_id": "work-family:arxiv:2407.21712"
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "original_paper_id": "doi:10.18653/v1/2024.acl-long.473",
+      "family_id": "work-family:arxiv:2405.13037"
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "original_paper_id": "doi:10.18653/v1/2025.findings-naacl.30",
+      "family_id": "work-family:arxiv:2407.21712"
+    }
+  ]
+}
