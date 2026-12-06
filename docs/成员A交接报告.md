@@ -1,0 +1,334 @@
+# 成员A交接报告
+
+更新日期：2026-12-06。交接方为成员A，接收方为成员B、成员C；正式检索截止日为 **2026-12-05**。
+
+**成员A在当前范围内可独立完成的工作已完成，可以交接。** 正式数据、读取与回传工具、来源记录、实验和复现材料已准备齐全。成员B尚未完成正文核查，成员C尚未完成独立人工标注；成员A收到这些结果后继续评分、误差分析和联调。Semantic Scholar API Key 尚未配置，不是当前交接的阻塞条件。
+
+本文统合原有20份成员A工作报告与操作说明，作为成员A工作的唯一综合报告。原始数据、代码、评测材料和历史验证记录继续保留；共同选题与全员分工仍分别见[共同实施方案](共同确认事项与推荐方案.md)和[仓库分工文件](../README.md)。
+
+- 成员B从[交接与回传](#handoff)开始，先处理正式队列中的5条 LGESQL pilot。
+- 成员C从[人工核验与评测](#evaluation)开始，完成标签前不查看系统预测。
+- 运行与复现见[环境和命令](#reproduce)，实验结论见[实验结果](#experiments)，接续责任见[待完成工作](#next)。
+
+<a id="scope"></a>
+
+## 一、已确认的范围与职责
+
+研究对象为上海交通大学陈露，方向为 Text-to-SQL 与对话。经确认，四篇代表作均纳入调查，每篇最多20条候选关系，深读额度合计30条：
+
+- **LGESQL，ACL 2021**：行图增强的 Text-to-SQL 关系建模，作为开发与首次联调入口；目标 ID `doi:10.18653/v1/2021.acl-long.198`，深读10条。
+- **StateNet，EMNLP 2018**：题名 *Towards Universal Dialogue State Tracking*，提供通用对话状态跟踪视角；目标 ID `doi:10.18653/v1/d18-1299`，深读10条。
+- **Schema-Guided，AAAI 2020**：schema 引导与图注意力的多领域对话状态跟踪；目标 ID `doi:10.1609/aaai.v34i05.6250`，深读5条。
+- **ShadowGNN，NAACL 2021**：图投影与跨域 schema 表示；目标 ID `doi:10.18653/v1/2021.naacl-main.441`，深读5条。
+
+四篇是经确认的研究范围，不能表述为算法自动选出的最优组合。保留 Schema-Guided 与 ShadowGNN 是为了比较两个方向的引用形态，数量差异不能直接证明影响力差异。[前期试查](三位老师小范围试查报告.md)中的采用、扩展和背景案例是选题依据，不计入本批已读正文数或独立人工标签。目标论文模型本身不在本项目复现实验范围内。
+
+成员A负责身份消歧、发表候选、代表作关联、后续引用检索、去重排序、元数据补全和数据接口；成员B负责正文、引用位置与语境、引用者身份和正式荣誉；成员C负责独立人工核验、结论与证据关联、覆盖统计、报告与展示。三名成员共同完成端到端验收，按里程碑推进，不另安排日历日期。
+
+<a id="completed"></a>
+
+## 二、成员A已完成的工作
+
+1. **工程与接口**：Python 3.12、Pydantic、JSON Envelope、命令行、依赖锁、schema 导出及跨文件校验；实现缓存、限流、退避、超时、共享请求预算与凭据去敏。
+2. **身份和代表作**：核对陈露的 ORCID、出版商机构线索及四篇锚点，保留 OpenAlex 混并冲突；形成69条部分发表候选及逐条来源状态。
+3. **检索和筛选**：实现 OpenAlex 基线、Semantic Scholar 补充、固定题名/简称补查、数据库直接引用关系核验、有界分页、标识关联和可解释排序。题名搜索命中只作线索，不自动认定引用关系。
+4. **正式交付**：形成177条发现关系、80条候选与30条深读关系，完成保留队列的补全，导出30条工作表及其中5条 pilot；提供读取、定位 DOI 和回传校验工具。
+5. **资料与疑点核查**：核对文献类型、时间精度、版本和错误层级 DOI；完成集中补查、续查、9个 DOI 附加定位以及剩余摘要的有界核查。
+6. **实验和复现**：完成三策略、发现深度、同池排序、固定快照重复、真实接口成本、等请求预算和作品族对照；提供新实验纯离线复算入口。
+7. **评测准备**：准备24例参照、锁定18例开发集与6例留出集、冻结24项规则预测，生成不展示预测答案的成员C核验包；实现就绪检查、评分与错误输出，人工未完成时拒绝质量计分。
+
+可追溯记录包括原始响应、来源与时间、查询参数、操作原因、去重与选择结果、失败、缓存和停止原因。默认单次运行上限为80次网络尝试、600秒，失败后最多重试3次；各补查与实验采用其各自已记录的更具体上限。重试计入网络次数，缓存命中不计入；网络次数与候选额度是不同计数。
+
+文献借鉴落实为有限模块：PaSa 的多路发现与精筛分离、PaperPilot 的可追踪操作、SciRAG 的缺口触发思路分别用于检索、日志与有界补查。尚未实现摘要驱动模型改写、学习式重排、通用缺口规划或完整 DAG。PaperQA2、OpenScholar、STORM、SciCite、BibAgent、GROBID 的正文和报告环节由成员B/C后续落实。参考清单与分配见[共同方案第八节](共同确认事项与推荐方案.md#八文献借鉴与实施分配)，原论文成绩不能作为本项目成绩。
+
+<a id="data"></a>
+
+## 三、正式数据与核查结果
+
+### 3.1 唯一正式版本
+
+正式来源为 [data/20261206-enriched](../data/20261206-enriched/)，成员B入口为 [handoff/20261206-member-b](../handoff/20261206-member-b/README.md)。二者 `run_id=20261206-enriched`，父运行 `source_run_id=20261205-enhanced`。补全保留原177条关系的顺序、ID、候选与深读标记；其他检索实验不得自动替换正式队列或增加阅读额度。
+
+正式发现池有 **177条目标—引用论文关系、168条数据库确认**，跨目标按 `citing_id` 去重为165个记录ID；入选 **80条关系，全部数据库确认，对应77个唯一记录ID**；深读 **30条关系，对应29个唯一记录ID**。逐目标发现/确认分别为 LGESQL 47/47、StateNet 47/41、Schema-Guided 44/41、ShadowGNN 39/39。
+
+当前交接模板仍为 **30条未开始、0条 verified**。关系数、来源记录ID数、作品族数和独立团队数不能互换；深读额度也不等于实际阅读数量。数据库引用边不提供正文引用用途、正面评价或荣誉核验结论。
+
+### 3.2 身份与发表记录
+
+采用 ORCID **0000-0001-8687-4806**，依据为 ORCID 作品 DOI 与出版商同一作者条目的姓名、SJTU 机构及 ORCID 关联。公开 ORCID 任职信息为空或不可用；Crossref 的 ORCID 关联也不等于已认证任职。OpenAlex 两个候选作者档案存在混并，保留冲突并以准确论文ID检索；Semantic Scholar 作者映射只在已核对锚点范围内使用，不能推广为整份档案可靠。
+
+发表候选共69条，覆盖状态为 `partial`。按原有查询标识，50条取得出版元数据：6条有目标 ORCID、4条有目标作者本人 SJTU 机构线索、40条只有姓名匹配；另外19条在该查询口径下未取得出版记录。姓名相同不等于归属已确认，69条也不是完整发表列表。
+
+[资料续查](../data/20261206-metadata-continuation/)使用43次实际请求、取得42份成功响应，完成此前14条预算停止的出版查询，其中13条成功、1个推导 DOI 返回404，另完成2条 DataCite 查询。404对应的 ACL 官方记录存在且未列 DOI，应使用 Anthology 入口，不能据此认定论文不存在。18条原先缺 DOI/ACL 入口的题名补查产生9个 DOI 提案，未迁移原ID、未加进上述50条旧标识统计。
+
+最新[定位附表](../data/20261206-remaining-metadata-check/locator_supplements.json)以 Crossref、DataCite 的准确规范化题名与完整作者序列核对这9个提案，记为 `accepted_locator`。它们只是附加定位证据，不自动认证陈露身份或预印本与正式版正文等价；SciEval 原 Semantic Scholar 作者姓名差异保留。正式导出器不自动合并这份新附表，使用时应单独读取来源。
+
+### 3.3 摘要、全文线索与未解决项
+
+冻结主文件的摘要可用数为候选 **74/80**、深读 **28/30**；结合已保存的4条 DataCite 摘要补充，分别为 **78/80、29/30**。80条候选和30条深读都有全文链接线索，链接存在不表示下载或阅读成功。候选仍有1条时间先后未知，深读队列没有该警示；这也不替代正文核查。
+
+仍未入库完整正式版摘要的两项：
+
+- `10.1016/j.autcon.2026.107064`，LGESQL 深读：已找到相关 SSRN `10.2139/ssrn.5781602`，题名与6名作者集合相符、作者顺序不同，标记 `related_preprint_candidate`；直接页面读取失败，不能拿相关预印本替换正式版摘要或称正式版全文已取得。
+- `10.1016/j.knosys.2024.112754`，Schema-Guided 非深读候选：Yonsei 官方成果页摘要可读，并记录 DOI 与2025-01-10日期；保存阅读入口和简要中文辅助概括，未写入完整 API 摘要字段。因此不能表述为该论文没有摘要。
+
+[最后一次核查](../data/20261206-remaining-metadata-check/)实际执行5次 API 请求，全部成功；2次网页搜索、4次网页打开另外计数，其中打开成功1次、失败3次。没有新增可入库正式版 API 摘要，计数维持78/80与29/30。有限核查计划已完成，保留缺口与停止原因，不需要耗尽30请求/300秒上限才停止。
+
+类型与版本审计见[机器可读审计](../data/20261206-candidate-quality-audit.json)：80条候选中27条日期不是日精度，15条有综述题名提示；30条深读中对应7条与11条。候选/深读有PDF形态链接的为71/26条，均不是下载成功率。类型提示不自动删除文献，不推断引用意图；完整逐条来源、JSON Pointer 和疑点保存在审计中。
+
+<a id="handoff"></a>
+
+## 四、成员B读取、核查与回传
+
+### 4.1 文件与开始顺序
+
+交接包提供 `scholar.json`、`representative_papers.json`、`reading_queue.json`、`pilot_queue.json`、`review_template.json`、`metadata_supplements.json` 和 `chronology_reviews.json`。成员B先读5条 LGESQL pilot，它们属于30条深读及 LGESQL 的10条额度，不额外增加预算。
+
+在仓库根目录、已安装的环境中执行以下命令；无需密钥，不联网、不下载正文：
+
+```powershell
+.venv\Scripts\python.exe scripts/read_handoff.py --handoff handoff/20261206-member-b
+.venv\Scripts\python.exe scripts/validate_review_results.py --handoff handoff/20261206-member-b --results handoff/20261206-member-b/review_template.json
+```
+
+读取应得到30条关系、29个引用论文ID、5条 pilot；原模板校验应为30条未开始、0条 verified。读取器提供题名、联合键、来源/全文候选URL、摘要补充以及 `locator_doi`、`locator_url`、`original_doi`、`corrected_doi`、`locator_doi_source`。这些URL是定位线索，工具未验证可访问性。程序调用可使用 [consumer.py](../src/scholar_a/consumer.py) 的 `read_handoff`、`handoff_summary`、`paper_locator`、`validate_review_results`。
+
+在新目录复制模板后填写；目录已存在时更换名称：
+
+```powershell
+if (Test-Path -LiteralPath runs/member-b-working-01) { throw '请改用新的工作目录' }
+New-Item -ItemType Directory -Path runs/member-b-working-01 -ErrorAction Stop
+Copy-Item -LiteralPath handoff/20261206-member-b/review_template.json -Destination runs/member-b-working-01/review_results.json -ErrorAction Stop
+.venv\Scripts\python.exe scripts/validate_review_results.py --handoff handoff/20261206-member-b --results runs/member-b-working-01/review_results.json
+```
+
+`runs/` 被 Git 忽略；成员B正式回传时应另行提交或共享带版本的结果文件，不能把本机填写视为成员A/C已收到。成员A此前完成的是结构消费试运行，成员B/C的实际消费验收仍待完成。
+
+### 4.2 接口、标识与附表
+
+统一 Envelope 为 `{schema_version, run_id, created_at, data}`，本批 `schema_version=0.1`。联合主键为 **`(target_paper_id, citing_id)`**；同一引用论文对不同目标的关系分别保留。不同运行不得混装，纠正 DOI 不得重写历史联合键。
+
+**工作表的 `paper_id` 指引用论文源记录；映射到正式 `evidence.json` 时，目标 `paper_id` 必须取工作表的 `target_paper_id`。** `citing_id` 继续标识引用论文，多处引用通过不同证据ID区分。正式证据模型由成员B/C落实，当前工作表校验的 `formal_evidence_schema_validated=false`。
+
+允许部分回传，但保留原 Envelope 的 `run_id`、条目 `source_run_id` 和全部ID，更新实际 `created_at`；不得增删未经约定的字段。校验器拒绝重复键、队列外关系与错误源ID；分别统计已回传、未返回、未开始和各核查状态。“30条都回传”不表示“30条都完成”。有效输入退出0，无效输入退出2。
+
+既有 `metadata_supplements.json` 包含深读关系的摘要补充/缺口及 DOI 纠错，原摘要和附表摘要分别显示；`still_missing` 不计为已取得，`version_unspecified` 不当作精确修订版本。正式来源与交接包该文件字节相同，SHA-256 为 `94ff6d9e8bf1af30c27f6b52b064274bb058d2a3bd0fecd02f316c33b1578c13`。标准重导会校验运行、联合键、原纠错值和来源后自动携带，既有包无需重导。
+
+### 4.3 必须处理的具体对象
+
+- **错误层级 DOI**：StateNet 深读的 *Zero-Shot Generalizable End-to-End Task-Oriented Dialog System using Context Summarization and Domain Schema* 历史键为 `doi:10.32473/flairs.36`，该 DOI 实际对应整期。定位和规范参考文献使用单篇 **`10.32473/flairs.36.133072`** 或 arXiv `2303.16252`；工作表联合键保留原值。纠错不是正文直接引用已核查。
+- **整书与章节**：*Neural Approaches to Conversational Information Retrieval* 的 `10.1007/978-3-031-23080-6` 对应整书，已有 arXiv `2201.05176` 摘要线索。成员B需确定实际章节、版本和引用位置。
+- **时间与版本**：PICARD 正式出版月2021-11晚于 LGESQL 的2021-08；arXiv v1 时间作为另一版本对单独比较。年份默认01-01不能当真实日期，预印本时间不覆盖正式出版时间。保留 `chronology_check_required`，后续复核写入 `chronology_status`、`chronology_evidence`。
+
+### 4.4 正文标签与证据要求
+
+用途为多标签：`positive_appraisal`、`method_use`、`method_extension`、`resource_reuse`、`background`、`limitation`、`baseline_comparison`。仅作为基线、性能胜过某方法或来自名校，均不自动构成正向认可；同文采用与局限可以并存。
+
+- 未开始：`status=not_started`，`check_status=null`、`labels=null`、`unknown_reason="Not reviewed yet"`，证据与结论字段保持 null。
+- 核查状态：`verified`、`partial`、`full_text_unavailable`、`parse_failed`、`citation_not_located`、`budget_stopped`。标签不得重复，未知用 null 和非空原因，不能用空列表替代。工作表 `status` 只是辅助进度，除 `not_started` 外未规定正式枚举，不能与 `check_status` 混用。
+- 正文不可得、解析失败或引用未定位时，标签必须为 null，记录真实失败原因，不纳入主结论；失败不等于负面评价。
+- `verified` 必须有本次回传唯一的 `evidence_id`、真实 `quote`、`version`、`check_scope`、HTTP(S) `url`，以及从1开始的 `pdf_page` 或明确 `section`。印刷页码另记，不能替代PDF页序。
+- `include_in_main=true` 还要求 `relation_verified=true`、状态为 `verified` 或 `partial`、已知标签、非空 `inclusion_reason` 和上述完整证据。部分核查必须说明结论范围与局限。
+- `budget_stopped` 可保留停止前已取得的标签和证据，但不能直接纳入主结论；满足证据条件的局部结论应明确以 `partial` 或 `verified` 表示。
+
+身份荣誉使用独立 `citer_honors_review`，与正文证据分开。严格知名学者清单为诺贝尔奖、图灵奖、院士及 ACL/IEEE/ACM/ISCA Fellow，记录官方授予组织和年份，区分当前头衔与发表当年头衔。共同署名不能写成某位学者个人评价；普通团队实际采用可单列，自引与作者重合单独统计。详细口径见[共同方案第六节](共同确认事项与推荐方案.md#六知名学者与高价值引用的认定口径)。结构通过不等于证据语义真实。
+
+<a id="evaluation"></a>
+
+## 五、成员C人工核验与成员A评分
+
+### 5.1 已冻结状态
+
+[冻结参照](../evaluation/member-a-reference-v1.json)共24例：身份3、直接引用8、去重/版本5、日期4、文献粒度4。经确认，**18例开发集＋6例留出集，由成员C主核验**；分组已锁定，24项规则预测在锁定后生成并冻结，真实人工标签仍为0，尚未计算质量指标。
+
+留出6例仅包括直接引用4例、去重/版本1例、文献粒度1例；身份和日期没有留出案例。样本有目的选取，四篇目标是开发锚点，部分元数据已在开发时查看，不能称为全新独立盲测集。同一共享作品、身份或泄漏分组不能跨开发/留出集，留出标签不得用于调参。
+
+成员C从[不含预测的人工核验包](../evaluation/member-a-human-review-v1/README.md)开始。包内24张案例卡、原始来源定位和待填文件受 manifest 绑定，保留整包不变；完成标签前不查看预测。规范工作目录为 [member-a-review-working-20261206](../evaluation/member-a-review-working-20261206/README.md)：
+
+- `split-lock.json`、`predictions-baseline.json`、`freeze-record.json` 已冻结；本轮计分使用 `predictions-baseline.json`，不用仍为空白的 `predictions.json`。
+- 原 `annotations.json` 保留24项 pending；成员C在副本填写，完成后另存 `annotations-reviewed-v1.json`。若由成员A协助转录，必须忠实录入并由成员C核对，不能替成员C生成标签。
+- 当前 `readiness.json` 仅剩 `human_annotations_pending`，不是质量分数；安排成员C主核验不表示材料已接收或已核验。
+
+### 5.2 人工填写与证据
+
+保留完整24例、原 `case_id/task/question/objects` 与分组绑定。未开始为 `pending`，部分进行为 `in_progress`，二者 `human_reviewed=false`；实际完成后才写 `completed`、`human_reviewed=true`、真实复核者、带时区完成时间、严格标签对象与证据。不能删去难例或把未知当否定。
+
+每项 `labels` 包含相同的 `task`，其余字段遵循闭合枚举：
+
+- `identity`：`verdict=same_person/mixed_or_different/insufficient_evidence`；`profile_completeness=complete/partial/unknown`。身份一致不推出发表记录完整。
+- `direct_relation`：`verdict=direct_reference/no_direct_reference/insufficient_evidence`。优先查所读版本的原始参考文献或引用位置，无法取得材料不等于没有引用。
+- `deduplication`：分别填 `same_work_family=yes/no/unknown`、`same_relation=yes/no/unknown`。同一作品引用不同目标是不同关系。
+- `date_order`：`order=later/same_or_later/earlier/insufficient_precision`，`version_pair=formal_publication/preprint_v1/specified_other/unknown`；记录 `citing_version_id/target_version_id/version_note` 和双方 `citing_precision/target_precision=day/month/year/unknown`。版本对未知时两个ID为 null、精度均 unknown、顺序为 insufficient_precision；禁止混用正式版和预印本日期。
+- `publication_scope`：`scope=paper/chapter/book/proceedings/issue/other/insufficient_evidence`。综述题名不自动决定文献粒度或用途。
+
+每条证据保存 `source_type`（`primary_record`、`primary_text` 或 `access_attempt`）、实际 `url` 或仓库相对 `file`、`locator`、`observation`、`rationale`、`accessed_at` 和 `supports_fields`。本地文件需 `file_sha256`，JSON可用 `json_pointer`；PDF等写页码/章节。文件路径不得是绝对路径、隐藏文件或包含 `..`，URL不得含登录凭据。每个评分子字段都必须有证据支持；访问失败只能证明实际访问受限，不能单独支撑确定标签。
+
+人工应查主源。原始 `source_snapshots.json` 可作元数据来源；`system_current`、规范化 `scholar.json/citing_papers.json`、预测、模板与审计结论均不能当独立人工答案。未知也要记录实际查过的材料或失败过程。时间应为实际带时区时间，访问时间不得晚于复核完成时间，不得倒填。
+
+### 5.3 评分及解释
+
+已冻结基线只读参照与独立分组，不读人工标签，逐字段保存规则依据。身份细粒度状态或日期版本上下文不足时弃答；数据库关系只映射为待检验的直接引用预测；去重遇多出版社 DOI 冲突弃答；类型仅在结构化来源一致时判断。这些均不是 gold。
+
+成员C完成后，成员A运行以下两步，使用尚不存在的输出文件：
+
+```powershell
+.venv\Scripts\python.exe scripts/evaluate_member_a.py check --reference evaluation/member-a-reference-v1.json --annotations evaluation/member-a-review-working-20261206/annotations-reviewed-v1.json --predictions evaluation/member-a-review-working-20261206/predictions-baseline.json --output runs/member-a-readiness-reviewed-01.json
+.venv\Scripts\python.exe scripts/evaluate_member_a.py score --reference evaluation/member-a-reference-v1.json --annotations evaluation/member-a-review-working-20261206/annotations-reviewed-v1.json --predictions evaluation/member-a-review-working-20261206/predictions-baseline.json --output runs/member-a-evaluation-reviewed-01.json
+```
+
+`check` 核对24例、来源哈希、证据、时间、标签与分组泄漏；结构有效可退出0但仍 `ready=false`。条件不足时 `score` 退出2，只给就绪状态，`quality_metrics_computed=false`，不会只对已填子集悄悄计分。日期预测与人工判断必须针对同一版本ID对。
+
+计分按开发/留出、任务和子字段分别报告：人工已知项准确率、作出确定预测时的准确率及覆盖率、人工未知率、预测未知率、整数分母、混淆和错误案例。人工已知而预测弃答计为未判对；人工未知不充当负例，空分母为 null。人工未知上的确定预测单列，不能直接叫假阳性。没有混合任务总分，也不能据此推断全网召回率、排序质量、正文意图分类性能或普遍影响力。
+
+<a id="experiments"></a>
+
+## 六、成员A实验结果与结论边界
+
+以下均是元数据检索、处理或成本实验，不是正文语义质量评测。实验队列与正式80/30队列分开，未产生新的正式深读额度。
+
+### 6.1 三策略与发现深度
+
+[首轮对照](../data/comparison.json)中 baseline/multisource/enhanced 分别发现80/159/177条关系，数据库确认79/158/168条。第二来源和固定题名/简称补查扩大了本次保存的发现池，最后仍选80/30。三策略的身份与发表阶段都可能使用多个来源，baseline 仅指后续引用发现方式。
+
+首轮 baseline、multisource 为离线回放，enhanced 为9次网络尝试＋26次缓存命中；共同来源响应已核对，执行条件却不同，不能比较速度、货币费用或语义准确率。相同预算上限也不等于实际请求数相同。
+
+[分页实验](../data/20261206-paged-experiment/)将 OpenAlex 每目标发现上限扩至500、每页100、最多5页；实际取得268/160/167/79条来源记录，用3/2/2/1页。`exhausted` 仅表示本次平台筛选范围取尽。实际运行12次网络尝试、27次缓存命中，其中8次为入引分页；冻结回放0网络、35缓存命中。
+
+[同快照发现深度对照](../data/20261206-discovery-depth-comparison.json)固定其他响应，将 OpenAlex 前20条与完整保存分页结果比较：发现177→682、确认168→671；候选ID更替58、深读ID更替22，2026年候选13→35，更替至少含1处版本别名。这说明发现深度影响后续选择，不能称语义质量收益。正式导出器拒绝实验运行。
+
+### 6.2 同池排序
+
+[三种排序对照](../data/20261206-ranking-policy-comparison.json)固定682条关系，比较当前排序、去掉年份平局偏好、年份均衡三种规则，候选均80条、深读均30条。三者2026年候选为35/15/10，深读10/6/2；2025—2026年候选49/27/21。候选时间未知2/2/9，深读1/1/3；候选全文链接80/80/79。
+
+相对当前排序，另外两种候选替换35/40条、深读替换5/9条。去年份平局偏好仍有年份覆盖约束，稳定题名/ID可能引入字母顺序偏向；年份均衡改变选取机制且按旧年优先，并非单项消融。机构/作者集合只是代理，不能当独立团队；三种规则均不按名望、用途或预期正面评价筛选。没有人工质量标签，不能宣称哪种更优，未据此调整正式队列。
+
+### 6.3 固定快照重复实验
+
+[受控实验](../data/20261206-controlled-experiments-v1/)使用同一29文件缓存、独立进程、禁用网络和 `.env`，3次预热后做18次测量（每策略6次，覆盖全部6种执行顺序）。三策略输出各次稳定，关系数仍80/159/177，确认79/158/168；共同输入响应一致。
+
+baseline/multisource/enhanced 的进程墙钟中位数为 **3.916/4.197/4.283秒**，区间分别3.761—4.039、4.096—4.317、4.201—4.364秒；流水线中位数0.666/0.897/1.065秒。网络请求为0，每次缓存命中21/25/31，均有1个相同缺失。它衡量本地冻结快照处理，不代表在线性能。
+
+Windows环境并非独占，末段约15秒与接口观测重叠，不作显著性或因果速度结论。另保留[首次预热导入失败](../data/20261206-controlled-experiments/)记录，失败发生在取数前，修复后重新开始有效实验，不将失败尝试混入18次测量。
+
+### 6.4 真实接口成本
+
+[接口观测](../data/20261206-api-cost-experiment/)从独立空缓存执行14个共享操作：4次 OpenAlex 入引、4次 Semantic Scholar 入引、6次 OpenAlex 搜索，全部成功，共 **12.886395秒**；同序回放0网络、14缓存命中，共 **0.174815秒**，响应哈希一致。缓存加速不能写成算法提速。
+
+三策略归属的请求数为4/8/14，操作耗时之和为5.938540/8.602765/12.884541秒；它们共享操作，不能相加成26次，也不是三次端到端耗时。新快照 enhanced 为178条发现、169条确认，比旧快照多1条 StateNet 关系（`10.18653/v1/2021.nlp4convai-1.8`），属于来源变化，不能算算法更新收益。OpenAlex使用本地key，Semantic Scholar无key的这次成功不保证后续持续可用。
+
+### 6.5 等实际请求预算与作品族
+
+[等请求比较](../data/20261206-equal-request-experiment/)复用前述8个入引操作，新增4个 OpenAlex 第二页请求，比较“单源每目标40条”与“OpenAlex20＋Semantic Scholar20”；**两臂各归属8次实际请求**。单源/多源发现160/159、确认159/158，仍各选80/30。因此本次未见等请求数下的多源数量优势，旧79→158比较包含请求数增加的影响。
+
+两臂全池原始联合键交集83，单源独有77、多源独有76；候选交集38、各独有42，深读交集10、各独有20。归属操作耗时10.510904/8.602765秒，不是端到端速度比较；第二页比第一页晚约482—491秒，虽来源总数未变且页间无重复，仍不是同时快照。
+
+[作品族分析](../data/20261206-work-family-analysis/)以共享单一 arXiv 根标识、准确规范化题名、作者顺序和姓名核对、无多出版社 DOI 冲突等保守规则，确认5个关系配对涉及4个元数据支持的作品族。全池交集 **83→88**、单源/多源独有 **77/76→72/71**，并集236→231；候选与深读交集仍为38/10，两臂自身数量不变。4个作品族涉及 Adaptive Retrieval-Augmented、Enhancing DST with LLM-Based User Agents、Common Ground Tracking、Evaluating NL2SQL via SQL2NL；具体版本与来源见映射文件。
+
+该分析只核对这5个配对，不代表所有别名已穷尽；同一作品对不同目标保留不同关系，作品族相同不保证版本参考文献或引用语义相同。结果属于事后探索，未更改正式队列、冻结预测或人工标签。全池 Jaccard 35.17%→38.10%只表示重合程度，不是准确率。
+
+等预算比较涉及12个唯一操作；接口观测加新增第二页共 **18次实际请求**，不能重复累计共享操作。以上实验均无LLM调用，模型调用数/token为0；平台货币费用与实际配额扣费未观测，不能写成总费用0。
+
+### 6.6 新实验离线复算
+
+[离线复算证明](../data/20261206-offline-experiment-replay/)校验49项依赖和18个逻辑响应，无需密钥或 `.git`，不加载 `.env`，禁用网络与DNS。三策略和两臂重新处理后的规范化内容、顺序、状态与选择标记均一致；实际 **0次网络、44次缓存读取、14.527850秒**。历史18次在线请求及耗时另列，不能把本次离线处理时间当在线成本。
+
+<a id="reproduce"></a>
+
+## 七、环境、配置与复现命令
+
+### 7.1 安装与本地凭据
+
+以下命令在仓库根目录执行。验收使用 Python **3.12.7**，项目兼容范围 `>=3.12,<3.13`。已有环境可跳过；首次安装需要网络：
+
+```powershell
+py -3.12 -m venv .venv
+.venv\Scripts\python.exe --version
+.venv\Scripts\python.exe -m pip install -r requirements.lock
+.venv\Scripts\python.exe -m pip install --no-deps -e .
+.venv\Scripts\python.exe -m scholar_a --help
+```
+
+`requirements.lock` 已包含 pytest，测试命令为 `.venv\Scripts\python.exe -m pytest -q`。也可用 `uv venv --python 3.12.7 .venv`、`uv pip sync --python .venv requirements.lock`、`uv pip install --python .venv --no-deps -e .`；当前没有 `uv.lock`。macOS/Linux使用 `.venv/bin/python` 代替解释器路径。
+
+本机已有 `.env` 时直接编辑；没有时从 [.env.example](../.env.example) 复制，填写 `OPENALEX_API_KEY`、`SEMANTIC_SCHOLAR_API_KEY` 和按需 `SCHOLAR_HTTP_PROXY`。不要提交、打印或写入报告。进程中已有的同名环境变量优先于 `.env`，包括空值；文件按字面读取，不执行命令或变量展开。`run/refine` 按配置定位项目根目录加载，`handoff` 不加载凭据。
+
+OpenAlex已在本地配置；Semantic Scholar仍未配置。申请入口分别为 [OpenAlex官方认证说明](https://help.openalex.org/api/authentication/)和 [Semantic Scholar官方API页面](https://www.semanticscholar.org/product/api)，实际权限与限流以账户和请求结果为准。成员B/C可直接使用公开冻结数据，无需等待密钥。
+
+### 7.2 正式数据与历史运行复现
+
+所有输出使用尚不存在的新目录或文件，不覆盖冻结产物。下列命令均使用已保存数据或缓存；历史运行失败未必有成功缓存，回放时 `offline_cache_miss` 应如实保留：
+
+```powershell
+# 首轮 enhanced 回放；baseline / multisource 可替换 --strategy，另换输出目录
+.venv\Scripts\python.exe -m scholar_a run --config configs/chen_lu.toml --mode full --strategy enhanced --offline --cache-dir data/http-cache --output runs/replay-enhanced-01
+# 正式补全阶段回放；该命令不等于自动合并后续全部附表
+.venv\Scripts\python.exe -m scholar_a refine --source data/20261205-enhanced --config configs/chen_lu.toml --chronology configs/chronology_reviews.json --offline --cache-dir data/http-cache-round2 --output runs/replay-enriched-01
+.venv\Scripts\python.exe -m scholar_a validate runs/replay-enriched-01
+# 从现有正式来源重导，自动携带既有摘要/DOI纠错附表
+.venv\Scripts\python.exe -m scholar_a handoff --source data/20261206-enriched --output runs/member-b-reexport-01
+# 分页实验与发现深度、排序对照
+.venv\Scripts\python.exe -m scholar_a run --config configs/chen_lu_paged.toml --mode full --strategy enhanced --offline --cache-dir data/http-cache-round2 --output runs/replay-paged-01
+.venv\Scripts\python.exe scripts/compare_discovery_depth.py --run-dir data/20261206-paged-experiment --output runs/discovery-depth-01.json
+.venv\Scripts\python.exe scripts/compare_ranking_policies.py --run-dir data/20261206-paged-experiment --output runs/ranking-policies-01.json
+```
+
+重新联网检索可使用 `run --config configs/chen_lu.toml --mode pilot/full --strategy baseline/multisource/enhanced --output <新目录>`，实际选择一个 mode 和 strategy，省略 `--offline`，按需指定 `--max-requests/--max-seconds`。新来源响应会变化，应另存运行，不覆盖正式快照；调整正式范围、身份或阅读预算需三名成员同步确认。运行正常退出仍可能包含已记录的部分失败，需同时查看 `manifest.status`、`coverage/review_queue` 及请求日志；`ready_for_metadata_handoff` 只表示元数据可交接。
+
+### 7.3 补查与新实验复算
+
+```powershell
+.venv\Scripts\python.exe scripts/check_publication_metadata.py --source data/20261206-enriched --output runs/replay-prehandoff-01 --cache-dir data/http-cache-prehandoff --offline
+.venv\Scripts\python.exe scripts/continue_publication_metadata.py --source data/20261206-enriched --previous data/20261206-prehandoff-metadata --output runs/replay-continuation-01 --cache-dir data/http-cache-continuation --offline
+.venv\Scripts\python.exe scripts/resolve_remaining_metadata.py --offline --cache-dir data/20261206-remaining-metadata-check/http-cache --output runs/replay-remaining-01
+.venv\Scripts\python.exe scripts/analyze_work_families.py --output runs/work-families-01
+.venv\Scripts\python.exe scripts/replay_member_a_experiments.py --output runs/experiment-replay-01
+.venv\Scripts\python.exe scripts/benchmark_member_a.py --output runs/controlled-benchmark-01 --work-dir runs/controlled-benchmark-work-01
+```
+
+新接口成本和等预算采集入口为 `scripts/measure_member_a_api_cost.py`、`scripts/compare_equal_request_budget.py`；它们用于新的联网观测，不是离线回放入口。重现已报告结果应使用上面的 `replay_member_a_experiments.py`，无需再次访问服务。首次类型审计脚本中的旧报告输出名是历史生成记录；如需重新生成分析，应把 `--report-output` 指向新的本地路径，不能恢复一套重复的成员A报告。
+
+<a id="verification"></a>
+
+## 八、验证记录与历史追溯
+
+当前代码在既有环境中 **431项测试通过**，其中最近新增42项覆盖作品族、离线复算与剩余元数据核查；最近验证见 [independent-closeout-validation.json](../data/20261206-independent-closeout-validation.json)。该轮核对357份既有数据/交接/评测JSON字节未变，文档链接与凭据扫描通过。测试通过不等于成员B/C消费验收或人工语义验证。
+
+此前核心代码提交 `2b946d298ae2a16281255f21513555518cfdd99f` 在全新隔离环境 **353项测试通过**，17个锁定依赖一致、360个快照文件未改写；三类缓存回放均0网络，命中3/81/42。见[环境验收](../data/20261206-clean-environment-validation.json)与[交付检查](../data/20261206-closeout-validation.json)。随后新增工具的431项是当前环境验证，不能说这些新工具已经全部重做全新环境验收。依赖锁没有包文件哈希，构建依赖还有范围约束，不承诺永久逐字节可重复构建。
+
+重现旧核心隔离验收需要 Git、uv、Python 3.12.7，只有依赖安装阶段联网：
+
+```powershell
+.venv\Scripts\python.exe scripts/verify_clean_environment.py --ref 2b946d298ae2a16281255f21513555518cfdd99f --output runs/member-a-acceptance-01 --python 3.12.7 --full-tests
+```
+
+本次文档归并不修改原始数据、冻结分组、预测或核验包。历史 JSON 中出现的旧报告路径与文件哈希描述当时的 Git 快照，继续原样保留；旧文档可在归并前提交 `3188620f04218fb39188892be4de20479c178f1b` 查阅，不再作为当前阅读入口。尤其 [evaluation-experiment-validation.json](../data/20261206-evaluation-experiment-validation.json) 是新实验离线复算的固定信任锚，不能为改文档链接而重写。当前导航统一指向本文。
+
+归并验收已检查33份现行Markdown的282处本地链接，无失效链接；383份既有JSON字节未变，49项复算依赖、28项核验包文件和8项冻结评测文件的哈希均通过。交接包读取及空模板校验再次通过，仍为30/29/5和30条未开始。此次只调整文档，未重新运行全套代码测试；上面的431项是此前代码验证结果。
+
+<a id="next"></a>
+
+## 九、待完成工作与交接验收
+
+- **成员B主责，成员A配合**：实际读取正式包并验收ID关联；先完成5条 pilot，再按10/10/5/5额度继续正文核查；记录全文失败、引用语境、版本、荣誉与作者重合，回传结构化结果。成员A检查接口并处理真实消费反馈。
+- **成员C主责，成员A配合**：独立完成24例真实人工标注；成员A检查证据、时间和分组后评分，输出分任务误差、未知率和局限。不得让成员A已有辅助结论代替成员C的独立标签。
+- **成员B/C主责**：落实实际模型 `provider/model_id`、费用/token预算、解析工具和正式 `evidence.json/process_log.json` 模型；将工作表映射为证据，再由成员C关联到报告。当前工作表不是正式证据模型验收结果。
+- **成员C统筹，三名成员配合**：统一关系数、唯一记录数、实际已读数、可判定数及未知原因；保留未深读候选作覆盖分母，完成真实 A→B→C 运行、原文回查、设计报告、证据表、演示与最终提交检查。
+- **成员A后续责任**：接收标签后计分及误差分析、接口联调、修复真实来源/身份/版本冲突，补充方法、运行条件、局限和成员贡献说明；必要时针对已定位缺口有界补查，保留原值、修正理由和新版本。
+
+只有成员B实际消费、成员C完成标签和全链路产出后，才能依次声明接口验收、真实质量评测与课程端到端任务完成。当前无需再等待成员A的一项独立补查，也无需等 Semantic Scholar Key 才开始。
+
+摘要驱动查询、学习式重排、通用规划、完整 DAG 和开源生态影响属于可选扩展，不是本次交接门槛。发生关键身份冲突、代表作或预算变更、正式ID迁移、账号登录/验证码等事项时，由相关成员携带候选、证据和影响共同处理；既有范围内的例行实现、重试和保留未知继续推进。
+
+AI已参与资料发现与辅助核查、代码、测试和文档整理，真实接口响应与日志另行保存。三名成员应如实说明并复核各自贡献，不能把AI辅助核查写成已经完成的独立人工阅读。
+
+<a id="artifacts"></a>
+
+## 十、保留材料索引
+
+- 共同前提：[老师信息](三位老师信息.md)、[前期试查](三位老师小范围试查报告.md)、[共同方案与参考文献](共同确认事项与推荐方案.md)、[团队分工](../README.md)。
+- 正式交付：[正式数据](../data/20261206-enriched/)、[成员B交接包](../handoff/20261206-member-b/README.md)、[数据目录索引](../data/README.md)。
+- 来源与补查：[首轮响应](../data/http-cache/)、[第二轮响应](../data/http-cache-round2/)、[集中资料核查](../data/20261206-prehandoff-metadata/)、[续查](../data/20261206-metadata-continuation/)、[剩余资料核查](../data/20261206-remaining-metadata-check/)。
+- 评测：[冻结参照](../evaluation/member-a-reference-v1.json)、[成员C材料包](../evaluation/member-a-human-review-v1/README.md)、[规范工作目录](../evaluation/member-a-review-working-20261206/README.md)、[评测程序](../scripts/evaluate_member_a.py)。
+- 实验：[历史策略对照](../data/comparison.json)、[分页与发现深度](../data/20261206-discovery-depth-comparison.json)、[排序对照](../data/20261206-ranking-policy-comparison.json)、[重复实验](../data/20261206-controlled-experiments-v1/)、[接口成本](../data/20261206-api-cost-experiment/)、[等请求比较](../data/20261206-equal-request-experiment/)、[作品族](../data/20261206-work-family-analysis/)、[离线复算](../data/20261206-offline-experiment-replay/)。
+
+以上数据和材料是本文各项结论的依据，不另构成一套成员A进展报告。后续状态、结论及交接要求统一更新本文，并保留对应原始证据版本。
