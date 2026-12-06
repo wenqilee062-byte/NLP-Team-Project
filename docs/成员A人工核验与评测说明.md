@@ -1,6 +1,6 @@
 # 成员 A 人工核验与评测说明
 
-本说明对应独立的[评测模块](../src/scholar_a/evaluation.py)与[命令行入口](../scripts/evaluate_member_a.py)。它读取冻结参照、人工标注和显式预测三个独立输入，检查证据与分组后计分；不联网、不加载 `.env`，也不从 `system_current` 自动生成 gold 或预测。
+本说明对应独立的[评测模块](../src/scholar_a/evaluation.py)与[命令行入口](../scripts/evaluate_member_a.py)。评分流程读取冻结参照、人工标注和显式预测三个独立输入，检查证据与分组后计分；不联网、不加载 `.env`，不把 `system_current` 当作 gold 或隐式补填预测。另设 `predict-baseline` 命令，可在分组锁定后把机器字段保守映射为独立预测文件，具体规则见下文。
 
 ## 当前状态与文件
 
