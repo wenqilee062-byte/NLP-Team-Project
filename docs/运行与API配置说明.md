@@ -1,6 +1,6 @@
 # 运行与 API 配置说明
 
-核对日期：2026-12-05。以下命令对应当前 `pyproject.toml`、`requirements.lock`、`configs/chen_lu.toml` 和 `src/scholar_a/cli.py`。
+代码与运行记录核对日期：2026-12-06。以下命令对应当前 `pyproject.toml`、`requirements.lock`、`configs/chen_lu.toml`、实验配置 `configs/chen_lu_paged.toml` 和 `src/scholar_a/cli.py`。官网申请规则沿用前次核验记录，实际权限与额度以账户返回为准。
 
 当前可运行的是成员 A 的学者身份核验、作品元数据整理和后续引用候选检索模块。它输出候选与过程记录，不读取引用全文、不判定正向影响，也不代表 B/C 或完整引用核查智能体已经实现。当前实现不调用 LLM，模型调用数和模型费用均为 0。
 
@@ -58,7 +58,7 @@ python3.12 -m venv .venv
 
 ## 2. 本地配置与 API key
 
-本轮按用户决定使用公开接口运行，尚无 API key；密钥留空即可尝试公开端点。公开访问可能限流或返回部分结果，不能据此推断某篇论文没有后续引用。
+首轮使用无 key 的公开接口；第二轮用户已在本地配置 OpenAlex API key，并完成有界分页与元数据补全。其他成员可使用冻结缓存离线复现，或在自己的本地环境配置 key。公开访问仍可能限流或返回部分结果，不能据此推断某篇论文没有后续引用。
 
 项目根目录没有 `.env` 时，将模板复制一份：
 
@@ -76,7 +76,7 @@ SCHOLAR_HTTP_PROXY=
 
 申请到 key 后，只在本机编辑器中把值填到对应等号后；无需发送到聊天、写进 TOML、脚本或提交 Git。`.gitignore` 已忽略 `.env`、`.env.*`，保留不含凭据的 `.env.example`。不要通过打印整份环境变量来检查配置。
 
-`run` 命令根据配置文件定位项目根目录，再读取该目录的 `.env`。**当前进程中已经存在的环境变量优先于 `.env`，包括已经存在的空值。** `.env` 仅按字面读取 `NAME=value`，支持注释和外层引号，不执行 shell 命令，也不展开 `${变量}`。若修改 `.env` 后未生效，先检查终端是否继承了同名变量，避免把旧进程配置误认为文件加载失败。
+`run`、`refine` 命令根据配置文件定位项目根目录，再读取该目录的 `.env`。**当前进程中已经存在的环境变量优先于 `.env`，包括已经存在的空值。** `.env` 仅按字面读取 `NAME=value`，支持注释和外层引号，不执行 shell 命令，也不展开 `${变量}`。若修改 `.env` 后未生效，先检查终端是否继承了同名变量，避免把旧进程配置误认为文件加载失败。`handoff` 只读已保存数据并导出新目录，不联网、不加载 `.env`。
 
 **OpenAlex：**访问官网注册账户并验证邮箱，登录后从 Settings → API key 取得密钥，填入 `OPENALEX_API_KEY`。官方说明支持无 key 的基础查询；较深的 cursor 分页需要 key。本项目采用有页数上限的普通分页。申请步骤与访问规则以[OpenAlex 官方认证说明](https://help.openalex.org/api/authentication/)为准。
 
@@ -102,6 +102,8 @@ SCHOLAR_HTTP_PROXY=
 - ShadowGNN：5 条，DOI `10.18653/v1/2021.naacl-main.441`。
 
 每篇最多选入 **20 条候选**，四篇合计最多 **80 条候选**；深读分配为 **10/10/5/5，合计最多 30 条**。这是筛选与交接上限，实际数量由取得的资料和运行记录决定，不要求用未确认的引用关系凑足数量。
+
+分页实验使用 `configs/chen_lu_paged.toml`：`run_role="experiment"`、`discovery_limit=500`、`source_page_size=100`、`discovery_max_pages=5`。其中 500 是 OpenAlex 每目标入引发现上限，Semantic Scholar 仍取最多 20 条；发现池可超过正式候选数，最终每篇入选最多 20 条、深读 10/10/5/5 不变。实验不能再导出一份正式阅读预算。
 
 当前配置的网络预算是每次运行最多 **80 次网络尝试、600 秒**，重试次数上限为 3。所有实际重试都消耗网络尝试预算，缓存命中不消耗网络次数。这组网络数字与“80 条候选、30 条深读”是不同的计数。需要调整运行时预算，可使用 `--max-requests`、`--max-seconds`；改变调查范围应同步修改团队配置。
 
@@ -159,6 +161,37 @@ SCHOLAR_HTTP_PROXY=
 
 `--offline` 不访问网络。缺少缓存会留下明确失败/缺失记录，输出可能为 `partial`；更换策略、字段或查询参数后，原缓存未必覆盖新增请求。离线运行仍须使用新的输出目录。
 
+### 第二轮：保留正式队列的补全与交接
+
+当前正式数据为 `data/20261206-enriched`，父运行是 `data/20261205-enhanced`。`refine` 只补元数据和明确记录的时间核对，不重排、不替换 177 条关系的 ID、顺序或 80/30 选择标记；已有冻结目录保持原样。
+
+第二轮缓存包 [`data/http-cache-round2`](../data/http-cache-round2/)含 36 份公开成功响应，约 15.5 MB。全套工程测试 226 项通过；测试与缓存覆盖不等于正文语义或跨成员验收通过。用该缓存与已保存的日期核对文件复现到新目录：
+
+```powershell
+.venv\Scripts\python.exe -m scholar_a.cli refine --source data/20261205-enhanced --config configs/chen_lu.toml --chronology configs/chronology_reviews.json --offline --cache-dir data/http-cache-round2 --output runs/replay-enriched
+.venv\Scripts\python.exe -m scholar_a.cli validate runs/replay-enriched
+```
+
+`--chronology` 接收有来源、版本和日期精度的显式核查记录。本轮 PICARD 的 ACL 正式出版月为 2021-11，晚于 LGESQL 的 2021-08；另有各自 arXiv v1 提交时间支持，证据见[日期核对输入](../configs/chronology_reviews.json)。这只能解决先后关系，不能填入引用意图或正向评价。
+
+从团队指定正式版本导出新的交接目录：
+
+```powershell
+.venv\Scripts\python.exe -m scholar_a.cli handoff --source data/20261206-enriched --output handoff/member-b-reexport
+```
+
+仓库已保存的交接包是 [`handoff/20261206-member-b`](../handoff/20261206-member-b/README.md)，无需为了开始阅读重复生成。导出命令及直接调用接口均拒绝 `run_role="experiment"`，检查四篇 10/10/5/5 额度、30 条已选且数据库确认的关系、共同 run_id 与 ID 关联，并拒绝已有输出目录。所有回传模板均为 `not_started`，不会预填证据或语义结论。
+
+### 第二轮：分页实验的离线复现
+
+```powershell
+.venv\Scripts\python.exe -m scholar_a.cli run --config configs/chen_lu_paged.toml --mode full --strategy enhanced --offline --cache-dir data/http-cache-round2 --output runs/replay-paged-experiment
+```
+
+[`data/20261206-paged-experiment`](../data/20261206-paged-experiment/) 保存的是离线冻结复现，0 次网络尝试、35 次缓存命中。原真实分页运行是 12 次网络尝试、27 次缓存命中，其中 8 次为 OpenAlex 入引分页；四篇分别返回 268/160/167/79 条、3/2/2/1 页，均记录 `exhausted`。两类执行条件分别见[第二轮运行审计](../data/20261206-round2-audit.json)，不能将离线耗时当作联网成本。
+
+同一来源快照的[发现深度对照](../data/20261206-discovery-depth-comparison.json)比较 OpenAlex 前 20 条与全部已保存分页结果，其余来源响应固定。发现关系 177→682、数据库确认关系 168→671，但最终均选 80/30；候选 ID 更替 58、深读 ID 更替 22，至少 1 处候选更替涉及版本别名，2026 年候选 13→35。对照展示发现深度造成的变化与年份偏置，不证明语义质量提高，也不触发正式队列替换。细节见[第二轮报告](./成员A第二轮推进与交接报告.md)。
+
 ## 5. 校验输出与导出 schema
 
 校验已保存的一次运行：
@@ -186,7 +219,11 @@ SCHOLAR_HTTP_PROXY=
 
 ## 6. A → B 的交接规则
 
-团队指定**唯一的最终交接 run**，B 读取该目录的学者信息、代表作和 `citing_papers.json`，只对其中 **`selected_for_deep_read=true`** 的记录安排本轮深读。不要把 pilot、baseline、multisource、enhanced 的名单直接拼接成新的深读清单；对照运行用于方法比较，不增加 30 条总配额。
+团队指定的**唯一正式交接 run 为 `20261206-enriched`**，其 `source_run_id=20261205-enhanced`。B 使用 [`handoff/20261206-member-b`](../handoff/20261206-member-b/README.md) 的 `reading_queue.json`，对应正式来源中全部 30 条 **`selected_for_deep_read=true`** 关系；`pilot_queue.json` 是其中 LGESQL 原顺序前 5 条，不额外增加额度。不要把首轮各策略与分页实验名单拼成新的深读清单。
+
+交接包全部 Envelope 的 `run_id=20261206-enriched`。30 条关系对应 29 个唯一 `citing_id`，跨目标关系不得合并；C 分别统计关系数、唯一论文记录数和实际完成数。B 将 `review_template.json` 复制为 `review_results.json` 后逐项填写，保留 `(target_paper_id, citing_id)` 和 source_run_id；初始 `status=not_started`、`labels=null`、`check_status=null`、`include_in_main=null` 及证据字段为 null，表示尚未判断，不表示负向或排除。
+
+正式补全后的[质量统计](../data/20261206-enriched/quality.json)显示：80 条候选仍有 6 条缺摘要、1 条时间顺序未知；30 条深读仍有 2 条缺摘要，时间顺序未知为 0；两组均有全文链接线索。B 仍须实际取得、解析正文，不能把链接计作全文成功率。
 
 `candidate_selected=true` 只表示入选候选；`relation_status=database_confirmed` 只表示来源数据库确认了引用关系。两者都不意味着读过全文、采用了原方法、获得正面评价，或引用者具有已核实的 Fellow 等头衔。B 仍需定位原文、核查用途和身份，并保留失败、局限与未知记录。
 

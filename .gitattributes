@@ -1,6 +1,7 @@
 # Preserve frozen JSON bytes so published artifact hashes survive checkout.
 data/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 schemas/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+handoff/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 *.py text eol=lf
 *.md text eol=lf
 *.toml text eol=lf

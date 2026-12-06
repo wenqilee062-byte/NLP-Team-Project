@@ -1,0 +1,439 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-paged-experiment",
+  "created_at": "2026-12-06T07:47:35.052072Z",
+  "data": [
+    {
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+      "year": 2021,
+      "publication_date": "2021-01-01",
+      "publication_date_precision": "year",
+      "authors": [
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "openalex": "A5033252354",
+            "semantic_scholar": "150273321"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "openalex": "A5101471992",
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "openalex": "A5100456847",
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yanbin Zhao",
+          "external_ids": {
+            "openalex": "A5014388425",
+            "semantic_scholar": "2117889541"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "openalex": "A5014803465",
+            "semantic_scholar": "2109933880"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "openalex": "A5043098653",
+            "semantic_scholar": "1736727"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        }
+      ],
+      "venue": "Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)",
+      "external_ids": {
+        "openalex": "W3175488485",
+        "doi": "10.18653/v1/2021.acl-long.198",
+        "arxiv": "2106.01093",
+        "semantic_scholar": "50db74aa7e662b640ccbf37788af62cd8af3e930",
+        "dblp": "journals/corr/abs-2106-01093",
+        "acl": "2021.acl-long.198",
+        "corpusid": "235293802"
+      },
+      "cited_by_count": 282,
+      "abstract": "This work aims to tackle the challenging heterogeneous graph encoding problem in the text-to-SQL task. Previous methods are typically node-centric and merely utilize different weight matrices to parameterize edge types, which 1) ignore the rich semantics embedded in the topological structure of edges, and 2) fail to distinguish local and non-local relations for each node. To this end, we propose a Line Graph Enhanced Text-to-SQL (LGESQL) model to mine the underlying relational features without constructing meta-paths. By virtue of the line graph, messages propagate more efficiently through not only connections between nodes, but also the topology of directed edges. Furthermore, both local and non-local relations are integrated distinctively during the graph iteration. We also design an auxiliary task called graph pruning to improve the discriminative capability of the encoder. Our framework achieves state-of-the-art results (62.8% with Glove, 72.0% with Electra) on the cross-domain text-to-SQL benchmark Spider at the time of writing.",
+      "full_text_candidates": [
+        "https://aclanthology.org/2021.acl-long.198.pdf",
+        "https://doi.org/10.18653/v1/2021.acl-long.198",
+        "https://arxiv.org/pdf/2106.01093",
+        "http://arxiv.org/abs/2106.01093"
+      ],
+      "sources": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W3175488485",
+          "retrieved_at": "2026-12-05T08:34:51.481783Z",
+          "query": null,
+          "relation": null
+        },
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/50db74aa7e662b640ccbf37788af62cd8af3e930",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": "Team confirmed four-paper comparison after inspecting publication candidates; selected for Text-to-SQL/dialogue coverage, maturity and comparable accessible evidence. Not a positive-impact label.",
+      "contribution": "Text-to-SQL: line-graph encoding of local and non-local schema relations.",
+      "missing_metadata": {}
+    },
+    {
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "title": "Towards Universal Dialogue State Tracking",
+      "year": 2018,
+      "publication_date": "2018-01-01",
+      "publication_date_precision": "year",
+      "authors": [
+        {
+          "name": "Liliang Ren",
+          "external_ids": {
+            "openalex": "A5055976235",
+            "semantic_scholar": "46177458"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Kaige Xie",
+          "external_ids": {
+            "openalex": "A5032594507"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "openalex": "A5100605099",
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "openalex": "A5043098653",
+            "semantic_scholar": "1736727"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Kai-Ge Xie",
+          "external_ids": {
+            "semantic_scholar": "51145483"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "external_ids": {
+        "openalex": "W2963641152",
+        "doi": "10.18653/v1/d18-1299",
+        "arxiv": "1810.09587",
+        "semantic_scholar": "92aec98baa6ad60dd137f28b14fbb3aede32c739",
+        "dblp": "conf/emnlp/RenXCY18",
+        "acl": "D18-1299",
+        "mag": "2951506799",
+        "corpusid": "53035038"
+      },
+      "cited_by_count": 171,
+      "abstract": "Dialogue state tracker is the core part of a spoken dialogue system. It estimates the beliefs of possible user’s goals at every dialogue turn. However, for most current approaches, it’s difficult to scale to large dialogue domains. They have one or more of following limitations: (a) Some models don’t work in the situation where slot values in ontology changes dynamically; (b) The number of model parameters is proportional to the number of slots; (c) Some models extract features based on hand-crafted lexicons. To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots, and uses pre-trained word vectors instead of explicit semantic dictionaries. Our experiments on two datasets show that our approach not only overcomes the limitations, but also significantly outperforms the performance of state-of-the-art approaches.",
+      "full_text_candidates": [
+        "https://www.aclweb.org/anthology/D18-1299.pdf",
+        "https://doi.org/10.18653/v1/d18-1299",
+        "https://arxiv.org/pdf/1810.09587",
+        "http://arxiv.org/abs/1810.09587"
+      ],
+      "sources": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W2963641152",
+          "retrieved_at": "2026-12-05T08:35:05.701949Z",
+          "query": null,
+          "relation": null
+        },
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/92aec98baa6ad60dd137f28b14fbb3aede32c739",
+          "retrieved_at": "2026-12-05T08:38:28.273717Z",
+          "query": null,
+          "relation": null
+        },
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/92aec98baa6ad60dd137f28b14fbb3aede32c739",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": "Team confirmed four-paper comparison after inspecting publication candidates; selected for Text-to-SQL/dialogue coverage, maturity and comparable accessible evidence. Not a positive-impact label.",
+      "contribution": "StateNet: dialogue state tracking with parameters shared across slots and dynamic slot values.",
+      "missing_metadata": {}
+    },
+    {
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+      "year": 2020,
+      "publication_date": "2020-04-03",
+      "publication_date_precision": "day",
+      "authors": [
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "openalex": "A5100432108",
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Boer Lv",
+          "external_ids": {
+            "openalex": "A5091464489"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Chi Wang",
+          "external_ids": {
+            "semantic_scholar": "2116626561"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "openalex": "A5014803465",
+            "semantic_scholar": "2109933880"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Bowen Tan",
+          "external_ids": {
+            "semantic_scholar": "10918587"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "openalex": "A5043098653",
+            "semantic_scholar": "1736727"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Bo Lv",
+          "external_ids": {
+            "semantic_scholar": "2301581450"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "external_ids": {
+        "openalex": "W2998228050",
+        "doi": "10.1609/aaai.v34i05.6250",
+        "semantic_scholar": "713a4babdac190abb2fba619e449105b7f6f0fed",
+        "mag": "2998228050",
+        "dblp": "conf/aaai/0002LWZT020",
+        "corpusid": "213466962"
+      },
+      "cited_by_count": 175,
+      "abstract": "Dialogue state tracking (DST) aims at estimating the current dialogue state given all the preceding conversation. For multi-domain DST, the data sparsity problem is also a major obstacle due to the increased number of state candidates. Existing approaches generally predict the value for each slot independently and do not consider slot relations, which may aggravate the data sparsity problem. In this paper, we propose a Schema-guided multi-domain dialogue State Tracker with graph attention networks (SST) that predicts dialogue states from dialogue utterances and schema graphs which contain slot relations in edges. We also introduce a graph attention matching network to fuse information from utterances and graphs, and a recurrent graph attention network to control state updating. Experiment results show that our approach obtains new state-of-the-art performance on both MultiWOZ 2.0 and MultiWOZ 2.1 benchmarks.",
+      "full_text_candidates": [
+        "https://doi.org/10.1609/aaai.v34i05.6250",
+        "https://ojs.aaai.org/index.php/AAAI/article/download/6250/6106",
+        "https://ojs.aaai.org/index.php/AAAI/article/view/6250"
+      ],
+      "sources": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W2998228050",
+          "retrieved_at": "2026-12-05T08:38:36.314763Z",
+          "query": null,
+          "relation": null
+        },
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/713a4babdac190abb2fba619e449105b7f6f0fed",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": "Team confirmed four-paper comparison after inspecting publication candidates; selected for Text-to-SQL/dialogue coverage, maturity and comparable accessible evidence. Not a positive-impact label.",
+      "contribution": "Dialogue: schema-guided multi-domain state tracking with graph attention neural networks.",
+      "missing_metadata": {}
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "title": "ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+      "year": 2021,
+      "publication_date": "2021-01-01",
+      "publication_date_precision": "year",
+      "authors": [
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "openalex": "A5100456847",
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "openalex": "A5100605093",
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Yanbin Zhao",
+          "external_ids": {
+            "openalex": "A5014388425",
+            "semantic_scholar": "2117889541"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "openalex": "A5033252354",
+            "semantic_scholar": "150273321"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Zihan Xu",
+          "external_ids": {
+            "openalex": "A5020225061",
+            "semantic_scholar": "2143541728"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "openalex": "A5014803465",
+            "semantic_scholar": "2109933880"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "openalex": "A5043098653",
+            "semantic_scholar": "1736727"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        }
+      ],
+      "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "external_ids": {
+        "openalex": "W3170698273",
+        "doi": "10.18653/v1/2021.naacl-main.441",
+        "arxiv": "2104.04689",
+        "semantic_scholar": "c114db5f1c38cbe6797bc74ef98072cac71f6cc6",
+        "acl": "2021.naacl-main.441",
+        "dblp": "journals/corr/abs-2104-04689",
+        "mag": "3170698273",
+        "corpusid": "233210172",
+        "arxiv_doi": "10.48550/arxiv.2104.04689",
+        "paper_id_alias_1": "arxiv:2104.04689"
+      },
+      "cited_by_count": 81,
+      "abstract": "Given a database schema, Text-to-SQL aims to translate a natural language question into the corresponding SQL query. Under the setup of cross-domain, traditional semantic parsing models struggle to adapt to unseen database schemas. To improve the model generalization capability for rare and unseen schemas, we propose a new architecture, ShadowGNN, which processes schemas at abstract and semantic levels. By ignoring names of semantic items in databases, abstract schemas are exploited in a well-designed graph projection neural network to obtain delexicalized representation of question and schema. Based on the domain-independent representations, a relation-aware transformer is utilized to further extract logical linking between question and schema. Finally, a SQL decoder with context-free grammar is applied. On the challenging Text-to-SQL benchmark Spider, empirical results show that ShadowGNN outperforms state-of-the-art models. When the annotated data is extremely limited (only 10% training set), ShadowGNN gets over absolute 5% performance gain, which shows its powerful generalization ability. Our implementation will be open-sourced at https://github. com/WowCZ/shadowgnn.",
+      "full_text_candidates": [
+        "https://aclanthology.org/2021.naacl-main.441.pdf",
+        "https://doi.org/10.18653/v1/2021.naacl-main.441",
+        "https://arxiv.org/pdf/2104.04689",
+        "http://arxiv.org/abs/2104.04689",
+        "http://arxiv.org/pdf/2104.04689"
+      ],
+      "sources": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W3170698273",
+          "retrieved_at": "2026-12-05T08:38:34.021616Z",
+          "query": null,
+          "relation": null
+        },
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/c114db5f1c38cbe6797bc74ef98072cac71f6cc6",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": "Team confirmed four-paper comparison after inspecting publication candidates; selected for Text-to-SQL/dialogue coverage, maturity and comparable accessible evidence. Not a positive-impact label.",
+      "contribution": "Text-to-SQL: graph projection and abstract schema representations for cross-domain generalization.",
+      "missing_metadata": {}
+    }
+  ]
+}

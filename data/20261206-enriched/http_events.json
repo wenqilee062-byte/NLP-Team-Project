@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-enriched",
+  "created_at": "2026-12-06T07:46:08.177701Z",
+  "data": [
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=doi%3A%22https%3A%2F%2Fdoi.org%2F10.3390%2Fbdcc10080258%22%7C%22https%3A%2F%2Fdoi.org%2F10.70267%2Fcai.v3n6.261276%22%7C%22https%3A%2F%2Fdoi.org%2F10.1016%2Fj.autcon.2026.107064%22%7C%22https%3A%2F%2Fdoi.org%2F10.65091%2Ficicset.v3i1.104%22%7C%22https%3A%2F%2Fdoi.org%2F10.1002%2Fhpm.70106%22%7C%22https%3A%2F%2Fdoi.org%2F10.5210%2Fdad.2025.305%22%7C%22https%3A%2F%2Fdoi.org%2F10.1145%2F3676956%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2302.08220%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2307.09021%22%7C%22https%3A%2F%2Fdoi.org%2F10.32473%2Fflairs.36%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Fictai66417.2025.00172%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Fickg63256.2024.00030%22%7C%22https%3A%2F%2Fdoi.org%2F10.62762%2Ftacs.2025.497935%22%7C%22https%3A%2F%2Fdoi.org%2F10.1145%2F3847445.3847476%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Felectronics15215003%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2603.10367%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2605.04449%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2Fs10618-024-01039-6%22%7C%22https%3A%2F%2Fdoi.org%2F10.1016%2Fj.knosys.2024.112754%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Felectronics13183587%22%7C%22https%3A%2F%2Fdoi.org%2F10.1145%2F3675166%22%7C%22https%3A%2F%2Fdoi.org%2F10.1038%2Fs41598-026-47693-2%22%7C%22https%3A%2F%2Fdoi.org%2F10.5120%2Fijcaff3006d1ef8e%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2026.findings-eacl.134%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficde65706.2026.00267%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficmla61862.2024.00119%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Fapp142210359%22%7C%22https%3A%2F%2Fdoi.org%2F10.14778%2F3750601.3750629%22&page=1&per_page=100",
+      "timestamp": "2026-12-06T07:46:08.190224Z",
+      "retrieved_at": "2026-12-06T07:40:39.578384Z",
+      "cache_key": "3bb384dc3e6fefdfea87712cf6547397efdc2acedbc78125c567bcb31258e0c6"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=ids.openalex%3AW3200285169%7CW4327640211%7CW3161207330%7CW3088273075%7CW3174921180%7CW4388551928&page=1&per_page=100",
+      "timestamp": "2026-12-06T07:46:08.194238Z",
+      "retrieved_at": "2026-12-06T07:40:40.227733Z",
+      "cache_key": "f748fb26bc8891cb44307703324dc68ee629cfeb9a196877c9e222f391792c9b"
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=doi%3A%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2201.05176%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2105.04387%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2003.07490%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2304.13301%22&page=1&per_page=100",
+      "timestamp": "2026-12-06T07:46:08.215136Z",
+      "attempt": 1,
+      "request_count": 1
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=doi%3A%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2201.05176%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2105.04387%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2003.07490%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2304.13301%22&page=1&per_page=100",
+      "timestamp": "2026-12-06T07:46:09.230637Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 1.0160000000032596
+    }
+  ]
+}

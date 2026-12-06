@@ -1,0 +1,70 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-paged-experiment",
+  "created_at": "2026-12-06T07:47:35.052072Z",
+  "data": {
+    "author_id": "local:chen-lu-sjtu",
+    "name": "Lu Chen",
+    "institution": "Shanghai Jiao Tong University",
+    "homepage": "https://www.cs.sjtu.edu.cn/jiaoshiml/chenlu.html",
+    "orcid": "0000-0001-8687-4806",
+    "external_ids": {
+      "google_scholar": "Fb3jWaYAAAAJ",
+      "openalex_candidate_1": "A5100605099",
+      "openalex_candidate_2": "A5101471992",
+      "semantic_scholar": "1390833791"
+    },
+    "identity_sources": [
+      {
+        "source": "openalex",
+        "url": "https://api.openalex.org/works/W3175488485",
+        "retrieved_at": "2026-12-05T08:34:51.481783Z",
+        "query": null,
+        "relation": null
+      },
+      {
+        "source": "openalex",
+        "url": "https://api.openalex.org/works/W2963641152",
+        "retrieved_at": "2026-12-05T08:35:05.701949Z",
+        "query": null,
+        "relation": null
+      },
+      {
+        "source": "semantic_scholar",
+        "url": "https://api.semanticscholar.org/graph/v1/paper/92aec98baa6ad60dd137f28b14fbb3aede32c739",
+        "retrieved_at": "2026-12-05T08:38:28.273717Z",
+        "query": null,
+        "relation": null
+      },
+      {
+        "source": "orcid",
+        "url": "https://pub.orcid.org/v3.0/0000-0001-8687-4806/record",
+        "retrieved_at": "2026-12-05T08:35:20.940948Z",
+        "query": null,
+        "relation": "Public name and works; not a verified employment claim"
+      },
+      {
+        "source": "crossref",
+        "url": "https://api.crossref.org/works/10.1145/3616855.3635753",
+        "retrieved_at": "2026-12-05T08:48:19.493314Z",
+        "query": null,
+        "relation": "Publisher metadata links the same author's name, ORCID and SJTU affiliation"
+      },
+      {
+        "source": "semantic_scholar",
+        "url": "https://api.semanticscholar.org/graph/v1/author/1390833791/papers",
+        "retrieved_at": "2026-12-05T08:30:54.316968Z",
+        "query": null,
+        "relation": "Same author ID and name present in both exact publisher DOI anchors"
+      }
+    ],
+    "identity_status": "verified",
+    "identity_notes": [
+      "OpenAlex assigns the two verified anchor authorships to conflicting author IDs; their profile ORCIDs are not accepted automatically.",
+      "Public ORCID employments are empty or unavailable; no ORCID employment verification is claimed.",
+      "Crossref authenticated-orcid=false; publisher-linked ORCID is not an authenticated ORCID assertion.",
+      "Identity linked through one publisher author entry and shared DOI 10.1145/3616855.3635753; this does not validate every work in an external author profile or prove current employment.",
+      "The candidate S2 author profile was checked against the exact DOI and target authorship of both anchors after singleton lookup failures; profile completeness is not assumed."
+    ]
+  }
+}

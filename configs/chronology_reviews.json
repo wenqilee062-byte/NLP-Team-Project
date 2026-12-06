@@ -1,0 +1,79 @@
+{
+  "checked_on": "2026-12-06",
+  "verification_method": "AI-assisted primary-source metadata inspection; not a full-text citation-intent judgment",
+  "reviews": [
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "version_pairs": [
+        {
+          "version": "formal_publication",
+          "citing": {
+            "source": "https://aclanthology.org/2021.emnlp-main.779/",
+            "doi": "10.18653/v1/2021.emnlp-main.779",
+            "date": "2021-11",
+            "precision": "month",
+            "source_fields": {
+              "Month": "November",
+              "Year": "2021",
+              "bib_month": "nov"
+            },
+            "locator": "Anthology metadata fields Month, Year and DOI, and Export citation."
+          },
+          "target": {
+            "source": "https://aclanthology.org/2021.acl-long.198/",
+            "doi": "10.18653/v1/2021.acl-long.198",
+            "date": "2021-08",
+            "precision": "month",
+            "source_fields": {
+              "Month": "August",
+              "Year": "2021"
+            },
+            "locator": "Anthology metadata fields Month, Year and DOI; page includes Export citation."
+          }
+        },
+        {
+          "version": "arxiv_v1_submission",
+          "citing": {
+            "source": "https://arxiv.org/abs/2109.05093",
+            "arxiv_id": "2109.05093v1",
+            "date": "2021-09-10",
+            "precision": "day",
+            "source_timestamp": "2021-09-10T20:14:08Z",
+            "locator": "Submission history [v1]"
+          },
+          "target": {
+            "source": "https://arxiv.org/abs/2106.01093",
+            "arxiv_id": "2106.01093v1",
+            "date": "2021-06-02",
+            "precision": "day",
+            "source_timestamp": "2021-06-02T11:53:35Z",
+            "locator": "Submission history [v1]",
+            "later_versions": [
+              "2021-06-06T14:48:01Z",
+              "2021-06-10T02:49:10Z"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "unresolved_schema_guided_cases": [
+    {
+      "source": "https://arxiv.org/abs/1910.03544",
+      "status": "unknown",
+      "reason": "Initial batch response was truncated before its metadata could be inspected; request budget exhausted after core PICARD/LGESQL verification. No exact date or title independently confirmed in this task."
+    },
+    {
+      "source": "https://arxiv.org/abs/1911.06192",
+      "status": "unknown",
+      "reason": "Initial batch response was truncated before its metadata could be inspected; request budget exhausted after core PICARD/LGESQL verification. No exact date or title independently confirmed in this task."
+    }
+  ],
+  "limitations": [
+    "No full text was downloaded or used to classify citation sentiment or method adoption.",
+    "The prior database year conflicts are not erased by these supplemental version-specific dates.",
+    "Month/year interval endpoints are comparison bounds, not claimed exact publication dates.",
+    "Schema-Guided formal/preprint timing requires additional independently checked evidence."
+  ]
+}

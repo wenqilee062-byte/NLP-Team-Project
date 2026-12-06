@@ -219,7 +219,11 @@ class Pipeline:
                 self.issues.append({"reason": "target_lookup_mismatch", "source": "openalex", "target": target_id})
         if oa_id:
             op = "citing_openalex_" + target_id
-            response = self.call(op, lambda: self.oa.citing_works(oa_id, limit=cap), reason="Baseline: incoming citation edges from OpenAlex", target=target_id)
+            retrieval = {"limit": self.config.get("discovery_limit", cap)}
+            if "discovery_limit" in self.config:
+                retrieval.update(cutoff=self.config["cutoff_date"], page_size=self.config.get("source_page_size", 100),
+                                 max_pages=self.config.get("discovery_max_pages", 5))
+            response = self.call(op, lambda: self.oa.citing_works(oa_id, **retrieval), reason="Bounded incoming citation harvest; final candidate/deep-read limits are separate", target=target_id)
             if response:
                 self.coverage[target_id]["openalex"] = {k: v for k, v in response.items() if k != "results"}
                 for raw in response["results"]:
@@ -310,6 +314,8 @@ class Pipeline:
             write_envelope(self.output_dir / f"{name}.json", data, self.run_id, self.started)
         expected = 1 if self.mode == "pilot" else self.config["representative_limit"]
         manifest = {"mode": self.mode, "strategy": self.strategy, "cutoff_date": self.config["cutoff_date"],
+                    "run_role": self.config.get("run_role", "delivery"),
+                    "discovery_limit_per_target": self.config.get("discovery_limit", self.config["candidate_limit"]),
                     "offline": getattr(self.client, "offline", False),
                     "identity_status": scholar.identity_status, "representatives": len(representatives),
                     "representative_selection_status": "development_sample" if self.mode == "pilot" else ("team_confirmed" if self.config.get("representative_dois") else "provisional_rule_selection"),
@@ -321,7 +327,7 @@ class Pipeline:
                     "duration_seconds": round((datetime.now(UTC) - self.started).total_seconds(), 3),
                     "request_budget": self.config["max_requests"], "time_budget_seconds": self.config["max_seconds"],
                     "issues": len(self.issues), "llm_calls": 0, "paid_model_cost": 0,
-                    "status": "ready_for_metadata_handoff" if scholar.identity_status == "verified" and len(representatives) == expected and all(any(p.candidate_selected and p.relation_status == "database_confirmed" for p in group) for group in citing.values()) else "partial",
+                    "status": ("experiment_completed" if self.config.get("run_role") == "experiment" else "ready_for_metadata_handoff") if scholar.identity_status == "verified" and len(representatives) == expected and all(any(p.candidate_selected and p.relation_status == "database_confirmed" for p in group) for group in citing.values()) else "partial",
                     "limitations": ["Metadata candidates only: citation intent, full text and citer honors belong to B.",
                                     "A declared relation is database-confirmed, not a full-text-confirmed positive citation.",
                                     "Known seed papers are development inputs, not an independent evaluation set.",

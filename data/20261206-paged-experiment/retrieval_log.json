@@ -1,0 +1,309 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-paged-experiment",
+  "created_at": "2026-12-06T07:47:35.052072Z",
+  "data": [
+    {
+      "operation_id": "A0001",
+      "operation": "anchor_openalex_10.18653/v1/2021.acl-long.198",
+      "target": "10.18653/v1/2021.acl-long.198",
+      "trigger": "Resolve known publisher DOI and independently match target author",
+      "time": "2026-12-06T07:47:35.054078+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0002",
+      "operation": "anchor_semantic_scholar_10.18653/v1/2021.acl-long.198",
+      "target": "10.18653/v1/2021.acl-long.198",
+      "trigger": "Resolve known publisher DOI and independently match target author",
+      "time": "2026-12-06T07:47:35.056084+00:00",
+      "citation_direction": null,
+      "status": "failed",
+      "error_code": "offline_cache_miss",
+      "message": "Offline cache miss",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0003",
+      "operation": "anchor_openalex_10.18653/v1/D18-1299",
+      "target": "10.18653/v1/D18-1299",
+      "trigger": "Resolve known publisher DOI and independently match target author",
+      "time": "2026-12-06T07:47:35.056084+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0004",
+      "operation": "anchor_semantic_scholar_10.18653/v1/D18-1299",
+      "target": "10.18653/v1/D18-1299",
+      "trigger": "Resolve known publisher DOI and independently match target author",
+      "time": "2026-12-06T07:47:35.058088+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0005",
+      "operation": "orcid_identity",
+      "target": null,
+      "trigger": "User requires an ORCID linked to SJTU and target papers",
+      "time": "2026-12-06T07:47:35.058088+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0006",
+      "operation": "publisher_identity",
+      "target": null,
+      "trigger": "Cross-check the same named author's ORCID and SJTU affiliation in publisher metadata",
+      "time": "2026-12-06T07:47:35.058088+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0007",
+      "operation": "identity_gap_author_publications",
+      "target": null,
+      "trigger": "Anchor singleton lookups failed: cross-check the candidate profile against both exact anchor DOIs and authorships",
+      "time": "2026-12-06T07:47:35.062876+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0008",
+      "operation": "author_publications_semantic_scholar",
+      "target": null,
+      "trigger": "Harvest candidate publications from the profile cross-checked against both publisher anchors",
+      "time": "2026-12-06T07:47:35.072452+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0009",
+      "operation": "orcid_work_openalex_10.1109/taslpro.2026.3705693",
+      "target": null,
+      "trigger": "Supplement publication candidates using a verified ORCID's public DOI list",
+      "time": "2026-12-06T07:47:35.082464+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0010",
+      "operation": "orcid_work_openalex_10.1016/j.aiopen.2025.04.001",
+      "target": null,
+      "trigger": "Supplement publication candidates using a verified ORCID's public DOI list",
+      "time": "2026-12-06T07:47:35.082464+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0011",
+      "operation": "orcid_work_openalex_10.1109/taslpro.2025.3542294",
+      "target": null,
+      "trigger": "Supplement publication candidates using a verified ORCID's public DOI list",
+      "time": "2026-12-06T07:47:35.084470+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0012",
+      "operation": "orcid_work_openalex_10.1145/3616855.3635753",
+      "target": null,
+      "trigger": "Supplement publication candidates using a verified ORCID's public DOI list",
+      "time": "2026-12-06T07:47:35.086476+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0013",
+      "operation": "orcid_work_openalex_10.1109/tpami.2023.3298895",
+      "target": null,
+      "trigger": "Supplement publication candidates using a verified ORCID's public DOI list",
+      "time": "2026-12-06T07:47:35.086476+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0014",
+      "operation": "orcid_work_openalex_10.1109/taslp.2019.2919872",
+      "target": null,
+      "trigger": "Supplement publication candidates using a verified ORCID's public DOI list",
+      "time": "2026-12-06T07:47:35.088480+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0015",
+      "operation": "team_selected_representative_10.1609/aaai.v34i05.6250",
+      "target": "10.1609/aaai.v34i05.6250",
+      "trigger": "Resolve a team-confirmed representative DOI and verify target authorship",
+      "time": "2026-12-06T07:47:35.205653+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0016",
+      "operation": "team_selected_representative_10.18653/v1/2021.naacl-main.441",
+      "target": "10.18653/v1/2021.naacl-main.441",
+      "trigger": "Resolve a team-confirmed representative DOI and verify target authorship",
+      "time": "2026-12-06T07:47:35.277013+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0017",
+      "operation": "citing_openalex_doi:10.18653/v1/2021.acl-long.198",
+      "target": "doi:10.18653/v1/2021.acl-long.198",
+      "trigger": "Bounded incoming citation harvest; final candidate/deep-read limits are separate",
+      "time": "2026-12-06T07:47:35.341821+00:00",
+      "citation_direction": "incoming",
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0018",
+      "operation": "citing_s2_doi:10.18653/v1/2021.acl-long.198",
+      "target": "doi:10.18653/v1/2021.acl-long.198",
+      "trigger": "Complement baseline with a second incoming-citation source",
+      "time": "2026-12-06T07:47:35.696700+00:00",
+      "citation_direction": "incoming",
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0019",
+      "operation": "search_openalex_doi:10.18653/v1/2021.acl-long.198_LGESQL",
+      "target": "doi:10.18653/v1/2021.acl-long.198",
+      "trigger": "PaSa-inspired complementary query; verify edge separately",
+      "time": "2026-12-06T07:47:35.711324+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0020",
+      "operation": "search_openalex_doi:10.18653/v1/2021.acl-long.198_Line Graph Enhanced Text-to-SQL",
+      "target": "doi:10.18653/v1/2021.acl-long.198",
+      "trigger": "PaSa-inspired complementary query; verify edge separately",
+      "time": "2026-12-06T07:47:35.711324+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0021",
+      "operation": "citing_openalex_doi:10.18653/v1/d18-1299",
+      "target": "doi:10.18653/v1/d18-1299",
+      "trigger": "Bounded incoming citation harvest; final candidate/deep-read limits are separate",
+      "time": "2026-12-06T07:47:37.215124+00:00",
+      "citation_direction": "incoming",
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0022",
+      "operation": "citing_s2_doi:10.18653/v1/d18-1299",
+      "target": "doi:10.18653/v1/d18-1299",
+      "trigger": "Complement baseline with a second incoming-citation source",
+      "time": "2026-12-06T07:47:37.435928+00:00",
+      "citation_direction": "incoming",
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0023",
+      "operation": "search_openalex_doi:10.18653/v1/d18-1299_StateNet",
+      "target": "doi:10.18653/v1/d18-1299",
+      "trigger": "PaSa-inspired complementary query; verify edge separately",
+      "time": "2026-12-06T07:47:37.451591+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0024",
+      "operation": "search_openalex_doi:10.18653/v1/d18-1299_Towards Universal Dialogue State Tracking",
+      "target": "doi:10.18653/v1/d18-1299",
+      "trigger": "PaSa-inspired complementary query; verify edge separately",
+      "time": "2026-12-06T07:47:37.451591+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0025",
+      "operation": "citing_openalex_doi:10.1609/aaai.v34i05.6250",
+      "target": "doi:10.1609/aaai.v34i05.6250",
+      "trigger": "Bounded incoming citation harvest; final candidate/deep-read limits are separate",
+      "time": "2026-12-06T07:47:38.084670+00:00",
+      "citation_direction": "incoming",
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0026",
+      "operation": "citing_s2_doi:10.1609/aaai.v34i05.6250",
+      "target": "doi:10.1609/aaai.v34i05.6250",
+      "trigger": "Complement baseline with a second incoming-citation source",
+      "time": "2026-12-06T07:47:38.306214+00:00",
+      "citation_direction": "incoming",
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0027",
+      "operation": "search_openalex_doi:10.1609/aaai.v34i05.6250_Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+      "target": "doi:10.1609/aaai.v34i05.6250",
+      "trigger": "PaSa-inspired complementary query; verify edge separately",
+      "time": "2026-12-06T07:47:38.324378+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0028",
+      "operation": "citing_openalex_doi:10.18653/v1/2021.naacl-main.441",
+      "target": "doi:10.18653/v1/2021.naacl-main.441",
+      "trigger": "Bounded incoming citation harvest; final candidate/deep-read limits are separate",
+      "time": "2026-12-06T07:47:38.880331+00:00",
+      "citation_direction": "incoming",
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0029",
+      "operation": "citing_s2_doi:10.18653/v1/2021.naacl-main.441",
+      "target": "doi:10.18653/v1/2021.naacl-main.441",
+      "trigger": "Complement baseline with a second incoming-citation source",
+      "time": "2026-12-06T07:47:38.977631+00:00",
+      "citation_direction": "incoming",
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0030",
+      "operation": "search_openalex_doi:10.18653/v1/2021.naacl-main.441_ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+      "target": "doi:10.18653/v1/2021.naacl-main.441",
+      "trigger": "PaSa-inspired complementary query; verify edge separately",
+      "time": "2026-12-06T07:47:38.989430+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    }
+  ]
+}

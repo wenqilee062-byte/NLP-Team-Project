@@ -1,0 +1,1740 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "discovery_depth_comparison",
+  "derived_experiment": true,
+  "created_at": "2026-12-06T07:47:49.379251+00:00",
+  "source": {
+    "run_id": "20261206-paged-experiment",
+    "directory": "D:\\NLP\\NLP-Team-Project\\data\\20261206-paged-experiment",
+    "input_sha256": {
+      "representative_papers.json": "d6dd3f0ecd55deb1f336e19824c1d81d52e8f1486fbfaca473b7be81ffe27530",
+      "source_snapshots.json": "aaede36a4d86feb7aecddf0328703195e7a675ae5781237393c1e99f60f33d0a",
+      "run_config.json": "3d3e4f03141437ebcd6039e6732e845c94b9fd251ff2faf9ff622c21d2ae9f48"
+    },
+    "source_run_sha256": "cd4ab837e57109c3c2854e596f073fa64d20e29c01c9e224629d5d848a17ffa7",
+    "hash_scope": "SHA256 of sorted input-filename-to-SHA256 mapping for the three frozen inputs; not a hash of every run artifact.",
+    "created_at": "2026-12-06T07:47:35.052072+00:00",
+    "saved_configuration": {
+      "run_role": "experiment",
+      "discovery_limit": 500,
+      "source_page_size": 100,
+      "discovery_max_pages": 5,
+      "candidate_limit": 20,
+      "deep_read_limits": {
+        "10.18653/v1/2021.acl-long.198": 10,
+        "10.18653/v1/d18-1299": 10,
+        "10.1609/aaai.v34i05.6250": 5,
+        "10.18653/v1/2021.naacl-main.441": 5
+      },
+      "total_deep_read_limit": 30
+    }
+  },
+  "network_attempts": 0,
+  "llm_calls": 0,
+  "reads_credentials": false,
+  "modifies_formal_queue": false,
+  "design": {
+    "varying_field": "citing_openalex_<target>.response.results",
+    "arms": [
+      "first_20",
+      "full_saved"
+    ],
+    "fixed_strategy": "enhanced",
+    "candidate_limit_per_target": 20,
+    "deep_read_limits": {
+      "10.18653/v1/2021.acl-long.198": 10,
+      "10.18653/v1/d18-1299": 10,
+      "10.1609/aaai.v34i05.6250": 5,
+      "10.18653/v1/2021.naacl-main.441": 5
+    },
+    "total_deep_read_limit": 30,
+    "cutoff_date": "2026-12-05",
+    "same_fixed_operation_responses": true,
+    "fixed_operation_hashes": {
+      "citing_s2_doi:10.18653/v1/2021.acl-long.198": {
+        "status": "replayed",
+        "hash": "90f0e2ce33e00c89a69ad1076c05a166411c7cb8509cec915edca9328cfcb7f7"
+      },
+      "search_openalex_doi:10.18653/v1/2021.acl-long.198_LGESQL": {
+        "status": "replayed",
+        "hash": "1e89add13f081c51ba83ecd3bfd7cd116e64794bda13832fef0e663e725ff939"
+      },
+      "search_openalex_doi:10.18653/v1/2021.acl-long.198_Line Graph Enhanced Text-to-SQL": {
+        "status": "replayed",
+        "hash": "8853cf9081239c95349ed38c1b516a7ccc10f6a7bf9dbb4aaaadd037dcc10021"
+      },
+      "citing_s2_doi:10.18653/v1/d18-1299": {
+        "status": "replayed",
+        "hash": "d9ee0fbcf75339b465fcbe1ba483ea19553e8c62ebb4b11bf5042c3d54b55d8c"
+      },
+      "search_openalex_doi:10.18653/v1/d18-1299_StateNet": {
+        "status": "replayed",
+        "hash": "3c9e3fda0061b7598b893df1c860284e20d0a82b2bfa1640381b8f4991672382"
+      },
+      "search_openalex_doi:10.18653/v1/d18-1299_Towards Universal Dialogue State Tracking": {
+        "status": "replayed",
+        "hash": "70fc1353846eb860385e6dea131449135174b6079b577ad7bc058268f33fa1b0"
+      },
+      "citing_s2_doi:10.1609/aaai.v34i05.6250": {
+        "status": "replayed",
+        "hash": "f2cf8927f8b4fe3ca2d1fc057e8905c81fa1e3f9144e4fe079a763a58df1c7a9"
+      },
+      "search_openalex_doi:10.1609/aaai.v34i05.6250_Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks": {
+        "status": "replayed",
+        "hash": "2b17b7f16ef6b07ef0e6670eb07627a14690e14573622f0591ffc258dd5dfe82"
+      },
+      "citing_s2_doi:10.18653/v1/2021.naacl-main.441": {
+        "status": "replayed",
+        "hash": "c17d18e3765b2408d40cefb2f9f605e567ccae736d14ae31b56dcb14f49fa808"
+      },
+      "search_openalex_doi:10.18653/v1/2021.naacl-main.441_ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser": {
+        "status": "replayed",
+        "hash": "3af7d72981fe0075f5c3e16cc0481b9ae5ccb74599927321d177fad796df8fda"
+      }
+    },
+    "four_team_targets_present": true,
+    "saved_coverage_metadata_not_recomputed": true,
+    "timestamp_policy": "Replay provenance uses saved operation time or source envelope time, not a new retrieval time.",
+    "code_sha256": {
+      "pipeline.py": "30fd86cccf9ba9640d9591654103a7f7db916a90d9b452f25ec4c28b86ed5e72",
+      "normalize.py": "a3066f92bdd1cb39ad4358cbc3476220e4b284c0af652dae6f2e05cc613b0264",
+      "ranking.py": "dafd754cfbb4488f6c0a2963d68382eacdf42a423eb62a88395f79717f336dd0",
+      "compare_discovery_depth.py": "f00b2c01a0e1899b27dc175e60c140fcb5d7ea23f876fa9518bfe43813af33df"
+    }
+  },
+  "variants": {
+    "first_20": {
+      "per_target": {
+        "doi:10.18653/v1/2021.acl-long.198": {
+          "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+          "deep_read_limit": 10,
+          "metrics": {
+            "normalized_raw_records": 48,
+            "unique": 47,
+            "confirmed": 47,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "fulltext": 32,
+            "selectedfulltext": 20,
+            "deep": 10,
+            "unknownchrono": 1,
+            "unknownchrono_selected": 1,
+            "year_distributions": {
+              "unique": {
+                "2021": 1,
+                "2022": 4,
+                "2023": 11,
+                "2024": 7,
+                "2025": 4,
+                "2026": 20
+              },
+              "selected": {
+                "2021": 1,
+                "2022": 1,
+                "2023": 1,
+                "2024": 6,
+                "2025": 4,
+                "2026": 7
+              },
+              "deep": {
+                "2021": 1,
+                "2022": 1,
+                "2023": 1,
+                "2024": 1,
+                "2025": 1,
+                "2026": 5
+              }
+            }
+          },
+          "raw_inputs": [
+            {
+              "operation": "citing_openalex_doi:10.18653/v1/2021.acl-long.198",
+              "target": "doi:10.18653/v1/2021.acl-long.198",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "ef66d37065728c6f236f20510535adaec8342d8e7f4480d689ca9f7f86d434b8",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 268,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 20,
+                "saved_complete": true,
+                "saved_reason": "exhausted",
+                "saved_total": 268,
+                "saved_pages": 3,
+                "replayed_rows": 20
+              },
+              "replayed_response_sha256": "85f46a3536735ded1ce3717369a058a360374959dd87861a9e40d77bec03d1b9"
+            },
+            {
+              "operation": "citing_s2_doi:10.18653/v1/2021.acl-long.198",
+              "target": "doi:10.18653/v1/2021.acl-long.198",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "90f0e2ce33e00c89a69ad1076c05a166411c7cb8509cec915edca9328cfcb7f7",
+              "raw_range": {
+                "list_field": "data",
+                "saved_rows": 20,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 20,
+                "saved_complete": null,
+                "saved_reason": null,
+                "saved_total": null,
+                "saved_pages": null,
+                "replayed_rows": 20
+              },
+              "replayed_response_sha256": "90f0e2ce33e00c89a69ad1076c05a166411c7cb8509cec915edca9328cfcb7f7"
+            },
+            {
+              "operation": "search_openalex_doi:10.18653/v1/2021.acl-long.198_LGESQL",
+              "target": "doi:10.18653/v1/2021.acl-long.198",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "1e89add13f081c51ba83ecd3bfd7cd116e64794bda13832fef0e663e725ff939",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 5,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 5,
+                "saved_complete": false,
+                "saved_reason": "limit_reached",
+                "saved_total": 211,
+                "saved_pages": 1,
+                "replayed_rows": 5
+              },
+              "replayed_response_sha256": "1e89add13f081c51ba83ecd3bfd7cd116e64794bda13832fef0e663e725ff939"
+            },
+            {
+              "operation": "search_openalex_doi:10.18653/v1/2021.acl-long.198_Line Graph Enhanced Text-to-SQL",
+              "target": "doi:10.18653/v1/2021.acl-long.198",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "8853cf9081239c95349ed38c1b516a7ccc10f6a7bf9dbb4aaaadd037dcc10021",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 5,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 5,
+                "saved_complete": false,
+                "saved_reason": "limit_reached",
+                "saved_total": 20006,
+                "saved_pages": 1,
+                "replayed_rows": 5
+              },
+              "replayed_response_sha256": "8853cf9081239c95349ed38c1b516a7ccc10f6a7bf9dbb4aaaadd037dcc10021"
+            }
+          ],
+          "selected_relation_ids": [
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2208.13629",
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2303.13547",
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2405.16755",
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2410.01943",
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2503.23157",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1002/hpm.70106",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1016/j.autcon.2026.107064",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1109/icde60146.2024.00143",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1109/tkde.2025.3592032",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1145/3605098.3636065",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1145/3654930",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1145/3847445.3847476",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.14778/3749646.3749723",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.18653/v1/2021.emnlp-main.779",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.18653/v1/2024.findings-acl.324",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.18653/v1/2024.findings-emnlp.481",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.3390/bdcc10080258",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.3390/electronics15215003",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.65091/icicset.v3i1.104",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.70267/cai.v3n6.261276"
+          ],
+          "deep_relation_ids": [
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2208.13629",
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2303.13547",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1002/hpm.70106",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1016/j.autcon.2026.107064",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1109/tkde.2025.3592032",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1145/3605098.3636065",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.18653/v1/2021.emnlp-main.779",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.3390/bdcc10080258",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.65091/icicset.v3i1.104",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.70267/cai.v3n6.261276"
+          ]
+        },
+        "doi:10.18653/v1/d18-1299": {
+          "title": "Towards Universal Dialogue State Tracking",
+          "deep_read_limit": 10,
+          "metrics": {
+            "normalized_raw_records": 49,
+            "unique": 47,
+            "confirmed": 41,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "fulltext": 29,
+            "selectedfulltext": 19,
+            "deep": 10,
+            "unknownchrono": 0,
+            "unknownchrono_selected": 0,
+            "year_distributions": {
+              "unique": {
+                "1988": 1,
+                "1989": 1,
+                "1991": 1,
+                "1992": 1,
+                "1993": 1,
+                "2019": 7,
+                "2020": 9,
+                "2021": 2,
+                "2022": 2,
+                "2023": 13,
+                "2024": 5,
+                "2025": 3,
+                "2026": 1
+              },
+              "selected": {
+                "2019": 2,
+                "2020": 7,
+                "2021": 2,
+                "2022": 2,
+                "2023": 4,
+                "2024": 1,
+                "2025": 1,
+                "2026": 1
+              },
+              "deep": {
+                "2019": 1,
+                "2020": 1,
+                "2021": 1,
+                "2022": 1,
+                "2023": 4,
+                "2024": 1,
+                "2025": 1
+              }
+            }
+          },
+          "raw_inputs": [
+            {
+              "operation": "citing_openalex_doi:10.18653/v1/d18-1299",
+              "target": "doi:10.18653/v1/d18-1299",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "db21c942f6d1d7a39b97ce40f932778142983aca207e828d6089b39e32d06f8f",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 160,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 20,
+                "saved_complete": true,
+                "saved_reason": "exhausted",
+                "saved_total": 160,
+                "saved_pages": 2,
+                "replayed_rows": 20
+              },
+              "replayed_response_sha256": "ff5d606c7412b9fd4b811636b6a17dacc531e932d8b5d8a7392dd5e2713ff698"
+            },
+            {
+              "operation": "citing_s2_doi:10.18653/v1/d18-1299",
+              "target": "doi:10.18653/v1/d18-1299",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "d9ee0fbcf75339b465fcbe1ba483ea19553e8c62ebb4b11bf5042c3d54b55d8c",
+              "raw_range": {
+                "list_field": "data",
+                "saved_rows": 20,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 20,
+                "saved_complete": null,
+                "saved_reason": null,
+                "saved_total": null,
+                "saved_pages": null,
+                "replayed_rows": 20
+              },
+              "replayed_response_sha256": "d9ee0fbcf75339b465fcbe1ba483ea19553e8c62ebb4b11bf5042c3d54b55d8c"
+            },
+            {
+              "operation": "search_openalex_doi:10.18653/v1/d18-1299_StateNet",
+              "target": "doi:10.18653/v1/d18-1299",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "3c9e3fda0061b7598b893df1c860284e20d0a82b2bfa1640381b8f4991672382",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 5,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 5,
+                "saved_complete": false,
+                "saved_reason": "limit_reached",
+                "saved_total": 194,
+                "saved_pages": 1,
+                "replayed_rows": 5
+              },
+              "replayed_response_sha256": "3c9e3fda0061b7598b893df1c860284e20d0a82b2bfa1640381b8f4991672382"
+            },
+            {
+              "operation": "search_openalex_doi:10.18653/v1/d18-1299_Towards Universal Dialogue State Tracking",
+              "target": "doi:10.18653/v1/d18-1299",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "70fc1353846eb860385e6dea131449135174b6079b577ad7bc058268f33fa1b0",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 5,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 5,
+                "saved_complete": false,
+                "saved_reason": "limit_reached",
+                "saved_total": 170979,
+                "saved_pages": 1,
+                "replayed_rows": 5
+              },
+              "replayed_response_sha256": "70fc1353846eb860385e6dea131449135174b6079b577ad7bc058268f33fa1b0"
+            }
+          ],
+          "selected_relation_ids": [
+            "doi:10.18653/v1/d18-1299 <- arxiv:2302.08220",
+            "doi:10.18653/v1/d18-1299 <- arxiv:2307.09021",
+            "doi:10.18653/v1/d18-1299 <- arxiv:2603.10367",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1007/978-3-031-23080-6",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1007/s10115-022-01744-y",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1007/s10462-022-10248-8",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1007/s11431-020-1692-3",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1145/3442381.3449939",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1145/3676956",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1162/coli_a_00391",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1609/aaai.v34i05.6250",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2020.coling-main.118",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2020.emnlp-main.564",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2020.nlp4convai-1.13",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2020.sigdial-1.4",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2021.acl-long.135",
+            "doi:10.18653/v1/d18-1299 <- doi:10.21437/interspeech.2019-1355",
+            "doi:10.18653/v1/d18-1299 <- doi:10.21437/interspeech.2019-1863",
+            "doi:10.18653/v1/d18-1299 <- doi:10.32473/flairs.36",
+            "doi:10.18653/v1/d18-1299 <- doi:10.5210/dad.2025.305"
+          ],
+          "deep_relation_ids": [
+            "doi:10.18653/v1/d18-1299 <- arxiv:2302.08220",
+            "doi:10.18653/v1/d18-1299 <- arxiv:2307.09021",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1007/978-3-031-23080-6",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1007/s10115-022-01744-y",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1145/3676956",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1162/coli_a_00391",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2021.acl-long.135",
+            "doi:10.18653/v1/d18-1299 <- doi:10.21437/interspeech.2019-1355",
+            "doi:10.18653/v1/d18-1299 <- doi:10.32473/flairs.36",
+            "doi:10.18653/v1/d18-1299 <- doi:10.5210/dad.2025.305"
+          ]
+        },
+        "doi:10.1609/aaai.v34i05.6250": {
+          "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+          "deep_read_limit": 5,
+          "metrics": {
+            "normalized_raw_records": 44,
+            "unique": 44,
+            "confirmed": 41,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "fulltext": 30,
+            "selectedfulltext": 19,
+            "deep": 5,
+            "unknownchrono": 2,
+            "unknownchrono_selected": 0,
+            "year_distributions": {
+              "unique": {
+                "2019": 2,
+                "2020": 4,
+                "2021": 11,
+                "2022": 4,
+                "2023": 2,
+                "2024": 15,
+                "2025": 5,
+                "2026": 1
+              },
+              "selected": {
+                "2020": 1,
+                "2021": 6,
+                "2022": 4,
+                "2023": 1,
+                "2024": 6,
+                "2025": 1,
+                "2026": 1
+              },
+              "deep": {
+                "2021": 1,
+                "2022": 1,
+                "2023": 1,
+                "2024": 1,
+                "2025": 1
+              }
+            }
+          },
+          "raw_inputs": [
+            {
+              "operation": "citing_openalex_doi:10.1609/aaai.v34i05.6250",
+              "target": "doi:10.1609/aaai.v34i05.6250",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "3e3f351fad12968eb5f9dea9e8d433c71c086b708394a60b8ec2efef8d4a8c41",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 167,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 20,
+                "saved_complete": true,
+                "saved_reason": "exhausted",
+                "saved_total": 167,
+                "saved_pages": 2,
+                "replayed_rows": 20
+              },
+              "replayed_response_sha256": "220e6ef432d6fa58c14bc8e89fed4b12d0eab6adb673da5c743c1fb95705f7e5"
+            },
+            {
+              "operation": "citing_s2_doi:10.1609/aaai.v34i05.6250",
+              "target": "doi:10.1609/aaai.v34i05.6250",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "f2cf8927f8b4fe3ca2d1fc057e8905c81fa1e3f9144e4fe079a763a58df1c7a9",
+              "raw_range": {
+                "list_field": "data",
+                "saved_rows": 20,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 20,
+                "saved_complete": null,
+                "saved_reason": null,
+                "saved_total": null,
+                "saved_pages": null,
+                "replayed_rows": 20
+              },
+              "replayed_response_sha256": "f2cf8927f8b4fe3ca2d1fc057e8905c81fa1e3f9144e4fe079a763a58df1c7a9"
+            },
+            {
+              "operation": "search_openalex_doi:10.1609/aaai.v34i05.6250_Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+              "target": "doi:10.1609/aaai.v34i05.6250",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "2b17b7f16ef6b07ef0e6670eb07627a14690e14573622f0591ffc258dd5dfe82",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 5,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 5,
+                "saved_complete": false,
+                "saved_reason": "limit_reached",
+                "saved_total": 3899,
+                "saved_pages": 1,
+                "replayed_rows": 5
+              },
+              "replayed_response_sha256": "2b17b7f16ef6b07ef0e6670eb07627a14690e14573622f0591ffc258dd5dfe82"
+            }
+          ],
+          "selected_relation_ids": [
+            "doi:10.1609/aaai.v34i05.6250 <- arxiv:2005.00796",
+            "doi:10.1609/aaai.v34i05.6250 <- arxiv:2206.11309",
+            "doi:10.1609/aaai.v34i05.6250 <- arxiv:2605.04449",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1007/s10618-024-01039-6",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1016/j.knosys.2024.112754",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/cvpr52733.2024.01293",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/ickg63256.2024.00030",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/ictai66417.2025.00172",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/tcds.2021.3086565",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/tkde.2021.3126456",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1145/3675166",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1561/9781638281436",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2021.acl-long.135",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2021.emnlp-main.404",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2021.naacl-main.124",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2021.naacl-main.448",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2022.acl-long.10",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2022.acl-long.319",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2022.emnlp-main.449",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.3390/electronics13183587"
+          ],
+          "deep_relation_ids": [
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/ickg63256.2024.00030",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/ictai66417.2025.00172",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/tkde.2021.3126456",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1561/9781638281436",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2022.acl-long.10"
+          ]
+        },
+        "doi:10.18653/v1/2021.naacl-main.441": {
+          "title": "ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+          "deep_read_limit": 5,
+          "metrics": {
+            "normalized_raw_records": 44,
+            "unique": 39,
+            "confirmed": 39,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "fulltext": 28,
+            "selectedfulltext": 20,
+            "deep": 5,
+            "unknownchrono": 3,
+            "unknownchrono_selected": 1,
+            "year_distributions": {
+              "unique": {
+                "2021": 3,
+                "2022": 5,
+                "2023": 8,
+                "2024": 8,
+                "2025": 8,
+                "2026": 7
+              },
+              "selected": {
+                "2021": 1,
+                "2022": 1,
+                "2023": 5,
+                "2024": 6,
+                "2025": 3,
+                "2026": 4
+              },
+              "deep": {
+                "2022": 1,
+                "2023": 1,
+                "2024": 1,
+                "2025": 1,
+                "2026": 1
+              }
+            }
+          },
+          "raw_inputs": [
+            {
+              "operation": "citing_openalex_doi:10.18653/v1/2021.naacl-main.441",
+              "target": "doi:10.18653/v1/2021.naacl-main.441",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "85b2fff3959dc00e6af5c60ca012c473a86c1c5e536eee6f0aa1c9868e74f993",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 79,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 20,
+                "saved_complete": true,
+                "saved_reason": "exhausted",
+                "saved_total": 79,
+                "saved_pages": 1,
+                "replayed_rows": 20
+              },
+              "replayed_response_sha256": "a6dea28af36a434d5c6bad8420508ea89c2b3484b2b3a045914d833945d8829b"
+            },
+            {
+              "operation": "citing_s2_doi:10.18653/v1/2021.naacl-main.441",
+              "target": "doi:10.18653/v1/2021.naacl-main.441",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "c17d18e3765b2408d40cefb2f9f605e567ccae736d14ae31b56dcb14f49fa808",
+              "raw_range": {
+                "list_field": "data",
+                "saved_rows": 20,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 20,
+                "saved_complete": null,
+                "saved_reason": null,
+                "saved_total": null,
+                "saved_pages": null,
+                "replayed_rows": 20
+              },
+              "replayed_response_sha256": "c17d18e3765b2408d40cefb2f9f605e567ccae736d14ae31b56dcb14f49fa808"
+            },
+            {
+              "operation": "search_openalex_doi:10.18653/v1/2021.naacl-main.441_ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+              "target": "doi:10.18653/v1/2021.naacl-main.441",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "3af7d72981fe0075f5c3e16cc0481b9ae5ccb74599927321d177fad796df8fda",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 5,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 5,
+                "saved_complete": false,
+                "saved_reason": "limit_reached",
+                "saved_total": 52,
+                "saved_pages": 1,
+                "replayed_rows": 5
+              },
+              "replayed_response_sha256": "3af7d72981fe0075f5c3e16cc0481b9ae5ccb74599927321d177fad796df8fda"
+            }
+          ],
+          "selected_relation_ids": [
+            "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2208.13629",
+            "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2305.11853",
+            "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2410.06011",
+            "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2411.00073",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1002/hpm.70106",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1007/978-981-99-7022-3_23",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1038/s41598-026-47693-2",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1038/s42256-023-00729-y",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1109/icde65706.2026.00267",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1109/icmla61862.2024.00119",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1109/slt54892.2023.10023434",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1109/tkde.2024.3400824",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.14778/3750601.3750629",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1609/aaai.v37i11.26536",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1609/aaai.v40i40.40672",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.18653/v1/2021.findings-acl.270",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.18653/v1/2026.findings-eacl.134",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.3390/app142210359",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.5120/ijcaff3006d1ef8e",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.62762/tacs.2025.497935"
+          ],
+          "deep_relation_ids": [
+            "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2208.13629",
+            "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2410.06011",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1038/s42256-023-00729-y",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1609/aaai.v40i40.40672",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.62762/tacs.2025.497935"
+          ]
+        }
+      },
+      "totals": {
+        "normalized_raw_records": 185,
+        "unique": 177,
+        "confirmed": 168,
+        "selected": 80,
+        "selectedconfirmed": 80,
+        "fulltext": 119,
+        "selectedfulltext": 78,
+        "deep": 30,
+        "unknownchrono": 6,
+        "unknownchrono_selected": 2,
+        "year_distributions": {
+          "unique": {
+            "1988": 1,
+            "1989": 1,
+            "1991": 1,
+            "1992": 1,
+            "1993": 1,
+            "2019": 9,
+            "2020": 13,
+            "2021": 17,
+            "2022": 15,
+            "2023": 34,
+            "2024": 35,
+            "2025": 20,
+            "2026": 29
+          },
+          "selected": {
+            "2019": 2,
+            "2020": 8,
+            "2021": 10,
+            "2022": 8,
+            "2023": 11,
+            "2024": 19,
+            "2025": 9,
+            "2026": 13
+          },
+          "deep": {
+            "2019": 1,
+            "2020": 1,
+            "2021": 3,
+            "2022": 4,
+            "2023": 7,
+            "2024": 4,
+            "2025": 4,
+            "2026": 6
+          }
+        }
+      },
+      "issues": [
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "openalex:W2808987592",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "doi:10.1016/0196-4399(93)90043-m",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "openalex:W1551491718",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "openalex:W3214419137",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "openalex:W1581565558",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "arxiv:1910.03544",
+          "target": "doi:10.1609/aaai.v34i05.6250"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "arxiv:1911.06192",
+          "target": "doi:10.1609/aaai.v34i05.6250"
+        }
+      ],
+      "network_attempts": 0,
+      "http_cache_hits": 0
+    },
+    "full_saved": {
+      "per_target": {
+        "doi:10.18653/v1/2021.acl-long.198": {
+          "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+          "deep_read_limit": 10,
+          "metrics": {
+            "normalized_raw_records": 295,
+            "unique": 269,
+            "confirmed": 269,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "fulltext": 199,
+            "selectedfulltext": 20,
+            "deep": 10,
+            "unknownchrono": 9,
+            "unknownchrono_selected": 1,
+            "year_distributions": {
+              "unique": {
+                "2021": 9,
+                "2022": 30,
+                "2023": 65,
+                "2024": 45,
+                "2025": 60,
+                "2026": 60
+              },
+              "selected": {
+                "2021": 1,
+                "2022": 1,
+                "2023": 1,
+                "2024": 1,
+                "2025": 1,
+                "2026": 15
+              },
+              "deep": {
+                "2021": 1,
+                "2022": 1,
+                "2023": 1,
+                "2024": 1,
+                "2025": 1,
+                "2026": 5
+              }
+            }
+          },
+          "raw_inputs": [
+            {
+              "operation": "citing_openalex_doi:10.18653/v1/2021.acl-long.198",
+              "target": "doi:10.18653/v1/2021.acl-long.198",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "ef66d37065728c6f236f20510535adaec8342d8e7f4480d689ca9f7f86d434b8",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 268,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 268,
+                "saved_complete": true,
+                "saved_reason": "exhausted",
+                "saved_total": 268,
+                "saved_pages": 3,
+                "replayed_rows": 268
+              },
+              "replayed_response_sha256": "ef66d37065728c6f236f20510535adaec8342d8e7f4480d689ca9f7f86d434b8"
+            },
+            {
+              "operation": "citing_s2_doi:10.18653/v1/2021.acl-long.198",
+              "target": "doi:10.18653/v1/2021.acl-long.198",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "90f0e2ce33e00c89a69ad1076c05a166411c7cb8509cec915edca9328cfcb7f7",
+              "raw_range": {
+                "list_field": "data",
+                "saved_rows": 20,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 20,
+                "saved_complete": null,
+                "saved_reason": null,
+                "saved_total": null,
+                "saved_pages": null,
+                "replayed_rows": 20
+              },
+              "replayed_response_sha256": "90f0e2ce33e00c89a69ad1076c05a166411c7cb8509cec915edca9328cfcb7f7"
+            },
+            {
+              "operation": "search_openalex_doi:10.18653/v1/2021.acl-long.198_LGESQL",
+              "target": "doi:10.18653/v1/2021.acl-long.198",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "1e89add13f081c51ba83ecd3bfd7cd116e64794bda13832fef0e663e725ff939",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 5,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 5,
+                "saved_complete": false,
+                "saved_reason": "limit_reached",
+                "saved_total": 211,
+                "saved_pages": 1,
+                "replayed_rows": 5
+              },
+              "replayed_response_sha256": "1e89add13f081c51ba83ecd3bfd7cd116e64794bda13832fef0e663e725ff939"
+            },
+            {
+              "operation": "search_openalex_doi:10.18653/v1/2021.acl-long.198_Line Graph Enhanced Text-to-SQL",
+              "target": "doi:10.18653/v1/2021.acl-long.198",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "8853cf9081239c95349ed38c1b516a7ccc10f6a7bf9dbb4aaaadd037dcc10021",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 5,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 5,
+                "saved_complete": false,
+                "saved_reason": "limit_reached",
+                "saved_total": 20006,
+                "saved_pages": 1,
+                "replayed_rows": 5
+              },
+              "replayed_response_sha256": "8853cf9081239c95349ed38c1b516a7ccc10f6a7bf9dbb4aaaadd037dcc10021"
+            }
+          ],
+          "selected_relation_ids": [
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2112.02212",
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2303.13547",
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2605.29670",
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2607.22624",
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2608.26172",
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2611.20979",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1016/j.autcon.2026.107064",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1038/s41598-026-39128-9",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1109/icde65706.2026.00182",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1145/3605098.3636065",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1145/3747227.3747229",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1360/ssi-2021-0316",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.14778/3849423.3849449",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1609/aaai.v40i40.40672",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.18653/2026.emnlp-main.1688",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.3390/bdcc10080258",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.6025/jdp/2026/16/3/161-184",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.62907/juuntics260101001s",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.65091/icicset.v3i1.104",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.70267/cai.v3n6.261276"
+          ],
+          "deep_relation_ids": [
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2112.02212",
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2303.13547",
+            "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2611.20979",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1038/s41598-026-39128-9",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1145/3605098.3636065",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1145/3747227.3747229",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1360/ssi-2021-0316",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.3390/bdcc10080258",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.6025/jdp/2026/16/3/161-184",
+            "doi:10.18653/v1/2021.acl-long.198 <- doi:10.70267/cai.v3n6.261276"
+          ]
+        },
+        "doi:10.18653/v1/d18-1299": {
+          "title": "Towards Universal Dialogue State Tracking",
+          "deep_read_limit": 10,
+          "metrics": {
+            "normalized_raw_records": 189,
+            "unique": 165,
+            "confirmed": 159,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "fulltext": 132,
+            "selectedfulltext": 20,
+            "deep": 10,
+            "unknownchrono": 0,
+            "unknownchrono_selected": 0,
+            "year_distributions": {
+              "unique": {
+                "1988": 1,
+                "1989": 1,
+                "1991": 1,
+                "1992": 1,
+                "1993": 1,
+                "2019": 29,
+                "2020": 35,
+                "2021": 22,
+                "2022": 25,
+                "2023": 26,
+                "2024": 8,
+                "2025": 12,
+                "2026": 3
+              },
+              "selected": {
+                "2019": 1,
+                "2020": 1,
+                "2021": 1,
+                "2022": 1,
+                "2023": 2,
+                "2024": 4,
+                "2025": 7,
+                "2026": 3
+              },
+              "deep": {
+                "2019": 1,
+                "2020": 1,
+                "2021": 1,
+                "2022": 1,
+                "2023": 1,
+                "2024": 1,
+                "2025": 1,
+                "2026": 3
+              }
+            }
+          },
+          "raw_inputs": [
+            {
+              "operation": "citing_openalex_doi:10.18653/v1/d18-1299",
+              "target": "doi:10.18653/v1/d18-1299",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "db21c942f6d1d7a39b97ce40f932778142983aca207e828d6089b39e32d06f8f",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 160,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 160,
+                "saved_complete": true,
+                "saved_reason": "exhausted",
+                "saved_total": 160,
+                "saved_pages": 2,
+                "replayed_rows": 160
+              },
+              "replayed_response_sha256": "db21c942f6d1d7a39b97ce40f932778142983aca207e828d6089b39e32d06f8f"
+            },
+            {
+              "operation": "citing_s2_doi:10.18653/v1/d18-1299",
+              "target": "doi:10.18653/v1/d18-1299",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "d9ee0fbcf75339b465fcbe1ba483ea19553e8c62ebb4b11bf5042c3d54b55d8c",
+              "raw_range": {
+                "list_field": "data",
+                "saved_rows": 20,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 20,
+                "saved_complete": null,
+                "saved_reason": null,
+                "saved_total": null,
+                "saved_pages": null,
+                "replayed_rows": 20
+              },
+              "replayed_response_sha256": "d9ee0fbcf75339b465fcbe1ba483ea19553e8c62ebb4b11bf5042c3d54b55d8c"
+            },
+            {
+              "operation": "search_openalex_doi:10.18653/v1/d18-1299_StateNet",
+              "target": "doi:10.18653/v1/d18-1299",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "3c9e3fda0061b7598b893df1c860284e20d0a82b2bfa1640381b8f4991672382",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 5,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 5,
+                "saved_complete": false,
+                "saved_reason": "limit_reached",
+                "saved_total": 194,
+                "saved_pages": 1,
+                "replayed_rows": 5
+              },
+              "replayed_response_sha256": "3c9e3fda0061b7598b893df1c860284e20d0a82b2bfa1640381b8f4991672382"
+            },
+            {
+              "operation": "search_openalex_doi:10.18653/v1/d18-1299_Towards Universal Dialogue State Tracking",
+              "target": "doi:10.18653/v1/d18-1299",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "70fc1353846eb860385e6dea131449135174b6079b577ad7bc058268f33fa1b0",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 5,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 5,
+                "saved_complete": false,
+                "saved_reason": "limit_reached",
+                "saved_total": 170979,
+                "saved_pages": 1,
+                "replayed_rows": 5
+              },
+              "replayed_response_sha256": "70fc1353846eb860385e6dea131449135174b6079b577ad7bc058268f33fa1b0"
+            }
+          ],
+          "selected_relation_ids": [
+            "doi:10.18653/v1/d18-1299 <- arxiv:1911.00269",
+            "doi:10.18653/v1/d18-1299 <- arxiv:2607.16021",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1007/s44336-026-00037-0",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1109/taslp.2024.3393733",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1145/3676956",
+            "doi:10.18653/v1/d18-1299 <- doi:10.13023/etd.2026.308",
+            "doi:10.18653/v1/d18-1299 <- doi:10.14429/djlit.21134",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2020.acl-main.563",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2021.acl-long.135",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2023.acl-short.81",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2024.findings-naacl.187",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2025.findings-naacl.30",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2025.findings-naacl.377",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2025.naacl-long.387",
+            "doi:10.18653/v1/d18-1299 <- doi:10.21437/interspeech.2022-10852",
+            "doi:10.18653/v1/d18-1299 <- doi:10.3390/app13031775",
+            "doi:10.18653/v1/d18-1299 <- doi:10.5210/dad.2025.304",
+            "doi:10.18653/v1/d18-1299 <- doi:10.5210/dad.2025.305",
+            "doi:10.18653/v1/d18-1299 <- openalex:W7220766868",
+            "doi:10.18653/v1/d18-1299 <- openalex:W7239105611"
+          ],
+          "deep_relation_ids": [
+            "doi:10.18653/v1/d18-1299 <- arxiv:1911.00269",
+            "doi:10.18653/v1/d18-1299 <- arxiv:2607.16021",
+            "doi:10.18653/v1/d18-1299 <- doi:10.1007/s44336-026-00037-0",
+            "doi:10.18653/v1/d18-1299 <- doi:10.13023/etd.2026.308",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2020.acl-main.563",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2021.acl-long.135",
+            "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2025.naacl-long.387",
+            "doi:10.18653/v1/d18-1299 <- doi:10.21437/interspeech.2022-10852",
+            "doi:10.18653/v1/d18-1299 <- doi:10.3390/app13031775",
+            "doi:10.18653/v1/d18-1299 <- openalex:W7220766868"
+          ]
+        },
+        "doi:10.1609/aaai.v34i05.6250": {
+          "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+          "deep_read_limit": 5,
+          "metrics": {
+            "normalized_raw_records": 191,
+            "unique": 169,
+            "confirmed": 164,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "fulltext": 129,
+            "selectedfulltext": 20,
+            "deep": 5,
+            "unknownchrono": 8,
+            "unknownchrono_selected": 0,
+            "year_distributions": {
+              "unique": {
+                "2019": 3,
+                "2020": 16,
+                "2021": 39,
+                "2022": 42,
+                "2023": 30,
+                "2024": 24,
+                "2025": 7,
+                "2026": 8
+              },
+              "selected": {
+                "2020": 1,
+                "2021": 1,
+                "2022": 1,
+                "2023": 1,
+                "2024": 9,
+                "2025": 1,
+                "2026": 6
+              },
+              "deep": {
+                "2022": 1,
+                "2023": 1,
+                "2024": 1,
+                "2025": 1,
+                "2026": 1
+              }
+            }
+          },
+          "raw_inputs": [
+            {
+              "operation": "citing_openalex_doi:10.1609/aaai.v34i05.6250",
+              "target": "doi:10.1609/aaai.v34i05.6250",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "3e3f351fad12968eb5f9dea9e8d433c71c086b708394a60b8ec2efef8d4a8c41",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 167,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 167,
+                "saved_complete": true,
+                "saved_reason": "exhausted",
+                "saved_total": 167,
+                "saved_pages": 2,
+                "replayed_rows": 167
+              },
+              "replayed_response_sha256": "3e3f351fad12968eb5f9dea9e8d433c71c086b708394a60b8ec2efef8d4a8c41"
+            },
+            {
+              "operation": "citing_s2_doi:10.1609/aaai.v34i05.6250",
+              "target": "doi:10.1609/aaai.v34i05.6250",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "f2cf8927f8b4fe3ca2d1fc057e8905c81fa1e3f9144e4fe079a763a58df1c7a9",
+              "raw_range": {
+                "list_field": "data",
+                "saved_rows": 20,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 20,
+                "saved_complete": null,
+                "saved_reason": null,
+                "saved_total": null,
+                "saved_pages": null,
+                "replayed_rows": 20
+              },
+              "replayed_response_sha256": "f2cf8927f8b4fe3ca2d1fc057e8905c81fa1e3f9144e4fe079a763a58df1c7a9"
+            },
+            {
+              "operation": "search_openalex_doi:10.1609/aaai.v34i05.6250_Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+              "target": "doi:10.1609/aaai.v34i05.6250",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "2b17b7f16ef6b07ef0e6670eb07627a14690e14573622f0591ffc258dd5dfe82",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 5,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 5,
+                "saved_complete": false,
+                "saved_reason": "limit_reached",
+                "saved_total": 3899,
+                "saved_pages": 1,
+                "replayed_rows": 5
+              },
+              "replayed_response_sha256": "2b17b7f16ef6b07ef0e6670eb07627a14690e14573622f0591ffc258dd5dfe82"
+            }
+          ],
+          "selected_relation_ids": [
+            "doi:10.1609/aaai.v34i05.6250 <- arxiv:2005.00796",
+            "doi:10.1609/aaai.v34i05.6250 <- arxiv:2309.03877",
+            "doi:10.1609/aaai.v34i05.6250 <- arxiv:2403.04656",
+            "doi:10.1609/aaai.v34i05.6250 <- arxiv:2605.04449",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1007/978-3-031-52038-9_13",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1016/j.csl.2024.101707",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1016/j.knosys.2024.111542",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1038/s41598-026-74980-9",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/ickg63256.2024.00030",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/ictai66417.2025.00172",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/tkde.2021.3126456",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1561/1500000097",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1609/aaai.v38i16.29807",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2022.findings-acl.317",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2024.acl-long.473",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2026.conll-main.30",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.18952/0002000963",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.25675/3.027105",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.63317/43opy9tsucf3",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.63317/4kmqkvuo7jy3"
+          ],
+          "deep_relation_ids": [
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1007/978-3-031-52038-9_13",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1038/s41598-026-74980-9",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/ickg63256.2024.00030",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/ictai66417.2025.00172",
+            "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2022.findings-acl.317"
+          ]
+        },
+        "doi:10.18653/v1/2021.naacl-main.441": {
+          "title": "ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+          "deep_read_limit": 5,
+          "metrics": {
+            "normalized_raw_records": 103,
+            "unique": 79,
+            "confirmed": 79,
+            "selected": 20,
+            "selectedconfirmed": 20,
+            "fulltext": 55,
+            "selectedfulltext": 20,
+            "deep": 5,
+            "unknownchrono": 7,
+            "unknownchrono_selected": 1,
+            "year_distributions": {
+              "unique": {
+                "2021": 7,
+                "2022": 10,
+                "2023": 21,
+                "2024": 15,
+                "2025": 9,
+                "2026": 17
+              },
+              "selected": {
+                "2021": 1,
+                "2022": 1,
+                "2023": 1,
+                "2024": 1,
+                "2025": 5,
+                "2026": 11
+              },
+              "deep": {
+                "2022": 1,
+                "2023": 1,
+                "2024": 1,
+                "2025": 1,
+                "2026": 1
+              }
+            }
+          },
+          "raw_inputs": [
+            {
+              "operation": "citing_openalex_doi:10.18653/v1/2021.naacl-main.441",
+              "target": "doi:10.18653/v1/2021.naacl-main.441",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "85b2fff3959dc00e6af5c60ca012c473a86c1c5e536eee6f0aa1c9868e74f993",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 79,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 79,
+                "saved_complete": true,
+                "saved_reason": "exhausted",
+                "saved_total": 79,
+                "saved_pages": 1,
+                "replayed_rows": 79
+              },
+              "replayed_response_sha256": "85b2fff3959dc00e6af5c60ca012c473a86c1c5e536eee6f0aa1c9868e74f993"
+            },
+            {
+              "operation": "citing_s2_doi:10.18653/v1/2021.naacl-main.441",
+              "target": "doi:10.18653/v1/2021.naacl-main.441",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "c17d18e3765b2408d40cefb2f9f605e567ccae736d14ae31b56dcb14f49fa808",
+              "raw_range": {
+                "list_field": "data",
+                "saved_rows": 20,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 20,
+                "saved_complete": null,
+                "saved_reason": null,
+                "saved_total": null,
+                "saved_pages": null,
+                "replayed_rows": 20
+              },
+              "replayed_response_sha256": "c17d18e3765b2408d40cefb2f9f605e567ccae736d14ae31b56dcb14f49fa808"
+            },
+            {
+              "operation": "search_openalex_doi:10.18653/v1/2021.naacl-main.441_ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+              "target": "doi:10.18653/v1/2021.naacl-main.441",
+              "network_attempts": 0,
+              "derived_replay": true,
+              "status": "replayed",
+              "source_response_sha256": "3af7d72981fe0075f5c3e16cc0481b9ae5ccb74599927321d177fad796df8fda",
+              "raw_range": {
+                "list_field": "results",
+                "saved_rows": 5,
+                "start_index_inclusive": 0,
+                "end_index_exclusive": 5,
+                "saved_complete": false,
+                "saved_reason": "limit_reached",
+                "saved_total": 52,
+                "saved_pages": 1,
+                "replayed_rows": 5
+              },
+              "replayed_response_sha256": "3af7d72981fe0075f5c3e16cc0481b9ae5ccb74599927321d177fad796df8fda"
+            }
+          ],
+          "selected_relation_ids": [
+            "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2406.15936",
+            "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2512.16083",
+            "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2608.26172",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1002/hpm.70106",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1038/s41598-026-47693-2",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1360/ssi-2021-0316",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.14778/3750601.3750629",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1609/aaai.v40i40.40672",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.17762/ijritcc.v11i6s.6947",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.18653/2026.emnlp-main.2019",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.18653/v1/2021.findings-acl.270",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.18653/v1/2025.findings-emnlp.1031",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.18653/v1/2026.findings-eacl.134",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.2139/ssrn.6487379",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.24963/ijcai.2025/1172",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.3390/electronics15194398",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.3390/ijgi15060248",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.5120/ijcaff3006d1ef8e",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.55248/gengpi.07.0426.d1010",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.62762/tacs.2025.497935"
+          ],
+          "deep_relation_ids": [
+            "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2406.15936",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1360/ssi-2021-0316",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.17762/ijritcc.v11i6s.6947",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.2139/ssrn.6487379",
+            "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.62762/tacs.2025.497935"
+          ]
+        }
+      },
+      "totals": {
+        "normalized_raw_records": 778,
+        "unique": 682,
+        "confirmed": 671,
+        "selected": 80,
+        "selectedconfirmed": 80,
+        "fulltext": 515,
+        "selectedfulltext": 80,
+        "deep": 30,
+        "unknownchrono": 24,
+        "unknownchrono_selected": 2,
+        "year_distributions": {
+          "unique": {
+            "1988": 1,
+            "1989": 1,
+            "1991": 1,
+            "1992": 1,
+            "1993": 1,
+            "2019": 32,
+            "2020": 51,
+            "2021": 77,
+            "2022": 107,
+            "2023": 142,
+            "2024": 92,
+            "2025": 88,
+            "2026": 88
+          },
+          "selected": {
+            "2019": 1,
+            "2020": 2,
+            "2021": 4,
+            "2022": 4,
+            "2023": 5,
+            "2024": 15,
+            "2025": 14,
+            "2026": 35
+          },
+          "deep": {
+            "2019": 1,
+            "2020": 1,
+            "2021": 2,
+            "2022": 4,
+            "2023": 4,
+            "2024": 4,
+            "2025": 4,
+            "2026": 10
+          }
+        }
+      },
+      "issues": [
+        {
+          "operation": "citing_openalex_doi:10.18653/v1/2021.acl-long.198",
+          "reason": "invalid_metadata",
+          "message": "OpenAlex paper is missing its identity/title"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "openalex:W2808987592",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "doi:10.1016/0196-4399(93)90043-m",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "openalex:W1551491718",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "openalex:W3214419137",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "openalex:W1581565558",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "arxiv:1910.03544",
+          "target": "doi:10.1609/aaai.v34i05.6250"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "arxiv:2002.00768",
+          "target": "doi:10.1609/aaai.v34i05.6250"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "doi:10.18653/v1/w19-4109",
+          "target": "doi:10.1609/aaai.v34i05.6250"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "arxiv:1911.06192",
+          "target": "doi:10.1609/aaai.v34i05.6250"
+        }
+      ],
+      "network_attempts": 0,
+      "http_cache_hits": 0
+    }
+  },
+  "selection_changes": {
+    "doi:10.18653/v1/2021.acl-long.198": {
+      "selected": {
+        "added": [
+          "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2112.02212",
+          "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2605.29670",
+          "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2607.22624",
+          "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2608.26172",
+          "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2611.20979",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1038/s41598-026-39128-9",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1109/icde65706.2026.00182",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1145/3747227.3747229",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1360/ssi-2021-0316",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.14778/3849423.3849449",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1609/aaai.v40i40.40672",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.18653/2026.emnlp-main.1688",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.6025/jdp/2026/16/3/161-184",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.62907/juuntics260101001s"
+        ],
+        "removed": [
+          "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2208.13629",
+          "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2405.16755",
+          "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2410.01943",
+          "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2503.23157",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1002/hpm.70106",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1109/icde60146.2024.00143",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1109/tkde.2025.3592032",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1145/3654930",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1145/3847445.3847476",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.14778/3749646.3749723",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.18653/v1/2021.emnlp-main.779",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.18653/v1/2024.findings-acl.324",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.18653/v1/2024.findings-emnlp.481",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.3390/electronics15215003"
+        ],
+        "unchanged_count": 6
+      },
+      "deep": {
+        "added": [
+          "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2112.02212",
+          "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2611.20979",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1038/s41598-026-39128-9",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1145/3747227.3747229",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1360/ssi-2021-0316",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.6025/jdp/2026/16/3/161-184"
+        ],
+        "removed": [
+          "doi:10.18653/v1/2021.acl-long.198 <- arxiv:2208.13629",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1002/hpm.70106",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1016/j.autcon.2026.107064",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.1109/tkde.2025.3592032",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.18653/v1/2021.emnlp-main.779",
+          "doi:10.18653/v1/2021.acl-long.198 <- doi:10.65091/icicset.v3i1.104"
+        ],
+        "unchanged_count": 4
+      }
+    },
+    "doi:10.18653/v1/d18-1299": {
+      "selected": {
+        "added": [
+          "doi:10.18653/v1/d18-1299 <- arxiv:1911.00269",
+          "doi:10.18653/v1/d18-1299 <- arxiv:2607.16021",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1007/s44336-026-00037-0",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1109/taslp.2024.3393733",
+          "doi:10.18653/v1/d18-1299 <- doi:10.13023/etd.2026.308",
+          "doi:10.18653/v1/d18-1299 <- doi:10.14429/djlit.21134",
+          "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2020.acl-main.563",
+          "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2023.acl-short.81",
+          "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2024.findings-naacl.187",
+          "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2025.findings-naacl.30",
+          "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2025.findings-naacl.377",
+          "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2025.naacl-long.387",
+          "doi:10.18653/v1/d18-1299 <- doi:10.21437/interspeech.2022-10852",
+          "doi:10.18653/v1/d18-1299 <- doi:10.3390/app13031775",
+          "doi:10.18653/v1/d18-1299 <- doi:10.5210/dad.2025.304",
+          "doi:10.18653/v1/d18-1299 <- openalex:W7220766868",
+          "doi:10.18653/v1/d18-1299 <- openalex:W7239105611"
+        ],
+        "removed": [
+          "doi:10.18653/v1/d18-1299 <- arxiv:2302.08220",
+          "doi:10.18653/v1/d18-1299 <- arxiv:2307.09021",
+          "doi:10.18653/v1/d18-1299 <- arxiv:2603.10367",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1007/978-3-031-23080-6",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1007/s10115-022-01744-y",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1007/s10462-022-10248-8",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1007/s11431-020-1692-3",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1145/3442381.3449939",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1162/coli_a_00391",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1609/aaai.v34i05.6250",
+          "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2020.coling-main.118",
+          "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2020.emnlp-main.564",
+          "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2020.nlp4convai-1.13",
+          "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2020.sigdial-1.4",
+          "doi:10.18653/v1/d18-1299 <- doi:10.21437/interspeech.2019-1355",
+          "doi:10.18653/v1/d18-1299 <- doi:10.21437/interspeech.2019-1863",
+          "doi:10.18653/v1/d18-1299 <- doi:10.32473/flairs.36"
+        ],
+        "unchanged_count": 3
+      },
+      "deep": {
+        "added": [
+          "doi:10.18653/v1/d18-1299 <- arxiv:1911.00269",
+          "doi:10.18653/v1/d18-1299 <- arxiv:2607.16021",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1007/s44336-026-00037-0",
+          "doi:10.18653/v1/d18-1299 <- doi:10.13023/etd.2026.308",
+          "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2020.acl-main.563",
+          "doi:10.18653/v1/d18-1299 <- doi:10.18653/v1/2025.naacl-long.387",
+          "doi:10.18653/v1/d18-1299 <- doi:10.21437/interspeech.2022-10852",
+          "doi:10.18653/v1/d18-1299 <- doi:10.3390/app13031775",
+          "doi:10.18653/v1/d18-1299 <- openalex:W7220766868"
+        ],
+        "removed": [
+          "doi:10.18653/v1/d18-1299 <- arxiv:2302.08220",
+          "doi:10.18653/v1/d18-1299 <- arxiv:2307.09021",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1007/978-3-031-23080-6",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1007/s10115-022-01744-y",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1145/3676956",
+          "doi:10.18653/v1/d18-1299 <- doi:10.1162/coli_a_00391",
+          "doi:10.18653/v1/d18-1299 <- doi:10.21437/interspeech.2019-1355",
+          "doi:10.18653/v1/d18-1299 <- doi:10.32473/flairs.36",
+          "doi:10.18653/v1/d18-1299 <- doi:10.5210/dad.2025.305"
+        ],
+        "unchanged_count": 1
+      }
+    },
+    "doi:10.1609/aaai.v34i05.6250": {
+      "selected": {
+        "added": [
+          "doi:10.1609/aaai.v34i05.6250 <- arxiv:2309.03877",
+          "doi:10.1609/aaai.v34i05.6250 <- arxiv:2403.04656",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1007/978-3-031-52038-9_13",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1016/j.csl.2024.101707",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1016/j.knosys.2024.111542",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1038/s41598-026-74980-9",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1561/1500000097",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1609/aaai.v38i16.29807",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2022.findings-acl.317",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2024.acl-long.473",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2026.conll-main.30",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.18952/0002000963",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.25675/3.027105",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.63317/43opy9tsucf3",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.63317/4kmqkvuo7jy3"
+        ],
+        "removed": [
+          "doi:10.1609/aaai.v34i05.6250 <- arxiv:2206.11309",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1007/s10618-024-01039-6",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1016/j.knosys.2024.112754",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/cvpr52733.2024.01293",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/tcds.2021.3086565",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1145/3675166",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1561/9781638281436",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2021.acl-long.135",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2021.emnlp-main.404",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2021.naacl-main.124",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2021.naacl-main.448",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2022.acl-long.10",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2022.acl-long.319",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2022.emnlp-main.449",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.3390/electronics13183587"
+        ],
+        "unchanged_count": 5
+      },
+      "deep": {
+        "added": [
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1007/978-3-031-52038-9_13",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1038/s41598-026-74980-9",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2022.findings-acl.317"
+        ],
+        "removed": [
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1109/tkde.2021.3126456",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.1561/9781638281436",
+          "doi:10.1609/aaai.v34i05.6250 <- doi:10.18653/v1/2022.acl-long.10"
+        ],
+        "unchanged_count": 2
+      }
+    },
+    "doi:10.18653/v1/2021.naacl-main.441": {
+      "selected": {
+        "added": [
+          "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2406.15936",
+          "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2512.16083",
+          "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2608.26172",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1360/ssi-2021-0316",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.17762/ijritcc.v11i6s.6947",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.18653/2026.emnlp-main.2019",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.18653/v1/2025.findings-emnlp.1031",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.2139/ssrn.6487379",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.24963/ijcai.2025/1172",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.3390/electronics15194398",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.3390/ijgi15060248",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.55248/gengpi.07.0426.d1010"
+        ],
+        "removed": [
+          "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2208.13629",
+          "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2305.11853",
+          "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2410.06011",
+          "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2411.00073",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1007/978-981-99-7022-3_23",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1038/s42256-023-00729-y",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1109/icde65706.2026.00267",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1109/icmla61862.2024.00119",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1109/slt54892.2023.10023434",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1109/tkde.2024.3400824",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1609/aaai.v37i11.26536",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.3390/app142210359"
+        ],
+        "unchanged_count": 8
+      },
+      "deep": {
+        "added": [
+          "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2406.15936",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1360/ssi-2021-0316",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.17762/ijritcc.v11i6s.6947",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.2139/ssrn.6487379"
+        ],
+        "removed": [
+          "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2208.13629",
+          "doi:10.18653/v1/2021.naacl-main.441 <- arxiv:2410.06011",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1038/s42256-023-00729-y",
+          "doi:10.18653/v1/2021.naacl-main.441 <- doi:10.1609/aaai.v40i40.40672"
+        ],
+        "unchanged_count": 1
+      }
+    }
+  },
+  "metric_definitions": {
+    "normalized_raw_records": "Normalized pre-deduplication pool size; separate raw_inputs report actual saved/replayed API row counts.",
+    "unique": "Unique target-to-citing-paper relations after the current pipeline's conservative deduplication.",
+    "confirmed": "Database-confirmed relations, not full-text-confirmed citation intent.",
+    "selected": "Derived candidate selections, at most 20 per target.",
+    "fulltext": "Unique relations with at least one supplied full-text link; access was not tested.",
+    "selectedfulltext": "Derived selected candidates with supplied full-text links.",
+    "deep": "Derived deep-read slots, at most 10/10/5/5; does not mean anyone read them.",
+    "unknownchrono": "Relations with unknown or same_year_order_unknown chronology.",
+    "year_distributions": "Recorded years for all unique, selected and deep-read relations; missing years remain unknown.",
+    "relation_ids": "Readable relation ID: target_paper_id + ' <- ' + citing_id; no title-based identity inference is added by this script.",
+    "totals": "Sums across target-specific relations; a citing paper can contribute to more than one target."
+  },
+  "warnings": [
+    "Derived experiment only: both arms reuse one frozen source run; neither arm is another real network run or an approved handoff queue.",
+    "Only the saved OpenAlex incoming results prefix changes. Full saved results are bounded observed records, not the complete citation universe.",
+    "Metadata counts and selection changes do not establish precision, recall, accuracy, positive impact or performance improvement.",
+    "Full-text metrics count supplied links, not accessible documents or completed reading. Deep-read flags are hypothetical allocations in this derived comparison.",
+    "Missing snapshots remain unavailable in both arms; absence does not establish zero citations or successful target resolution.",
+    "Relation IDs use the current pipeline's stable citing IDs. Different first-seen aliases can appear as ID changes; they are not proof of newly discovered distinct papers."
+  ]
+}

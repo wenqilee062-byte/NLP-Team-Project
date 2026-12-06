@@ -1,0 +1,5493 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-paged-experiment",
+  "created_at": "2026-12-06T07:47:35.052072Z",
+  "data": [
+    {
+      "paper_id": "semantic_scholar:08a3986c595dc38147edf6425641de1fe0d796b3",
+      "title": "Mobile-Env: An Evaluation Platform and Benchmark for Interactive Agents in LLM Era",
+      "year": 2023,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Danyang Zhang",
+          "external_ids": {
+            "semantic_scholar": "2118333"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zihan Zhao",
+          "external_ids": {
+            "semantic_scholar": "1806179720"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": null,
+      "external_ids": {
+        "semantic_scholar": "08a3986c595dc38147edf6425641de1fe0d796b3",
+        "corpusid": "259164957"
+      },
+      "cited_by_count": 4,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/08a3986c595dc38147edf6425641de1fe0d796b3",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "venue": "Not supplied by this source/query; unknown, not absent in reality.",
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2023.findings-acl.87",
+      "title": "Exploring Schema Generalizability of Text-to-SQL",
+      "year": 2023,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Jieyu Li",
+          "external_ids": {
+            "semantic_scholar": "46276431"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "2109933880"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Hong-Shen Xu",
+          "external_ids": {
+            "semantic_scholar": "2155908631"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "144874590"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Hanchong Zhang",
+          "external_ids": {
+            "semantic_scholar": "49723847"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "external_ids": {
+        "semantic_scholar": "0e5902c3e895df1b1927fa28f3cc9c5870983067",
+        "dblp": "conf/acl/LiCCZX0Z023",
+        "doi": "10.18653/v1/2023.findings-acl.87",
+        "corpusid": "259858951"
+      },
+      "cited_by_count": 4,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://aclanthology.org/2023.findings-acl.87.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/0e5902c3e895df1b1927fa28f3cc9c5870983067",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2301.04790",
+      "title": "On the Structural Generalization in Text-to-SQL",
+      "year": 2023,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Jie-Yu Li",
+          "external_ids": {
+            "semantic_scholar": "2517860706"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "2109933880"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Hong-Shen Xu",
+          "external_ids": {
+            "semantic_scholar": "2155908631"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "144874590"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Hanchong Zhang",
+          "external_ids": {
+            "semantic_scholar": "49723847"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "arXiv.org",
+      "external_ids": {
+        "semantic_scholar": "1f3172d24efa88940e170e3fbcc826e86aac2246",
+        "arxiv": "2301.04790",
+        "dblp": "journals/corr/abs-2301-04790",
+        "corpusid": "255749421",
+        "arxiv_doi": "10.48550/arxiv.2301.04790"
+      },
+      "cited_by_count": 1,
+      "abstract": null,
+      "full_text_candidates": [
+        "http://arxiv.org/pdf/2301.04790"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/1f3172d24efa88940e170e3fbcc826e86aac2246",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1109/tpami.2023.3298895",
+      "title": "A Heterogeneous Graph to Abstract Syntax Tree Framework for Text-to-SQL",
+      "year": 2023,
+      "publication_date": "2023-07-26",
+      "publication_date_precision": "day",
+      "authors": [
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321",
+            "openalex": "A5033252354"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791",
+            "openalex": "A5100605093"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Jieyu Li",
+          "external_ids": {
+            "semantic_scholar": "46276431",
+            "openalex": "A5057757217"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Hanchong Zhang",
+          "external_ids": {
+            "semantic_scholar": "49723847",
+            "openalex": "A5009687357"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Hong-Shen Xu",
+          "external_ids": {
+            "semantic_scholar": "2155908631"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Wangyou Zhang",
+          "external_ids": {
+            "semantic_scholar": "1390725481",
+            "openalex": "A5071937621"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600",
+            "openalex": "A5043098653"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Hongshen Xu",
+          "external_ids": {
+            "openalex": "A5100574387"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        }
+      ],
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "external_ids": {
+        "semantic_scholar": "45806c90fe4cf9574d35814b4f85f6fac8abe167",
+        "dblp": "journals/pami/CaoCLZXZY23",
+        "doi": "10.1109/tpami.2023.3298895",
+        "corpusid": "260201484",
+        "pubmed": "37494163",
+        "openalex": "W4385281245"
+      },
+      "cited_by_count": 17,
+      "abstract": "Text-to-SQL is the task of converting a natural language utterance plus the corresponding database schema into a SQL program. The inputs naturally form a heterogeneous graph while the output SQL can be transduced into an abstract syntax tree (AST). Traditional encoder-decoder models ignore higher-order semantics in heterogeneous graph encoding and introduce permutation biases during AST construction, thus incapable of exploiting the refined structure knowledge precisely. In this work, we propose a generic heterogeneous graph to abstract syntax tree (HG2AST) framework to integrate dedicated structure knowledge into statistics-based models. On the encoder side, we leverage a line graph enhanced encoder (LGESQL) to iteratively update both node and edge features through dual graph message passing and aggregation. On the decoder side, a grammar-based decoder first constructs the equivalent SQL AST and then transforms it into the desired SQL via post-processing. To avoid over-fitting permutation biases, we propose a golden tree-oriented learning (GTL) algorithm to adaptively control the expanding order of AST nodes. The graph encoder and tree decoder are combined into a unified framework through two auxiliary modules. Extensive experiments on various text-to-SQL datasets, including single/multi-table, single/cross-domain, and multilingual settings, demonstrate the superiority and broad applicability.",
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/45806c90fe4cf9574d35814b4f85f6fac8abe167",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        },
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4385281245",
+          "retrieved_at": "2026-12-05T08:38:33.049698Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.52202/075280-3419",
+      "title": "Large Language Models Are Semi-Parametric Reinforcement Learning Agents",
+      "year": 2023,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Danyang Zhang",
+          "external_ids": {
+            "semantic_scholar": "2118333"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Si-Tuo Zhang",
+          "external_ids": {
+            "semantic_scholar": "2108339988"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Hong-Shen Xu",
+          "external_ids": {
+            "semantic_scholar": "2155908631"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zihan Zhao",
+          "external_ids": {
+            "semantic_scholar": "1806179720"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Neural Information Processing Systems",
+      "external_ids": {
+        "semantic_scholar": "60e6e3767c36bf9e16b58b7221c5712b4d3d5293",
+        "dblp": "conf/nips/ZhangCZXZ023",
+        "arxiv": "2306.07929",
+        "doi": "10.52202/075280-3419",
+        "corpusid": "259145016"
+      },
+      "cited_by_count": 59,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://doi.org/10.52202/075280-3419"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/60e6e3767c36bf9e16b58b7221c5712b4d3d5293",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2310.18662",
+      "title": "ASTormer: An AST Structure-aware Transformer Decoder for Text-to-SQL",
+      "year": 2023,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Hanchong Zhang",
+          "external_ids": {
+            "semantic_scholar": "49723847"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Hong-Shen Xu",
+          "external_ids": {
+            "semantic_scholar": "2155908631"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Jieyu Li",
+          "external_ids": {
+            "semantic_scholar": "46276431"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Da Ma",
+          "external_ids": {
+            "semantic_scholar": "2087451371"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "arXiv.org",
+      "external_ids": {
+        "semantic_scholar": "901fedcff9e8c5a564d469d4fd5e8db9aed80f83",
+        "arxiv": "2310.18662",
+        "dblp": "journals/corr/abs-2310-18662",
+        "corpusid": "264590489",
+        "arxiv_doi": "10.48550/arxiv.2310.18662"
+      },
+      "cited_by_count": 7,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/901fedcff9e8c5a564d469d4fd5e8db9aed80f83",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "arxiv:2305.08144",
+      "title": "Mobile-Env: A Universal Platform for Training and Evaluation of Mobile Interaction",
+      "year": 2023,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Danyang Zhang",
+          "external_ids": {
+            "semantic_scholar": "2118333"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076497"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "arXiv.org",
+      "external_ids": {
+        "semantic_scholar": "af79cd9f424fe7305f62181f5d20d2b6b21967ea",
+        "dblp": "journals/corr/abs-2305-08144",
+        "corpusid": "258686561",
+        "arxiv_doi": "10.48550/arxiv.2305.08144",
+        "arxiv": "2305.08144"
+      },
+      "cited_by_count": 18,
+      "abstract": null,
+      "full_text_candidates": [
+        "http://arxiv.org/pdf/2305.08144"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/af79cd9f424fe7305f62181f5d20d2b6b21967ea",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2305.15891",
+      "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset",
+      "year": 2023,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Hanchong Zhang",
+          "external_ids": {
+            "semantic_scholar": "49723847"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Jieyu Li",
+          "external_ids": {
+            "semantic_scholar": "46276431"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yun-Yan Zhang",
+          "external_ids": {
+            "semantic_scholar": "2145046450"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yu Huang",
+          "external_ids": {
+            "semantic_scholar": "2108861803"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yefeng Zheng",
+          "external_ids": {
+            "semantic_scholar": "2385498200"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "external_ids": {
+        "semantic_scholar": "da92d6c0e1fcc15a69c7ba89392c788f92fa8b38",
+        "dblp": "journals/corr/abs-2305-15891",
+        "arxiv": "2305.15891",
+        "corpusid": "258888071",
+        "arxiv_doi": "10.48550/arxiv.2305.15891"
+      },
+      "cited_by_count": 2,
+      "abstract": null,
+      "full_text_candidates": [
+        "http://arxiv.org/pdf/2305.15891"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/da92d6c0e1fcc15a69c7ba89392c788f92fa8b38",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.3390/app13042262",
+      "title": "DIR: A Large-Scale Dialogue Rewrite Dataset for Cross-Domain Conversational Text-to-SQL",
+      "year": 2023,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Jieyu Li",
+          "external_ids": {
+            "semantic_scholar": "46276431"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "144874590"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zichen Zhu",
+          "external_ids": {
+            "semantic_scholar": "35460116"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Han-Qi Li",
+          "external_ids": {
+            "semantic_scholar": "2206640280"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Applied Sciences",
+      "external_ids": {
+        "semantic_scholar": "dc739c1ced2fd7d73aa30396671ff20348c6feb3",
+        "doi": "10.3390/app13042262",
+        "corpusid": "256796734"
+      },
+      "cited_by_count": 8,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://www.mdpi.com/2076-3417/13/4/2262/pdf?version=1676960274"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/dc739c1ced2fd7d73aa30396671ff20348c6feb3",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2308.13149",
+      "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "year": 2023,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "external_ids": {
+            "semantic_scholar": "2218987690"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yang Han",
+          "external_ids": {
+            "semantic_scholar": "2324252008"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zihan Zhao",
+          "external_ids": {
+            "semantic_scholar": "1806179720"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Da Ma",
+          "external_ids": {
+            "semantic_scholar": "2087451371"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhe-Wei Shen",
+          "external_ids": {
+            "semantic_scholar": "2191055342"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Bao-Cai Chen",
+          "external_ids": {
+            "semantic_scholar": "2234089084"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "external_ids": {
+        "semantic_scholar": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+        "dblp": "journals/corr/abs-2308-13149",
+        "arxiv": "2308.13149",
+        "corpusid": "261214653",
+        "arxiv_doi": "10.48550/arxiv.2308.13149"
+      },
+      "cited_by_count": 190,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2308.13149"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/f53a955ea1812fb0481504fdfd8febcb2a553a45",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.21437/interspeech.2023-1466",
+      "title": "How ChatGPT is Robust for Spoken Language Understanding?",
+      "year": 2023,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Guangpeng Li",
+          "external_ids": {
+            "semantic_scholar": "2350464330"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Interspeech",
+      "external_ids": {
+        "semantic_scholar": "fc667b8705a35a637142dc1d9270326ebc952475",
+        "dblp": "conf/interspeech/LiCY23",
+        "doi": "10.21437/interspeech.2023-1466",
+        "corpusid": "260911674"
+      },
+      "cited_by_count": 9,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/fc667b8705a35a637142dc1d9270326ebc952475",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "arxiv:2310.17342",
+      "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+      "year": 2023,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Hanchong Zhang",
+          "external_ids": {
+            "semantic_scholar": "49723847"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Hong-Shen Xu",
+          "external_ids": {
+            "semantic_scholar": "2155908631"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "external_ids": {
+        "semantic_scholar": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+        "arxiv": "2310.17342",
+        "dblp": "conf/emnlp/ZhangCCX023",
+        "corpusid": "264491000",
+        "arxiv_doi": "10.48550/arxiv.2310.17342"
+      },
+      "cited_by_count": 135,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "arxiv:2205.06435",
+      "title": "TIE: Topological Information Enhanced Structural Reading Comprehension on Web Pages",
+      "year": 2022,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Zihan Zhao",
+          "external_ids": {
+            "semantic_scholar": "1806179720"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Hong-Shen Xu",
+          "external_ids": {
+            "semantic_scholar": "2155908631"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Xingyu Chen",
+          "external_ids": {
+            "semantic_scholar": "2118653801"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "North American Chapter of the Association for Computational Linguistics",
+      "external_ids": {
+        "semantic_scholar": "11e680848c3e65a7fe64ffc10afa4003cd9c4e14",
+        "dblp": "journals/corr/abs-2205-06435",
+        "acl": "2022.naacl-main.132",
+        "arxiv": "2205.06435",
+        "corpusid": "248798649",
+        "arxiv_doi": "10.48550/arxiv.2205.06435"
+      },
+      "cited_by_count": 10,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2205.06435"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/11e680848c3e65a7fe64ffc10afa4003cd9c4e14",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2205.11764",
+      "title": "D4: a Chinese Dialogue Dataset for Depression-Diagnosis-Oriented Chat",
+      "year": 2022,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Bin-Wei Yao",
+          "external_ids": {
+            "semantic_scholar": "2166137151"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Chao Shi",
+          "external_ids": {
+            "semantic_scholar": "2113916084"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Li-Kai Zou",
+          "external_ids": {
+            "semantic_scholar": "2055449856"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lingfeng Dai",
+          "external_ids": {
+            "semantic_scholar": "2072644724"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Mengyue Wu",
+          "external_ids": {
+            "semantic_scholar": "3000684"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhen Wang",
+          "external_ids": {
+            "semantic_scholar": "2118453868"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai-Ming Yu",
+          "external_ids": {
+            "semantic_scholar": "143939826"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "external_ids": {
+        "semantic_scholar": "29a1f9942b7b7070bfced1bdb7d33142afb61ca2",
+        "dblp": "conf/emnlp/YaoSZDWCWY22",
+        "arxiv": "2205.11764",
+        "acl": "2022.emnlp-main.156",
+        "corpusid": "249017946",
+        "arxiv_doi": "10.48550/arxiv.2205.11764"
+      },
+      "cited_by_count": 66,
+      "abstract": null,
+      "full_text_candidates": [
+        "http://arxiv.org/pdf/2205.11764"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/29a1f9942b7b7070bfced1bdb7d33142afb61ca2",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2022.emnlp-main.728",
+      "title": "AdapterShare: Task Correlation Modeling with Adapter Differentiation",
+      "year": 2022,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "144874590"
+          },
+          "institutions": []
+        },
+        {
+          "name": "B. Chen",
+          "external_ids": {
+            "semantic_scholar": "143876723"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Jian-Guang Lou",
+          "external_ids": {
+            "semantic_scholar": "153249455"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "external_ids": {
+        "semantic_scholar": "3de1538acb641deeed5bd88ea6231508b7cc9944",
+        "acl": "2022.emnlp-main.728",
+        "dblp": "conf/emnlp/ChenC00L22",
+        "doi": "10.18653/v1/2022.emnlp-main.728",
+        "corpusid": "256461083"
+      },
+      "cited_by_count": 1,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://aclanthology.org/2022.emnlp-main.728.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/3de1538acb641deeed5bd88ea6231508b7cc9944",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1162/tacl_a_00534",
+      "title": "OPAL: Ontology-Aware Pretrained Language Model for End-to-End Task-Oriented Dialogue",
+      "year": 2022,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "144874590"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yuncong Liu",
+          "external_ids": {
+            "semantic_scholar": "1992929798"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "2109933880"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Mengyue Wu",
+          "external_ids": {
+            "semantic_scholar": "3000684"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "external_ids": {
+        "semantic_scholar": "5db7d2b1b537fa5eea0108fac477677448531d0d",
+        "acl": "2023.tacl-1.5",
+        "dblp": "journals/corr/abs-2209-04595",
+        "arxiv": "2209.04595",
+        "doi": "10.1162/tacl_a_00534",
+        "corpusid": "252200101"
+      },
+      "cited_by_count": 14,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://doi.org/10.1162/tacl_a_00534"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/5db7d2b1b537fa5eea0108fac477677448531d0d",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2205.11029",
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "external_ids": {
+            "semantic_scholar": "2218987690"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Xingyu Chen",
+          "external_ids": {
+            "semantic_scholar": "2118653801"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Tian-Le Dai",
+          "external_ids": {
+            "semantic_scholar": "2161839438"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zichen Zhu",
+          "external_ids": {
+            "semantic_scholar": "35460116"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "external_ids": {
+        "semantic_scholar": "780d4919f861ca68825d264bccf47411772e17c0",
+        "dblp": "conf/emnlp/SunCCDZY22",
+        "arxiv": "2205.11029",
+        "acl": "2022.emnlp-main.449",
+        "corpusid": "248986378",
+        "arxiv_doi": "10.48550/arxiv.2205.11029"
+      },
+      "cited_by_count": 110,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2205.11029"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/780d4919f861ca68825d264bccf47411772e17c0",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2205.12662",
+      "title": "DialogZoo: Large-Scale Dialog-Oriented Task Learning",
+      "year": 2022,
+      "publication_date": "2025-01-01",
+      "publication_date_precision": "year",
+      "authors": [
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "144874590",
+            "openalex": "A5100456850"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Jijia Bao",
+          "external_ids": {
+            "semantic_scholar": "2166355295"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791",
+            "openalex": "A5100605093"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Yuncong Liu",
+          "external_ids": {
+            "semantic_scholar": "1992929798",
+            "openalex": "A5102491220"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Da Ma",
+          "external_ids": {
+            "semantic_scholar": "2087451371",
+            "openalex": "A5044586253"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "B. Chen",
+          "external_ids": {
+            "semantic_scholar": "143876723"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Mengyue Wu",
+          "external_ids": {
+            "semantic_scholar": "3000684",
+            "openalex": "A5081865665"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "2109933880",
+            "openalex": "A5014803465"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Jian-Guang Lou",
+          "external_ids": {
+            "semantic_scholar": "153249455",
+            "openalex": "A5025118710"
+          },
+          "institutions": [
+            "Microsoft Research Asia (China)"
+          ]
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727",
+            "openalex": "A5043098653"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Han-Qi Li",
+          "external_ids": {
+            "semantic_scholar": "2206640280"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Jiabao Ji",
+          "external_ids": {
+            "semantic_scholar": "2111812169",
+            "openalex": "A5074050148"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Xinhsuai Dong",
+          "external_ids": {
+            "semantic_scholar": "2152050780"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Fu-Jiang Ge",
+          "external_ids": {
+            "semantic_scholar": "2055676452"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Qing-Liang Miao",
+          "external_ids": {
+            "semantic_scholar": "1772481"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Shuai Fan",
+          "external_ids": {
+            "semantic_scholar": "2185301676",
+            "openalex": "A5102610815"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Hanqi Li",
+          "external_ids": {
+            "openalex": "A5030506161"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Bei Chen",
+          "external_ids": {},
+          "institutions": [
+            "Microsoft Research Asia (China)"
+          ]
+        },
+        {
+          "name": "Xin Dong",
+          "external_ids": {
+            "openalex": "A5100373007"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Fujiang Ge",
+          "external_ids": {
+            "openalex": "A5014802413"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Qingliang Miao",
+          "external_ids": {
+            "openalex": "A5076691331"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "arXiv.org",
+      "external_ids": {
+        "semantic_scholar": "7e582b03b597d8865f6641c511c1a63b6255b821",
+        "dblp": "journals/corr/abs-2205-12662",
+        "corpusid": "249062672",
+        "arxiv_doi": "10.48550/arxiv.2205.12662",
+        "arxiv": "2205.12662",
+        "semantic_scholar_alias_1": "a6880a4c3f4b2f0a1d492d689569683ffbc03076",
+        "dblp_alias_1": "journals/aiopen/ChenMLCJLCWZDGMLFY25",
+        "doi": "10.1016/j.aiopen.2025.04.001",
+        "corpusid_alias_1": "252780014",
+        "paper_id_alias_1": "doi:10.1016/j.aiopen.2025.04.001",
+        "openalex": "W4411965829"
+      },
+      "cited_by_count": 12,
+      "abstract": "Building a universal conversational agent has been a long-standing goal of the dialogue research community. Most previous works only focus on a small set of dialogue tasks. In this work, we aim to build a unified dialogue foundation model (DFM) which can be used to solve massive diverse dialogue tasks. To achieve this goal, a large-scale well-annotated dialogue dataset with rich task diversity (DialogZoo) is collected. We introduce a framework to unify all dialogue tasks and propose novel auxiliary self-supervised tasks to achieve stable training of DFM on the highly diverse large scale DialogZoo corpus. Experiments show that, compared with models of the same size, DFM can achieve competitive performance on very rich cross-domain downstream dialogue tasks. Furthermore, when scaling to large language models, DFM remains effective. This demonstrates that DFM largely extends the ability of unified dialogue pre-trained model.",
+      "full_text_candidates": [
+        "http://arxiv.org/pdf/2205.12662",
+        "https://doi.org/10.1016/j.aiopen.2025.04.001",
+        "https://arxiv.org/pdf/2205.12662",
+        "http://arxiv.org/abs/2205.12662"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/7e582b03b597d8865f6641c511c1a63b6255b821",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        },
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/a6880a4c3f4b2f0a1d492d689569683ffbc03076",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        },
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4411965829",
+          "retrieved_at": "2026-12-05T08:38:31.775909Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {}
+    },
+    {
+      "paper_id": "arxiv:2204.04637",
+      "title": "UniDU: Towards A Unified Generative Dialogue Understanding Framework",
+      "year": 2022,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "144874590"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "B. Chen",
+          "external_ids": {
+            "semantic_scholar": "143876723"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Li-Bo Qin",
+          "external_ids": {
+            "semantic_scholar": "2346721907"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yuncong Liu",
+          "external_ids": {
+            "semantic_scholar": "1992929798"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Jian-Guang Lou",
+          "external_ids": {
+            "semantic_scholar": "153249455"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "SIGDIAL Conferences",
+      "external_ids": {
+        "semantic_scholar": "913b800c774e9fdf1c2280b116b26ac1118de363",
+        "arxiv": "2204.04637",
+        "acl": "2022.sigdial-1.43",
+        "dblp": "conf/sigdial/ChenCCQLZL022",
+        "corpusid": "248085733",
+        "arxiv_doi": "10.48550/arxiv.2204.04637"
+      },
+      "cited_by_count": 20,
+      "abstract": null,
+      "full_text_candidates": [
+        "http://arxiv.org/pdf/2204.04637"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/913b800c774e9fdf1c2280b116b26ac1118de363",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1109/icassp43922.2022.9746796",
+      "title": "LatticeBART: Lattice-to-Lattice Pre-Training for Speech Recognition",
+      "year": 2022,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Lingfeng Dai",
+          "external_ids": {
+            "semantic_scholar": "2072644724"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhi-Kai Zhou",
+          "external_ids": {
+            "semantic_scholar": "2177344"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+      "external_ids": {
+        "semantic_scholar": "9d7078e9de2cf6fb420f4be952c17c3bce4dd17e",
+        "dblp": "conf/icassp/DaiCZY22",
+        "doi": "10.1109/icassp43922.2022.9746796",
+        "corpusid": "249436786"
+      },
+      "cited_by_count": 5,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/9d7078e9de2cf6fb420f4be952c17c3bce4dd17e",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2021.findings-emnlp.386",
+      "title": "Glyph Enhanced Chinese Character Pre-Training for Lexical Sememe Prediction",
+      "year": 2021,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Boer Lyu",
+          "external_ids": {
+            "semantic_scholar": "2140452505"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "external_ids": {
+        "semantic_scholar": "3424cf291603b1c9c9507746b788522ef835110d",
+        "dblp": "conf/emnlp/LyuC021",
+        "doi": "10.18653/v1/2021.findings-emnlp.386",
+        "corpusid": "244119816"
+      },
+      "cited_by_count": 11,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://aclanthology.org/2021.findings-emnlp.386.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/3424cf291603b1c9c9507746b788522ef835110d",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1007/978-3-030-88480-2_65",
+      "title": "Relation-Aware Multi-hop Reasoning forVisual Dialog",
+      "year": 2021,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Yao Zhao",
+          "external_ids": {
+            "semantic_scholar": "2109881709"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Natural Language Processing and Chinese Computing",
+      "external_ids": {
+        "semantic_scholar": "35d7b9067ef57db46cde8251c44e95a4ee6a45de",
+        "dblp": "conf/nlpcc/ZhaoCY21",
+        "doi": "10.1007/978-3-030-88480-2_65",
+        "corpusid": "238862933"
+      },
+      "cited_by_count": 0,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/35d7b9067ef57db46cde8251c44e95a4ee6a45de",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+      "year": 2021,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yanbin Zhao",
+          "external_ids": {
+            "semantic_scholar": "2117889541"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "2109933880"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "external_ids": {
+        "semantic_scholar": "50db74aa7e662b640ccbf37788af62cd8af3e930",
+        "dblp": "journals/corr/abs-2106-01093",
+        "arxiv": "2106.01093",
+        "acl": "2021.acl-long.198",
+        "doi": "10.18653/v1/2021.acl-long.198",
+        "corpusid": "235293802"
+      },
+      "cited_by_count": 251,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://aclanthology.org/2021.acl-long.198.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/50db74aa7e662b640ccbf37788af62cd8af3e930",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2021.emnlp-main.343",
+      "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+      "year": 2021,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Xingyu Chen",
+          "external_ids": {
+            "semantic_scholar": "2118653801"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zihan Zhao",
+          "external_ids": {
+            "semantic_scholar": "1806179720"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Jiabao Ji",
+          "external_ids": {
+            "semantic_scholar": "2111812169"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Danyang Zhang",
+          "external_ids": {
+            "semantic_scholar": "2118333"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ao Luo",
+          "external_ids": {
+            "semantic_scholar": "2080134083"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yuxuan Xiong",
+          "external_ids": {
+            "semantic_scholar": "2304381723"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "external_ids": {
+        "semantic_scholar": "54dd1600ad9e0b2d5a2899c3b7a7a403087823ae",
+        "arxiv": "2101.09465",
+        "acl": "2021.emnlp-main.343",
+        "dblp": "journals/corr/abs-2101-09465",
+        "doi": "10.18653/v1/2021.emnlp-main.343",
+        "corpusid": "231698419"
+      },
+      "cited_by_count": 139,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://aclanthology.org/2021.emnlp-main.343.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/54dd1600ad9e0b2d5a2899c3b7a7a403087823ae",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2106.02282",
+      "title": "Decoupled Dialogue Modeling and Semantic Parsing for Multi-Turn Text-to-SQL",
+      "year": 2021,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Hanqi Li",
+          "external_ids": {
+            "semantic_scholar": "2125544025"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Da Ma",
+          "external_ids": {
+            "semantic_scholar": "2087451371"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Mengyue Wu",
+          "external_ids": {
+            "semantic_scholar": "3000684"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Findings",
+      "external_ids": {
+        "semantic_scholar": "633489316d298b0316e2e33338cd120dfe379dd0",
+        "dblp": "conf/acl/ChenCLCMWY21",
+        "arxiv": "2106.02282",
+        "acl": "2021.findings-acl.270",
+        "corpusid": "235352985",
+        "arxiv_doi": "10.48550/arxiv.2106.02282"
+      },
+      "cited_by_count": 21,
+      "abstract": null,
+      "full_text_candidates": [
+        "http://arxiv.org/pdf/2106.02282"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/633489316d298b0316e2e33338cd120dfe379dd0",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1007/978-3-030-88480-2_40",
+      "title": "Few-Shot NLU with Vector Projection Distance and Abstract Triangular CRF",
+      "year": 2021,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "2109933880"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Qing-Liang Miao",
+          "external_ids": {
+            "semantic_scholar": "1772481"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Natural Language Processing and Chinese Computing",
+      "external_ids": {
+        "semantic_scholar": "86fbd7630912f785d4c315727d779413fdc60989",
+        "arxiv": "2112.04999",
+        "dblp": "conf/nlpcc/ZhuCCCMY21",
+        "doi": "10.1007/978-3-030-88480-2_40",
+        "corpusid": "238862016"
+      },
+      "cited_by_count": 2,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2112.04999"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/86fbd7630912f785d4c315727d779413fdc60989",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2104.04689",
+      "title": "ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+      "year": 2021,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yanbin Zhao",
+          "external_ids": {
+            "semantic_scholar": "2117889541"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zihan Xu",
+          "external_ids": {
+            "semantic_scholar": "2143541728"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "2109933880"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "North American Chapter of the Association for Computational Linguistics",
+      "external_ids": {
+        "semantic_scholar": "c114db5f1c38cbe6797bc74ef98072cac71f6cc6",
+        "arxiv": "2104.04689",
+        "acl": "2021.naacl-main.441",
+        "dblp": "journals/corr/abs-2104-04689",
+        "mag": "3170698273",
+        "corpusid": "233210172",
+        "arxiv_doi": "10.48550/arxiv.2104.04689"
+      },
+      "cited_by_count": 70,
+      "abstract": null,
+      "full_text_candidates": [
+        "http://arxiv.org/pdf/2104.04689"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/c114db5f1c38cbe6797bc74ef98072cac71f6cc6",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.3390/app12010369",
+      "title": "Relation-Aware Graph Transformer for SQL-to-Text Generation",
+      "year": 2021,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Da Ma",
+          "external_ids": {
+            "semantic_scholar": "2087451371"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Xingyu Chen",
+          "external_ids": {
+            "semantic_scholar": "2118653801"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "144874590"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "2114076600"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Applied Sciences",
+      "external_ids": {
+        "semantic_scholar": "ca1d71b52b3b81a7e1cca297f19d47f353cf3340",
+        "doi": "10.3390/app12010369",
+        "corpusid": "245728768"
+      },
+      "cited_by_count": 10,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://www.mdpi.com/2076-3417/12/1/369/pdf?version=1640933618"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/ca1d71b52b3b81a7e1cca297f19d47f353cf3340",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2102.12671",
+      "title": "LET: Linguistic Knowledge Enhanced Graph Transformer for Chinese Short Text Matching",
+      "year": 2021,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Boer Lyu",
+          "external_ids": {
+            "semantic_scholar": "2140452505"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "external_ids": {
+        "semantic_scholar": "d8e8e35bf4cf8821ade2d58b34d9ae23a9b08ab2",
+        "arxiv": "2102.12671",
+        "dblp": "conf/aaai/LyuCZ021",
+        "corpusid": "232046400",
+        "arxiv_doi": "10.48550/arxiv.2102.12671"
+      },
+      "cited_by_count": 61,
+      "abstract": null,
+      "full_text_candidates": [
+        "http://arxiv.org/pdf/2102.12671"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/d8e8e35bf4cf8821ade2d58b34d9ae23a9b08ab2",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2005.13485",
+      "title": "Unsupervised Dual Paraphrasing for Two-stage Semantic Parsing",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Chen-Yu Yang",
+          "external_ids": {
+            "semantic_scholar": "2218987196"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Chen Liu",
+          "external_ids": {
+            "semantic_scholar": "2108118641"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Rao Ma",
+          "external_ids": {
+            "semantic_scholar": "50397234"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yanbin Zhao",
+          "external_ids": {
+            "semantic_scholar": "2117889541"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "external_ids": {
+        "semantic_scholar": "0bfb508fd350cc988e8880f37215e10f02c835cd",
+        "mag": "3034475786",
+        "acl": "2020.acl-main.608",
+        "arxiv": "2005.13485",
+        "dblp": "conf/acl/CaoZYLMZCY20",
+        "corpusid": "218900918",
+        "arxiv_doi": "10.48550/arxiv.2005.13485"
+      },
+      "cited_by_count": 51,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://www.aclweb.org/anthology/2020.acl-main.608.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/0bfb508fd350cc988e8880f37215e10f02c835cd",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1109/taslp.2020.3013392",
+      "title": "Distributed Structured Actor-Critic Reinforcement Learning for Universal Dialogue Management",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "144874590"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Xiaoyuan Liu",
+          "external_ids": {
+            "semantic_scholar": "2118894900"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "IEEE/ACM Transactions on Audio Speech and Language Processing",
+      "external_ids": {
+        "semantic_scholar": "16c95b42de36ae0adcce10e0de5e42cce2bf2993",
+        "arxiv": "2009.10326",
+        "mag": "3046799624",
+        "dblp": "journals/corr/abs-2009-10326",
+        "doi": "10.1109/taslp.2020.3013392",
+        "corpusid": "221281669"
+      },
+      "cited_by_count": 24,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2009.10326"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/16c95b42de36ae0adcce10e0de5e42cce2bf2993",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1109/icassp40776.2020.9053503",
+      "title": "Addressing the Polysemy Problem in Language Modeling with Attentional Multi-Sense Embeddings",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Rao Ma",
+          "external_ids": {
+            "semantic_scholar": "50397234"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lesheng Jin",
+          "external_ids": {
+            "semantic_scholar": "40093475"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Qi Liu",
+          "external_ids": {
+            "semantic_scholar": "2118892280"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+      "external_ids": {
+        "semantic_scholar": "405e4b6cfbb9262750bf2175953b96d355fafd34",
+        "mag": "3015524320",
+        "dblp": "conf/icassp/MaJLCY20",
+        "doi": "10.1109/icassp40776.2020.9053503",
+        "corpusid": "216304849"
+      },
+      "cited_by_count": 9,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/405e4b6cfbb9262750bf2175953b96d355fafd34",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "arxiv:2009.10321",
+      "title": "Deep Reinforcement Learning for On-line Dialogue State Tracking",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Xiang Zhou",
+          "external_ids": {
+            "semantic_scholar": "144401309"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "arXiv.org",
+      "external_ids": {
+        "semantic_scholar": "53724e2ea2820953ccd59109aeeded38a7f24456",
+        "mag": "3088989771",
+        "dblp": "journals/corr/abs-2009-10321",
+        "arxiv": "2009.10321",
+        "corpusid": "221836057",
+        "arxiv_doi": "10.48550/arxiv.2009.10321"
+      },
+      "cited_by_count": 7,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/53724e2ea2820953ccd59109aeeded38a7f24456",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "arxiv:2009.03095",
+      "title": "Robust Spoken Language Understanding with RL-based Value Error Recovery",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Chen Liu",
+          "external_ids": {
+            "semantic_scholar": "2108118641"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Natural Language Processing and Chinese Computing",
+      "external_ids": {
+        "semantic_scholar": "5443bfea6668638619ba8761b12078bb15b14504",
+        "mag": "3083012508",
+        "dblp": "journals/corr/abs-2009-03095",
+        "arxiv": "2009.03095",
+        "corpusid": "221516507",
+        "arxiv_doi": "10.48550/arxiv.2009.03095"
+      },
+      "cited_by_count": 1,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2009.03095"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/5443bfea6668638619ba8761b12078bb15b14504",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2004.03386",
+      "title": "Efficient Context and Schema Fusion Networks for Multi-Domain Dialogue State Tracking",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Jieyu Li",
+          "external_ids": {
+            "semantic_scholar": "46276431"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Findings",
+      "external_ids": {
+        "semantic_scholar": "5ea80372e20cae0e74f96fe14fa5b4075179dfd9",
+        "mag": "3106495716",
+        "acl": "2020.findings-emnlp.68",
+        "dblp": "journals/corr/abs-2004-03386",
+        "arxiv": "2004.03386",
+        "corpusid": "215238689",
+        "arxiv_doi": "10.48550/arxiv.2004.03386"
+      },
+      "cited_by_count": 57,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://www.aclweb.org/anthology/2020.findings-emnlp.68.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/5ea80372e20cae0e74f96fe14fa5b4075179dfd9",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2009.10435",
+      "title": "CREDIT: Coarse-to-Fine Sequence Generation for Dialogue State Tracking",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zi-Han Xu",
+          "external_ids": {
+            "semantic_scholar": "48559591"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yanbin Zhao",
+          "external_ids": {
+            "semantic_scholar": "2117889541"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "arXiv.org",
+      "external_ids": {
+        "semantic_scholar": "69b6d2b98a695abc1ab2ff3741a14ebbc8a48192",
+        "mag": "3088415854",
+        "arxiv": "2009.10435",
+        "dblp": "journals/corr/abs-2009-10435",
+        "corpusid": "221836685",
+        "arxiv_doi": "10.48550/arxiv.2009.10435"
+      },
+      "cited_by_count": 9,
+      "abstract": null,
+      "full_text_candidates": [
+        "http://arxiv.org/pdf/2009.10435"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/69b6d2b98a695abc1ab2ff3741a14ebbc8a48192",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Bo Lv",
+          "external_ids": {
+            "semantic_scholar": "2301581450"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Chi Wang",
+          "external_ids": {
+            "semantic_scholar": "2116626561"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "2109933880"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Bowen Tan",
+          "external_ids": {
+            "semantic_scholar": "10918587"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "external_ids": {
+        "semantic_scholar": "713a4babdac190abb2fba619e449105b7f6f0fed",
+        "mag": "2998228050",
+        "dblp": "conf/aaai/0002LWZT020",
+        "doi": "10.1609/aaai.v34i05.6250",
+        "corpusid": "213466962"
+      },
+      "cited_by_count": 148,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://doi.org/10.1609/aaai.v34i05.6250"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/713a4babdac190abb2fba619e449105b7f6f0fed",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2009.10355",
+      "title": "Structured Hierarchical Dialogue Policy with Graph Neural Networks",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Xiao-Yuan Liu",
+          "external_ids": {
+            "semantic_scholar": "2111038440"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "arXiv.org",
+      "external_ids": {
+        "semantic_scholar": "8913e3ba5efb3bbd3b7fd67ef40195381201eb95",
+        "arxiv": "2009.10355",
+        "dblp": "journals/corr/abs-2009-10355",
+        "mag": "3088963376",
+        "corpusid": "221836412",
+        "arxiv_doi": "10.48550/arxiv.2009.10355"
+      },
+      "cited_by_count": 3,
+      "abstract": null,
+      "full_text_candidates": [
+        "http://arxiv.org/pdf/2009.10355"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/8913e3ba5efb3bbd3b7fd67ef40195381201eb95",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2020.acl-main.67",
+      "title": "Line Graph Enhanced AMR-to-Text Generation with Mix-Order Graph Attention Networks",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Yanbin Zhao",
+          "external_ids": {
+            "semantic_scholar": "2117889541"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "external_ids": {
+        "semantic_scholar": "894db7570ed652673a18248375714aaa839a5434",
+        "acl": "2020.acl-main.67",
+        "mag": "3035521632",
+        "dblp": "conf/acl/ZhaoCCCZY20",
+        "doi": "10.18653/v1/2020.acl-main.67",
+        "corpusid": "220047360"
+      },
+      "cited_by_count": 31,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://www.aclweb.org/anthology/2020.acl-main.67.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/894db7570ed652673a18248375714aaa839a5434",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1109/icassp40776.2020.9054109",
+      "title": "Neural Lattice Search for Speech Recognition",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Rao Ma",
+          "external_ids": {
+            "semantic_scholar": "50397234"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Hao Li",
+          "external_ids": {
+            "semantic_scholar": "2157146398"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Qi Liu",
+          "external_ids": {
+            "semantic_scholar": "2118892280"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+      "external_ids": {
+        "semantic_scholar": "8a586a593d0e8802758f81e3e41edcf7f5ead0f8",
+        "mag": "3015723703",
+        "dblp": "conf/icassp/MaLLCY20",
+        "doi": "10.1109/icassp40776.2020.9054109",
+        "corpusid": "216273886"
+      },
+      "cited_by_count": 8,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/8a586a593d0e8802758f81e3e41edcf7f5ead0f8",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.1007/978-3-030-60450-9_29",
+      "title": "An Investigation on Different Underlying Quantization Schemes for Pre-trained Language Models",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Zihan Zhao",
+          "external_ids": {
+            "semantic_scholar": "1806179720"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yuncong Liu",
+          "external_ids": {
+            "semantic_scholar": "1992929798"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Qi Liu",
+          "external_ids": {
+            "semantic_scholar": "2118892280"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Rao Ma",
+          "external_ids": {
+            "semantic_scholar": "50397234"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Natural Language Processing and Chinese Computing",
+      "external_ids": {
+        "semantic_scholar": "9169f9afdd42aaa60e34f57ff89c882a50e71229",
+        "dblp": "conf/nlpcc/ZhaoLCLMY20",
+        "mag": "3091912781",
+        "arxiv": "2010.07109",
+        "doi": "10.1007/978-3-030-60450-9_29",
+        "corpusid": "222214187"
+      },
+      "cited_by_count": 14,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2010.07109"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/9169f9afdd42aaa60e34f57ff89c882a50e71229",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1609/aaai.v34i05.6515",
+      "title": "Semi-Supervised Text Simplification with Back-Translation and Asymmetric Denoising Autoencoders",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Yanbin Zhao",
+          "external_ids": {
+            "semantic_scholar": "2117889541"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "external_ids": {
+        "semantic_scholar": "a188bedd23e5972f0db50d14c0270e9801a597ec",
+        "dblp": "conf/aaai/ZhaoCCY20",
+        "mag": "3021689855",
+        "arxiv": "2004.14693",
+        "doi": "10.1609/aaai.v34i05.6515",
+        "corpusid": "214132380"
+      },
+      "cited_by_count": 40,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://doi.org/10.1609/aaai.v34i05.6515"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/a188bedd23e5972f0db50d14c0270e9801a597ec",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2020.acl-main.547",
+      "title": "Neural Graph Matching Networks for Chinese Short Text Matching",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yanbin Zhao",
+          "external_ids": {
+            "semantic_scholar": "2117889541"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Boer Lyu",
+          "external_ids": {
+            "semantic_scholar": "2140452505"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lesheng Jin",
+          "external_ids": {
+            "semantic_scholar": "40093475"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "external_ids": {
+        "semantic_scholar": "a962bbddb77d0dbcf5da45b90bce96c1551f22fb",
+        "dblp": "conf/acl/ChenZLJCZY20",
+        "mag": "3035490055",
+        "acl": "2020.acl-main.547",
+        "doi": "10.18653/v1/2020.acl-main.547",
+        "corpusid": "220045829"
+      },
+      "cited_by_count": 53,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://www.aclweb.org/anthology/2020.acl-main.547.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/a962bbddb77d0dbcf5da45b90bce96c1551f22fb",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "arxiv:2009.10430",
+      "title": "Dual Learning for Dialogue State Tracking",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Yanbin Zhao",
+          "external_ids": {
+            "semantic_scholar": "2117889541"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "arXiv.org",
+      "external_ids": {
+        "semantic_scholar": "bec08aefecfd23d47a180be73e19d895dba431d3",
+        "mag": "3088505551",
+        "arxiv": "2009.10430",
+        "dblp": "journals/corr/abs-2009-10430",
+        "corpusid": "221836238",
+        "arxiv_doi": "10.48550/arxiv.2009.10430"
+      },
+      "cited_by_count": 3,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/bec08aefecfd23d47a180be73e19d895dba431d3",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.1007/978-3-030-60450-9_4",
+      "title": "Memory Attention Neural Network for Multi-domain Dialogue State Tracking",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Zihan Xu",
+          "external_ids": {
+            "semantic_scholar": "2143541728"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Natural Language Processing and Chinese Computing",
+      "external_ids": {
+        "semantic_scholar": "c445e4f5fc7544a4093b92b40694042c93c4c147",
+        "dblp": "conf/nlpcc/XuCCZY20",
+        "mag": "3091799245",
+        "doi": "10.1007/978-3-030-60450-9_4",
+        "corpusid": "222211299"
+      },
+      "cited_by_count": 2,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/c445e4f5fc7544a4093b92b40694042c93c4c147",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "arxiv:2009.09568",
+      "title": "Vector Projection Network for Few-shot Slot Tagging in Natural Language Understanding",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "arXiv.org",
+      "external_ids": {
+        "semantic_scholar": "cfcd464e0caed244c9fa916355bbef43b7f9b818",
+        "dblp": "journals/corr/abs-2009-09568",
+        "arxiv": "2009.09568",
+        "mag": "3087547404",
+        "corpusid": "221818738",
+        "arxiv_doi": "10.48550/arxiv.2009.09568"
+      },
+      "cited_by_count": 9,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/cfcd464e0caed244c9fa916355bbef43b7f9b818",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "arxiv:2005.11640",
+      "title": "Jointly Encoding Word Confusion Network and Dialogue Context with BERT for Spoken Language Understanding",
+      "year": 2020,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Chen Liu",
+          "external_ids": {
+            "semantic_scholar": "2108118641"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zi-Jian Zhao",
+          "external_ids": {
+            "semantic_scholar": "47122584"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "semantic_scholar": "150273321"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Interspeech",
+      "external_ids": {
+        "semantic_scholar": "f059c27d171649512c3a7c27a38833f80c61e5f1",
+        "mag": "3095711142",
+        "arxiv": "2005.11640",
+        "dblp": "conf/interspeech/LiuZZC0020",
+        "corpusid": "218869853",
+        "arxiv_doi": "10.48550/arxiv.2005.11640"
+      },
+      "cited_by_count": 19,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2005.11640"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/f059c27d171649512c3a7c27a38833f80c61e5f1",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1109/taslp.2019.2919872",
+      "title": "AgentGraph: Toward Universal Dialogue Management With Structured Deep Reinforcement Learning",
+      "year": 2019,
+      "publication_date": "2019-05-30",
+      "publication_date_precision": "day",
+      "authors": [
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791",
+            "openalex": "A5100605093"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "144874590",
+            "openalex": "A5100456850"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Bowen Tan",
+          "external_ids": {
+            "semantic_scholar": "10918587"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Sishan Long",
+          "external_ids": {
+            "semantic_scholar": "122022183",
+            "openalex": "A5015001424"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Milica Gasic",
+          "external_ids": {
+            "semantic_scholar": "51175233",
+            "openalex": "A5051889115"
+          },
+          "institutions": [
+            "Heinrich Heine University Düsseldorf"
+          ]
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727",
+            "openalex": "A5043098653"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        }
+      ],
+      "venue": "IEEE/ACM Transactions on Audio Speech and Language Processing",
+      "external_ids": {
+        "semantic_scholar": "669a3acb96562533da978c2ad54799eaa21b3193",
+        "arxiv": "1905.11259",
+        "dblp": "journals/corr/abs-1905-11259",
+        "mag": "2946824041",
+        "doi": "10.1109/taslp.2019.2919872",
+        "corpusid": "166228346",
+        "openalex": "W2946824041"
+      },
+      "cited_by_count": 52,
+      "abstract": "Dialogue policy plays an important role in task-oriented spoken dialogue systems. It determines how to respond to users. The recently proposed deep reinforcement learning (DRL) approaches have been used for policy optimization. However, these deep models are still challenging for two reasons: first, many DRL-based policies are not sample efficient; and second, most models do not have the capability of policy transfer between different domains. In this paper, we propose a universal framework, AgentGraph, to tackle these two problems. The proposed AgentGraph is the combination of graph neural network (GNN) based architecture and DRL-based algorithm. It can be regarded as one of the multi-agent reinforcement learning approaches. Each agent corresponds to a node in a graph, which is defined according to the dialogue domain ontology. When making a decision, each agent can communicate with its neighbors on the graph. Under AgentGraph framework, we further propose dual GNN-based dialogue policy, which implicitly decomposes the decision in each turn into a high-level global decision and a low-level local decision. Experiments show that AgentGraph models significantly outperform traditional reinforcement learning approaches on most of the 18 tasks of the PyDial benchmark. Moreover, when transferred from the source task to a target task, these models not only have acceptable initial performance but also converge much faster on the target task.",
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/1905.11259",
+        "http://arxiv.org/abs/1905.11259"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/669a3acb96562533da978c2ad54799eaa21b3193",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        },
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W2946824041",
+          "retrieved_at": "2026-12-05T08:38:33.448502Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {}
+    },
+    {
+      "paper_id": "doi:10.18653/v1/w18-5022",
+      "title": "Cost-Sensitive Active Learning for Dialogue State Tracking",
+      "year": 2018,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Kai-Ge Xie",
+          "external_ids": {
+            "semantic_scholar": "51145483"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Cheng Chang",
+          "external_ids": {
+            "semantic_scholar": "2152341000"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Liliang Ren",
+          "external_ids": {
+            "semantic_scholar": "2152125072"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "SIGDIAL Conference",
+      "external_ids": {
+        "semantic_scholar": "043e5b35fd19aed8eead0f60c5899b1a36a94b56",
+        "mag": "2888868336",
+        "dblp": "conf/sigdial/XieCRCY18",
+        "acl": "W18-5022",
+        "doi": "10.18653/v1/w18-5022",
+        "corpusid": "51918710"
+      },
+      "cited_by_count": 12,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://www.aclweb.org/anthology/W18-5022.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/043e5b35fd19aed8eead0f60c5899b1a36a94b56",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1109/icassp.2018.8462272",
+      "title": "Policy Adaptation for Deep Reinforcement Learning-Based Dialogue Management",
+      "year": 2018,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Cheng Chang",
+          "external_ids": {
+            "semantic_scholar": "2152341000"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zhi Chen",
+          "external_ids": {
+            "semantic_scholar": "2117098991"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Bowen Tan",
+          "external_ids": {
+            "semantic_scholar": "10918587"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Milica Gasic",
+          "external_ids": {
+            "semantic_scholar": "1768624"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+      "external_ids": {
+        "semantic_scholar": "67aea7cde8cf7fa01a0cadc536b0200c5d44c29d",
+        "dblp": "conf/icassp/ChenCCTGY18",
+        "mag": "2892176966",
+        "doi": "10.1109/icassp.2018.8462272",
+        "corpusid": "52284362"
+      },
+      "cited_by_count": 26,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/67aea7cde8cf7fa01a0cadc536b0200c5d44c29d",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "title": "Towards Universal Dialogue State Tracking",
+      "year": 2018,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Liliang Ren",
+          "external_ids": {
+            "semantic_scholar": "46177458"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai-Ge Xie",
+          "external_ids": {
+            "semantic_scholar": "51145483"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "external_ids": {
+        "semantic_scholar": "92aec98baa6ad60dd137f28b14fbb3aede32c739",
+        "dblp": "conf/emnlp/RenXCY18",
+        "acl": "D18-1299",
+        "mag": "2951506799",
+        "arxiv": "1810.09587",
+        "doi": "10.18653/v1/d18-1299",
+        "corpusid": "53035038"
+      },
+      "cited_by_count": 129,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://www.aclweb.org/anthology/D18-1299.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/92aec98baa6ad60dd137f28b14fbb3aede32c739",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "semantic_scholar:9cc0f0311aa1dc009281f0481bf655cf7eae3c54",
+      "title": "Structured Dialogue Policy with Graph Neural Networks",
+      "year": 2018,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Bowen Tan",
+          "external_ids": {
+            "semantic_scholar": "10918587"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Sishan Long",
+          "external_ids": {
+            "semantic_scholar": "122022183"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "International Conference on Computational Linguistics",
+      "external_ids": {
+        "semantic_scholar": "9cc0f0311aa1dc009281f0481bf655cf7eae3c54",
+        "dblp": "conf/coling/ChenTLY18",
+        "mag": "2882101086",
+        "acl": "C18-1107",
+        "corpusid": "52012539"
+      },
+      "cited_by_count": 33,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/9cc0f0311aa1dc009281f0481bf655cf7eae3c54",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.18653/v1/d17-1234",
+      "title": "Affordable On-line Dialogue Policy Learning",
+      "year": 2017,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Cheng Chang",
+          "external_ids": {
+            "semantic_scholar": "2152341000"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Runzhe Yang",
+          "external_ids": {
+            "semantic_scholar": "22296032"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Xiang Zhou",
+          "external_ids": {
+            "semantic_scholar": "144401309"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "external_ids": {
+        "semantic_scholar": "104f9b2cf5bab0537fe61bbfff4e4a849b18a112",
+        "dblp": "conf/emnlp/ChangYCZY17",
+        "acl": "D17-1234",
+        "mag": "2759567155",
+        "doi": "10.18653/v1/d17-1234",
+        "corpusid": "1156825"
+      },
+      "cited_by_count": 13,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://www.aclweb.org/anthology/D17-1234.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/104f9b2cf5bab0537fe61bbfff4e4a849b18a112",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.18653/v1/e17-2032",
+      "title": "On-line Dialogue Policy Learning with Companion Teaching",
+      "year": 2017,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Runzhe Yang",
+          "external_ids": {
+            "semantic_scholar": "22296032"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Cheng Chang",
+          "external_ids": {
+            "semantic_scholar": "2152341000"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Zihao Ye",
+          "external_ids": {
+            "semantic_scholar": "3060913"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Xiang Zhou",
+          "external_ids": {
+            "semantic_scholar": "144401309"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "external_ids": {
+        "semantic_scholar": "6a659ee6b6f2a85dfd0bf58ac7530db8ab94c57a",
+        "acl": "E17-2032",
+        "dblp": "conf/eacl/ChenYCYZY17",
+        "mag": "2740191615",
+        "doi": "10.18653/v1/e17-2032",
+        "corpusid": "6848450"
+      },
+      "cited_by_count": 17,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://www.aclweb.org/anthology/E17-2032.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/6a659ee6b6f2a85dfd0bf58ac7530db8ab94c57a",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.18653/v1/d17-1260",
+      "title": "Agent-Aware Dropout DQN for Safe and Efficient On-line Dialogue Policy Learning",
+      "year": 2017,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Xiang Zhou",
+          "external_ids": {
+            "semantic_scholar": "144401309"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Cheng Chang",
+          "external_ids": {
+            "semantic_scholar": "2152341000"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Runzhe Yang",
+          "external_ids": {
+            "semantic_scholar": "22296032"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "external_ids": {
+        "semantic_scholar": "8295624ea9923dcef0802d185676638ed2efe6c6",
+        "dblp": "conf/emnlp/ChenZCYY17",
+        "acl": "D17-1260",
+        "mag": "2759104452",
+        "doi": "10.18653/v1/d17-1260",
+        "corpusid": "7972126"
+      },
+      "cited_by_count": 37,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://www.aclweb.org/anthology/D17-1260.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/8295624ea9923dcef0802d185676638ed2efe6c6",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "semantic_scholar:477bc73a8a0a22158081b095437e49bcd108b10b",
+      "title": "統計的対話管理のための進化する対話状態追跡【Powered by NICT】",
+      "year": 2016,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Sun",
+          "external_ids": {
+            "semantic_scholar": "49871029"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Qizhe Xie",
+          "external_ids": {
+            "semantic_scholar": "1912046"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": null,
+      "external_ids": {
+        "semantic_scholar": "477bc73a8a0a22158081b095437e49bcd108b10b",
+        "mag": "2751159381",
+        "corpusid": "186681845"
+      },
+      "cited_by_count": 0,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/477bc73a8a0a22158081b095437e49bcd108b10b",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "venue": "Not supplied by this source/query; unknown, not absent in reality.",
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.21437/interspeech.2016-949",
+      "title": "Hybrid Dialogue State Tracking for Real World Human-to-Human Dialogues",
+      "year": 2016,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Kai Sun",
+          "external_ids": {
+            "semantic_scholar": "49871029"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Siqiu Yao",
+          "external_ids": {
+            "semantic_scholar": "8749088"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Xueyang Wu",
+          "external_ids": {
+            "semantic_scholar": "153028379"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Interspeech",
+      "external_ids": {
+        "semantic_scholar": "9a8d521fd1d3f291468abafbd81eb5b4c6871326",
+        "dblp": "conf/interspeech/SunZCYWY16",
+        "mag": "2511044633",
+        "doi": "10.21437/interspeech.2016-949",
+        "corpusid": "556395"
+      },
+      "cited_by_count": 6,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/9a8d521fd1d3f291468abafbd81eb5b4c6871326",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.1109/taslp.2015.2470597",
+      "title": "Constrained Markov Bayesian Polynomial for Efficient Dialogue State Tracking",
+      "year": 2015,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Sun",
+          "external_ids": {
+            "semantic_scholar": "49871029"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "IEEE/ACM Transactions on Audio Speech and Language Processing",
+      "external_ids": {
+        "semantic_scholar": "0a054c3a1e394487457a690caa3a3c045e95ea34",
+        "mag": "1604102475",
+        "dblp": "journals/taslp/YuSCZ15",
+        "doi": "10.1109/taslp.2015.2470597",
+        "corpusid": "13975720"
+      },
+      "cited_by_count": 14,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/0a054c3a1e394487457a690caa3a3c045e95ea34",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.18653/v1/w15-4641",
+      "title": "Recurrent Polynomial Network for Dialogue State Tracking with Mismatched Semantic Parsers",
+      "year": 2015,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Qizhe Xie",
+          "external_ids": {
+            "semantic_scholar": "1912046"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Sun",
+          "external_ids": {
+            "semantic_scholar": "49871029"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "SIGDIAL Conference",
+      "external_ids": {
+        "semantic_scholar": "a185f4e288dade76e89436b52ae2f4d793b5ba55",
+        "acl": "W15-4641",
+        "mag": "2251937901",
+        "dblp": "conf/sigdial/XieSZCY15",
+        "doi": "10.18653/v1/w15-4641",
+        "corpusid": "2824660"
+      },
+      "cited_by_count": 10,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://www.aclweb.org/anthology/W15-4641.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/a185f4e288dade76e89436b52ae2f4d793b5ba55",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.18653/v1/w15-4653",
+      "title": "Hyper-parameter Optimisation of Gaussian Process Reinforcement Learning for Statistical Dialogue Management",
+      "year": 2015,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Pei-Hao Su",
+          "external_ids": {
+            "semantic_scholar": "2131709"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Milica Gasic",
+          "external_ids": {
+            "semantic_scholar": "1768624"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "SIGDIAL Conference",
+      "external_ids": {
+        "semantic_scholar": "b94cb444cf34b9f4aa725c10addfb3bbfceda90f",
+        "dblp": "conf/sigdial/ChenSG15",
+        "acl": "W15-4653",
+        "mag": "2251221343",
+        "doi": "10.18653/v1/w15-4653",
+        "corpusid": "2109507"
+      },
+      "cited_by_count": 13,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://www.aclweb.org/anthology/W15-4653.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/b94cb444cf34b9f4aa725c10addfb3bbfceda90f",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1007/s11704-015-5209-4",
+      "title": "Evolvable dialogue state tracking for statistical dialogue management",
+      "year": 2015,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Sun",
+          "external_ids": {
+            "semantic_scholar": "49871029"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Qizhe Xie",
+          "external_ids": {
+            "semantic_scholar": "1912046"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Frontiers of Computer Science",
+      "external_ids": {
+        "semantic_scholar": "cd9f304dcac64c105259b0dc7de2b8334ea7a6c7",
+        "mag": "2286478544",
+        "dblp": "journals/fcsc/YuCSXZ16",
+        "doi": "10.1007/s11704-015-5209-4",
+        "corpusid": "3402565"
+      },
+      "cited_by_count": 3,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/cd9f304dcac64c105259b0dc7de2b8334ea7a6c7",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.1109/slt.2014.7078596",
+      "title": "A generalized rule based tracker for dialogue state tracking",
+      "year": 2014,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Kai Sun",
+          "external_ids": {
+            "semantic_scholar": "49871029"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Spoken Language Technology Workshop",
+      "external_ids": {
+        "semantic_scholar": "141c5952fcc61d96af6ef03db3a26da8bcc05c4d",
+        "dblp": "conf/slt/SunCZY14",
+        "mag": "1986362700",
+        "doi": "10.1109/slt.2014.7078596",
+        "corpusid": "6355073"
+      },
+      "cited_by_count": 51,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/141c5952fcc61d96af6ef03db3a26da8bcc05c4d",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.1109/slt.2014.7078597",
+      "title": "Semantic parser enhancement for dialogue domain extension with little data",
+      "year": 2014,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Sun",
+          "external_ids": {
+            "semantic_scholar": "49871029"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Da Zheng",
+          "external_ids": {
+            "semantic_scholar": "2055037297"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Spoken Language Technology Workshop",
+      "external_ids": {
+        "semantic_scholar": "3d8af11c3ac45f697a35770cec17f4505df96fad",
+        "mag": "2044704181",
+        "dblp": "conf/slt/ZhuCSZY14",
+        "doi": "10.1109/slt.2014.7078597",
+        "corpusid": "11667126"
+      },
+      "cited_by_count": 22,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/3d8af11c3ac45f697a35770cec17f4505df96fad",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "semantic_scholar:ae84d99d4eac9113804123c94c748cec1b13a7fe",
+      "title": "Dialogue state tracking in statistical dialogue management (音声) -- (第16回音声言語シンポジウム)",
+      "year": 2014,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": null,
+      "external_ids": {
+        "semantic_scholar": "ae84d99d4eac9113804123c94c748cec1b13a7fe",
+        "mag": "575762845",
+        "corpusid": "61591853"
+      },
+      "cited_by_count": 1,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/ae84d99d4eac9113804123c94c748cec1b13a7fe",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "venue": "Not supplied by this source/query; unknown, not absent in reality.",
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "semantic_scholar:c5e62115ba93b5042b0db1eb6eeb5561cee42cee",
+      "title": "Cognitive Technology in Task-Oriented Dialogue Systems – Concepts , Advances and Future",
+      "year": 2014,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Bo Chen",
+          "external_ids": {
+            "semantic_scholar": "2052927137"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Sun",
+          "external_ids": {
+            "semantic_scholar": "49871029"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": null,
+      "external_ids": {
+        "semantic_scholar": "c5e62115ba93b5042b0db1eb6eeb5561cee42cee",
+        "corpusid": "16374757"
+      },
+      "cited_by_count": 11,
+      "abstract": null,
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/c5e62115ba93b5042b0db1eb6eeb5561cee42cee",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "venue": "Not supplied by this source/query; unknown, not absent in reality.",
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality.",
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.3115/v1/w14-4343",
+      "title": "The SJTU System for Dialog State Tracking Challenge 2",
+      "year": 2014,
+      "publication_date": null,
+      "publication_date_precision": null,
+      "authors": [
+        {
+          "name": "Kai Sun",
+          "external_ids": {
+            "semantic_scholar": "49871029"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "semantic_scholar": "1390833791"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Su Zhu",
+          "external_ids": {
+            "semantic_scholar": "144110100"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "semantic_scholar": "1736727"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "SIGDIAL Conference",
+      "external_ids": {
+        "semantic_scholar": "f56f21818fe8dd91352e14b612df40b15f177d38",
+        "acl": "W14-4343",
+        "dblp": "conf/sigdial/SunCZY14",
+        "mag": "2250456405",
+        "doi": "10.3115/v1/w14-4343",
+        "corpusid": "2502837"
+      },
+      "cited_by_count": 61,
+      "abstract": null,
+      "full_text_candidates": [
+        "https://aclanthology.org/W14-4343.pdf"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/f56f21818fe8dd91352e14b612df40b15f177d38",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "abstract": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date": "Not supplied by this source/query; unknown, not absent in reality.",
+        "publication_date_precision": "Not supplied by this source/query; unknown, not absent in reality."
+      }
+    },
+    {
+      "paper_id": "doi:10.1109/taslpro.2026.3705693",
+      "title": "Pacer: Blockwise Pre-Verification for Speculative Decoding With Adaptive Length",
+      "year": 2026,
+      "publication_date": "2026-01-01",
+      "publication_date_precision": "year",
+      "authors": [
+        {
+          "name": "Situo Zhang",
+          "external_ids": {
+            "openalex": "A5033698712"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Yifan Zhang",
+          "external_ids": {
+            "openalex": "A5139066067"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Zichen Zhu",
+          "external_ids": {
+            "openalex": "A5134751377"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Hankun Wang",
+          "external_ids": {
+            "openalex": "A5139065145"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Da Ma",
+          "external_ids": {
+            "openalex": "A5102372019"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Danyang Zhang",
+          "external_ids": {
+            "openalex": "A5006958895"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "openalex": "A5139072221"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "openalex": "A5043098653"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        }
+      ],
+      "venue": "IEEE Transactions on Audio Speech and Language Processing",
+      "external_ids": {
+        "openalex": "W7165518657",
+        "doi": "10.1109/taslpro.2026.3705693",
+        "arxiv": "2602.01274"
+      },
+      "cited_by_count": 3,
+      "abstract": "Speculative decoding (SD) is a powerful technique for accelerating the inference process of large language models (LLMs) without sacrificing accuracy. Typically, SD employs a small draft model to generate a fixed number of draft tokens, which are then verified in parallel by the target model. However, our experiments reveal that the optimal draft length varies significantly across different decoding steps. This variation suggests that using a fixed draft length limits the potential for further improvements in decoding speed. To address this challenge, we proposePacer, a novel approach that dynamically controls draft length using a lightweight, trainable pre-verification layer. This layer pre-verifies draft tokens blockwise before they are sent to the target model, allowing the draft model to stop token generation if the blockwise pre-verification fails. We implementPaceron multiple SD model pairs and evaluate its performance across various benchmarks. Our results demonstrate thatPacerachieves up to$2.66\\times$Speedup over autoregressive decoding and consistently outperforms standard speculative decoding. Furthermore,Pacerachieves up to$3.09\\times$speedup when integrated with Ouroboros and up to$3.93\\times$when combined with EAGLE-2, demonstrating the compatibility of our method.",
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2602.01274",
+        "http://arxiv.org/abs/2602.01274"
+      ],
+      "sources": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7165518657",
+          "retrieved_at": "2026-12-05T08:48:20.672144Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {}
+    },
+    {
+      "paper_id": "doi:10.1109/taslpro.2025.3542294",
+      "title": "EveMRC: Two-Stage Bidirectional Evidence Modeling for Multi-Choice Machine Reading Comprehension",
+      "year": 2025,
+      "publication_date": "2025-01-01",
+      "publication_date_precision": "year",
+      "authors": [
+        {
+          "name": "Hongshen Xu",
+          "external_ids": {
+            "openalex": "A5100574387"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {},
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Liangtai Sun",
+          "external_ids": {
+            "openalex": "A5111220718"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "openalex": "A5033252354"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Da Ma",
+          "external_ids": {
+            "openalex": "A5102372019"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "openalex": "A5043098653"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        }
+      ],
+      "venue": "IEEE Transactions on Audio Speech and Language Processing",
+      "external_ids": {
+        "openalex": "W4407575001",
+        "doi": "10.1109/taslpro.2025.3542294"
+      },
+      "cited_by_count": 1,
+      "abstract": "Machine Reading Comprehension (MRC) requires a machine to answer questions after reading and comprehending the given documents. Multi-choice MRC is one of the most studied MRC tasks due to the convenience of evaluation and the diversity of question types. However, the interpretability of multi-choice MRC, especially in evidence extraction, remains underexplored because a correct answer may be derived by eliminating incorrect options rather than being supported by positive evidence. In this work, we propose a bidirectional evidence modeling framework, EveMRC, to enhance the explainability of Multi-choice MRC systems. Compared to previous works, our framework exclusively addresses the problem of bidirectional evidence selection, which not only selects positive evidence for the right answer but also selects negative evidence for wrong answers. The bidirectional evidence can also facilitate model decisions by incorporating it into a competition process. To avoid the high annotation cost of bidirectional evidence, our framework utilizes a novel weakly-supervised pipeline to train the evidence selector. Experimental results on four multi-choice MRC datasets demonstrate the effectiveness of our framework, which not only enhances the explainability of MRC systems but also improves their overall performance.",
+      "full_text_candidates": [],
+      "sources": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4407575001",
+          "retrieved_at": "2026-12-05T08:38:32.193949Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {
+        "full_text_candidates": "No public full-text link supplied; B may search for other versions."
+      }
+    },
+    {
+      "paper_id": "doi:10.1145/3616855.3635753",
+      "title": "Hierarchical Multimodal Pre-training for Visually Rich Webpage Understanding",
+      "year": 2024,
+      "publication_date": "2024-03-04",
+      "publication_date_precision": "day",
+      "authors": [
+        {
+          "name": "Hongshen Xu",
+          "external_ids": {
+            "openalex": "A5100574387"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Lu Chen",
+          "external_ids": {
+            "openalex": "A5100605093"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Zihan Zhao",
+          "external_ids": {},
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Da Ma",
+          "external_ids": {
+            "openalex": "A5102372019"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Ruisheng Cao",
+          "external_ids": {
+            "openalex": "A5033252354"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Zichen Zhu",
+          "external_ids": {
+            "openalex": "A5067207088"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        },
+        {
+          "name": "Kai Yu",
+          "external_ids": {
+            "openalex": "A5043098653"
+          },
+          "institutions": [
+            "Shanghai Jiao Tong University"
+          ]
+        }
+      ],
+      "venue": "ACM International Conference on Web Search and Data Mining (WSDM)",
+      "external_ids": {
+        "openalex": "W4392384696",
+        "doi": "10.1145/3616855.3635753",
+        "arxiv": "2402.18262"
+      },
+      "cited_by_count": 12,
+      "abstract": "The growing prevalence of visually rich documents, such as webpages and scanned/digital-born documents (images, PDFs, etc.), has led to increased interest in automatic document understanding and information extraction across academia and industry. Although various document modalities, including image, text, layout, and structure, facilitate human information retrieval, the interconnected nature of these modalities presents challenges for neural networks. In this paper, we introduce WebLM, a multimodal pre-training network designed to address the limitations of solely modeling text and structure modalities of HTML in webpages. Instead of processing document images as unified natural images, WebLM integrates the hierarchical structure of document images to enhance the understanding of markup-language-based documents. Additionally, we propose several pre-training tasks to model the interaction among text, structure, and image modalities effectively. Empirical results demonstrate that the pre-trained WebLM significantly surpasses previous state-of-the-art pre-trained models across several webpage understanding tasks. The pre-trained models and code are available at https://github.com/X-LANCE/weblm.",
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2402.18262",
+        "http://arxiv.org/abs/2402.18262"
+      ],
+      "sources": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4392384696",
+          "retrieved_at": "2026-12-05T08:38:32.563568Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": null,
+      "contribution": null,
+      "missing_metadata": {}
+    }
+  ]
+}

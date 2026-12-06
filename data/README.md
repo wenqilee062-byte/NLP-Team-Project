@@ -1,25 +1,52 @@
 # 成员 A 数据交接
 
-正式交接版本：[`20261205-enhanced`](./20261205-enhanced/)。B/C 使用该目录同一 `run_id` 的三个核心 JSON；不得把三个策略各分配一份深读预算。
+更新日期：2026-12-06。**唯一正式交付版本为 [`20261206-enriched`](./20261206-enriched/)，B 从[交接包 README](../handoff/20261206-member-b/README.md)开始。** 正式版本 `run_id=20261206-enriched`，其 manifest/lineage 中 `source_run_id=20261205-enhanced`；首轮冻结目录保持原样。补全没有改变原 177 条关系的顺序、ID、80 条候选或 30 条深读选择标记。
+
+## 正式数据与 B 交接包
 
 - `scholar.json`：陈露身份、ORCID、平台冲突及来源。
 - `representative_papers.json`：四篇团队已确认作品及具体贡献。
-- `citing_papers.json`：`data` 是目标 `paper_id` 到引用记录数组的映射。177 条发现关系全部保留；其中 `candidate_selected=true` 共 80 条，`selected_for_deep_read=true` 共 30 条。后者是 B 的唯一正式阅读队列，10/10/5/5 分配。
+- `citing_papers.json`：`data` 是目标 `paper_id` 到引用记录数组的映射。177 条发现关系全部保留；`candidate_selected=true` 共 80 条，`selected_for_deep_read=true` 共 30 条，按 LGESQL/StateNet/Schema-Guided/ShadowGNN 的 10/10/5/5 分配。
 - `publication_records.json`：69 条部分发表候选，未声称完整或全部人工核验。
-- `coverage.json`、`review_queue.json`、`retrieval_log.json`、`http_events.json`、`source_snapshots.json`、`run_config.json`、`manifest.json`：统计、未知、原始响应、检索过程与运行条件。
+- `lineage.json`、`quality.json`、`metadata_changes.json`、`chronology_reviews.json`：父运行与输入哈希、补全前后质量、具体变化和有来源的日期核对。
+- `coverage.json`、`review_queue.json`、`retrieval_log.json`、`http_events.json`、`source_snapshots.json`、`run_config.json`、`manifest.json`：统计、未知、来源响应、检索过程与运行条件。
 
-`relation_status=database_confirmed` 仅表示引用图或显式参考文献关系确认；`chronological_order` 另记时间是否已知。正文语义、引用者头衔、自引/共同作者关系仍由 B 核查。全文链接不等于下载成功，深读名额不等于已读篇数。
+交接包 `handoff/20261206-member-b` 保留正式版本的 run_id，含学者、代表作、30 条关系的 `reading_queue.json`、LGESQL 原深读顺序前 5 条的 `pilot_queue.json` 和 30 条待回传 `review_template.json`。pilot 是 30 条的子集，不额外分配 5 条。30 条关系按 `citing_id` 跨目标去重为 29 个论文记录 ID，不能写成 30 篇独立论文或独立团队。
 
-baseline、multisource 两目录是相同冻结来源的离线回放，enhanced 是联网加缓存运行。比较统计见 [`comparison.json`](./comparison.json)，共有响应哈希核对见 [`source_audit.json`](./source_audit.json)。不能把它们的耗时当作同条件速度测评。
+B 将模板复制为 `review_results.json` 后填写，保留 `(target_paper_id, citing_id)` 联合主键和来源 run_id。同一引用论文对应不同代表作时仍保留不同关系。模板工作进度 `status=not_started`，`labels=null`、`check_status=null`，`include_in_main`、证据、原文、页码与 URL 均为 null；这不是负向或应排除判断。**B/C 尚未实际消费验收。**
 
-`http-cache/` 是本轮所需的 29 份公开响应，保留原始抓取时间，不含 API Key。使用已经安装的项目环境，可在不联网的情况下复跑：
+根据正式版本的 [quality.json](./20261206-enriched/quality.json)：80 条候选的缺摘要数 33→6、缺全文链接数 2→0、时间顺序未知数 2→1；30 条深读对应为 14→2、0→0、1→0。PICARD 的官方 ACL 出版月 2021-11 晚于 LGESQL 的 2021-08，arXiv v1 提交时间另作支持；该核对只解决时间顺序。
+
+`relation_status=database_confirmed` 仅表示引用图或显式参考文献关系确认；正文语义、引用者头衔、自引/共同作者关系仍由 B 核查。全文链接不等于下载成功，深读名额不等于已读篇数；C 分别统计关系、唯一论文记录和实际完成数量。
+
+## 分页实验与运行审计
+
+[`20261206-paged-experiment`](./20261206-paged-experiment/) 是 `run_role=experiment` 的离线冻结复现：0 次网络尝试、35 次缓存命中，状态为 `experiment_completed`。原真实分页运行另有 12 次网络尝试、27 次缓存命中，其中 OpenAlex 入引分页为 8 次请求。四篇取得的 OpenAlex 来源记录分别为 268/160/167/79 条，分页数为 3/2/2/1，均记录 `exhausted`；它表示本次平台响应范围取尽，不代表全网引用完整。
+
+配置 [`chen_lu_paged.toml`](../configs/chen_lu_paged.toml) 将 OpenAlex 每目标发现上限设为 500，S2 仍取最多 20 条，合并后最终候选和深读额度仍为 80/30。[同快照发现深度对照](./20261206-discovery-depth-comparison.json)只改变 OpenAlex 前 20 条与完整已保存分页结果，其他来源响应固定：发现关系 177→682、数据库确认关系 168→671；候选 ID 更替 58、深读 ID 更替 22，候选更替至少含 1 处版本别名，2026 年候选 13→35。这反映发现深度和排序偏置，不能当作语义收益或自动替换正式阅读队列；交接接口拒绝实验 run。
+
+[第二轮运行审计](./20261206-round2-audit.json)区分真实运行、离线冻结及补全探查。正式补全运行计 1 次网络尝试、2 次缓存命中，前期探查的 2 次网络尝试单独记录。真实分页与冻结版的 29 个成功操作响应 payload 一致；引用记录的 `retrieved_at` 存在毫秒级差异，来自实际响应时间与缓存写入时间，其余字段一致，不能称整个文件字节完全相同。原真实分页 manifest 的历史 status 原文保留，判断实验用途同时依据 `run_role=experiment`。
+
+## 缓存与复现
+
+[`http-cache-round2/`](./http-cache-round2/) 包含第二轮所需的 36 份公开成功响应，约 15.5 MB，不含 API key。使用已经安装的项目环境，在项目根目录离线复现到新目录：
+
+```powershell
+.venv\Scripts\python.exe -m scholar_a refine --source data/20261205-enhanced --config configs/chen_lu.toml --chronology configs/chronology_reviews.json --offline --cache-dir data/http-cache-round2 --output runs/replay-enriched
+.venv\Scripts\python.exe -m scholar_a validate runs/replay-enriched
+.venv\Scripts\python.exe -m scholar_a run --config configs/chen_lu_paged.toml --mode full --strategy enhanced --offline --cache-dir data/http-cache-round2 --output runs/replay-paged-experiment
+.venv\Scripts\python.exe -m scholar_a handoff --source data/20261206-enriched --output handoff/member-b-reexport
+```
+
+每次换一个尚不存在的 `--output` 目录。来源接口失败没有成功缓存，回放可以记录 `offline_cache_miss` 并保留未知；不能补造成功响应或据此推断无引用。已有交接包可直接供 B 消费，无需重复导出。
+
+## 首轮历史数据
+
+`20261205-baseline`、`20261205-multisource` 是相同冻结来源的离线回放，`20261205-enhanced` 是联网加缓存运行。比较统计见 [`comparison.json`](./comparison.json)，共有响应哈希核对见 [`source_audit.json`](./source_audit.json)；不能把耗时当作同条件速度测评。`http-cache/` 保留首轮 29 份公开响应和原始抓取时间，首轮目录与报告继续作为历史证据。
 
 ```powershell
 .venv\Scripts\python.exe -m scholar_a run --config configs/chen_lu.toml --mode full --strategy enhanced --offline --cache-dir data/http-cache --output runs/replay-enhanced
-.venv\Scripts\python.exe -m scholar_a validate data/20261205-enhanced
 .venv\Scripts\python.exe scripts/compare_runs.py --baseline data/20261205-baseline --multisource data/20261205-multisource --enhanced data/20261205-enhanced --output runs/comparison.json
 ```
 
-每次换一个尚不存在的 `--output` 目录。原先失败的 S2 单篇查询没有成功缓存，回放时会记录 `offline_cache_miss`，随后通过已核对的作者作品列表继续完成；这不是补造成功响应。原始联网失败仍见 enhanced 的日志。
-
-详细结论见[四篇比较报告](../docs/成员A首轮运行与四篇比较报告.md)，环境安装与 Key 获取见[运行说明](../docs/运行与API配置说明.md)。元数据来自 OpenAlex、Semantic Scholar、ORCID 与 Crossref，具体来源和时间随记录保留；这些文件不包含全文核查结论。
+本轮全套测试 226 项通过；工程测试不能替代 B/C 消费验收或正文语义评测。详见[首轮四篇比较报告](../docs/成员A首轮运行与四篇比较报告.md)、[第二轮推进与交接报告](../docs/成员A第二轮推进与交接报告.md)及[运行说明](../docs/运行与API配置说明.md)。元数据来自 OpenAlex、Semantic Scholar、ORCID 与 Crossref，来源和时间随记录保留；这些文件不包含全文核查结论。

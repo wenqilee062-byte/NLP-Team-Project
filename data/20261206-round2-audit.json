@@ -1,0 +1,1442 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-round2-audit",
+  "created_at": "2026-12-06T07:50:14.301443+00:00",
+  "data": {
+    "collection_date": "2026-12-06",
+    "cutoff_date": "2026-12-05",
+    "scope": "Member A round 2: metadata refinement and bounded discovery-depth experiment; no semantic review.",
+    "live_execution_evidence": {
+      "runs/20261206-refine-pilot": {
+        "manifest": {
+          "schema_version": "0.1",
+          "run_id": "20261206-refine-pilot",
+          "created_at": "2026-12-06T07:40:38.062172Z",
+          "data": {
+            "mode": "full",
+            "strategy": "enhanced",
+            "cutoff_date": "2026-12-05",
+            "offline": false,
+            "identity_status": "verified",
+            "representatives": 4,
+            "representative_selection_status": "team_confirmed",
+            "total_deep_read_limit": 30,
+            "per_target_deep_read_limits": {
+              "doi:10.18653/v1/2021.acl-long.198": 10,
+              "doi:10.18653/v1/d18-1299": 10,
+              "doi:10.1609/aaai.v34i05.6250": 5,
+              "doi:10.18653/v1/2021.naacl-main.441": 5
+            },
+            "candidate_selected": 80,
+            "selected_for_deep_read": 30,
+            "network_attempts": 2,
+            "cache_hits": 0,
+            "duration_seconds": 2.217,
+            "request_budget": 80,
+            "time_budget_seconds": 600,
+            "issues": 1,
+            "llm_calls": 0,
+            "paid_model_cost": 0,
+            "status": "ready_for_metadata_handoff",
+            "limitations": [
+              "Metadata candidates only: citation intent, full text and citer honors belong to B.",
+              "A declared relation is database-confirmed, not a full-text-confirmed positive citation.",
+              "Known seed papers are development inputs, not an independent evaluation set.",
+              "Publication/profile and candidate-pool coverage is bounded and source-specific."
+            ],
+            "source_run_id": "20261205-enhanced",
+            "run_role": "delivery",
+            "operation": "metadata_refinement",
+            "queue_policy": "Preserved parent IDs, ordering and 80/30 flags; no new reading allocation.",
+            "metadata_changes": 29
+          }
+        },
+        "retrieval_log": {
+          "schema_version": "0.1",
+          "run_id": "20261206-refine-pilot",
+          "created_at": "2026-12-06T07:40:38.062172Z",
+          "data": [
+            {
+              "operation_id": "A0001",
+              "operation": "enrich_openalex_batch",
+              "target": null,
+              "trigger": "Fill selected queue metadata gaps, prioritizing the 30 allocated reading relations",
+              "time": "2026-12-06T07:40:38.062172+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 2
+            }
+          ]
+        },
+        "http_events": {
+          "schema_version": "0.1",
+          "run_id": "20261206-refine-pilot",
+          "created_at": "2026-12-06T07:40:38.062172Z",
+          "data": [
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=doi%3A%22https%3A%2F%2Fdoi.org%2F10.3390%2Fbdcc10080258%22%7C%22https%3A%2F%2Fdoi.org%2F10.70267%2Fcai.v3n6.261276%22%7C%22https%3A%2F%2Fdoi.org%2F10.1016%2Fj.autcon.2026.107064%22%7C%22https%3A%2F%2Fdoi.org%2F10.65091%2Ficicset.v3i1.104%22%7C%22https%3A%2F%2Fdoi.org%2F10.1002%2Fhpm.70106%22%7C%22https%3A%2F%2Fdoi.org%2F10.5210%2Fdad.2025.305%22%7C%22https%3A%2F%2Fdoi.org%2F10.1145%2F3676956%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2302.08220%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2307.09021%22%7C%22https%3A%2F%2Fdoi.org%2F10.32473%2Fflairs.36%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Fictai66417.2025.00172%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Fickg63256.2024.00030%22%7C%22https%3A%2F%2Fdoi.org%2F10.62762%2Ftacs.2025.497935%22%7C%22https%3A%2F%2Fdoi.org%2F10.1145%2F3847445.3847476%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Felectronics15215003%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2603.10367%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2605.04449%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2Fs10618-024-01039-6%22%7C%22https%3A%2F%2Fdoi.org%2F10.1016%2Fj.knosys.2024.112754%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Felectronics13183587%22%7C%22https%3A%2F%2Fdoi.org%2F10.1145%2F3675166%22%7C%22https%3A%2F%2Fdoi.org%2F10.1038%2Fs41598-026-47693-2%22%7C%22https%3A%2F%2Fdoi.org%2F10.5120%2Fijcaff3006d1ef8e%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2026.findings-eacl.134%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficde65706.2026.00267%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficmla61862.2024.00119%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Fapp142210359%22%7C%22https%3A%2F%2Fdoi.org%2F10.14778%2F3750601.3750629%22&page=1&per_page=100",
+              "timestamp": "2026-12-06T07:40:38.062172Z",
+              "attempt": 1,
+              "request_count": 1
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=doi%3A%22https%3A%2F%2Fdoi.org%2F10.3390%2Fbdcc10080258%22%7C%22https%3A%2F%2Fdoi.org%2F10.70267%2Fcai.v3n6.261276%22%7C%22https%3A%2F%2Fdoi.org%2F10.1016%2Fj.autcon.2026.107064%22%7C%22https%3A%2F%2Fdoi.org%2F10.65091%2Ficicset.v3i1.104%22%7C%22https%3A%2F%2Fdoi.org%2F10.1002%2Fhpm.70106%22%7C%22https%3A%2F%2Fdoi.org%2F10.5210%2Fdad.2025.305%22%7C%22https%3A%2F%2Fdoi.org%2F10.1145%2F3676956%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2302.08220%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2307.09021%22%7C%22https%3A%2F%2Fdoi.org%2F10.32473%2Fflairs.36%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Fictai66417.2025.00172%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Fickg63256.2024.00030%22%7C%22https%3A%2F%2Fdoi.org%2F10.62762%2Ftacs.2025.497935%22%7C%22https%3A%2F%2Fdoi.org%2F10.1145%2F3847445.3847476%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Felectronics15215003%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2603.10367%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2605.04449%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2Fs10618-024-01039-6%22%7C%22https%3A%2F%2Fdoi.org%2F10.1016%2Fj.knosys.2024.112754%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Felectronics13183587%22%7C%22https%3A%2F%2Fdoi.org%2F10.1145%2F3675166%22%7C%22https%3A%2F%2Fdoi.org%2F10.1038%2Fs41598-026-47693-2%22%7C%22https%3A%2F%2Fdoi.org%2F10.5120%2Fijcaff3006d1ef8e%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2026.findings-eacl.134%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficde65706.2026.00267%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficmla61862.2024.00119%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Fapp142210359%22%7C%22https%3A%2F%2Fdoi.org%2F10.14778%2F3750601.3750629%22&page=1&per_page=100",
+              "timestamp": "2026-12-06T07:40:39.389998Z",
+              "status_code": 200,
+              "attempt": 1,
+              "elapsed_seconds": 1.3280000000086147
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=ids.openalex%3AW3200285169%7CW4327640211%7CW3161207330%7CW3088273075%7CW3174921180%7CW4388551928&page=1&per_page=100",
+              "timestamp": "2026-12-06T07:40:39.653174Z",
+              "attempt": 1,
+              "request_count": 2
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=ids.openalex%3AW3200285169%7CW4327640211%7CW3161207330%7CW3088273075%7CW3174921180%7CW4388551928&page=1&per_page=100",
+              "timestamp": "2026-12-06T07:40:40.189928Z",
+              "status_code": 200,
+              "attempt": 1,
+              "elapsed_seconds": 0.5470000000204891
+            }
+          ]
+        }
+      },
+      "runs/20261206-paged-pilot": {
+        "manifest": {
+          "schema_version": "0.1",
+          "run_id": "20261206-paged-pilot",
+          "created_at": "2026-12-06T07:40:59.887738Z",
+          "data": {
+            "mode": "full",
+            "strategy": "enhanced",
+            "cutoff_date": "2026-12-05",
+            "run_role": "experiment",
+            "discovery_limit_per_target": 500,
+            "offline": false,
+            "identity_status": "verified",
+            "representatives": 4,
+            "representative_selection_status": "team_confirmed",
+            "total_deep_read_limit": 30,
+            "per_target_deep_read_limits": {
+              "doi:10.18653/v1/2021.acl-long.198": 10,
+              "doi:10.18653/v1/d18-1299": 10,
+              "doi:10.1609/aaai.v34i05.6250": 5,
+              "doi:10.18653/v1/2021.naacl-main.441": 5
+            },
+            "candidate_selected": 80,
+            "selected_for_deep_read": 30,
+            "network_attempts": 12,
+            "cache_hits": 27,
+            "duration_seconds": 28.995,
+            "request_budget": 80,
+            "time_budget_seconds": 600,
+            "issues": 13,
+            "llm_calls": 0,
+            "paid_model_cost": 0,
+            "status": "ready_for_metadata_handoff",
+            "limitations": [
+              "Metadata candidates only: citation intent, full text and citer honors belong to B.",
+              "A declared relation is database-confirmed, not a full-text-confirmed positive citation.",
+              "Known seed papers are development inputs, not an independent evaluation set.",
+              "Publication/profile and candidate-pool coverage is bounded and source-specific."
+            ]
+          }
+        },
+        "retrieval_log": {
+          "schema_version": "0.1",
+          "run_id": "20261206-paged-pilot",
+          "created_at": "2026-12-06T07:40:59.887738Z",
+          "data": [
+            {
+              "operation_id": "A0001",
+              "operation": "anchor_openalex_10.18653/v1/2021.acl-long.198",
+              "target": "10.18653/v1/2021.acl-long.198",
+              "trigger": "Resolve known publisher DOI and independently match target author",
+              "time": "2026-12-06T07:40:59.887738+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0002",
+              "operation": "anchor_semantic_scholar_10.18653/v1/2021.acl-long.198",
+              "target": "10.18653/v1/2021.acl-long.198",
+              "trigger": "Resolve known publisher DOI and independently match target author",
+              "time": "2026-12-06T07:40:59.903797+00:00",
+              "citation_direction": null,
+              "status": "failed",
+              "error_code": "http_429",
+              "message": "Source returned HTTP 429",
+              "network_attempts": 4
+            },
+            {
+              "operation_id": "A0003",
+              "operation": "anchor_openalex_10.18653/v1/D18-1299",
+              "target": "10.18653/v1/D18-1299",
+              "trigger": "Resolve known publisher DOI and independently match target author",
+              "time": "2026-12-06T07:41:08.376713+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0004",
+              "operation": "anchor_semantic_scholar_10.18653/v1/D18-1299",
+              "target": "10.18653/v1/D18-1299",
+              "trigger": "Resolve known publisher DOI and independently match target author",
+              "time": "2026-12-06T07:41:08.387738+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0005",
+              "operation": "orcid_identity",
+              "target": null,
+              "trigger": "User requires an ORCID linked to SJTU and target papers",
+              "time": "2026-12-06T07:41:08.389201+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0006",
+              "operation": "publisher_identity",
+              "target": null,
+              "trigger": "Cross-check the same named author's ORCID and SJTU affiliation in publisher metadata",
+              "time": "2026-12-06T07:41:08.389201+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0007",
+              "operation": "identity_gap_author_publications",
+              "target": null,
+              "trigger": "Anchor singleton lookups failed: cross-check the candidate profile against both exact anchor DOIs and authorships",
+              "time": "2026-12-06T07:41:08.391747+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0008",
+              "operation": "author_publications_semantic_scholar",
+              "target": null,
+              "trigger": "Harvest candidate publications from the profile cross-checked against both publisher anchors",
+              "time": "2026-12-06T07:41:08.391747+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0009",
+              "operation": "orcid_work_openalex_10.1109/taslpro.2026.3705693",
+              "target": null,
+              "trigger": "Supplement publication candidates using a verified ORCID's public DOI list",
+              "time": "2026-12-06T07:41:08.403957+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0010",
+              "operation": "orcid_work_openalex_10.1016/j.aiopen.2025.04.001",
+              "target": null,
+              "trigger": "Supplement publication candidates using a verified ORCID's public DOI list",
+              "time": "2026-12-06T07:41:08.403957+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0011",
+              "operation": "orcid_work_openalex_10.1109/taslpro.2025.3542294",
+              "target": null,
+              "trigger": "Supplement publication candidates using a verified ORCID's public DOI list",
+              "time": "2026-12-06T07:41:08.403957+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0012",
+              "operation": "orcid_work_openalex_10.1145/3616855.3635753",
+              "target": null,
+              "trigger": "Supplement publication candidates using a verified ORCID's public DOI list",
+              "time": "2026-12-06T07:41:08.403957+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0013",
+              "operation": "orcid_work_openalex_10.1109/tpami.2023.3298895",
+              "target": null,
+              "trigger": "Supplement publication candidates using a verified ORCID's public DOI list",
+              "time": "2026-12-06T07:41:08.403957+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0014",
+              "operation": "orcid_work_openalex_10.1109/taslp.2019.2919872",
+              "target": null,
+              "trigger": "Supplement publication candidates using a verified ORCID's public DOI list",
+              "time": "2026-12-06T07:41:08.403957+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0015",
+              "operation": "team_selected_representative_10.1609/aaai.v34i05.6250",
+              "target": "10.1609/aaai.v34i05.6250",
+              "trigger": "Resolve a team-confirmed representative DOI and verify target authorship",
+              "time": "2026-12-06T07:41:08.553248+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0016",
+              "operation": "team_selected_representative_10.18653/v1/2021.naacl-main.441",
+              "target": "10.18653/v1/2021.naacl-main.441",
+              "trigger": "Resolve a team-confirmed representative DOI and verify target authorship",
+              "time": "2026-12-06T07:41:08.610796+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0017",
+              "operation": "citing_openalex_doi:10.18653/v1/2021.acl-long.198",
+              "target": "doi:10.18653/v1/2021.acl-long.198",
+              "trigger": "Bounded incoming citation harvest; final candidate/deep-read limits are separate",
+              "time": "2026-12-06T07:41:08.676908+00:00",
+              "citation_direction": "incoming",
+              "status": "ok",
+              "network_attempts": 3
+            },
+            {
+              "operation_id": "A0018",
+              "operation": "citing_s2_doi:10.18653/v1/2021.acl-long.198",
+              "target": "doi:10.18653/v1/2021.acl-long.198",
+              "trigger": "Complement baseline with a second incoming-citation source",
+              "time": "2026-12-06T07:41:16.153926+00:00",
+              "citation_direction": "incoming",
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0019",
+              "operation": "search_openalex_doi:10.18653/v1/2021.acl-long.198_LGESQL",
+              "target": "doi:10.18653/v1/2021.acl-long.198",
+              "trigger": "PaSa-inspired complementary query; verify edge separately",
+              "time": "2026-12-06T07:41:16.163775+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0020",
+              "operation": "search_openalex_doi:10.18653/v1/2021.acl-long.198_Line Graph Enhanced Text-to-SQL",
+              "target": "doi:10.18653/v1/2021.acl-long.198",
+              "trigger": "PaSa-inspired complementary query; verify edge separately",
+              "time": "2026-12-06T07:41:16.169962+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0021",
+              "operation": "citing_openalex_doi:10.18653/v1/d18-1299",
+              "target": "doi:10.18653/v1/d18-1299",
+              "trigger": "Bounded incoming citation harvest; final candidate/deep-read limits are separate",
+              "time": "2026-12-06T07:41:17.682653+00:00",
+              "citation_direction": "incoming",
+              "status": "ok",
+              "network_attempts": 2
+            },
+            {
+              "operation_id": "A0022",
+              "operation": "citing_s2_doi:10.18653/v1/d18-1299",
+              "target": "doi:10.18653/v1/d18-1299",
+              "trigger": "Complement baseline with a second incoming-citation source",
+              "time": "2026-12-06T07:41:21.446345+00:00",
+              "citation_direction": "incoming",
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0023",
+              "operation": "search_openalex_doi:10.18653/v1/d18-1299_StateNet",
+              "target": "doi:10.18653/v1/d18-1299",
+              "trigger": "PaSa-inspired complementary query; verify edge separately",
+              "time": "2026-12-06T07:41:21.452113+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0024",
+              "operation": "search_openalex_doi:10.18653/v1/d18-1299_Towards Universal Dialogue State Tracking",
+              "target": "doi:10.18653/v1/d18-1299",
+              "trigger": "PaSa-inspired complementary query; verify edge separately",
+              "time": "2026-12-06T07:41:21.461604+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0025",
+              "operation": "citing_openalex_doi:10.1609/aaai.v34i05.6250",
+              "target": "doi:10.1609/aaai.v34i05.6250",
+              "trigger": "Bounded incoming citation harvest; final candidate/deep-read limits are separate",
+              "time": "2026-12-06T07:41:22.135734+00:00",
+              "citation_direction": "incoming",
+              "status": "ok",
+              "network_attempts": 2
+            },
+            {
+              "operation_id": "A0026",
+              "operation": "citing_s2_doi:10.1609/aaai.v34i05.6250",
+              "target": "doi:10.1609/aaai.v34i05.6250",
+              "trigger": "Complement baseline with a second incoming-citation source",
+              "time": "2026-12-06T07:41:25.856613+00:00",
+              "citation_direction": "incoming",
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0027",
+              "operation": "search_openalex_doi:10.1609/aaai.v34i05.6250_Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+              "target": "doi:10.1609/aaai.v34i05.6250",
+              "trigger": "PaSa-inspired complementary query; verify edge separately",
+              "time": "2026-12-06T07:41:25.867074+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0028",
+              "operation": "citing_openalex_doi:10.18653/v1/2021.naacl-main.441",
+              "target": "doi:10.18653/v1/2021.naacl-main.441",
+              "trigger": "Bounded incoming citation harvest; final candidate/deep-read limits are separate",
+              "time": "2026-12-06T07:41:26.391160+00:00",
+              "citation_direction": "incoming",
+              "status": "ok",
+              "network_attempts": 1
+            },
+            {
+              "operation_id": "A0029",
+              "operation": "citing_s2_doi:10.18653/v1/2021.naacl-main.441",
+              "target": "doi:10.18653/v1/2021.naacl-main.441",
+              "trigger": "Complement baseline with a second incoming-citation source",
+              "time": "2026-12-06T07:41:28.259626+00:00",
+              "citation_direction": "incoming",
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0030",
+              "operation": "search_openalex_doi:10.18653/v1/2021.naacl-main.441_ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+              "target": "doi:10.18653/v1/2021.naacl-main.441",
+              "trigger": "PaSa-inspired complementary query; verify edge separately",
+              "time": "2026-12-06T07:41:28.275564+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            }
+          ]
+        },
+        "http_events": {
+          "schema_version": "0.1",
+          "run_id": "20261206-paged-pilot",
+          "created_at": "2026-12-06T07:40:59.887738Z",
+          "data": [
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works/https://doi.org/10.18653/v1/2021.acl-long.198",
+              "timestamp": "2026-12-06T07:40:59.887738Z",
+              "retrieved_at": "2026-12-05T08:34:51.481783Z",
+              "cache_key": "c83d30af7804578125dc36d54e4990c1625a5708f45368c3b0873e58a498967d"
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2F2021.acl-long.198?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+              "timestamp": "2026-12-06T07:40:59.903797Z",
+              "attempt": 1,
+              "request_count": 1
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2F2021.acl-long.198?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+              "timestamp": "2026-12-06T07:41:00.645631Z",
+              "status_code": 429,
+              "attempt": 1,
+              "elapsed_seconds": 0.75
+            },
+            {
+              "event": "wait",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2F2021.acl-long.198?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+              "timestamp": "2026-12-06T07:41:00.645631Z",
+              "reason": "http_retry",
+              "seconds": 1.0
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2F2021.acl-long.198?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+              "timestamp": "2026-12-06T07:41:01.647550Z",
+              "attempt": 2,
+              "request_count": 2
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2F2021.acl-long.198?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+              "timestamp": "2026-12-06T07:41:01.898258Z",
+              "status_code": 429,
+              "attempt": 2,
+              "elapsed_seconds": 0.25
+            },
+            {
+              "event": "wait",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2F2021.acl-long.198?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+              "timestamp": "2026-12-06T07:41:01.898258Z",
+              "reason": "http_retry",
+              "seconds": 2.0
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2F2021.acl-long.198?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+              "timestamp": "2026-12-06T07:41:03.900566Z",
+              "attempt": 3,
+              "request_count": 3
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2F2021.acl-long.198?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+              "timestamp": "2026-12-06T07:41:04.138049Z",
+              "status_code": 429,
+              "attempt": 3,
+              "elapsed_seconds": 0.2340000000258442
+            },
+            {
+              "event": "wait",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2F2021.acl-long.198?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+              "timestamp": "2026-12-06T07:41:04.138049Z",
+              "reason": "http_retry",
+              "seconds": 4.0
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2F2021.acl-long.198?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+              "timestamp": "2026-12-06T07:41:08.140565Z",
+              "attempt": 4,
+              "request_count": 4
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2F2021.acl-long.198?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+              "timestamp": "2026-12-06T07:41:08.376713Z",
+              "status_code": 429,
+              "attempt": 4,
+              "elapsed_seconds": 0.25
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works/https://doi.org/10.18653/v1/D18-1299",
+              "timestamp": "2026-12-06T07:41:08.382562Z",
+              "retrieved_at": "2026-12-05T08:35:05.701949Z",
+              "cache_key": "714dba755b3703144badc82fedf059be2f4bef0f758655a6c7d1aeea491d4e69"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2FD18-1299?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf",
+              "timestamp": "2026-12-06T07:41:08.388692Z",
+              "retrieved_at": "2026-12-05T08:38:28.273717Z",
+              "cache_key": "31ec111a17dbef33e6ef76b5099544b850315b5fb79fe9ce451db50a652eb817"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://pub.orcid.org/v3.0/0000-0001-8687-4806/record",
+              "timestamp": "2026-12-06T07:41:08.389201Z",
+              "retrieved_at": "2026-12-05T08:35:20.940948Z",
+              "cache_key": "8af32221b964fc647287613e96a6dd82a57661879a82dd7c574f1df4b3be02fa"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.crossref.org/works/10.1145/3616855.3635753",
+              "timestamp": "2026-12-06T07:41:08.391747Z",
+              "retrieved_at": "2026-12-05T08:48:19.493314Z",
+              "cache_key": "d9ef8fec96dc28a4a129c03a63652be9b6f5d903af6b1c1a87e70e0ad89baf7c"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/author/1390833791?fields=authorId%2CexternalIds%2Curl%2Cname%2Caffiliations%2Chomepage%2CpaperCount%2CcitationCount%2ChIndex",
+              "timestamp": "2026-12-06T07:41:08.391747Z",
+              "retrieved_at": "2026-12-05T08:30:51.866836Z",
+              "cache_key": "558e1a575f1250466d8caa826fe18574c2e22aafb3c7c4e82049be9bf87b0a6d"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/author/1390833791/papers?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf&limit=100&offset=0",
+              "timestamp": "2026-12-06T07:41:08.391747Z",
+              "retrieved_at": "2026-12-05T08:30:54.316968Z",
+              "cache_key": "97bf154dea7ae42581f1502c4363efc2741ca4131195fe67cc344c8299fac6a7"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/author/1390833791?fields=authorId%2CexternalIds%2Curl%2Cname%2Caffiliations%2Chomepage%2CpaperCount%2CcitationCount%2ChIndex",
+              "timestamp": "2026-12-06T07:41:08.391747Z",
+              "retrieved_at": "2026-12-05T08:30:51.866836Z",
+              "cache_key": "558e1a575f1250466d8caa826fe18574c2e22aafb3c7c4e82049be9bf87b0a6d"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/author/1390833791/papers?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf&limit=100&offset=0",
+              "timestamp": "2026-12-06T07:41:08.403957Z",
+              "retrieved_at": "2026-12-05T08:30:54.316968Z",
+              "cache_key": "97bf154dea7ae42581f1502c4363efc2741ca4131195fe67cc344c8299fac6a7"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works/https://doi.org/10.1109/taslpro.2026.3705693",
+              "timestamp": "2026-12-06T07:41:08.403957Z",
+              "retrieved_at": "2026-12-05T08:48:20.672144Z",
+              "cache_key": "d46199e62b70940168b92fdd58dafcf082265c553dce4e706209f112c8f7f29e"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.aiopen.2025.04.001",
+              "timestamp": "2026-12-06T07:41:08.403957Z",
+              "retrieved_at": "2026-12-05T08:38:31.775909Z",
+              "cache_key": "b9a99f3364fb6b08cc9020f0ad5a52fe3f87709fa6dfa8a4c8ee8ee92634f0c2"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works/https://doi.org/10.1109/taslpro.2025.3542294",
+              "timestamp": "2026-12-06T07:41:08.403957Z",
+              "retrieved_at": "2026-12-05T08:38:32.193949Z",
+              "cache_key": "487fa9dc865fe29ad444801b4762164c81c3be26f34af5b9c40be0e47ae76321"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works/https://doi.org/10.1145/3616855.3635753",
+              "timestamp": "2026-12-06T07:41:08.403957Z",
+              "retrieved_at": "2026-12-05T08:38:32.563568Z",
+              "cache_key": "d37298cbe1e5894d2054281823c1902789682d67330a78bc864eb11143d39f02"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works/https://doi.org/10.1109/tpami.2023.3298895",
+              "timestamp": "2026-12-06T07:41:08.403957Z",
+              "retrieved_at": "2026-12-05T08:38:33.049698Z",
+              "cache_key": "c7adb2ff89c4185dfa2582e0a31026b02fc1175fc80ac5a3029f41acb1349a99"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works/https://doi.org/10.1109/taslp.2019.2919872",
+              "timestamp": "2026-12-06T07:41:08.403957Z",
+              "retrieved_at": "2026-12-05T08:38:33.448502Z",
+              "cache_key": "014fe2cfb8eb468abb1ad229d4a9415e49e5451c44b49a7e73d11305d130ab6d"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works/https://doi.org/10.1609/aaai.v34i05.6250",
+              "timestamp": "2026-12-06T07:41:08.553248Z",
+              "retrieved_at": "2026-12-05T08:38:36.314763Z",
+              "cache_key": "54466e0027c1def7bf46b00b903e9139f8ff9c82959dcd76282bd17246750948"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works/https://doi.org/10.18653/v1/2021.naacl-main.441",
+              "timestamp": "2026-12-06T07:41:08.610796Z",
+              "retrieved_at": "2026-12-05T08:38:34.021616Z",
+              "cache_key": "3a300406f4acf4a2cbf6a2171184b0b17f47d3aa5e24087c733cddbea0376056"
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW3175488485%2Cto_publication_date%3A2026-12-05&page=1&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:08.676908Z",
+              "attempt": 1,
+              "request_count": 5
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW3175488485%2Cto_publication_date%3A2026-12-05&page=1&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:11.386395Z",
+              "status_code": 200,
+              "attempt": 1,
+              "elapsed_seconds": 2.7030000000086147
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW3175488485%2Cto_publication_date%3A2026-12-05&page=2&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:12.320436Z",
+              "attempt": 1,
+              "request_count": 6
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW3175488485%2Cto_publication_date%3A2026-12-05&page=2&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:13.522032Z",
+              "status_code": 200,
+              "attempt": 1,
+              "elapsed_seconds": 1.202999999979511
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW3175488485%2Cto_publication_date%3A2026-12-05&page=3&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:14.386751Z",
+              "attempt": 1,
+              "request_count": 7
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW3175488485%2Cto_publication_date%3A2026-12-05&page=3&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:15.504917Z",
+              "status_code": 200,
+              "attempt": 1,
+              "elapsed_seconds": 1.125
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/50db74aa7e662b640ccbf37788af62cd8af3e930/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+              "timestamp": "2026-12-06T07:41:16.157941Z",
+              "retrieved_at": "2026-12-05T08:41:02.793448Z",
+              "cache_key": "428dbf6c1275bac358ac1b033bb0c1b09bc3519342b27a1ae975104873f3277a"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?page=1&per_page=5&search=LGESQL",
+              "timestamp": "2026-12-06T07:41:16.165783Z",
+              "retrieved_at": "2026-12-05T08:41:03.530367Z",
+              "cache_key": "24cf07488cccb4cd62e7a33fc3f7a763c90c41d3fbfde6b0768f37ea2b538119"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?page=1&per_page=5&search=Line+Graph+Enhanced+Text-to-SQL",
+              "timestamp": "2026-12-06T07:41:16.169962Z",
+              "retrieved_at": "2026-12-05T08:41:04.295511Z",
+              "cache_key": "9c7dc1bc8f3af564f6fd309308ce6605d747cc48fcd2606e0fa5c607fef46e11"
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW2963641152%2Cto_publication_date%3A2026-12-05&page=1&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:17.682653Z",
+              "attempt": 1,
+              "request_count": 8
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW2963641152%2Cto_publication_date%3A2026-12-05&page=1&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:18.903755Z",
+              "status_code": 200,
+              "attempt": 1,
+              "elapsed_seconds": 1.2189999999827705
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW2963641152%2Cto_publication_date%3A2026-12-05&page=2&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:19.821553Z",
+              "attempt": 1,
+              "request_count": 9
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW2963641152%2Cto_publication_date%3A2026-12-05&page=2&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:20.819445Z",
+              "status_code": 200,
+              "attempt": 1,
+              "elapsed_seconds": 1.0
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/92aec98baa6ad60dd137f28b14fbb3aede32c739/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+              "timestamp": "2026-12-06T07:41:21.448354Z",
+              "retrieved_at": "2026-12-05T08:41:05.475354Z",
+              "cache_key": "9a2dc860e146ec1a2043ce221f95941c9ca953536862a253fd4864a680885c85"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?page=1&per_page=5&search=StateNet",
+              "timestamp": "2026-12-06T07:41:21.452113Z",
+              "retrieved_at": "2026-12-05T08:41:06.030539Z",
+              "cache_key": "2d11933626e1819c6c8eb84bc95c398e2232e99d11f6bfae1cdeac34747efb83"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?page=1&per_page=5&search=Towards+Universal+Dialogue+State+Tracking",
+              "timestamp": "2026-12-06T07:41:21.461604Z",
+              "retrieved_at": "2026-12-05T08:41:06.793662Z",
+              "cache_key": "f54f841ae27ba6112500001e3e893c10eb1b64905c6b88b37dd9d5ebfd9cc05e"
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW2998228050%2Cto_publication_date%3A2026-12-05&page=1&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:22.135734Z",
+              "attempt": 1,
+              "request_count": 10
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW2998228050%2Cto_publication_date%3A2026-12-05&page=1&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:23.318256Z",
+              "status_code": 200,
+              "attempt": 1,
+              "elapsed_seconds": 1.187999999994645
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW2998228050%2Cto_publication_date%3A2026-12-05&page=2&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:24.243955Z",
+              "attempt": 1,
+              "request_count": 11
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW2998228050%2Cto_publication_date%3A2026-12-05&page=2&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:25.227940Z",
+              "status_code": 200,
+              "attempt": 1,
+              "elapsed_seconds": 0.9839999999967404
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/713a4babdac190abb2fba619e449105b7f6f0fed/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+              "timestamp": "2026-12-06T07:41:25.856613Z",
+              "retrieved_at": "2026-12-05T08:41:20.741508Z",
+              "cache_key": "802e4d98448825a85bd813c40e39850d57008a93e771c19c9afad050672963c2"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?page=1&per_page=5&search=Schema-Guided+Multi-Domain+Dialogue+State+Tracking+with+Graph+Attention+Neural+Networks",
+              "timestamp": "2026-12-06T07:41:25.867074Z",
+              "retrieved_at": "2026-12-05T08:41:22.065279Z",
+              "cache_key": "4bf81cdb0efa4d1b6749747ce9e721502702535d29e320dbb1fbcae71f0c2451"
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW3170698273%2Cto_publication_date%3A2026-12-05&page=1&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:26.391160Z",
+              "attempt": 1,
+              "request_count": 12
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=cites%3AW3170698273%2Cto_publication_date%3A2026-12-05&page=1&per_page=100&sort=cited_by_count%3Adesc",
+              "timestamp": "2026-12-06T07:41:27.496579Z",
+              "status_code": 200,
+              "attempt": 1,
+              "elapsed_seconds": 1.1099999999860302
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/c114db5f1c38cbe6797bc74ef98072cac71f6cc6/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0",
+              "timestamp": "2026-12-06T07:41:28.259626Z",
+              "retrieved_at": "2026-12-05T08:43:21.961476Z",
+              "cache_key": "a84e6dee7b157409ea4c5a497cc11fa95b471b29f5d88f4261c7fa03734a1ff3"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?page=1&per_page=5&search=ShadowGNN%3A+Graph+Projection+Neural+Network+for+Text-to-SQL+Parser",
+              "timestamp": "2026-12-06T07:41:28.275564Z",
+              "retrieved_at": "2026-12-05T08:41:24.427860Z",
+              "cache_key": "9cba314e3dc03cd7c9aeab41bcc276b69c8a9a53a9bab784b1241ffa2d022484"
+            }
+          ]
+        }
+      },
+      "data/20261206-enriched": {
+        "manifest": {
+          "schema_version": "0.1",
+          "run_id": "20261206-enriched",
+          "created_at": "2026-12-06T07:46:08.177701Z",
+          "data": {
+            "mode": "full",
+            "strategy": "enhanced",
+            "cutoff_date": "2026-12-05",
+            "offline": false,
+            "identity_status": "verified",
+            "representatives": 4,
+            "representative_selection_status": "team_confirmed",
+            "total_deep_read_limit": 30,
+            "per_target_deep_read_limits": {
+              "doi:10.18653/v1/2021.acl-long.198": 10,
+              "doi:10.18653/v1/d18-1299": 10,
+              "doi:10.1609/aaai.v34i05.6250": 5,
+              "doi:10.18653/v1/2021.naacl-main.441": 5
+            },
+            "candidate_selected": 80,
+            "selected_for_deep_read": 30,
+            "network_attempts": 1,
+            "cache_hits": 2,
+            "duration_seconds": 1.11,
+            "request_budget": 80,
+            "time_budget_seconds": 600,
+            "issues": 2,
+            "llm_calls": 0,
+            "paid_model_cost": 0,
+            "status": "ready_for_metadata_handoff",
+            "limitations": [
+              "Metadata candidates only: citation intent, full text and citer honors belong to B.",
+              "A declared relation is database-confirmed, not a full-text-confirmed positive citation.",
+              "Known seed papers are development inputs, not an independent evaluation set.",
+              "Publication/profile and candidate-pool coverage is bounded and source-specific."
+            ],
+            "source_run_id": "20261205-enhanced",
+            "run_role": "delivery",
+            "operation": "metadata_refinement",
+            "queue_policy": "Preserved parent IDs, ordering and 80/30 flags; no new reading allocation.",
+            "metadata_changes": 29
+          }
+        },
+        "retrieval_log": {
+          "schema_version": "0.1",
+          "run_id": "20261206-enriched",
+          "created_at": "2026-12-06T07:46:08.177701Z",
+          "data": [
+            {
+              "operation_id": "A0001",
+              "operation": "enrich_openalex_batch",
+              "target": null,
+              "trigger": "Fill selected queue metadata gaps, prioritizing the 30 allocated reading relations",
+              "time": "2026-12-06T07:46:08.179709+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 0
+            },
+            {
+              "operation_id": "A0002",
+              "operation": "enrich_openalex_preprint_batch",
+              "target": null,
+              "trigger": "Fill remaining abstracts from explicitly linked arXiv versions; keep publisher dates and queue IDs",
+              "time": "2026-12-06T07:46:08.213128+00:00",
+              "citation_direction": null,
+              "status": "ok",
+              "network_attempts": 1
+            }
+          ]
+        },
+        "http_events": {
+          "schema_version": "0.1",
+          "run_id": "20261206-enriched",
+          "created_at": "2026-12-06T07:46:08.177701Z",
+          "data": [
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=doi%3A%22https%3A%2F%2Fdoi.org%2F10.3390%2Fbdcc10080258%22%7C%22https%3A%2F%2Fdoi.org%2F10.70267%2Fcai.v3n6.261276%22%7C%22https%3A%2F%2Fdoi.org%2F10.1016%2Fj.autcon.2026.107064%22%7C%22https%3A%2F%2Fdoi.org%2F10.65091%2Ficicset.v3i1.104%22%7C%22https%3A%2F%2Fdoi.org%2F10.1002%2Fhpm.70106%22%7C%22https%3A%2F%2Fdoi.org%2F10.5210%2Fdad.2025.305%22%7C%22https%3A%2F%2Fdoi.org%2F10.1145%2F3676956%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2302.08220%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2307.09021%22%7C%22https%3A%2F%2Fdoi.org%2F10.32473%2Fflairs.36%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Fictai66417.2025.00172%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Fickg63256.2024.00030%22%7C%22https%3A%2F%2Fdoi.org%2F10.62762%2Ftacs.2025.497935%22%7C%22https%3A%2F%2Fdoi.org%2F10.1145%2F3847445.3847476%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Felectronics15215003%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2603.10367%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2605.04449%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2Fs10618-024-01039-6%22%7C%22https%3A%2F%2Fdoi.org%2F10.1016%2Fj.knosys.2024.112754%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Felectronics13183587%22%7C%22https%3A%2F%2Fdoi.org%2F10.1145%2F3675166%22%7C%22https%3A%2F%2Fdoi.org%2F10.1038%2Fs41598-026-47693-2%22%7C%22https%3A%2F%2Fdoi.org%2F10.5120%2Fijcaff3006d1ef8e%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2026.findings-eacl.134%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficde65706.2026.00267%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficmla61862.2024.00119%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Fapp142210359%22%7C%22https%3A%2F%2Fdoi.org%2F10.14778%2F3750601.3750629%22&page=1&per_page=100",
+              "timestamp": "2026-12-06T07:46:08.190224Z",
+              "retrieved_at": "2026-12-06T07:40:39.578384Z",
+              "cache_key": "3bb384dc3e6fefdfea87712cf6547397efdc2acedbc78125c567bcb31258e0c6"
+            },
+            {
+              "event": "cache_hit",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=ids.openalex%3AW3200285169%7CW4327640211%7CW3161207330%7CW3088273075%7CW3174921180%7CW4388551928&page=1&per_page=100",
+              "timestamp": "2026-12-06T07:46:08.194238Z",
+              "retrieved_at": "2026-12-06T07:40:40.227733Z",
+              "cache_key": "f748fb26bc8891cb44307703324dc68ee629cfeb9a196877c9e222f391792c9b"
+            },
+            {
+              "event": "request",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=doi%3A%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2201.05176%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2105.04387%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2003.07490%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2304.13301%22&page=1&per_page=100",
+              "timestamp": "2026-12-06T07:46:08.215136Z",
+              "attempt": 1,
+              "request_count": 1
+            },
+            {
+              "event": "response",
+              "method": "GET",
+              "url": "https://api.openalex.org/works?filter=doi%3A%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2201.05176%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2105.04387%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2003.07490%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2304.13301%22&page=1&per_page=100",
+              "timestamp": "2026-12-06T07:46:09.230637Z",
+              "status_code": 200,
+              "attempt": 1,
+              "elapsed_seconds": 1.0160000000032596
+            }
+          ]
+        }
+      }
+    },
+    "live_paged_manifest_note": "The preserved pilot manifest predates the status-label fix and says ready_for_metadata_handoff; its run_role=experiment is authoritative. The frozen reproduction uses experiment_completed; neither is an approved delivery queue.",
+    "queue_preservation": {
+      "source_run_id": "20261205-enhanced",
+      "refined_run_id": "20261206-enriched",
+      "all_relation_ids_order_status_selection_preserved": true,
+      "signature_sha256": "e9af692dda546485dc0e9d23c7485d2a151fb0f0a56c046e5505b8853a5d4c4f",
+      "source_citing_file_sha256": "f8c9eb977ad643d2d68510aaa1f08c67cf7390403b9e782065302c79bb37a61a",
+      "refined_citing_file_sha256": "53bce4a011ed8cba44854d2f2acff0078c02a70a802f87b1a3ac5387896130f3"
+    },
+    "paged_reproduction": {
+      "live_run_id": "20261206-paged-pilot",
+      "frozen_run_id": "20261206-paged-experiment",
+      "successful_response_checks": {
+        "anchor_openalex_10.18653/v1/2021.acl-long.198": {
+          "live_sha256": "0d26e4937a3b2623a5df71bc2368766bfd08f9d6cf38b68441d937c94c7a314b",
+          "frozen_sha256": "0d26e4937a3b2623a5df71bc2368766bfd08f9d6cf38b68441d937c94c7a314b",
+          "equal": true
+        },
+        "anchor_openalex_10.18653/v1/D18-1299": {
+          "live_sha256": "13939a33d1bed6133a5b2d78346514ae5618d11dbb5d5673e69d47d791ad7693",
+          "frozen_sha256": "13939a33d1bed6133a5b2d78346514ae5618d11dbb5d5673e69d47d791ad7693",
+          "equal": true
+        },
+        "anchor_semantic_scholar_10.18653/v1/D18-1299": {
+          "live_sha256": "74711af1960ff7a831bddeedebdf00e316e414f42c22e363bfcb00abc86f5433",
+          "frozen_sha256": "74711af1960ff7a831bddeedebdf00e316e414f42c22e363bfcb00abc86f5433",
+          "equal": true
+        },
+        "orcid_identity": {
+          "live_sha256": "e50ff9561b669420567786579e8f2df4c9e93f53d95e8cf152d41086da49af87",
+          "frozen_sha256": "e50ff9561b669420567786579e8f2df4c9e93f53d95e8cf152d41086da49af87",
+          "equal": true
+        },
+        "publisher_identity": {
+          "live_sha256": "608bae787380dc0b1280d2af6200967c71ebb7dec84edf1d92a0c4a38e83778e",
+          "frozen_sha256": "608bae787380dc0b1280d2af6200967c71ebb7dec84edf1d92a0c4a38e83778e",
+          "equal": true
+        },
+        "identity_gap_author_publications": {
+          "live_sha256": "c0ecfb8b86bfc51e6bf167fa5920e7b6b2ee9a504c3fddc323cad48bfb3d8123",
+          "frozen_sha256": "c0ecfb8b86bfc51e6bf167fa5920e7b6b2ee9a504c3fddc323cad48bfb3d8123",
+          "equal": true
+        },
+        "author_publications_semantic_scholar": {
+          "live_sha256": "c0ecfb8b86bfc51e6bf167fa5920e7b6b2ee9a504c3fddc323cad48bfb3d8123",
+          "frozen_sha256": "c0ecfb8b86bfc51e6bf167fa5920e7b6b2ee9a504c3fddc323cad48bfb3d8123",
+          "equal": true
+        },
+        "orcid_work_openalex_10.1109/taslpro.2026.3705693": {
+          "live_sha256": "3ab019cc18b01570b8c0e1e1ba0aa3504cb59f0b22a6868dc569073c14383c22",
+          "frozen_sha256": "3ab019cc18b01570b8c0e1e1ba0aa3504cb59f0b22a6868dc569073c14383c22",
+          "equal": true
+        },
+        "orcid_work_openalex_10.1016/j.aiopen.2025.04.001": {
+          "live_sha256": "749123ff44f1780ebfcd0f700ee4d29b0abe85b71f13eca3cb0d47fc7a06f34b",
+          "frozen_sha256": "749123ff44f1780ebfcd0f700ee4d29b0abe85b71f13eca3cb0d47fc7a06f34b",
+          "equal": true
+        },
+        "orcid_work_openalex_10.1109/taslpro.2025.3542294": {
+          "live_sha256": "15c38508528fe213eafccf51ab7e15822217a010a00a719b92413d9a4a07b74b",
+          "frozen_sha256": "15c38508528fe213eafccf51ab7e15822217a010a00a719b92413d9a4a07b74b",
+          "equal": true
+        },
+        "orcid_work_openalex_10.1145/3616855.3635753": {
+          "live_sha256": "1db771362155ac2eac332c248bd4d015a5590c847bf6e4434d87049167917bff",
+          "frozen_sha256": "1db771362155ac2eac332c248bd4d015a5590c847bf6e4434d87049167917bff",
+          "equal": true
+        },
+        "orcid_work_openalex_10.1109/tpami.2023.3298895": {
+          "live_sha256": "8686e94ac73c263887d60accddf6294f13baa52ae240a70db139288a3bfb5021",
+          "frozen_sha256": "8686e94ac73c263887d60accddf6294f13baa52ae240a70db139288a3bfb5021",
+          "equal": true
+        },
+        "orcid_work_openalex_10.1109/taslp.2019.2919872": {
+          "live_sha256": "dc4dcff0be377b72c3582a517cb434f798e98924c49b2a0d9bdef8afb8d0f0e6",
+          "frozen_sha256": "dc4dcff0be377b72c3582a517cb434f798e98924c49b2a0d9bdef8afb8d0f0e6",
+          "equal": true
+        },
+        "team_selected_representative_10.1609/aaai.v34i05.6250": {
+          "live_sha256": "5961a4759d5147feb5a0d31c89b96758c883e55903cbc653707f7d07c21e3658",
+          "frozen_sha256": "5961a4759d5147feb5a0d31c89b96758c883e55903cbc653707f7d07c21e3658",
+          "equal": true
+        },
+        "team_selected_representative_10.18653/v1/2021.naacl-main.441": {
+          "live_sha256": "0b73f16098633e988f4d19f96b726b0d2967022a7874284ce36a63a2288d0021",
+          "frozen_sha256": "0b73f16098633e988f4d19f96b726b0d2967022a7874284ce36a63a2288d0021",
+          "equal": true
+        },
+        "citing_openalex_doi:10.18653/v1/2021.acl-long.198": {
+          "live_sha256": "ef66d37065728c6f236f20510535adaec8342d8e7f4480d689ca9f7f86d434b8",
+          "frozen_sha256": "ef66d37065728c6f236f20510535adaec8342d8e7f4480d689ca9f7f86d434b8",
+          "equal": true
+        },
+        "citing_s2_doi:10.18653/v1/2021.acl-long.198": {
+          "live_sha256": "90f0e2ce33e00c89a69ad1076c05a166411c7cb8509cec915edca9328cfcb7f7",
+          "frozen_sha256": "90f0e2ce33e00c89a69ad1076c05a166411c7cb8509cec915edca9328cfcb7f7",
+          "equal": true
+        },
+        "search_openalex_doi:10.18653/v1/2021.acl-long.198_LGESQL": {
+          "live_sha256": "1e89add13f081c51ba83ecd3bfd7cd116e64794bda13832fef0e663e725ff939",
+          "frozen_sha256": "1e89add13f081c51ba83ecd3bfd7cd116e64794bda13832fef0e663e725ff939",
+          "equal": true
+        },
+        "search_openalex_doi:10.18653/v1/2021.acl-long.198_Line Graph Enhanced Text-to-SQL": {
+          "live_sha256": "8853cf9081239c95349ed38c1b516a7ccc10f6a7bf9dbb4aaaadd037dcc10021",
+          "frozen_sha256": "8853cf9081239c95349ed38c1b516a7ccc10f6a7bf9dbb4aaaadd037dcc10021",
+          "equal": true
+        },
+        "citing_openalex_doi:10.18653/v1/d18-1299": {
+          "live_sha256": "db21c942f6d1d7a39b97ce40f932778142983aca207e828d6089b39e32d06f8f",
+          "frozen_sha256": "db21c942f6d1d7a39b97ce40f932778142983aca207e828d6089b39e32d06f8f",
+          "equal": true
+        },
+        "citing_s2_doi:10.18653/v1/d18-1299": {
+          "live_sha256": "d9ee0fbcf75339b465fcbe1ba483ea19553e8c62ebb4b11bf5042c3d54b55d8c",
+          "frozen_sha256": "d9ee0fbcf75339b465fcbe1ba483ea19553e8c62ebb4b11bf5042c3d54b55d8c",
+          "equal": true
+        },
+        "search_openalex_doi:10.18653/v1/d18-1299_StateNet": {
+          "live_sha256": "3c9e3fda0061b7598b893df1c860284e20d0a82b2bfa1640381b8f4991672382",
+          "frozen_sha256": "3c9e3fda0061b7598b893df1c860284e20d0a82b2bfa1640381b8f4991672382",
+          "equal": true
+        },
+        "search_openalex_doi:10.18653/v1/d18-1299_Towards Universal Dialogue State Tracking": {
+          "live_sha256": "70fc1353846eb860385e6dea131449135174b6079b577ad7bc058268f33fa1b0",
+          "frozen_sha256": "70fc1353846eb860385e6dea131449135174b6079b577ad7bc058268f33fa1b0",
+          "equal": true
+        },
+        "citing_openalex_doi:10.1609/aaai.v34i05.6250": {
+          "live_sha256": "3e3f351fad12968eb5f9dea9e8d433c71c086b708394a60b8ec2efef8d4a8c41",
+          "frozen_sha256": "3e3f351fad12968eb5f9dea9e8d433c71c086b708394a60b8ec2efef8d4a8c41",
+          "equal": true
+        },
+        "citing_s2_doi:10.1609/aaai.v34i05.6250": {
+          "live_sha256": "f2cf8927f8b4fe3ca2d1fc057e8905c81fa1e3f9144e4fe079a763a58df1c7a9",
+          "frozen_sha256": "f2cf8927f8b4fe3ca2d1fc057e8905c81fa1e3f9144e4fe079a763a58df1c7a9",
+          "equal": true
+        },
+        "search_openalex_doi:10.1609/aaai.v34i05.6250_Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks": {
+          "live_sha256": "2b17b7f16ef6b07ef0e6670eb07627a14690e14573622f0591ffc258dd5dfe82",
+          "frozen_sha256": "2b17b7f16ef6b07ef0e6670eb07627a14690e14573622f0591ffc258dd5dfe82",
+          "equal": true
+        },
+        "citing_openalex_doi:10.18653/v1/2021.naacl-main.441": {
+          "live_sha256": "85b2fff3959dc00e6af5c60ca012c473a86c1c5e536eee6f0aa1c9868e74f993",
+          "frozen_sha256": "85b2fff3959dc00e6af5c60ca012c473a86c1c5e536eee6f0aa1c9868e74f993",
+          "equal": true
+        },
+        "citing_s2_doi:10.18653/v1/2021.naacl-main.441": {
+          "live_sha256": "c17d18e3765b2408d40cefb2f9f605e567ccae736d14ae31b56dcb14f49fa808",
+          "frozen_sha256": "c17d18e3765b2408d40cefb2f9f605e567ccae736d14ae31b56dcb14f49fa808",
+          "equal": true
+        },
+        "search_openalex_doi:10.18653/v1/2021.naacl-main.441_ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser": {
+          "live_sha256": "3af7d72981fe0075f5c3e16cc0481b9ae5ccb74599927321d177fad796df8fda",
+          "frozen_sha256": "3af7d72981fe0075f5c3e16cc0481b9ae5ccb74599927321d177fad796df8fda",
+          "equal": true
+        }
+      },
+      "all_successful_responses_equal": true,
+      "citing_data_equal_except_retrieved_at": true,
+      "note": "Provenance timestamps differ slightly between live response event time and cache write time. All other citing fields and successful response payloads match exactly. Original live errors are preserved above; offline uncached failures remain explicit offline_cache_miss. Reproduction is not an independent network measurement."
+    },
+    "cache_export": {
+      "directory": "data/http-cache-round2",
+      "count": 36,
+      "files": [
+        {
+          "file": "data/http-cache-round2/d9ef8fec96dc28a4a129c03a63652be9b6f5d903af6b1c1a87e70e0ad89baf7c.json",
+          "sha256": "8aa0cb631d4b631ed82f36bf04c50b8d1dc13691da39343656368e7ff2e35c7c",
+          "retrieved_at": "2026-12-05T08:48:19.493314Z"
+        },
+        {
+          "file": "data/http-cache-round2/b9a99f3364fb6b08cc9020f0ad5a52fe3f87709fa6dfa8a4c8ee8ee92634f0c2.json",
+          "sha256": "a80e9e3582bb96d66a9ac6dc1ed1a4c8fafb4e50337419353de90f85c39f52cd",
+          "retrieved_at": "2026-12-05T08:38:31.775909Z"
+        },
+        {
+          "file": "data/http-cache-round2/014fe2cfb8eb468abb1ad229d4a9415e49e5451c44b49a7e73d11305d130ab6d.json",
+          "sha256": "9aec6204415380137ff51db6ffa96280ffad105a1487630355ed1245e1394d5c",
+          "retrieved_at": "2026-12-05T08:38:33.448502Z"
+        },
+        {
+          "file": "data/http-cache-round2/487fa9dc865fe29ad444801b4762164c81c3be26f34af5b9c40be0e47ae76321.json",
+          "sha256": "2a618f83ddccb0aba0f7003759bc0165e4577edee21ee0b487344937e008b1c5",
+          "retrieved_at": "2026-12-05T08:38:32.193949Z"
+        },
+        {
+          "file": "data/http-cache-round2/d46199e62b70940168b92fdd58dafcf082265c553dce4e706209f112c8f7f29e.json",
+          "sha256": "6e10e586f82a6b7c71b8e7845da4f9c51049256dd472cd84662253671517dc7e",
+          "retrieved_at": "2026-12-05T08:48:20.672144Z"
+        },
+        {
+          "file": "data/http-cache-round2/c7adb2ff89c4185dfa2582e0a31026b02fc1175fc80ac5a3029f41acb1349a99.json",
+          "sha256": "2d00846879115e22f71ae7af78258c0fb18a0e528a3bd2c7819b6c4c791d4443",
+          "retrieved_at": "2026-12-05T08:38:33.049698Z"
+        },
+        {
+          "file": "data/http-cache-round2/d37298cbe1e5894d2054281823c1902789682d67330a78bc864eb11143d39f02.json",
+          "sha256": "e92a8668dcefff2ed550c3d88101fa413b47ac464a761c96ce03a58e7967a0d8",
+          "retrieved_at": "2026-12-05T08:38:32.563568Z"
+        },
+        {
+          "file": "data/http-cache-round2/54466e0027c1def7bf46b00b903e9139f8ff9c82959dcd76282bd17246750948.json",
+          "sha256": "42ec3496bf32a34d7d2ee2f0113b95c7f12934b5b9e2c87d9ac39d5ed006cb60",
+          "retrieved_at": "2026-12-05T08:38:36.314763Z"
+        },
+        {
+          "file": "data/http-cache-round2/c83d30af7804578125dc36d54e4990c1625a5708f45368c3b0873e58a498967d.json",
+          "sha256": "33fa3c5940f95caceb10fedd67d3d34dd25c75a3b6d64572913ec321b6da9add",
+          "retrieved_at": "2026-12-05T08:34:51.481783Z"
+        },
+        {
+          "file": "data/http-cache-round2/3a300406f4acf4a2cbf6a2171184b0b17f47d3aa5e24087c733cddbea0376056.json",
+          "sha256": "24fdb984728bca038f949ee29591a668a82b038919456929d6066926988ed039",
+          "retrieved_at": "2026-12-05T08:38:34.021616Z"
+        },
+        {
+          "file": "data/http-cache-round2/714dba755b3703144badc82fedf059be2f4bef0f758655a6c7d1aeea491d4e69.json",
+          "sha256": "9c7786a75f5b3524aff5cfbb095f609b1b729e7991e50094e35b74cdcba33cf5",
+          "retrieved_at": "2026-12-05T08:35:05.701949Z"
+        },
+        {
+          "file": "data/http-cache-round2/11259db5ab0dd286807bdc23b59f1b1f293c32eccb8c8423b27da732e8ff341e.json",
+          "sha256": "fac9ae2a0abc5262ea88403b46d983ce007410f8d46dedf7e778db10f2607e0a",
+          "retrieved_at": "2026-12-06T07:41:19.542198Z"
+        },
+        {
+          "file": "data/http-cache-round2/b32c33de97b890780246f5dec3d602e6c1674e6f37b62c616ea5c45b470b4b69.json",
+          "sha256": "c20d56c4c5ffc85bfbd22ad148db87bafb3d1b1794023acc4126e478fe0e30cd",
+          "retrieved_at": "2026-12-06T07:41:21.197221Z"
+        },
+        {
+          "file": "data/http-cache-round2/1b5de4d171472ff005791474fcf2c96538e698857d29b3fb12e81542d362b4e6.json",
+          "sha256": "05b1d5a814fad79d11524f1691a2551c6118778b362ba02f6c0b356992fab6d5",
+          "retrieved_at": "2026-12-06T07:41:23.957802Z"
+        },
+        {
+          "file": "data/http-cache-round2/c80b6871e2f856356c1209443840d9fd9116fd0efc5938d6b3a3d15059dd3250.json",
+          "sha256": "d2ac37ede428967b4c7a6d97144a6aef24905d541aea5bcdeac8905980a79b5f",
+          "retrieved_at": "2026-12-06T07:41:25.600924Z"
+        },
+        {
+          "file": "data/http-cache-round2/a36de643a56d946f7a78d771f37824a8eec6bde806c525781d35e60a990a4514.json",
+          "sha256": "c422088bfae653222398ad52ea5e45a37ba91436001b8349d669bf53135e1c4a",
+          "retrieved_at": "2026-12-06T07:41:27.975108Z"
+        },
+        {
+          "file": "data/http-cache-round2/c621293a87e6b049d28d79342cf246e5f88673c439df9fd561b02a592dc00d8d.json",
+          "sha256": "7c4908b38884a335acf133468e8911e3afee31dddf6bcf3c580f07ec1b417ec6",
+          "retrieved_at": "2026-12-06T07:41:12.033806Z"
+        },
+        {
+          "file": "data/http-cache-round2/8f169447c1ea453f82b7072c5a0846d4abb236bdbfc074ec9bf348c5db6a807a.json",
+          "sha256": "0a8281f16e17d0dcdaeb2235dac155b181a85c425cffb7dbbbd047dd187f7efa",
+          "retrieved_at": "2026-12-06T07:41:14.123932Z"
+        },
+        {
+          "file": "data/http-cache-round2/5f3b6503a45d43aa0063fdd200a84db0b32ddc0ce5f27150277d9944243d5937.json",
+          "sha256": "8d1f4ee6993508c4b6594f182721187d904fdf16b82c45fb374a06dbf664872b",
+          "retrieved_at": "2026-12-06T07:41:15.852728Z"
+        },
+        {
+          "file": "data/http-cache-round2/3bb384dc3e6fefdfea87712cf6547397efdc2acedbc78125c567bcb31258e0c6.json",
+          "sha256": "03a24b09ad0cb81e66aa4a7337757a0e5703e9103c56bd9c563306cd37f18ac8",
+          "retrieved_at": "2026-12-06T07:40:39.578384Z"
+        },
+        {
+          "file": "data/http-cache-round2/3cc5173faefceb48f9acb1e8433914a81fc87190f4b83d2657b1dacdd5bbef9c.json",
+          "sha256": "f5981540c2c4faf3845733f7ee6c9e349c277b5a59e3867e4596e0ef111118b5",
+          "retrieved_at": "2026-12-06T07:46:09.252412Z"
+        },
+        {
+          "file": "data/http-cache-round2/f748fb26bc8891cb44307703324dc68ee629cfeb9a196877c9e222f391792c9b.json",
+          "sha256": "67505a547616118a47334fc50661258519e6a4cb28cecedf2a42307e37781928",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z"
+        },
+        {
+          "file": "data/http-cache-round2/24cf07488cccb4cd62e7a33fc3f7a763c90c41d3fbfde6b0768f37ea2b538119.json",
+          "sha256": "662cd7aac74cca2c66e77b5b1a6b01cca0a0535eb1a2fd2e94210567a46c5506",
+          "retrieved_at": "2026-12-05T08:41:03.530367Z"
+        },
+        {
+          "file": "data/http-cache-round2/9c7dc1bc8f3af564f6fd309308ce6605d747cc48fcd2606e0fa5c607fef46e11.json",
+          "sha256": "bc7f84e623d1e49b1a1f8ee132684e00cf00efc1d21557d6722ba242f70ae7a2",
+          "retrieved_at": "2026-12-05T08:41:04.295511Z"
+        },
+        {
+          "file": "data/http-cache-round2/4bf81cdb0efa4d1b6749747ce9e721502702535d29e320dbb1fbcae71f0c2451.json",
+          "sha256": "83509524c5fb6f1c0c9c36224ac1851c7816007d87a25a6b6667d7a040ea818b",
+          "retrieved_at": "2026-12-05T08:41:22.065279Z"
+        },
+        {
+          "file": "data/http-cache-round2/9cba314e3dc03cd7c9aeab41bcc276b69c8a9a53a9bab784b1241ffa2d022484.json",
+          "sha256": "65d82569f679ce5a28e0912682bed16958c8d8f06ab29d1db8fe0b3e681a864f",
+          "retrieved_at": "2026-12-05T08:41:24.427860Z"
+        },
+        {
+          "file": "data/http-cache-round2/2d11933626e1819c6c8eb84bc95c398e2232e99d11f6bfae1cdeac34747efb83.json",
+          "sha256": "55a3933e3c2d010a342b9ff078181e145869b9284b96a71cf0a3cb0245ee5fe6",
+          "retrieved_at": "2026-12-05T08:41:06.030539Z"
+        },
+        {
+          "file": "data/http-cache-round2/f54f841ae27ba6112500001e3e893c10eb1b64905c6b88b37dd9d5ebfd9cc05e.json",
+          "sha256": "17cf5ec7a1ff5f6de13821ceb1a7bdc62698d10d51d2e3f58868877bcbfed363",
+          "retrieved_at": "2026-12-05T08:41:06.793662Z"
+        },
+        {
+          "file": "data/http-cache-round2/97bf154dea7ae42581f1502c4363efc2741ca4131195fe67cc344c8299fac6a7.json",
+          "sha256": "16a83031757f1d403fe9de31fb8b57dcfa801b06668d80d9111d91022f0cb9c3",
+          "retrieved_at": "2026-12-05T08:30:54.316968Z"
+        },
+        {
+          "file": "data/http-cache-round2/558e1a575f1250466d8caa826fe18574c2e22aafb3c7c4e82049be9bf87b0a6d.json",
+          "sha256": "0e7abb2e3ae21e8e1e0db87383950beadc2a2318cd33d439e73e67d1dece3837",
+          "retrieved_at": "2026-12-05T08:30:51.866836Z"
+        },
+        {
+          "file": "data/http-cache-round2/428dbf6c1275bac358ac1b033bb0c1b09bc3519342b27a1ae975104873f3277a.json",
+          "sha256": "ad5dbf71f2d5528d76f51d19e9b1fa76fb277367253a61700244000ae7e1c525",
+          "retrieved_at": "2026-12-05T08:41:02.793448Z"
+        },
+        {
+          "file": "data/http-cache-round2/802e4d98448825a85bd813c40e39850d57008a93e771c19c9afad050672963c2.json",
+          "sha256": "eb9578ffeedef986ab1c7aa9cc4b5b855bf69f22c805a969c51662928e85ca5d",
+          "retrieved_at": "2026-12-05T08:41:20.741508Z"
+        },
+        {
+          "file": "data/http-cache-round2/9a2dc860e146ec1a2043ce221f95941c9ca953536862a253fd4864a680885c85.json",
+          "sha256": "daf5fd6eeec11a8dde3761f0992e9c87bf652b4fb65d2c1c76cc44e90e5c3837",
+          "retrieved_at": "2026-12-05T08:41:05.475354Z"
+        },
+        {
+          "file": "data/http-cache-round2/31ec111a17dbef33e6ef76b5099544b850315b5fb79fe9ce451db50a652eb817.json",
+          "sha256": "731393d0a9039d751fa8f17c22b7991a083dca49c5540dd80c70093407f61102",
+          "retrieved_at": "2026-12-05T08:38:28.273717Z"
+        },
+        {
+          "file": "data/http-cache-round2/a84e6dee7b157409ea4c5a497cc11fa95b471b29f5d88f4261c7fa03734a1ff3.json",
+          "sha256": "26309eb7ffb0f0873c4ffcd90862be62eabe9110afba63033c44a47b6165c481",
+          "retrieved_at": "2026-12-05T08:43:21.961476Z"
+        },
+        {
+          "file": "data/http-cache-round2/8af32221b964fc647287613e96a6dd82a57661879a82dd7c574f1df4b3be02fa.json",
+          "sha256": "ec370084f1dc47aa113c8167fb23519b4c71ee89243f5ec8a6e3b044e5f7f08d",
+          "retrieved_at": "2026-12-05T08:35:20.940948Z"
+        }
+      ],
+      "note": "Only successful public responses used by this round; original retrieval times retained. No quota/account response or credentials. Contains required parent cached responses as well."
+    },
+    "quality": {
+      "before": {
+        "selected": {
+          "relations": 80,
+          "missing_abstract": 33,
+          "missing_fulltext_link": 2,
+          "unresolved_chronology": 2
+        },
+        "deep_read": {
+          "relations": 30,
+          "missing_abstract": 14,
+          "missing_fulltext_link": 0,
+          "unresolved_chronology": 1
+        }
+      },
+      "after": {
+        "selected": {
+          "relations": 80,
+          "missing_abstract": 6,
+          "missing_fulltext_link": 0,
+          "unresolved_chronology": 1
+        },
+        "deep_read": {
+          "relations": 30,
+          "missing_abstract": 2,
+          "missing_fulltext_link": 0,
+          "unresolved_chronology": 0
+        }
+      },
+      "queue_preserved": true
+    },
+    "validation": {
+      "tests_passed": 226,
+      "official_run": {
+        "valid": true,
+        "run_id": "20261206-enriched",
+        "representatives": 4,
+        "candidate_selected": 80,
+        "selected_for_deep_read": 30,
+        "run_role": "delivery",
+        "status": "ready_for_metadata_handoff"
+      },
+      "experimental_run": {
+        "valid": true,
+        "run_id": "20261206-paged-experiment",
+        "representatives": 4,
+        "candidate_selected": 80,
+        "selected_for_deep_read": 30,
+        "run_role": "experiment",
+        "status": "experiment_completed"
+      },
+      "exported_cache_offline_replays_passed": true,
+      "refinement_replay_citing_equal_except_retrieved_at": true,
+      "paged_replay_citing_equal": true,
+      "handoff_relations": 30,
+      "handoff_pilot_subset": 5,
+      "handoff_unique_citing_ids": 29,
+      "all_review_rows_not_started": true,
+      "broken_document_links": 0,
+      "configured_secret_scan_hits": 0,
+      "note": "Tests and structural checks do not establish semantic correctness or B/C acceptance.",
+      "handoff_chronology_evidence_included": true
+    }
+  }
+}

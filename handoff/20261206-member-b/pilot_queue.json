@@ -1,0 +1,526 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-enriched",
+  "created_at": "2026-12-06T07:56:57.887396Z",
+  "data": [
+    {
+      "paper_id": "doi:10.3390/bdcc10080258",
+      "title": "A Governed NL-to-SQL Architecture for Reliable Clinical Data Querying and Outpatient Schedule Monitoring",
+      "year": 2026,
+      "publication_date": "2026-08-03",
+      "publication_date_precision": "day",
+      "authors": [
+        {
+          "name": "Isaac Daroch",
+          "external_ids": {
+            "semantic_scholar": "2456202429"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Matías Rojas Cabrera",
+          "external_ids": {
+            "semantic_scholar": "2578630842"
+          },
+          "institutions": []
+        },
+        {
+          "name": "Rodrigo Muñoz Andrade",
+          "external_ids": {
+            "semantic_scholar": "2580845081"
+          },
+          "institutions": []
+        },
+        {
+          "name": "A. Fernández",
+          "external_ids": {
+            "semantic_scholar": "2322341152"
+          },
+          "institutions": []
+        },
+        {
+          "name": "J. Vásconez",
+          "external_ids": {
+            "semantic_scholar": "50976137"
+          },
+          "institutions": []
+        }
+      ],
+      "venue": "Big Data and Cognitive Computing",
+      "external_ids": {
+        "semantic_scholar": "39b759d118782336cda8519c9a182b873627c7d8",
+        "doi": "10.3390/bdcc10080258",
+        "corpusid": "290934284",
+        "openalex": "W7172271400"
+      },
+      "cited_by_count": 0,
+      "abstract": "The deployment of natural-language-to-SQL (NL-to-SQL) systems in primary healthcare requires more than accurate query generation: it also requires governed data access, robustness to local terminology, and reliable handling of ambiguous user requests. This study evaluated a pilot proof-of-concept integrating a Spanish-language NL-to-SQL assistant with a governed, read-only outpatient scheduling repository derived from the Rayen information system used in a Centro de Salud Familiar (CESFAM) setting in Renca, Chile. The data used by the prototype were accessed through an external company responsible for data management in this context. The prototype was implemented with MindsDB as an artificial intelligence (AI)-enabled database layer and operated on anonymized, delayed secondary scheduling data. Evaluation was conducted through a Slack interface using 252 audited interactions from 42 users, with six assigned interactions per user and up to three exchanges per interaction. SQL correctness reached 240/252 (95.2%), whereas both query correctness and answer correctness reached 144/252 (57.1%). These findings suggest that governed pilot deployment for outpatient schedule monitoring may be feasible under controlled institutional conditions, while indicating that the main remaining barriers are semantic rather than purely syntactic, specifically ambiguity handling, institution-specific operational language, and faithful answer verbalization. The study therefore contributes deployment-oriented pilot evidence and clarifies where operational Spanish NL-to-SQL remains fragile under real institutional constraints.",
+      "full_text_candidates": [
+        "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+        "https://doi.org/10.3390/bdcc10080258"
+      ],
+      "sources": [
+        {
+          "source": "semantic_scholar",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+          "retrieved_at": "2026-12-05T08:41:02.793448Z",
+          "query": null,
+          "relation": "incoming; chronological_order=later"
+        },
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7172271400",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ],
+      "selection_reason": "Candidate selected: relation=database_confirmed; new known year=True; new known institution/author-set proxy=True; full-text link=True. Proxy diversity does not establish independent research teams. Deep read selected; full-text availability still requires retrieval.",
+      "contribution": null,
+      "missing_metadata": {},
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "relation_status": "database_confirmed",
+      "chronological_order": "later",
+      "discovery_methods": [
+        "s2_incoming"
+      ],
+      "candidate_selected": true,
+      "selected_for_deep_read": true
+    },
+    {
+      "paper_id": "doi:10.1109/tkde.2025.3592032",
+      "title": "A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?",
+      "year": 2025,
+      "publication_date": "2025-07-24",
+      "publication_date_precision": "day",
+      "authors": [
+        {
+          "name": "Xinyu Liu",
+          "external_ids": {},
+          "institutions": [
+            "The Hong Kong University of Science and Technology (Guangzhou)"
+          ]
+        },
+        {
+          "name": "Shuyu Shen",
+          "external_ids": {
+            "openalex": "A5101177497"
+          },
+          "institutions": [
+            "The Hong Kong University of Science and Technology (Guangzhou)"
+          ]
+        },
+        {
+          "name": "Boyan Li",
+          "external_ids": {
+            "openalex": "A5100771190"
+          },
+          "institutions": [
+            "The Hong Kong University of Science and Technology (Guangzhou)"
+          ]
+        },
+        {
+          "name": "Peixian Ma",
+          "external_ids": {},
+          "institutions": [
+            "The Hong Kong University of Science and Technology (Guangzhou)"
+          ]
+        },
+        {
+          "name": "Runzhi Jiang",
+          "external_ids": {},
+          "institutions": [
+            "The Hong Kong University of Science and Technology (Guangzhou)"
+          ]
+        },
+        {
+          "name": "Yuxin Zhang",
+          "external_ids": {},
+          "institutions": [
+            "Renmin University of China"
+          ]
+        },
+        {
+          "name": "Ju Fan",
+          "external_ids": {
+            "openalex": "A5100739546"
+          },
+          "institutions": [
+            "Renmin University of China"
+          ]
+        },
+        {
+          "name": "Guoliang Li",
+          "external_ids": {
+            "openalex": "A5100451576"
+          },
+          "institutions": [
+            "Tsinghua University"
+          ]
+        },
+        {
+          "name": "Nan Tang",
+          "external_ids": {
+            "openalex": "A5101824160"
+          },
+          "institutions": [
+            "The Hong Kong University of Science and Technology (Guangzhou)"
+          ]
+        },
+        {
+          "name": "Yuyu Luo",
+          "external_ids": {
+            "openalex": "A5100614732"
+          },
+          "institutions": [
+            "The Hong Kong University of Science and Technology (Guangzhou)"
+          ]
+        }
+      ],
+      "venue": "IEEE Transactions on Knowledge and Data Engineering",
+      "external_ids": {
+        "openalex": "W4412623423",
+        "doi": "10.1109/tkde.2025.3592032",
+        "arxiv": "2408.05109"
+      },
+      "cited_by_count": 394,
+      "abstract": "Translating users' natural language queries (NL) into SQL queries (i.e., Text-to-SQL, a.k.a. NL2SQL) can significantly reduce barriers to accessing relational databases and support various commercial applications. The performance of Text-to-SQL has been greatly enhanced with the emergence of Large Language Models (LLMs). In this survey, we provide a comprehensive review of Text-to-SQL techniques powered by LLMs, covering its entire lifecycle from the following four aspects: (1)Model:Text-to-SQL translation techniques that tackle not only NL ambiguity and under-specification, but also properly map NL with database schema and instances; (2)Data:From the collection of training data, data synthesis due to training data scarcity, to Text-to-SQL benchmarks; (3)Evaluation:Evaluating Text-to-SQL methods from multiple angles using different metrics and granularities; and (4)Error Analysis:analyzing Text-to-SQL errors to find the root cause and guiding Text-to-SQL models to evolve. Moreover, we offer a rule of thumb for developing Text-to-SQL solutions. Finally, we discuss the research challenges and open problems of Text-to-SQL in the LLMs era.",
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2408.05109",
+        "https://arxiv.org/abs/2408.05109"
+      ],
+      "sources": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4412623423",
+          "retrieved_at": "2026-12-05T08:48:21.739738Z",
+          "query": null,
+          "relation": "incoming; chronological_order=later"
+        }
+      ],
+      "selection_reason": "Candidate selected: relation=database_confirmed; new known year=True; new known institution/author-set proxy=True; full-text link=True. Proxy diversity does not establish independent research teams. Deep read selected; full-text availability still requires retrieval.",
+      "contribution": null,
+      "missing_metadata": {},
+      "citing_id": "doi:10.1109/tkde.2025.3592032",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "relation_status": "database_confirmed",
+      "chronological_order": "later",
+      "discovery_methods": [
+        "openalex_incoming"
+      ],
+      "candidate_selected": true,
+      "selected_for_deep_read": true
+    },
+    {
+      "paper_id": "doi:10.1145/3605098.3636065",
+      "title": "Ar-Spider: Text-to-SQL in Arabic",
+      "year": 2024,
+      "publication_date": "2024-04-08",
+      "publication_date_precision": "day",
+      "authors": [
+        {
+          "name": "Saleh Almohaimeed",
+          "external_ids": {
+            "openalex": "A5077096276"
+          },
+          "institutions": [
+            "University of Central Florida"
+          ]
+        },
+        {
+          "name": "Saad Almohaimeed",
+          "external_ids": {
+            "openalex": "A5093264815"
+          },
+          "institutions": [
+            "University of Central Florida"
+          ]
+        },
+        {
+          "name": "Mansour Al Ghanim",
+          "external_ids": {
+            "openalex": "A5039432199"
+          },
+          "institutions": [
+            "University of Central Florida"
+          ]
+        },
+        {
+          "name": "Liqiang Wang",
+          "external_ids": {
+            "openalex": "A5100427863"
+          },
+          "institutions": [
+            "University of Central Florida"
+          ]
+        }
+      ],
+      "venue": "ACM Symposium on Applied Computing",
+      "external_ids": {
+        "openalex": "W4392182010",
+        "doi": "10.1145/3605098.3636065",
+        "arxiv": "2402.15012"
+      },
+      "cited_by_count": 16,
+      "abstract": "In Natural Language Processing (NLP), one of the most important tasks is text-to-SQL semantic parsing, which focuses on enabling users to interact with the database in a more natural manner. In recent years, text-to-SQL has made significant progress, but most were English-centric. In this paper, we introduce Ar-Spider 1, the first Arabic cross-domain text-to-SQL dataset. Due to the unique nature of the language, two major challenges have been encountered, namely schema linguistic and SQL structural challenges. In order to handle these issues and conduct the experiments, we adopt two baseline models LGESQL [4] and S2SQL [12], both of which are tested with two cross-lingual models to alleviate the effects of schema linguistic and SQL structure linking challenges. The baselines demonstrate decent single-language performance on our Arabic text-to-SQL dataset, Ar-Spider, achieving 62.48% for S2SQL and 65.57% for LGESQL, only 8.79% below the highest results achieved by the baselines when trained in English dataset. To achieve better performance on Arabic text-to-SQL, we propose the context similarity relationship (CSR) approach, which results in a significant increase in the overall performance of about 1.52% for S2SQL and 1.06% for LGESQL and closes the gap between Arabic and English languages to 7.73%.",
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2402.15012",
+        "http://arxiv.org/abs/2402.15012"
+      ],
+      "sources": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4392182010",
+          "retrieved_at": "2026-12-05T08:41:03.530367Z",
+          "query": "LGESQL",
+          "relation": "incoming; chronological_order=later"
+        }
+      ],
+      "selection_reason": "Candidate selected: relation=database_confirmed; new known year=True; new known institution/author-set proxy=True; full-text link=True. Proxy diversity does not establish independent research teams. Deep read selected; full-text availability still requires retrieval.",
+      "contribution": null,
+      "missing_metadata": {},
+      "citing_id": "doi:10.1145/3605098.3636065",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "relation_status": "database_confirmed",
+      "chronological_order": "later",
+      "discovery_methods": [
+        "title_alias_search"
+      ],
+      "candidate_selected": true,
+      "selected_for_deep_read": true
+    },
+    {
+      "paper_id": "arxiv:2303.13547",
+      "title": "A comprehensive evaluation of ChatGPT's zero-shot Text-to-SQL capability",
+      "year": 2023,
+      "publication_date": "2023-03-12",
+      "publication_date_precision": "day",
+      "authors": [
+        {
+          "name": "Liu, Aiwei",
+          "external_ids": {
+            "openalex": "A5102845658"
+          },
+          "institutions": [
+            "Tsinghua University"
+          ]
+        },
+        {
+          "name": "Hu, Xuming",
+          "external_ids": {
+            "openalex": "A5043651092"
+          },
+          "institutions": [
+            "Tsinghua University"
+          ]
+        },
+        {
+          "name": "Wen, Lijie",
+          "external_ids": {
+            "openalex": "A5030845033"
+          },
+          "institutions": [
+            "Tsinghua University"
+          ]
+        },
+        {
+          "name": "Yu, Philip S.",
+          "external_ids": {
+            "openalex": "A5036357902"
+          },
+          "institutions": [
+            "University of Illinois Chicago",
+            "Tsinghua University"
+          ]
+        }
+      ],
+      "venue": "arXiv",
+      "external_ids": {
+        "openalex": "W4361019453",
+        "arxiv": "2303.13547",
+        "arxiv_doi": "10.48550/arxiv.2303.13547"
+      },
+      "cited_by_count": 263,
+      "abstract": "This paper presents the first comprehensive analysis of ChatGPT's Text-to-SQL ability. Given the recent emergence of large-scale conversational language model ChatGPT and its impressive capabilities in both conversational abilities and code generation, we sought to evaluate its Text-to-SQL performance. We conducted experiments on 12 benchmark datasets with different languages, settings, or scenarios, and the results demonstrate that ChatGPT has strong text-to-SQL abilities. Although there is still a gap from the current state-of-the-art (SOTA) model performance, considering that the experiment was conducted in a zero-shot scenario, ChatGPT's performance is still impressive. Notably, in the ADVETA (RPL) scenario, the zero-shot ChatGPT even outperforms the SOTA model that requires fine-tuning on the Spider dataset by 4.1\\%, demonstrating its potential for use in practical applications. To support further research in related fields, we have made the data generated by ChatGPT publicly available at https://github.com/THU-BPM/chatgpt-sql.",
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2303.13547",
+        "http://arxiv.org/abs/2303.13547"
+      ],
+      "sources": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4361019453",
+          "retrieved_at": "2026-12-05T08:48:21.739738Z",
+          "query": null,
+          "relation": "incoming; chronological_order=later"
+        }
+      ],
+      "selection_reason": "Candidate selected: relation=database_confirmed; new known year=True; new known institution/author-set proxy=True; full-text link=True. Proxy diversity does not establish independent research teams. Deep read selected; full-text availability still requires retrieval.",
+      "contribution": null,
+      "missing_metadata": {},
+      "citing_id": "arxiv:2303.13547",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "relation_status": "database_confirmed",
+      "chronological_order": "later",
+      "discovery_methods": [
+        "openalex_incoming"
+      ],
+      "candidate_selected": true,
+      "selected_for_deep_read": true
+    },
+    {
+      "paper_id": "arxiv:2208.13629",
+      "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions",
+      "year": 2022,
+      "publication_date": "2022-08-29",
+      "publication_date_precision": "day",
+      "authors": [
+        {
+          "name": "Qin, Bowen",
+          "external_ids": {
+            "openalex": "A5039912250"
+          },
+          "institutions": [
+            "Chinese Academy of Sciences",
+            "Shenzhen Institutes of Advanced Technology"
+          ]
+        },
+        {
+          "name": "Hui, Binyuan",
+          "external_ids": {
+            "openalex": "A5080628250"
+          },
+          "institutions": [
+            "Alibaba Group (China)"
+          ]
+        },
+        {
+          "name": "Wang, Lihan",
+          "external_ids": {
+            "openalex": "A5101880932"
+          },
+          "institutions": [
+            "Chinese Academy of Sciences",
+            "Shenzhen Institutes of Advanced Technology"
+          ]
+        },
+        {
+          "name": "Yang, Min",
+          "external_ids": {
+            "openalex": "A5054067088"
+          },
+          "institutions": [
+            "Chinese Academy of Sciences",
+            "Shenzhen Institutes of Advanced Technology"
+          ]
+        },
+        {
+          "name": "Li, Jinyang",
+          "external_ids": {},
+          "institutions": [
+            "Chinese Academy of Sciences",
+            "Shenzhen Institutes of Advanced Technology"
+          ]
+        },
+        {
+          "name": "Li, Binhua",
+          "external_ids": {
+            "openalex": "A5063590181"
+          },
+          "institutions": [
+            "Alibaba Group (China)"
+          ]
+        },
+        {
+          "name": "Geng, Ruiying",
+          "external_ids": {
+            "openalex": "A5081395885"
+          },
+          "institutions": [
+            "Alibaba Group (China)"
+          ]
+        },
+        {
+          "name": "Cao, Rongyu",
+          "external_ids": {
+            "openalex": "A5028500121"
+          },
+          "institutions": [
+            "Chinese Academy of Sciences",
+            "Shenzhen Institutes of Advanced Technology"
+          ]
+        },
+        {
+          "name": "Sun, Jian",
+          "external_ids": {
+            "openalex": "A5118900053"
+          },
+          "institutions": [
+            "Alibaba Group (China)"
+          ]
+        },
+        {
+          "name": "Si, Luo",
+          "external_ids": {
+            "openalex": "A5101718341"
+          },
+          "institutions": [
+            "Alibaba Group (China)"
+          ]
+        },
+        {
+          "name": "Huang, Fei",
+          "external_ids": {
+            "openalex": "A5101488344"
+          },
+          "institutions": [
+            "Alibaba Group (China)"
+          ]
+        },
+        {
+          "name": "Li, Yongbin",
+          "external_ids": {
+            "openalex": "A5100644428"
+          },
+          "institutions": [
+            "Alibaba Group (China)"
+          ]
+        }
+      ],
+      "venue": "arXiv",
+      "external_ids": {
+        "openalex": "W4293819888",
+        "arxiv": "2208.13629",
+        "arxiv_doi": "10.48550/arxiv.2208.13629"
+      },
+      "cited_by_count": 191,
+      "abstract": "Text-to-SQL parsing is an essential and challenging task. The goal of text-to-SQL parsing is to convert a natural language (NL) question to its corresponding structured query language (SQL) based on the evidences provided by relational databases. Early text-to-SQL parsing systems from the database community achieved a noticeable progress with the cost of heavy human engineering and user interactions with the systems. In recent years, deep neural networks have significantly advanced this task by neural generation models, which automatically learn a mapping function from an input NL question to an output SQL query. Subsequently, the large pre-trained language models have taken the state-of-the-art of the text-to-SQL parsing task to a new level. In this survey, we present a comprehensive review on deep learning approaches for text-to-SQL parsing. First, we introduce the text-to-SQL parsing corpora which can be categorized as single-turn and multi-turn. Second, we provide a systematical overview of pre-trained language models and existing methods for text-to-SQL parsing. Third, we present readers with the challenges faced by text-to-SQL parsing and explore some potential future directions in this field.",
+      "full_text_candidates": [
+        "https://arxiv.org/pdf/2208.13629",
+        "http://arxiv.org/abs/2208.13629"
+      ],
+      "sources": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4293819888",
+          "retrieved_at": "2026-12-05T08:48:21.739738Z",
+          "query": null,
+          "relation": "incoming; chronological_order=later"
+        }
+      ],
+      "selection_reason": "Candidate selected: relation=database_confirmed; new known year=True; new known institution/author-set proxy=True; full-text link=True. Proxy diversity does not establish independent research teams. Deep read selected; full-text availability still requires retrieval.",
+      "contribution": null,
+      "missing_metadata": {},
+      "citing_id": "arxiv:2208.13629",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "relation_status": "database_confirmed",
+      "chronological_order": "later",
+      "discovery_methods": [
+        "openalex_incoming"
+      ],
+      "candidate_selected": true,
+      "selected_for_deep_read": true
+    }
+  ]
+}

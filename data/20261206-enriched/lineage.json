@@ -1,0 +1,15 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-enriched",
+  "created_at": "2026-12-06T07:46:08.177701Z",
+  "data": {
+    "source_run_id": "20261205-enhanced",
+    "source_directory": "data/20261205-enhanced",
+    "input_sha256": {
+      "scholar.json": "d56767e30ac1cdce79ae28af63f3919b97abca2b270a807495146390a0069624",
+      "representative_papers.json": "68f87373757cc55cbcd752f041d165ce31732442a695f4fb8b2535c70d0f35c9",
+      "citing_papers.json": "f8c9eb977ad643d2d68510aaa1f08c67cf7390403b9e782065302c79bb37a61a",
+      "manifest.json": "3144f0d47c19b1d2151d218559d4b1291a34ecf660d6afbdc8497ba17a3b1ae5"
+    }
+  }
+}

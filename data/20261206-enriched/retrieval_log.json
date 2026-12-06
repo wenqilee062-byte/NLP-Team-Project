@@ -1,0 +1,27 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-enriched",
+  "created_at": "2026-12-06T07:46:08.177701Z",
+  "data": [
+    {
+      "operation_id": "A0001",
+      "operation": "enrich_openalex_batch",
+      "target": null,
+      "trigger": "Fill selected queue metadata gaps, prioritizing the 30 allocated reading relations",
+      "time": "2026-12-06T07:46:08.179709+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 0
+    },
+    {
+      "operation_id": "A0002",
+      "operation": "enrich_openalex_preprint_batch",
+      "target": null,
+      "trigger": "Fill remaining abstracts from explicitly linked arXiv versions; keep publisher dates and queue IDs",
+      "time": "2026-12-06T07:46:08.213128+00:00",
+      "citation_direction": null,
+      "status": "ok",
+      "network_attempts": 1
+    }
+  ]
+}

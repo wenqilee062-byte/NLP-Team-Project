@@ -20,6 +20,8 @@ from pydantic import ValidationError
 from .http import JsonHttpClient, SourceError
 from .models import CitingPaper, Envelope, Paper, Scholar
 from .pipeline import Pipeline
+from .refine import refine_run
+from .handoff import export_handoff
 
 
 class CliError(ValueError):
@@ -118,6 +120,14 @@ def load_config(path: Path, *, max_requests: int | None = None, max_seconds: flo
         _positive_integer(config.get(name), name, upper)
     if config["deep_read_limit"] > config["candidate_limit"]:
         raise CliError("deep_read_limit cannot exceed candidate_limit")
+    if "discovery_limit" in config:
+        _positive_integer(config["discovery_limit"], "discovery_limit", 500)
+        if config["discovery_limit"] < config["candidate_limit"]:
+            raise CliError("discovery_limit cannot be smaller than candidate_limit")
+        _positive_integer(config.setdefault("source_page_size", 100), "source_page_size", 100)
+        _positive_integer(config.setdefault("discovery_max_pages", 5), "discovery_max_pages", 10)
+    if config.get("run_role", "delivery") not in {"delivery", "experiment"}:
+        raise CliError("run_role must be delivery or experiment")
     total_limit = _positive_integer(config.setdefault("total_deep_read_limit", 30), "total_deep_read_limit", 30)
     deep_limits = config.get("deep_read_limits", {})
     if not isinstance(deep_limits, dict):
@@ -285,6 +295,7 @@ def validate_run(run_dir: Path, *, config: dict | None = None) -> dict[str, Any]
     if "identity_status" in manifest and manifest["identity_status"] != parsed["scholar"].data.identity_status:
         raise CliError("Manifest identity_status does not match scholar.json")
     return {"valid": True, "run_id": next(iter(run_ids)), **counts,
+            "run_role": manifest.get("run_role", "delivery"),
             "status": manifest.get("status", "unspecified")}
 
 
@@ -330,6 +341,19 @@ def build_parser() -> argparse.ArgumentParser:
     schema.add_argument("--output", type=Path, default=Path("schemas"))
     validate = subparsers.add_parser("validate", help="Check saved schemas, IDs, selection flags and coverage counts")
     validate.add_argument("run_dir", type=Path)
+    refine = subparsers.add_parser("refine", help="Fill a frozen delivery queue's metadata gaps without changing its IDs or allocations")
+    refine.add_argument("--source", type=Path, required=True)
+    refine.add_argument("--output", type=Path, required=True)
+    refine.add_argument("--config", type=Path, default=Path("configs/chen_lu.toml"))
+    refine.add_argument("--chronology", type=Path, help="Explicitly sourced, version-specific date reviews")
+    refine.add_argument("--cache-dir", type=Path)
+    refine.add_argument("--proxy")
+    refine.add_argument("--offline", action="store_true")
+    refine.add_argument("--max-requests", type=int)
+    refine.add_argument("--max-seconds", type=float)
+    handoff = subparsers.add_parser("handoff", help="Export the single 30-relation queue and a five-relation pilot for B")
+    handoff.add_argument("--source", type=Path, required=True)
+    handoff.add_argument("--output", type=Path, required=True)
     return parser
 
 
@@ -344,11 +368,16 @@ def main(argv: Sequence[str] | None = None) -> int:
             _print_json({"schema_version": "0.1", "files": export_schemas(args.output)})
         elif args.command == "validate":
             _print_json(validate_run(args.run_dir))
+        elif args.command == "handoff":
+            manifest = validate_run(args.source)
+            if manifest.get("run_role") == "experiment":
+                raise CliError("An experiment cannot create an additional reading allocation")
+            _print_json(export_handoff(args.source, args.output))
         else:
             config = load_config(args.config, max_requests=args.max_requests, max_seconds=args.max_seconds)
             root = _project_root(args.config)
             load_env_file(root / ".env")
-            proxy = args.proxy or os.environ.get("SCHOLAR_HTTP_PROXY")
+            proxy = args.proxy or os.environ.get("SCHOLAR_HTTP_PROXY") or None
             if proxy is not None:
                 _http_url(proxy, "proxy")
             output = args.output or root / "runs" / f"{datetime.now(UTC):%Y%m%dT%H%M%S%fZ}-{args.mode}-{args.strategy}"
@@ -357,7 +386,11 @@ def main(argv: Sequence[str] | None = None) -> int:
             cache = args.cache_dir or root / ".cache" / "http"
             with JsonHttpClient(cache_dir=cache, max_requests=config["max_requests"], max_seconds=config["max_seconds"],
                                 retries=config["network_retries"], proxy=proxy, offline=args.offline) as client:
-                manifest = Pipeline(config, client, output, mode=args.mode, strategy=args.strategy).run()
+                if args.command == "refine":
+                    validate_run(args.source)
+                    manifest = refine_run(args.source, output, config, client, args.chronology)
+                else:
+                    manifest = Pipeline(config, client, output, mode=args.mode, strategy=args.strategy).run()
             validate_run(output, config=config)
             _print_json({**manifest, "output_dir": str(output.resolve())})
         return 0

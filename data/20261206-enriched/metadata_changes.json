@@ -1,0 +1,1406 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-enriched",
+  "created_at": "2026-12-06T07:46:08.177701Z",
+  "data": [
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462"
+        ],
+        "external_ids": {
+          "semantic_scholar": "39b759d118782336cda8519c9a182b873627c7d8",
+          "doi": "10.3390/bdcc10080258",
+          "corpusid": "290934284"
+        }
+      },
+      "after": {
+        "abstract": "The deployment of natural-language-to-SQL (NL-to-SQL) systems in primary healthcare requires more than accurate query generation: it also requires governed data access, robustness to local terminology, and reliable handling of ambiguous user requests. This study evaluated a pilot proof-of-concept integrating a Spanish-language NL-to-SQL assistant with a governed, read-only outpatient scheduling repository derived from the Rayen information system used in a Centro de Salud Familiar (CESFAM) setting in Renca, Chile. The data used by the prototype were accessed through an external company responsible for data management in this context. The prototype was implemented with MindsDB as an artificial intelligence (AI)-enabled database layer and operated on anonymized, delayed secondary scheduling data. Evaluation was conducted through a Slack interface using 252 audited interactions from 42 users, with six assigned interactions per user and up to three exchanges per interaction. SQL correctness reached 240/252 (95.2%), whereas both query correctness and answer correctness reached 144/252 (57.1%). These findings suggest that governed pilot deployment for outpatient schedule monitoring may be feasible under controlled institutional conditions, while indicating that the main remaining barriers are semantic rather than purely syntactic, specifically ambiguity handling, institution-specific operational language, and faithful answer verbalization. The study therefore contributes deployment-oriented pilot evidence and clarifies where operational Spanish NL-to-SQL remains fragile under real institutional constraints.",
+        "publication_date": "2026-08-03",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+          "https://doi.org/10.3390/bdcc10080258"
+        ],
+        "external_ids": {
+          "semantic_scholar": "39b759d118782336cda8519c9a182b873627c7d8",
+          "doi": "10.3390/bdcc10080258",
+          "corpusid": "290934284",
+          "openalex": "W7172271400"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7172271400",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.70267/cai.v3n6.261276",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712"
+        ],
+        "external_ids": {
+          "semantic_scholar": "11e9c3ecd4bf32715d80f2f1ec3feaffcfb222ee",
+          "doi": "10.70267/cai.v3n6.261276",
+          "corpusid": "296604758"
+        }
+      },
+      "after": {
+        "abstract": "With the increasing application of large language models (LLMs) in text-to-Structured Query Language (Text-to-SQL) and intelligent data querying, database schemas have become an important context that affects query understanding, schema linking, and SQL generation. Based on benchmarks including WikiSQL, Spider, BIRD, and Spider 2.0, this paper reviews six directions: natural-language representation and prompt construction, semantic representation and embedding, relevance modeling and dynamic selection, schema compression and token optimization, structural relation modeling and auxiliary information enhancement, and LLM-driven Text-to-SQL applications. This paper compares the publicly reported results of representative methods, including RESDSQL, CHESS, RSL-SQL, CodeS, DAIL-SQL, and MAC-SQL, as well as RAT-SQL, SDSQL, and LGESQL, and points out that schema compression is not simple text deletion. Instead, it combines retrieval, ranking, pruning, structural constraints, and dynamic sub-database construction to balance information retention and context cost. Existing research still has several prominent problems: relevance ranking has difficulty considering both semantic matching and join-path completeness; compression effectiveness lacks unified and comparable evaluation metrics; and some methods do not adequately report token costs and end-to-end latency. In addition, the generalization ability of related methods in complex, real-world business databases remains to be verified. In response to these problems, this paper summarizes research gaps concerning dynamic K values, unified compression metrics, end-to-end efficiency, and real-world database validation, and proposes directions such as a closed loop of retrieval, compression, generation, and execution verification.",
+        "publication_date": "2026-11-26",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+          "https://doi.org/10.70267/cai.v3n6.261276"
+        ],
+        "external_ids": {
+          "semantic_scholar": "11e9c3ecd4bf32715d80f2f1ec3feaffcfb222ee",
+          "doi": "10.70267/cai.v3n6.261276",
+          "corpusid": "296604758",
+          "openalex": "W7240081761"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7240081761",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "changed_fields": [
+        "publication_date",
+        "publication_date_precision",
+        "external_ids"
+      ],
+      "before": {
+        "publication_date": null,
+        "publication_date_precision": null,
+        "external_ids": {
+          "semantic_scholar": "8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+          "doi": "10.1016/j.autcon.2026.107064",
+          "corpusid": "288946509"
+        }
+      },
+      "after": {
+        "publication_date": "2026-06-03",
+        "publication_date_precision": "day",
+        "external_ids": {
+          "semantic_scholar": "8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+          "doi": "10.1016/j.autcon.2026.107064",
+          "corpusid": "288946509",
+          "openalex": "W7163148334"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7163148334",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94"
+        ],
+        "external_ids": {
+          "semantic_scholar": "0fd468118138e8a08ffb69389255b23c15414eab",
+          "doi": "10.65091/icicset.v3i1.104",
+          "corpusid": "292618034"
+        }
+      },
+      "after": {
+        "abstract": "Retrieving data from enterprise relational databasesrequires SQL. Many business users do not have SQL skills,which drives the need for natural language to SQL systems. Most leading systems depends on large, cloud-hosted LLMs,which sits poorly with commercially sensitive ERP data andtheir surrounding retrieval and validation pipelines are rarelyevaluated separately from the generation model itself. This articleinvestigates whether a small locally deployed LLM can competeas a generation model in the same retrieval augmented, rulevalidated agent pipeline as larger models, against which theretrieval and validation pipelines also evaluated with the data. We built an agent for an on-premise Oracle-based Synergy ERPschema, using BGE-M3 embeddings over Qdrant vector databaseto index schema and example retrieval, and a deterministicvalidator with bounded self-correction before execution. We useand compare four interchangeable LLMs: locally run Qwen2.5-Coder-14B (4bit quantization) and cloud run Mistral Large,Minimax M3 and Qwen3.8-Max based on semantic equivalence,execution accuracy, component-level F1, row-count matching,and generation success rate. Qwen3.8-Max performed best onevery metrics, while MiniMax M3 outperformed the largerMistral Large. The much smaller Qwen2.5-Coder-14B matchedor exceeded Mistral Large on several metrics. Schema retrievalwas reliable enough with Hit@5 = 0.93. An ablation comparingbefore and after validation and SQL correction shows the largestaccuracy gains for weaker models, with limited or slightlynegative effect for the strongest model. The locally hosted modelwas also the fastest (2.671 s/query) and cheapest ($0.0011/query)among the four models. These findings suggest model scaledoes not fully determine performance within a fixed pipeline,supporting compact local models as a practical, low-cost, lowlatencyalternative for enterprise deployment.",
+        "publication_date": "2026-10-02",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+          "https://doi.org/10.65091/icicset.v3i1.104"
+        ],
+        "external_ids": {
+          "semantic_scholar": "0fd468118138e8a08ffb69389255b23c15414eab",
+          "doi": "10.65091/icicset.v3i1.104",
+          "corpusid": "292618034",
+          "openalex": "W7218507785"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7218507785",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://doi.org/10.1002/hpm.70106"
+        ],
+        "external_ids": {
+          "semantic_scholar": "cdcbef4b60df6a782b2399b6027b1e27bf54a82d",
+          "pubmedcentral": "13730248",
+          "doi": "10.1002/hpm.70106",
+          "corpusid": "290775950",
+          "pubmed": "42536800"
+        }
+      },
+      "after": {
+        "abstract": "BACKGROUND: Considering the rapid expansion of hospital operations and the increasing digitisation of medical data, there is a pressing need for efficient and intelligent methods to process and analyse large-scale medical data. METHODS: We integrated the QLoRA algorithm with ChatGLM2-6b, Llama2-7b, and Llama2-13b models, fine-tuning them on a local SQL dataset to optimise query performance. Prompt-Engineering with ChatGPT was further applied for effective SQL execution. RESULTS: Original open-source models showed almost no SQL generation capability (overall EX ≈ 0 for ChatGLM2-6B and Llama2-7B; 0.04 for Llama2-13B). QLoRA fine-tuning substantially improved performance, with QLoRA-Llama2-13B achieving the best results among open-source models (overall EX 0.41 ± 0.030). Proprietary models demonstrated significantly stronger performance. Zero-shot ChatGPT-3.5 achieved moderate accuracy (EX 0.44 ± 0.007), which improved to 0.94 ± 0.017 with few-shot prompting. GPT-4.1 further improved performance, reaching 0.78 ± 0.038 in the zero-shot setting and 0.96 ± 0.011 with few-shot prompting. The few-shot GPT-4.1 results were comparable to those of database engineers (EX 0.97 ± 0.017), with no significant difference (p = 0.42). CONCLUSION: Fine-tuned LLMs and few-shot GPT-4.1 demonstrate substantial improvements in SQL query execution, providing a robust framework for efficient medical data analysis and informed hospital decision-making.",
+        "publication_date": "2026-07-31",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://doi.org/10.1002/hpm.70106",
+          "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+          "http://dx.doi.org/10.21203/rs.3.rs-3990012/v1",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13730248/pdf/HPM-41-1136.pdf",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13730248/"
+        ],
+        "external_ids": {
+          "semantic_scholar": "cdcbef4b60df6a782b2399b6027b1e27bf54a82d",
+          "pubmedcentral": "13730248",
+          "doi": "10.1002/hpm.70106",
+          "corpusid": "290775950",
+          "pubmed": "42536800",
+          "openalex": "W7172003622"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7172003622",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1145/3847445.3847476",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476?download=true"
+        ],
+        "external_ids": {
+          "semantic_scholar": "263fd6e25f71f54796f0a8007d3e496e9c9ea84a",
+          "doi": "10.1145/3847445.3847476",
+          "corpusid": "293941211"
+        }
+      },
+      "after": {
+        "abstract": "Text-to-SQL parsing aims to translate natural language questions into executable SQL queries, requiring models to simultaneously understand semantics and complex database schemas. Most existing approaches adopt a discrete schema-aware encoding paradigm where linking is performed via symbolic matching and relations are encoded as fixed types. However, this discrete formulation limits generalization, as it fails to capture semantic equivalence and fine-grained relational dependencies. To address these limitations, we propose SCORE-SQL, a unified framework that reformulates Text-to-SQL as a semantic-structural-relational co-learning problem. Our approach shifts from discrete structure modeling to continuous relational reasoning by integrating three tightly coupled components: a semantic schema alignment mechanism for soft contextualized grounding, a continuous relational representation model that learns relations as dynamic functions, and a joint co-learning objective. Extensive experiments demonstrate that SCORE-SQL significantly improves cross-domain generalization and robustness, achieving 74.5% Exact Match accuracy on the Spider development set and outperforming baselines on the challenging Spider-Syn dataset.",
+        "publication_date": "2026-07-10",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476?download=true",
+          "https://doi.org/10.1145/3847445.3847476"
+        ],
+        "external_ids": {
+          "semantic_scholar": "263fd6e25f71f54796f0a8007d3e496e9c9ea84a",
+          "doi": "10.1145/3847445.3847476",
+          "corpusid": "293941211",
+          "openalex": "W7223680680"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7223680680",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/electronics15215003",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "external_ids": {
+          "semantic_scholar": "584edc71b38e4fceb2a47e9b81e2ff30bfaa0968",
+          "doi": "10.3390/electronics15215003",
+          "corpusid": "295363338"
+        }
+      },
+      "after": {
+        "abstract": "Text-to-SQL translates natural-language questions into executable SQL, enabling non-expert access to relational databases. Despite advances in large language models (LLMs), reliable systems must ground questions in schemas and values, handle large schemas, and preserve semantic correctness. This survey reviews the evolution toward LLM-based and agentic systems through an objective-oriented taxonomy of Reasoning-Centric (RC) and Efficiency-Centric (EC) approaches. RC emphasizes interpretation, grounding, workflow organization, candidate search, and verification; EC emphasizes acquiring, adapting, transferring, and deploying capabilities under identifiable resource or deployment constraints. Assignments reflect a study’s stated objectives and main contribution, not model size, openness, or training strategy alone. We connect three recurring challenges to ten methodological families and provide an evidence-linked inventory of 114 studies with eleven boundary interpretations. Benchmark-aware comparisons retain model, split, metric, and inference-budget distinctions, including twelve illustrative BIRD development configurations from ten studies. Explicit token values are reported by 31 of 114 studies; a further 6 additional approximate, range, or bound disclosures bring the total to 37, including 16 of the 50 representative studies. Heterogeneous scopes, spanning prompt context, pipeline components, dataset totals, and offline generation, limit direct comparison of end-to-end inference consumption. These findings motivate configuration-specific resource reporting. We also discuss security and safety risks and their evaluation implications. The taxonomy, comparisons, and reporting framework support joint analysis of reasoning quality and resource use in systems combining RC and EC mechanisms.",
+        "publication_date": "2026-10-28",
+        "publication_date_precision": "day",
+        "external_ids": {
+          "semantic_scholar": "584edc71b38e4fceb2a47e9b81e2ff30bfaa0968",
+          "doi": "10.3390/electronics15215003",
+          "corpusid": "295363338",
+          "openalex": "W7224111748"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7224111748",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.5210/dad.2025.305",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://journals.uic.edu/ojs/index.php/dad/article/download/13353/12124"
+        ],
+        "external_ids": {
+          "semantic_scholar": "dcf982de6caa6c6f8e2df26dafde7138642d75ad",
+          "arxiv": "2501.00953",
+          "dblp": "journals/dad/KenningtonLS25",
+          "doi": "10.5210/dad.2025.305",
+          "corpusid": "275212449"
+        }
+      },
+      "after": {
+        "abstract": "Efforts towards endowing robots with the ability to speak have benefited from recent advancements in natural language processing, in particular large language models. However, current language models are not fully incremental, as their processing is inherently monotonic and thus lack the ability to revise their interpretations or output in light of newer observations. This monotonicity has important implications for the development of dialogue systems for human–robot interaction. In this paper, we review the literature on interactive systems that operate incrementally (i.e., at the word level or below it). We motivate the need for incremental systems, survey incremental modeling of important aspects of dialogue like speech recognition and language generation. Primary focus is on the part of the system that makes decisions, known as the dialogue manager. We find that there is very little research on incremental dialogue management, offer some requirements for practical incremental dialogue management, and implications of incremental dialogue for embodied, robotic platforms in the age of large language models.",
+        "publication_date": "2025-12-15",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://journals.uic.edu/ojs/index.php/dad/article/download/13353/12124",
+          "https://doi.org/10.5210/dad.2025.305",
+          "https://arxiv.org/pdf/2501.00953",
+          "http://arxiv.org/abs/2501.00953",
+          "https://hdl.handle.net/11250/5358228"
+        ],
+        "external_ids": {
+          "semantic_scholar": "dcf982de6caa6c6f8e2df26dafde7138642d75ad",
+          "arxiv": "2501.00953",
+          "dblp": "journals/dad/KenningtonLS25",
+          "doi": "10.5210/dad.2025.305",
+          "corpusid": "275212449",
+          "openalex": "W4417356858"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4417356858",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://doi.org/10.1145/3676956"
+        ],
+        "external_ids": {
+          "semantic_scholar": "5edc5c9ef281534ce0fed98908a40dcb94595837",
+          "dblp": "journals/tois/PeiYRR24",
+          "doi": "10.1145/3676956",
+          "corpusid": "271739689"
+        }
+      },
+      "after": {
+        "abstract": "We consider multilingual dialogue systems and ask how the performance of a dialogue system can be improved by using information that is available in other languages than the language in which a conversation is being conducted. We adopt a collaborative chair-experts framework, where each expert agent can be either monolingual or cross-lingual, and a chair agent follows a mixture-of-experts procedure for globally optimizing multilingual task-oriented dialogue systems. We propose a mixture-of-languages routing framework that includes four functional components, i.e., input embeddings of multilingual dialogues, language model, pairwise alignment between the representation of every two languages, and mixture-of-languages. We quantify language characteristics of unity and diversity using a number of similarity metrics, i.e., genetic similarity and word and sentence similarity based on embeddings. Our main finding is that the performance of multilingual task-oriented dialogue systems can be greatly impacted by three key aspects, i.e., data sufficiency, language characteristics, and model design in a mixture-of-languages routing framework.",
+        "publication_date": "2024-10-22",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://doi.org/10.1145/3676956",
+          "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+          "https://ir.cwi.nl/pub/34493/34493.pdf",
+          "https://ir.cwi.nl/pub/34493"
+        ],
+        "external_ids": {
+          "semantic_scholar": "5edc5c9ef281534ce0fed98908a40dcb94595837",
+          "dblp": "journals/tois/PeiYRR24",
+          "doi": "10.1145/3676956",
+          "corpusid": "271739689",
+          "openalex": "W4401335915"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4401335915",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "changed_fields": [
+        "abstract",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "full_text_candidates": [
+          "http://arxiv.org/pdf/2302.08220"
+        ],
+        "external_ids": {
+          "semantic_scholar": "c4abda222d53e19b381f99e27afce74195d6a6cb",
+          "arxiv": "2302.08220",
+          "dblp": "journals/corr/abs-2302-08220",
+          "corpusid": "256901216",
+          "arxiv_doi": "10.48550/arxiv.2302.08220"
+        }
+      },
+      "after": {
+        "abstract": "In task-oriented dialogue systems, Dialogue State Tracking (DST) aims to extract users' intentions from the dialogue history. Currently, most existing approaches suffer from error propagation and are unable to dynamically select relevant information when utilizing previous dialogue states. Moreover, the relations between the updates of different slots provide vital clues for DST. However, the existing approaches rely only on predefined graphs to indirectly capture the relations. In this paper, we propose a Dialogue State Distillation Network (DSDN) to utilize relevant information of previous dialogue states and migrate the gap of utilization between training and testing. Thus, it can dynamically exploit previous dialogue states and avoid introducing error propagation simultaneously. Further, we propose an inter-slot contrastive learning loss to effectively capture the slot co-update relations from dialogue context. Experiments are conducted on the widely used MultiWOZ 2.0 and MultiWOZ 2.1 datasets. The experimental results show that our proposed model achieves the state-of-the-art performance for DST.",
+        "full_text_candidates": [
+          "http://arxiv.org/pdf/2302.08220",
+          "https://ojs.aaai.org/index.php/AAAI/article/download/26620/26392",
+          "https://doi.org/10.1609/aaai.v37i11.26620",
+          "https://arxiv.org/pdf/2302.08220",
+          "http://arxiv.org/abs/2302.08220"
+        ],
+        "external_ids": {
+          "semantic_scholar": "c4abda222d53e19b381f99e27afce74195d6a6cb",
+          "arxiv": "2302.08220",
+          "dblp": "journals/corr/abs-2302-08220",
+          "corpusid": "256901216",
+          "arxiv_doi": "10.48550/arxiv.2302.08220",
+          "openalex": "W4382318248",
+          "doi": "10.1609/aaai.v37i11.26620"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4382318248",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2603.10367",
+      "changed_fields": [
+        "abstract",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "full_text_candidates": [],
+        "external_ids": {
+          "semantic_scholar": "e9a4300c746db3410826504c7ec2d6e5c60d1c2f",
+          "arxiv": "2603.10367",
+          "dblp": "journals/corr/abs-2603-10367",
+          "corpusid": "286457512",
+          "arxiv_doi": "10.48550/arxiv.2603.10367"
+        }
+      },
+      "after": {
+        "abstract": "The performance of task-oriented dialogue models is strongly tied to how well they track dialogue states, which records and updates user information across multi-turn interactions. However, current multi-domain DST encounters two key challenges: the difficulty of effectively modeling dialogue history and the limited availability of annotated data, both of which hinder model performance. To tackle the aforementioned problems, we develop a dynamic knowledge fusion framework applicable to multi-domain DST. The model operates in two stages: first, an encoder-only network trained with contrastive learning encodes dialogue history and candidate slots, selecting relevant slots based on correlation scores; second, dynamic knowledge fusion leverages the structured information of selected slots as contextual prompts to enhance the accuracy and consistency of dialogue state tracking. This design enables more accurate integration of dialogue context and domain knowledge. Results obtained from multi-domain dialogue benchmarks indicate that our method notably improves both tracking accuracy and generalization, validating its capability in handling complex dialogue scenarios.",
+        "full_text_candidates": [
+          "https://link.springer.com/content/pdf/10.1007/s44336-026-00037-0.pdf",
+          "https://doi.org/10.1007/s44336-026-00037-0",
+          "https://arxiv.org/pdf/2603.10367",
+          "http://arxiv.org/abs/2603.10367"
+        ],
+        "external_ids": {
+          "semantic_scholar": "e9a4300c746db3410826504c7ec2d6e5c60d1c2f",
+          "arxiv": "2603.10367",
+          "dblp": "journals/corr/abs-2603-10367",
+          "corpusid": "286457512",
+          "arxiv_doi": "10.48550/arxiv.2603.10367",
+          "openalex": "W7138857392",
+          "doi": "10.1007/s44336-026-00037-0"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7138857392",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "changed_fields": [
+        "abstract",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "full_text_candidates": [
+          "https://arxiv.org/pdf/2307.09021"
+        ],
+        "external_ids": {
+          "semantic_scholar": "80b4a44ab0303ace08afc1110381866461048b23",
+          "dblp": "journals/corr/abs-2307-09021",
+          "arxiv": "2307.09021",
+          "corpusid": "259950719",
+          "arxiv_doi": "10.48550/arxiv.2307.09021"
+        }
+      },
+      "after": {
+        "abstract": "Dialogue-based human-AI collaboration can revolutionize collaborative problem-solving, creative exploration, and social support. To realize this goal, the development of automated agents proficient in skills such as negotiating, following instructions, establishing common ground, and progressing shared tasks is essential. This survey begins by reviewing the evolution of dialogue management paradigms in collaborative dialogue systems, from traditional handcrafted and information-state based methods to AI planning-inspired approaches. It then shifts focus to contemporary data-driven dialogue management techniques, which seek to transfer deep learning successes from form-filling and open-domain settings to collaborative contexts. The paper proceeds to analyze a selected set of recent works that apply neural approaches to collaborative dialogue management, spotlighting prevailing trends in the field. This survey hopes to provide foundational background for future advancements in collaborative dialogue management, particularly as the dialogue systems community continues to embrace the potential of large language models.",
+        "full_text_candidates": [
+          "https://arxiv.org/pdf/2307.09021",
+          "http://arxiv.org/abs/2307.09021"
+        ],
+        "external_ids": {
+          "semantic_scholar": "80b4a44ab0303ace08afc1110381866461048b23",
+          "dblp": "journals/corr/abs-2307-09021",
+          "arxiv": "2307.09021",
+          "corpusid": "259950719",
+          "arxiv_doi": "10.48550/arxiv.2307.09021",
+          "openalex": "W4384807881"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4384807881",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "http://dx.doi.org/10.32473/flairs.36"
+        ],
+        "external_ids": {
+          "semantic_scholar": "8d492f7c20591ed4d20d5a609bacdc7c2c6d21f5",
+          "dblp": "conf/flairs/MosharrofM023",
+          "arxiv": "2303.16252",
+          "doi": "10.32473/flairs.36",
+          "corpusid": "257804968"
+        }
+      },
+      "after": {
+        "abstract": "Task-oriented dialog systems empower users to accomplish their goals by facilitating intuitive and expressive natural language interactions. State-of-the-art approaches in task-oriented dialog systems formulate the problem as a conditional sequence generation task and fine-tune pre-trained causal language models in the supervised setting. This requires labeled training data for each new domain or task, and acquiring such data is prohibitively laborious and expensive, thus making it a bottleneck for scaling systems to a wide range of domains. To overcome this challenge, we introduce a novel Zero-Shot generalizable end-to-end Task-oriented Dialog system, ZS-ToD, that leverages domain schemas to allow for robust generalization to unseen domains and exploits effective summarization of the dialog history. We employ GPT-2 as a backbone model and introduce a two-step training process where the goal of the first step is to learn the general structure of the dialog data and the second step optimizes the response generation as well as intermediate outputs, such as dialog state and system actions. As opposed to state-of-the-art systems that are trained to fulfill certain intents in the given domains and memorize task-specific conversational patterns, ZS-ToD learns generic task-completion skills by comprehending domain semantics via domain schemas and generalizing to unseen domains seamlessly. We conduct an extensive experimental evaluation on SGD and SGD-X datasets that span up to 20 unique domains and ZS-ToD outperforms state-of-the-art systems on key metrics, with an improvement of +17% on joint goal accuracy and +5 on inform. Additionally, we present a detailed ablation study to demonstrate the effectiveness of the proposed components and training mechanism",
+        "publication_date": "2023-05-08",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "http://dx.doi.org/10.32473/flairs.36",
+          "https://arxiv.org/pdf/2303.16252",
+          "http://arxiv.org/abs/2303.16252"
+        ],
+        "external_ids": {
+          "semantic_scholar": "8d492f7c20591ed4d20d5a609bacdc7c2c6d21f5",
+          "dblp": "conf/flairs/MosharrofM023",
+          "arxiv": "2303.16252",
+          "doi": "10.32473/flairs.36",
+          "corpusid": "257804968",
+          "openalex": "W4375861817"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4375861817",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://hal.science/hal-05565676v1/document"
+        ],
+        "external_ids": {
+          "semantic_scholar": "4e44b808b9aee458cd0ad94f987563dd76b6271a",
+          "dblp": "conf/ictai/ManssouriBB25",
+          "doi": "10.1109/ictai66417.2025.00172",
+          "corpusid": "283923113"
+        }
+      },
+      "after": {
+        "abstract": "Production lines are widely used in large-scale manufacturing, where workload balancing across stations is crucial. In practice, unexpected events such as equipment failures often disrupt this balance, requiring rapid reallocation of tasks. While optimization methods can generate rebalancing solutions, operators may struggle to interpret and apply them under time constraints. Task-oriented conversational agents offer a promising way to bridge this gap by enabling natural language interaction. This paper compares two dialogue system architectures for guiding operators in rebalancing tasks: (i) an end-to-end neural model and (ii) a modular LLM-powered pipeline. Two synthetic datasets were generated for evaluation. Results show that the modular pipeline achieves higher extraction accuracy and lower latency than the end-to-end model. These results highlight the benefits of modularity for deploying conversational assistants in industrial production environments.",
+        "publication_date": "2025-11-03",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://hal.science/hal-05565676v1/document",
+          "https://hal.science/hal-05565676"
+        ],
+        "external_ids": {
+          "semantic_scholar": "4e44b808b9aee458cd0ad94f987563dd76b6271a",
+          "dblp": "conf/ictai/ManssouriBB25",
+          "doi": "10.1109/ictai66417.2025.00172",
+          "corpusid": "283923113",
+          "openalex": "W4417339104"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4417339104",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ickg63256.2024.00030",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://arxiv.org/pdf/2410.22767"
+        ],
+        "external_ids": {
+          "semantic_scholar": "b5e6884c1ad9a378d6f3ec39834d1964130377d1",
+          "dblp": "conf/icbk/LeeKS24",
+          "arxiv": "2410.22767",
+          "doi": "10.1109/ickg63256.2024.00030",
+          "corpusid": "273695368"
+        }
+      },
+      "after": {
+        "abstract": "Goal-oriented chatbots are essential for automating user tasks, such as booking flights or making restaurant reservations. A key component of these systems is Dialogue State Tracking (DST), which interprets user intent and maintains the dialogue state. However, existing DST methods often rely on fixed ontologies and manually compiled slot values, limiting their adaptability to open-domain dialogues. We propose a novel approach that leverages instruction tuning and advanced prompt strategies to enhance DST performance, without relying on any predefined ontologies. Our method enables Large Language Model (LLM) to infer dialogue states through carefully designed prompts and includes an anti-hallucination mechanism to ensure accurate tracking in diverse conversation contexts. Additionally, we employ a Variational Graph Auto-Encoder (VGAE) to model and predict subsequent user intent. Our approach achieved state-of-the-art with a JGA of 42.57% outperforming existing ontologyless DST models, and performed well in open-domain real-world conversations. This work presents a significant advancement in creating more adaptive and accurate goal-oriented chatbots.1",
+        "publication_date": "2024-12-11",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://arxiv.org/pdf/2410.22767",
+          "http://arxiv.org/abs/2410.22767"
+        ],
+        "external_ids": {
+          "semantic_scholar": "b5e6884c1ad9a378d6f3ec39834d1964130377d1",
+          "dblp": "conf/icbk/LeeKS24",
+          "arxiv": "2410.22767",
+          "doi": "10.1109/ickg63256.2024.00030",
+          "corpusid": "273695368",
+          "openalex": "W4407737202"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4407737202",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "arxiv:2605.04449",
+      "changed_fields": [
+        "abstract",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "full_text_candidates": [],
+        "external_ids": {
+          "semantic_scholar": "89faf9c7406db50ea65f946d7705b86dfd76fd88",
+          "dblp": "journals/corr/abs-2605-04449",
+          "arxiv": "2605.04449",
+          "corpusid": "287981837",
+          "arxiv_doi": "10.48550/arxiv.2605.04449"
+        }
+      },
+      "after": {
+        "abstract": "Dialogue State Tracking (DST) requires precise extraction of structured information from multi-domain conversations, a task where Large Language Models (LLMs) struggle despite their impressive general capabilities. We present GEM (Graph-Enhanced Mixture-of-Experts), a novel framework that combines language models and graph-structured dialogue understanding with ReAct agent-based reasoning for superior DST performance. Our approach dynamically routes between specialized experts: a Graph Neural Network that captures dialogue structure and turn-level dependencies, and a finetuned T5-Small encoder-decoder for sequence modeling, coordinated by an intelligent router. For complex value generation tasks, we integrate ReAct agents that perform structured reasoning over dialogue context. On MultiWOZ 2.2, GEM achieves 65.19% Joint Goal Accuracy, substantially outperforming end-to-end LLM approaches (best: 38.43%) and surpassing state-of-the-art (SOTA) methods including TOATOD (63.79%), D3ST (58.70%), and Diable (56.48%). Our graph-enhanced mixture-of-experts architecture with ReAct integration demonstrates that combining structured dialogue representation with dynamic expert routing and agent-based reasoning provides a powerful paradigm for dialogue state tracking, achieving superior accuracy while maintaining computational efficiency through selective expert activation.",
+        "full_text_candidates": [
+          "https://arxiv.org/pdf/2605.04449",
+          "https://arxiv.org/abs/2605.04449"
+        ],
+        "external_ids": {
+          "semantic_scholar": "89faf9c7406db50ea65f946d7705b86dfd76fd88",
+          "dblp": "journals/corr/abs-2605-04449",
+          "arxiv": "2605.04449",
+          "corpusid": "287981837",
+          "arxiv_doi": "10.48550/arxiv.2605.04449",
+          "openalex": "W7160527000"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7160527000",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1007/s10618-024-01039-6",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://link.springer.com/content/pdf/10.1007/s10618-024-01039-6.pdf"
+        ],
+        "external_ids": {
+          "semantic_scholar": "a255606d65731598f63c1b635c12af5ebd2147d9",
+          "dblp": "journals/datamine/MeemRH24",
+          "doi": "10.1007/s10618-024-01039-6",
+          "corpusid": "270276943"
+        }
+      },
+      "after": {
+        "abstract": "Existing work on task-oriented dialog systems generally assumes that the interaction of users with the system is restricted to the information stored in a closed data schema. However, in practice users may ask ‘out-of-schema’ questions, that is, questions that the system cannot answer, because the information does not exist in the schema. Failure to answer these questions may lead the users to drop out of the chat before reaching the success state (e.g. reserving a restaurant). A key challenge is that the number of these questions may be too high for a domain expert to answer them all. We formulate the problem of out-of-schema question detection and selection that identifies the most critical out-of-schema questions to answer, in order to maximize the expected success rate of the system. We propose a two-stage pipeline to solve the problem. In the first stage, we propose a novel in-context learning (ICL) approach to detect out-of-schema questions. In the second stage, we propose two algorithms for out-of-schema question selection (OQS): a naive approach that chooses a question based on its frequency in the dropped-out conversations, and a probabilistic approach that represents each conversation as a Markov chain and a question is picked based on its overall benefit. We propose and publish two new datasets for the problem, as existing datasets do not contain out-of-schema questions or user drop-outs. Our quantitative and simulation-based experimental analyses on these datasets measure how our methods can effectively identify out-of-schema questions and positively impact the success rate of the system.",
+        "publication_date": "2024-06-04",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://link.springer.com/content/pdf/10.1007/s10618-024-01039-6.pdf",
+          "http://dx.doi.org/10.1007/s10618-024-01039-6"
+        ],
+        "external_ids": {
+          "semantic_scholar": "a255606d65731598f63c1b635c12af5ebd2147d9",
+          "dblp": "journals/datamine/MeemRH24",
+          "doi": "10.1007/s10618-024-01039-6",
+          "corpusid": "270276943",
+          "openalex": "W4399330903"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4399330903",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1016/j.knosys.2024.112754",
+      "changed_fields": [
+        "publication_date",
+        "publication_date_precision",
+        "external_ids"
+      ],
+      "before": {
+        "publication_date": null,
+        "publication_date_precision": null,
+        "external_ids": {
+          "semantic_scholar": "965e9744f624228b2a4c0668e59b3c7ae4eaaa73",
+          "dblp": "journals/kbs/GongKHKL25",
+          "doi": "10.1016/j.knosys.2024.112754",
+          "corpusid": "274188687"
+        }
+      },
+      "after": {
+        "publication_date": "2024-11-22",
+        "publication_date_precision": "day",
+        "external_ids": {
+          "semantic_scholar": "965e9744f624228b2a4c0668e59b3c7ae4eaaa73",
+          "dblp": "journals/kbs/GongKHKL25",
+          "doi": "10.1016/j.knosys.2024.112754",
+          "corpusid": "274188687",
+          "openalex": "W4404625590"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4404625590",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.3390/electronics13183587",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://www.mdpi.com/2079-9292/13/18/3587/pdf"
+        ],
+        "external_ids": {
+          "semantic_scholar": "93937fe2250b718956732a888a3c9477ecb9df38",
+          "doi": "10.3390/electronics13183587",
+          "corpusid": "272575896"
+        }
+      },
+      "after": {
+        "abstract": "Cross-domain dialogue state tracking (DST) focuses on using labeled data from source domains to train a DST model for target domains. It is of great significance for transferring a dialogue system into new domains. Most of the existing cross-domain DST models track each slot independently, which leads to poor performances caused by not considering the correlation among different slots, as well as low efficiency of training and inference. This paper, therefore, proposes a prompt-based end-to-end cross-domain DST method for efficiently tracking all slots simultaneously. A dynamic prompt template shuffle method is proposed to alleviate the bias of the slot order, and a dynamic prompt template sampling method is proposed to alleviate the bias of the slot number, respectively. The experimental results on the MultiWOZ 2.0 and MultiWOZ 2.1 datasets show that our approach consistently outperforms the state-of-the-art baselines in all target domains and improves both training and inference efficiency by at least 5 times.",
+        "publication_date": "2024-09-10",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://www.mdpi.com/2079-9292/13/18/3587/pdf",
+          "https://doi.org/10.3390/electronics13183587"
+        ],
+        "external_ids": {
+          "semantic_scholar": "93937fe2250b718956732a888a3c9477ecb9df38",
+          "doi": "10.3390/electronics13183587",
+          "corpusid": "272575896",
+          "openalex": "W4402415429"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4402415429",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1145/3675166",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "external_ids": {
+          "semantic_scholar": "267d002f2c2f9b11fa01fbad3e6b1c5ec16886e7",
+          "dblp": "journals/talip/InabaCQHKMN24",
+          "doi": "10.1145/3675166",
+          "corpusid": "270711901"
+        }
+      },
+      "after": {
+        "abstract": "When individuals communicate, they use different vocabularies, speaking speeds, facial expressions, and gestural languages, depending on those with whom they are speaking. This study focuses on the age of the speaker as a factor that affects the style of communication. We collected a multimodal dialogue corpus with various speaker ages. We used travel as the topic, as it interests people of all ages, and we set up a task based on a tourism consultation between an operator and a customer at a travel agency. This article presents the details of the dialogue task, collection procedures and annotations, and analysis of the characteristics of the dialogues and facial expressions, focusing on the age of the speakers. The results of the analysis suggest that the adult speakers have more independent opinions, the older speakers express their opinions more frequently than other age groups, and those in the operator role smile more frequently at minors.",
+        "publication_date": "2024-08-16",
+        "publication_date_precision": "day",
+        "external_ids": {
+          "semantic_scholar": "267d002f2c2f9b11fa01fbad3e6b1c5ec16886e7",
+          "dblp": "journals/talip/InabaCQHKMN24",
+          "doi": "10.1145/3675166",
+          "corpusid": "270711901",
+          "openalex": "W4400047235"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4400047235",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf"
+        ],
+        "external_ids": {
+          "semantic_scholar": "42269e5802fb97a5e36661a2d16f5b605091c9be",
+          "doi": "10.62762/tacs.2025.497935",
+          "corpusid": "284856868"
+        }
+      },
+      "after": {
+        "abstract": "This literature review examines the state of Text-to-SQL technology, which translates natural language queries into SQL. It analyzes rule-based, neural, and hybrid approaches, assessing their strengths and weaknesses, and surveys commonly used datasets, benchmarks, and evaluation metrics. The study identifies research gaps concerning generalization, scalability, and interpretability, and suggests integrating user feedback and domain knowledge. To better understand the implementation and potential improvements of machine learning in this domain, we conducted a systematic literature review (SLR) of publications from 2015 to 2023, with select post-2023 works cited as contextual references in the emerging trends discussion. From 439 gathered papers, 23 were identified as highly relevant. The review analyzes these works across four areas: (i) datasets employed, (ii) evolution of learning methods, (iii) development of evaluation procedures, and (iv) a meta-analysis of model performance. The findings confirm significant room for improvement in learning strategies. Persistent research gaps include cross-domain generalization, schema linking for complex databases, a lack of robust multilingual models, and the trade-off between model accuracy and interpretability. We propose future directions such as integrating contrastive schema linking, zero-shot/few-shot learning, explainability-driven design, and developing diverse, large-scale benchmarks that reflect real-world database complexity.",
+        "publication_date": "2025-11-17",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+          "https://doi.org/10.62762/tacs.2025.497935"
+        ],
+        "external_ids": {
+          "semantic_scholar": "42269e5802fb97a5e36661a2d16f5b605091c9be",
+          "doi": "10.62762/tacs.2025.497935",
+          "corpusid": "284856868",
+          "openalex": "W7124288756"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7124288756",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1038/s41598-026-47693-2",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://www.nature.com/articles/s41598-026-47693-2_reference.pdf"
+        ],
+        "external_ids": {
+          "semantic_scholar": "c76b8ee58eafbb8bd58434c285d780dbd4a6184c",
+          "pubmedcentral": "13243618",
+          "doi": "10.1038/s41598-026-47693-2",
+          "corpusid": "287516332",
+          "pubmed": "41986520"
+        }
+      },
+      "after": {
+        "abstract": "Current NL2SQL systems degrade sharply when confronted with practical constraints such as limited prompt length and the inability to fine-tune large language models (LLMs). Performance drop is especially pronounced in complex databases, where inaccurate schema linking, vague value conditions, and weak self-correction dominate the error surface. We propose Dynamic-SQL, an adaptive framework that couples multi-path chain-of-thought fusion with execution-based feedback correction. A dense-sparse hybrid vector space is first constructed to dynamically retrieve relevant schema elements, and an LLM is leveraged to generate an explicit schema subgraph. Real-value and few-shot exemplars are then injected to enrich the prompt and sharpen value conditioning. Multiple candidate SQL statements are produced via diverse reasoning paths; their chains of thought are fused to cover latent semantic interpretations, and execution feedback is exploited for iterative self-correction until convergence. On the BIRD benchmark, Dynamic-SQL, powered by the open source qwen2.5-coder-32b-instruct, reduces the average prompt length by 50.83%, raises strict schema-linking recall from 72.63% to 90.66%, and achieves 63.23% execution accuracy. By systematically addressing schema linking, exemplar augmentation, multi-path fusion reasoning, and self-correction, the framework offers a transferable paradigm for deploying LLMs in complex database querying scenarios.",
+        "publication_date": "2026-04-15",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://www.nature.com/articles/s41598-026-47693-2_reference.pdf",
+          "https://doi.org/10.1038/s41598-026-47693-2",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13243618/"
+        ],
+        "external_ids": {
+          "semantic_scholar": "c76b8ee58eafbb8bd58434c285d780dbd4a6184c",
+          "pubmedcentral": "13243618",
+          "doi": "10.1038/s41598-026-47693-2",
+          "corpusid": "287516332",
+          "pubmed": "41986520",
+          "openalex": "W7154494356"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7154494356",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://doi.org/10.1002/hpm.70106"
+        ],
+        "external_ids": {
+          "semantic_scholar": "cdcbef4b60df6a782b2399b6027b1e27bf54a82d",
+          "pubmedcentral": "13730248",
+          "doi": "10.1002/hpm.70106",
+          "corpusid": "290775950",
+          "pubmed": "42536800"
+        }
+      },
+      "after": {
+        "abstract": "BACKGROUND: Considering the rapid expansion of hospital operations and the increasing digitisation of medical data, there is a pressing need for efficient and intelligent methods to process and analyse large-scale medical data. METHODS: We integrated the QLoRA algorithm with ChatGLM2-6b, Llama2-7b, and Llama2-13b models, fine-tuning them on a local SQL dataset to optimise query performance. Prompt-Engineering with ChatGPT was further applied for effective SQL execution. RESULTS: Original open-source models showed almost no SQL generation capability (overall EX ≈ 0 for ChatGLM2-6B and Llama2-7B; 0.04 for Llama2-13B). QLoRA fine-tuning substantially improved performance, with QLoRA-Llama2-13B achieving the best results among open-source models (overall EX 0.41 ± 0.030). Proprietary models demonstrated significantly stronger performance. Zero-shot ChatGPT-3.5 achieved moderate accuracy (EX 0.44 ± 0.007), which improved to 0.94 ± 0.017 with few-shot prompting. GPT-4.1 further improved performance, reaching 0.78 ± 0.038 in the zero-shot setting and 0.96 ± 0.011 with few-shot prompting. The few-shot GPT-4.1 results were comparable to those of database engineers (EX 0.97 ± 0.017), with no significant difference (p = 0.42). CONCLUSION: Fine-tuned LLMs and few-shot GPT-4.1 demonstrate substantial improvements in SQL query execution, providing a robust framework for efficient medical data analysis and informed hospital decision-making.",
+        "publication_date": "2026-07-31",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://doi.org/10.1002/hpm.70106",
+          "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+          "http://dx.doi.org/10.21203/rs.3.rs-3990012/v1",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13730248/pdf/HPM-41-1136.pdf",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13730248/"
+        ],
+        "external_ids": {
+          "semantic_scholar": "cdcbef4b60df6a782b2399b6027b1e27bf54a82d",
+          "pubmedcentral": "13730248",
+          "doi": "10.1002/hpm.70106",
+          "corpusid": "290775950",
+          "pubmed": "42536800",
+          "openalex": "W7172003622"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7172003622",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.5120/ijcaff3006d1ef8e",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://doi.org/10.5120/ijcaff3006d1ef8e"
+        ],
+        "external_ids": {
+          "semantic_scholar": "af4f187d05b85c57ccca8eef77ac4e4ea5dd2eba",
+          "dblp": "journals/corr/abs-2609-02115",
+          "arxiv": "2609.02115",
+          "doi": "10.5120/ijcaff3006d1ef8e",
+          "corpusid": "289592517"
+        }
+      },
+      "after": {
+        "abstract": "Natural language interfaces to databases have traditionally suffered from three structural limitations: exclusive targeting of relational SQL, unconditional dependence on large language model (LLM) inference at query time, and absence of any runtime signal when generated queries are semantically incorrect. This paper presents text2ql, an open-source Python framework that addresses all three limitations through a language-agnostic Intermediate Representation (QueryIR) and a pluggable renderer architecture.A single seven-stage detection pipeline serves both SQL and GraphQL targets; a zero-LLM deterministic mode delivers 100% execution accuracy at a median latency of 3.2 ms with no API cost; and every generated query carries a runtime confidence score in [0.15, 0.97] computed from an additive signal model. Evaluated on 50-query random samples from the Spider and BIRD benchmarks (indicative results; full-set evaluation is planned), the LLM-backed mode achieves 62-70% exact match and 84-91% execution accuracy; the deterministic mode achieves 100% execution accuracy with zero parse errors across all 100 test cases. An ablation study isolates schemaaware prompting as the dominant accuracy lever, contributing +18.4 percentage points of exact-match gain over the schemafree baseline on both benchmarks.text2ql is publicly available at pypi.org/project/text2ql under the Apache 2.0 license.",
+        "publication_date": "2026-06-24",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://doi.org/10.5120/ijcaff3006d1ef8e",
+          "https://arxiv.org/pdf/2609.02115",
+          "https://arxiv.org/abs/2609.02115"
+        ],
+        "external_ids": {
+          "semantic_scholar": "af4f187d05b85c57ccca8eef77ac4e4ea5dd2eba",
+          "dblp": "journals/corr/abs-2609-02115",
+          "arxiv": "2609.02115",
+          "doi": "10.5120/ijcaff3006d1ef8e",
+          "corpusid": "289592517",
+          "openalex": "W7165848495"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7165848495",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.18653/v1/2026.findings-eacl.134",
+      "changed_fields": [
+        "abstract",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "full_text_candidates": [
+          "https://aclanthology.org/2026.findings-eacl.134.pdf"
+        ],
+        "external_ids": {
+          "semantic_scholar": "7be2a6a2a80a0b8f63de8cc8ff292d712737765f",
+          "arxiv": "2505.18363",
+          "dblp": "journals/corr/abs-2505-18363",
+          "doi": "10.18653/v1/2026.findings-eacl.134",
+          "corpusid": "278905369"
+        }
+      },
+      "after": {
+        "abstract": "Text-to-SQL systems translate natural language questions into executable SQL queries, and recent progress with large language models (LLMs) has driven substantial improvements in this task. Schema linking remains a critical component in Text-to-SQL systems, reducing prompt size for models with narrow context windows and sharpening model focus even when the entire schema fits. We present a zero-shot, training-free schema linking approach that first constructs a schema graph based on foreign key relations, then uses a single prompt to a lightweight LLM to extract source and destination tables from the user query, followed by applying classical path-finding algorithms and post-processing to identify the optimal sequence of tables and columns that should be joined, enabling the LLM to generate more accurate SQL queries. To handle real-world databases where foreign keys may be missing or inconsistent, we further propose an LLM-guided joinability discovery step that infers table connections before graph construction, ensuring robustness across diverse schemas. Despite being simple, cost-effective, and highly scalable, our method achieves state-of-the-art results on both the BIRD and Spider 2.0 benchmarks, outperforming previous specialized, fine-tuned, and complex multi-step LLM-based approaches.",
+        "full_text_candidates": [
+          "https://aclanthology.org/2026.findings-eacl.134.pdf",
+          "https://doi.org/10.18653/v1/2026.findings-eacl.134"
+        ],
+        "external_ids": {
+          "semantic_scholar": "7be2a6a2a80a0b8f63de8cc8ff292d712737765f",
+          "arxiv": "2505.18363",
+          "dblp": "journals/corr/abs-2505-18363",
+          "doi": "10.18653/v1/2026.findings-eacl.134",
+          "corpusid": "278905369",
+          "openalex": "W7140105060"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W7140105060",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1109/icde65706.2026.00267",
+      "changed_fields": [
+        "abstract",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "full_text_candidates": [
+          "https://arxiv.org/pdf/2511.10192"
+        ],
+        "external_ids": {
+          "semantic_scholar": "fd3e70ebbe4c03b6cfad9069c045f21568c478a1",
+          "arxiv": "2511.10192",
+          "dblp": "journals/corr/abs-2511-10192",
+          "doi": "10.1109/icde65706.2026.00267",
+          "corpusid": "282992079"
+        }
+      },
+      "after": {
+        "abstract": "The data-centric paradigm has recently gained increasing attention in artificial intelligence (AI), highlighting the critical role of high-quality training data. This data-centric trend is particularly important for the Text-to-SQL task, where the scarcity, limited diversity, and insufficient structural complexity of existing datasets constrain model performance. To address these challenges, we propose Text2SQL-Flow, a SQL-aware data augmentation framework that systematically generates large-scale, semantically valid, and structurally diverse Textto-SQL pairs from limited seed datasets. The framework first performs auxiliary database selection and then employs an endto-end pipeline comprising data augmentation along six complementary dimensions, SQL executability filtering, natural language (NL) question generation, Question-SQL correspondence filtering, and chain-of-thought (CoT) reasoning trace generation. Using this framework, we construct SQLFLow, a high-quality dataset containing 75,386 annotated Text-to-SQL instances. We evaluate the effectiveness of SQLFLOW in both fine-tuning and prompt-based settings. (1) For open-source large language models (LLMs), fine-tuning with SQLFLow improves Textto-SQL reasoning performance. Under the same data budget, models trained with SQLFLOW achieve consistent performance improvements across multiple benchmarks. (2) For closed-source LLMs, we propose a masked alignment retrieval method that leverages SQLFLow as both a knowledge base and training data for the retrieval model. This method enables structure-aware example retrieval by modeling fine-grained alignment between NL questions and SQL queries. Experimental results show that the proposed retrieval method outperforms existing example retrieval methods, demonstrating the effectiveness of both the SQLFLow dataset and our retrieval method. Overall, our work provides a scalable data-centric framework for improving Textto-SQL systems and highlights the importance of structured and high-quality training data in modern AI systems. Our code is available at https://github.com/TechNomad-ds/Text2SQL-Flow.",
+        "full_text_candidates": [
+          "https://arxiv.org/pdf/2511.10192",
+          "http://arxiv.org/abs/2511.10192"
+        ],
+        "external_ids": {
+          "semantic_scholar": "fd3e70ebbe4c03b6cfad9069c045f21568c478a1",
+          "arxiv": "2511.10192",
+          "dblp": "journals/corr/abs-2511-10192",
+          "doi": "10.1109/icde65706.2026.00267",
+          "corpusid": "282992079",
+          "openalex": "W4416429074"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4416429074",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1109/icmla61862.2024.00119",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://arxiv.org/pdf/2504.04363"
+        ],
+        "external_ids": {
+          "semantic_scholar": "b37f2c087890e182eebc819d995754ce29ed1272",
+          "dblp": "conf/icmla/LiuAW24",
+          "arxiv": "2504.04363",
+          "doi": "10.1109/icmla61862.2024.00119",
+          "corpusid": "276785461"
+        }
+      },
+      "after": {
+        "abstract": "The existing Text-to-SQL models suffer from a shortage of training data, inhibiting their ability to fully facilitate the applications of SQL queries in new domains. To address this challenge, various data synthesis techniques have been employed to generate more diverse and higher quality data. In this paper, we propose REFORMER, a framework that leverages ChatGPT's prowess without the need for additional training, to facilitate the synthesis of (question, SQL query) pairs tailored to new domains. Our data augmentation approach is based on a “retrieve-and-edit” method, where we generate new questions by filling masked question using explanation of SQL queries with the help of ChatGPT. Furthermore, we demonstrate that cycle consistency remains a valuable method of validation when applied appropriately. Our experimental results show that REFORMER consistently outperforms previous data augmentation methods. To further investigate the power of ChatGPT and create a general data augmentation method, we also generate the new data by paraphrasing the question in the dataset and by paraphrasing the description of a new SQL query that is generated by ChatGPT as well. Our results affirm that paraphrasing questions generated by ChatGPT help augment the original data.",
+        "publication_date": "2024-12-18",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://arxiv.org/pdf/2504.04363",
+          "http://arxiv.org/abs/2504.04363"
+        ],
+        "external_ids": {
+          "semantic_scholar": "b37f2c087890e182eebc819d995754ce29ed1272",
+          "dblp": "conf/icmla/LiuAW24",
+          "arxiv": "2504.04363",
+          "doi": "10.1109/icmla61862.2024.00119",
+          "corpusid": "276785461",
+          "openalex": "W4408145759"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4408145759",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.3390/app142210359",
+      "changed_fields": [
+        "abstract",
+        "publication_date",
+        "publication_date_precision",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "publication_date": null,
+        "publication_date_precision": null,
+        "full_text_candidates": [
+          "https://www.mdpi.com/2076-3417/14/22/10359/pdf?version=1731317380"
+        ],
+        "external_ids": {
+          "semantic_scholar": "2aafa02cb2cad8c9c8346342967cc4a7319c9715",
+          "doi": "10.3390/app142210359",
+          "corpusid": "273978901"
+        }
+      },
+      "after": {
+        "abstract": "The text-to-SQL task aims to convert natural language questions into corresponding SQL queries based on a given database schema. Previous models that rely on graph neural networks often struggle to accurately capture the complex grammatical relationships present in these questions, leading to poor performance when generating queries for longer requests. To address these challenges, we propose RGISQL, which integrates refined grammatical information extracted from the question and employs segmentation processing to effectively manage long queries. Additionally, RGISQL minimizes the complexity of edge embeddings by reducing the coupling within graph neural networks. By utilizing grammatical dependency trees, RGISQL is better equipped to capture the inherent structure and grammatical rules of questions. This refined grammatical information offers additional contextual and semantic cues for the model, thereby enhancing both its generalizability and interpretability. Furthermore, we dynamically assess the importance of different edges based on the graph structure, which helps reduce the coupling of edge embeddings and further improves the model’s performance. Multiple sets of experiments conducted on the Spider and Spider-Syn datasets demonstrate that RGISQL outperforms other baselines, achieving the best results in both datasets.",
+        "publication_date": "2024-11-11",
+        "publication_date_precision": "day",
+        "full_text_candidates": [
+          "https://www.mdpi.com/2076-3417/14/22/10359/pdf?version=1731317380",
+          "https://doi.org/10.3390/app142210359"
+        ],
+        "external_ids": {
+          "semantic_scholar": "2aafa02cb2cad8c9c8346342967cc4a7319c9715",
+          "doi": "10.3390/app142210359",
+          "corpusid": "273978901",
+          "openalex": "W4404244577"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4404244577",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.14778/3750601.3750629",
+      "changed_fields": [
+        "abstract",
+        "full_text_candidates",
+        "external_ids"
+      ],
+      "before": {
+        "abstract": null,
+        "full_text_candidates": [
+          "https://arxiv.org/pdf/2412.07214"
+        ],
+        "external_ids": {
+          "semantic_scholar": "cbb167a84276eea75918104f32d48bc96cd1408a",
+          "dblp": "journals/pvldb/ZhuNCNWXHMWZBZTL25",
+          "arxiv": "2412.07214",
+          "doi": "10.14778/3750601.3750629",
+          "corpusid": "274610001"
+        }
+      },
+      "after": {
+        "abstract": "Exploratory data analysis (EDA), coupled with SQL, is essential for data analysts involved in data exploration and analysis. However, data analysts often encounter two primary challenges: (1) the need to craft SQL queries skillfully and (2) the requirement to generate suitable visualization types that enhance the interpretation of query results. Due to its significance, substantial research efforts have been made to explore different approaches to address these challenges, including leveraging large language models (LLMs). However, existing methods fail to meet real-world data exploration requirements primarily due to (1) complex database schema, (2) unclear user intent, (3) limited cross-domain generalization capability, and (4) insufficient end-to-end text-to-visualization capability. This paper presents TiInsight, an automated SQL-based cross-domain exploratory data analysis system. First, we propose a hierarchical data context (i.e., HDC), which leverages LLMs to summarize the contexts related to the database schema, which is crucial for open-world EDA systems to generalize across data domains. Second, the EDA system is divided into four components (i.e., stages): HDC generation, question clarification and decomposition, text-to-SQL generation (i.e., TiSQL), and data visualization (i.e., TiChart). Finally, we implemented an end-to-end EDA system with a user-friendly GUI in the production environment at PingCAP. We have also open-sourced all APIs of TiInsight to facilitate research within the EDA community. Through extensive evaluations by a real-world user study, we demonstrate that TiInsight offers remarkable performance compared to human experts. Additionally, TiSQL achieves an execution accuracy of 86.3% on the Spider dataset when using GPT-4. It also attains an execution accuracy of 60.98% on the Bird test dataset.",
+        "full_text_candidates": [
+          "https://arxiv.org/pdf/2412.07214",
+          "http://arxiv.org/abs/2412.07214"
+        ],
+        "external_ids": {
+          "semantic_scholar": "cbb167a84276eea75918104f32d48bc96cd1408a",
+          "dblp": "journals/pvldb/ZhuNCNWXHMWZBZTL25",
+          "arxiv": "2412.07214",
+          "doi": "10.14778/3750601.3750629",
+          "corpusid": "274610001",
+          "openalex": "W4414244629"
+        }
+      },
+      "source": [
+        {
+          "source": "openalex",
+          "url": "https://api.openalex.org/works/W4414244629",
+          "retrieved_at": "2026-12-06T07:40:40.227733Z",
+          "query": null,
+          "relation": null
+        }
+      ]
+    }
+  ]
+}
