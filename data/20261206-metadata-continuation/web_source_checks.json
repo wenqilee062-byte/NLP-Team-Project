@@ -1,0 +1,68 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-metadata-continuation",
+  "checked_on": "2026-12-06",
+  "data": {
+    "method": "AI-assisted bounded primary-source web checks, separate from the API continuation",
+    "human_reviewed": false,
+    "web_search_queries": 5,
+    "web_page_open_attempts_including_link_clicks": 9,
+    "publisher_page_open_failures": 2,
+    "abstract_locations": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.1016/j.autcon.2026.107064",
+        "doi": "10.1016/j.autcon.2026.107064",
+        "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0926580526003055",
+        "status": "publisher_search_text_has_matching_doi_title_and_abstract_section",
+        "direct_open_status": "failed_for_abstract_and_full_article_urls",
+        "abstract": null,
+        "next_action": "B can try the publisher page or institution access. Do not count indexed search text as a downloaded full text or a stored complete abstract."
+      },
+      {
+        "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+        "citing_id": "doi:10.1016/j.knosys.2024.112754",
+        "doi": "10.1016/j.knosys.2024.112754",
+        "source_url": "https://yonsei.elsevierpure.com/en/publications/multi-domain-dialogue-state-tracking-via-dual-dynamic-graph-with-/",
+        "status": "institutional_publication_page_opened_with_matching_doi_title_and_abstract_section",
+        "source_locator": "Abstract section and DOI field",
+        "publication_date_on_page": "2025-01-10",
+        "abstract": null,
+        "next_action": "Use the institutional page as an additional abstract-reading location; the frozen abstract field and stored-abstract counts remain unchanged."
+      }
+    ],
+    "publication_ownership_clues": [
+      {
+        "paper_id": "doi:10.52202/075280-3419",
+        "arxiv": "2306.07929",
+        "source_urls": ["https://www.cs.sjtu.edu.cn/en/jiaoshiml/chenlu.html", "https://coai-sjtu.github.io/", "https://arxiv.org/abs/2306.07929"],
+        "source_locator": "Faculty MainPage link; Selected Publication / Autonomous Agents; linked arXiv title and authors",
+        "status": "official_homepage_and_linked_work_corroboration",
+        "reason": "SJTU faculty page links to this homepage. Its selected-publication entry links to the same arXiv work and lists the matching author group. Homepage title uses singular Agent while linked arXiv uses plural Agents.",
+        "limitation": "An additional ownership clue, not an independently reviewed gold label or verification of every version/DOI. Original publisher-name-only status is retained."
+      },
+      {
+        "paper_id": "arxiv:2308.13149",
+        "arxiv": "2308.13149",
+        "source_urls": ["https://www.cs.sjtu.edu.cn/en/jiaoshiml/chenlu.html", "https://coai-sjtu.github.io/", "https://arxiv.org/abs/2308.13149"],
+        "source_locator": "Faculty MainPage link; Selected Publication / Large Language Models for Science; linked arXiv title and authors",
+        "status": "official_homepage_and_linked_work_corroboration",
+        "reason": "The official homepage lists SciEval and links to the same arXiv identifier, with the matching named author group.",
+        "limitation": "Does not automatically migrate the arXiv record to the newly discovered conference DOI or constitute independent human gold."
+      }
+    ],
+    "failed_doi_lookup_resolution": {
+      "paper_id": "semantic_scholar:9cc0f0311aa1dc009281f0481bf655cf7eae3c54",
+      "attempted_derived_doi": "10.18653/v1/C18-1107",
+      "api_status": "http_404",
+      "source_url": "https://aclanthology.org/C18-1107/",
+      "source_locator": "Title, authors, Anthology ID, empty DOI field and BibTeX",
+      "finding": "Official ACL page exists with the matching title and authors; its DOI field is empty. A DOI mechanically inferred from an ACL ID is not guaranteed to be registered.",
+      "recommended_locator": "https://aclanthology.org/C18-1107/",
+      "limitation": "Preserve DOI unknown; HTTP 404 does not mean the publication is absent."
+    },
+    "queue_modified": false,
+    "citation_semantics_checked": false,
+    "independent_human_gold_added": 0
+  }
+}

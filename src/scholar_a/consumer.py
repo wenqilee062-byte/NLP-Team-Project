@@ -11,11 +11,12 @@ from dataclasses import dataclass
 import json
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 from pydantic import AwareDatetime, BaseModel, ConfigDict, Field, StrictBool, StrictInt, ValidationError, field_validator, model_validator
 
-from .handoff import _AGREED_ALLOCATIONS, _CHECK_STATUSES, _LGESQL_DOI, _REVIEW_LABELS
+from .handoff import (HandoffError, _AGREED_ALLOCATIONS, _CHECK_STATUSES, _LGESQL_DOI, _REVIEW_LABELS,
+                      _doi_identifier, _read_metadata_supplements as _read_supplement_envelope)
 from .models import CitingPaper, Envelope, Paper, Scholar
 
 
@@ -185,29 +186,12 @@ def _key(row) -> tuple[str, str]:
     return row.target_paper_id, row.citing_id
 
 
-def _read_metadata_supplements(directory: Path, run_id: str, reading_keys: set[tuple[str, str]]) -> dict[str, Any] | None:
-    path = directory / "metadata_supplements.json"
-    if not path.exists():
-        return None
-    _, envelope = _load(path, dict[str, Any])
-    if envelope.run_id != run_id:
-        raise ConsumerError("metadata_supplements must belong to the same handoff run")
-    data = envelope.data
-    if not _nonblank(data.get("source_audit_run_id")):
-        raise ConsumerError("metadata_supplements must retain its source_audit_run_id")
-    for name in ("abstract_supplements", "identifier_corrections"):
-        entries = data.get(name)
-        if not isinstance(entries, list) or any(not isinstance(item, dict) for item in entries):
-            raise ConsumerError(f"metadata_supplements {name} must be a list of records")
-        seen = set()
-        for item in entries:
-            target, citing = item.get("target_paper_id"), item.get("citing_id")
-            if not isinstance(target, str) or not isinstance(citing, str) or (target, citing) not in reading_keys:
-                raise ConsumerError("Metadata supplement relation is outside this reading queue")
-            if (target, citing) in seen:
-                raise ConsumerError(f"Duplicate relation in metadata_supplements {name}")
-            seen.add((target, citing))
-    return data
+def _read_metadata_supplements(directory: Path, run_id: str, reading: list[CitingPaper]) -> dict[str, Any] | None:
+    try:
+        result = _read_supplement_envelope(directory, run_id, [row.model_dump(mode="json") for row in reading])
+    except HandoffError as error:
+        raise ConsumerError(str(error)) from None
+    return result[0]["data"] if result is not None else None
 
 
 def _check_return_identity(rows: list[ReviewWorksheet], package: HandoffPackage) -> None:
@@ -280,13 +264,41 @@ def read_handoff(handoff_dir: Path) -> HandoffPackage:
         chronology = extra.data
     package = HandoffPackage(run_id, loaded["scholar"][1].data, representatives, reading, pilot,
                              loaded["review_template"][1].data, chronology,
-                             _read_metadata_supplements(handoff_dir, run_id, {_key(row) for row in reading}))
+                             _read_metadata_supplements(handoff_dir, run_id, reading))
     if len(package.review_template) != 30 or {_key(row) for row in package.review_template} != {_key(row) for row in reading}:
         raise ConsumerError("Review template must cover exactly the 30 handoff relations")
     _check_return_identity(package.review_template, package)
     if any(row.status != "not_started" for row in package.review_template):
         raise ConsumerError("Frozen review_template must remain unstarted; return work in a separate file")
     return package
+
+
+def paper_locator(package: HandoffPackage, target_paper_id: str, citing_id: str) -> dict[str, Any]:
+    """Return actionable DOI metadata while retaining the original relation IDs.
+
+    A corrected locator never changes the frozen Paper or implies that its
+    citation edge, quoted text or citation intent has been verified.
+    """
+    key = target_paper_id, citing_id
+    row = next((item for item in package.reading_queue if _key(item) == key), None)
+    if row is None:
+        raise ConsumerError("Cannot locate a relation outside this handoff queue")
+    correction = next((item for item in (package.metadata_supplements or {}).get("identifier_corrections", [])
+                       if (item["target_paper_id"], item["citing_id"]) == key), None)
+    original_doi = (_doi_identifier(row.external_ids.get("doi")) or _doi_identifier(row.paper_id)
+                    or _doi_identifier(row.citing_id))
+    corrected_doi = _doi_identifier(correction["corrected_doi"]) if correction else None
+    locator_doi = corrected_doi or original_doi
+    return {
+        "target_paper_id": row.target_paper_id, "citing_id": row.citing_id, "paper_id": row.paper_id,
+        "title": row.title, "original_doi": correction["original_doi"] if correction else original_doi,
+        "corrected_doi": corrected_doi, "locator_doi": locator_doi,
+        "locator_url": f"https://doi.org/{quote(locator_doi, safe='/')}" if locator_doi else None,
+        "locator_doi_source": "metadata_supplement" if correction else "source_record" if original_doi else "unknown",
+        "locator_source_urls": list(correction["source_urls"]) if correction else list(dict.fromkeys(source.url for source in row.sources)),
+        "identifier_correction_available": correction is not None,
+        "limitation": "Identifier metadata for locating this same paper; not citation-edge or semantic verification. Historical IDs remain unchanged.",
+    }
 
 
 def handoff_summary(package: HandoffPackage) -> dict[str, Any]:
@@ -298,13 +310,14 @@ def handoff_summary(package: HandoffPackage) -> dict[str, Any]:
         "run_id": package.run_id, "reading_relations": len(package.reading_queue),
         "unique_citing_ids": len({row.citing_id for row in package.reading_queue}),
         "pilot_relations": len(package.pilot_queue),
-        "pilot": [{"target_paper_id": row.target_paper_id, "citing_id": row.citing_id, "paper_id": row.paper_id,
-                   "title": row.title, "source_urls": list(dict.fromkeys(source.url for source in row.sources)),
+        "pilot": [{**paper_locator(package, row.target_paper_id, row.citing_id),
+                   "source_urls": list(dict.fromkeys(source.url for source in row.sources)),
                    "full_text_candidates": row.full_text_candidates, "abstract_available": bool(row.abstract and row.abstract.strip()),
                    "metadata_supplement_available": _key(row) in abstracts or _key(row) in corrections,
                    "abstract_supplement_available": _nonblank(abstracts.get(_key(row), {}).get("abstract")),
                    "identifier_correction_available": _key(row) in corrections}
                   for row in package.pilot_queue],
+        "identifier_corrections": [paper_locator(package, target, citing) for target, citing in corrections],
         "metadata_supplements": {"present": package.metadata_supplements is not None,
                                  "source_audit_run_id": supplements.get("source_audit_run_id"),
                                  "abstract_records": len(abstracts),

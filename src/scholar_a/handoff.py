@@ -1,9 +1,11 @@
 """Export the agreed four-paper reading queue without performing B's review."""
 
 import json
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 from pydantic import ValidationError
 
@@ -66,6 +68,73 @@ def _read_chronology_reviews(run_dir: Path, run_id: str) -> dict[str, Any] | Non
     if parsed.run_id != run_id or raw["run_id"] != run_id:
         raise HandoffError("chronology_reviews.json run_id must match the source run")
     return raw
+
+
+def _doi_identifier(value: object) -> str | None:
+    if not isinstance(value, str):
+        return None
+    normalized = re.sub(r"^(?:https?://(?:dx\.)?doi\.org/|doi:)", "", value.strip(), flags=re.I).casefold()
+    return normalized if re.fullmatch(r"10\.\d{4,9}/\S+", normalized) else None
+
+
+def _read_metadata_supplements(
+    directory: Path, run_id: str, reading: list[dict[str, Any]],
+) -> tuple[dict[str, Any], bytes] | None:
+    """Validate a shared optional attachment and retain its original bytes.
+
+    Joint keys and original identifiers bind corrections to the frozen reading
+    records. This validates metadata associations, not the truth of a source,
+    direct citation edge or citation semantics.
+    """
+    path = directory / "metadata_supplements.json"
+    if not path.exists():
+        return None
+    try:
+        original_bytes = path.read_bytes()
+        raw = json.loads(original_bytes.decode("utf-8"))
+        envelope = Envelope[dict[str, Any]].model_validate(raw)
+    except (OSError, UnicodeError):
+        raise HandoffError("Cannot read optional source metadata_supplements.json") from None
+    except (ValueError, ValidationError):
+        raise HandoffError("Invalid schema or JSON in metadata_supplements.json") from None
+    if envelope.run_id != run_id or raw["run_id"] != run_id:
+        raise HandoffError("metadata_supplements.json run_id must match the source run")
+    data = envelope.data
+    audit_run = data.get("source_audit_run_id")
+    if not isinstance(audit_run, str) or not audit_run.strip():
+        raise HandoffError("metadata_supplements must retain its source_audit_run_id")
+    originals = {(row["target_paper_id"], row["citing_id"]): row for row in reading}
+    for name in ("abstract_supplements", "identifier_corrections"):
+        entries = data.get(name)
+        if not isinstance(entries, list) or any(not isinstance(item, dict) for item in entries):
+            raise HandoffError(f"metadata_supplements {name} must be a list of records")
+        seen = set()
+        for item in entries:
+            target, citing = item.get("target_paper_id"), item.get("citing_id")
+            if not isinstance(target, str) or not isinstance(citing, str) or (target, citing) not in originals:
+                raise HandoffError("Metadata supplement relation is outside this reading queue")
+            key = target, citing
+            if key in seen:
+                raise HandoffError(f"Duplicate relation in metadata_supplements {name}")
+            seen.add(key)
+            if name == "identifier_corrections":
+                original_doi, corrected_doi = _doi_identifier(item.get("original_doi")), _doi_identifier(item.get("corrected_doi"))
+                original = originals[key]
+                known_dois = {_doi_identifier((original.get("external_ids") or {}).get("doi")),
+                              _doi_identifier(original["paper_id"]), _doi_identifier(original["citing_id"])}
+                if original_doi is None or corrected_doi is None or original_doi == corrected_doi or original_doi not in known_dois:
+                    raise HandoffError("DOI correction must identify a different valid DOI and match the frozen original DOI")
+                urls = item.get("source_urls")
+                if not isinstance(urls, list) or not urls:
+                    raise HandoffError("DOI correction requires source_urls")
+                try:
+                    valid_urls = all(isinstance(url, str) and urlsplit(url).scheme in {"http", "https"}
+                                     and urlsplit(url).hostname for url in urls)
+                except ValueError:
+                    valid_urls = False
+                if not valid_urls:
+                    raise HandoffError("DOI correction source_urls must be HTTP(S) URLs")
+    return raw, original_bytes
 
 
 def _unchanged_ids(raw: dict, parsed: Any, names: tuple[str, ...]) -> None:
@@ -190,6 +259,12 @@ def _readme(summary: dict) -> str:
         "仅支持时间先后判断，不是正文引用语义或正向评价证据。\n"
         if "chronology_reviews.json" in summary["files"] else ""
     )
+    metadata_file = (
+        "- [metadata_supplements.json](metadata_supplements.json)：从正式来源自动附带的摘要与 DOI 纠错附表，"
+        "保留原 Envelope 和审计来源。定位文献使用有依据的单篇 DOI，原 citing_id/paper_id 仍是历史关联键；"
+        "附表不替换冻结队列，也不验证正文引用语义。\n"
+        if "metadata_supplements.json" in summary["files"] else ""
+    )
     warning_lines = "\n".join(
         f"- target_paper_id={item['target_paper_id']}；citing_id={item['citing_id']}；原状态={item['chronological_order']}"
         for item in warnings
@@ -206,6 +281,7 @@ def _readme(summary: dict) -> str:
 - [pilot_queue.json](pilot_queue.json)：LGESQL 原深读顺序中的前 5 条，是 30 条的子集，没有按正向评价挑选。
 - [review_template.json](review_template.json)：30 条待核查工作表，尚未完成正式 B `evidence.json` schema 的映射与校验。请复制为 `review_results.json` 后填写，保留 Envelope 与原 ID，并更新 created_at；先完成 pilot 对应条目，再继续其余条目。
 {chronology_file}
+{metadata_file}
 
 本包只有一份阅读预算：LGESQL 10、StateNet 10、Schema-Guided 5、ShadowGNN 5，共 30 条关系。pilot 的 5 条计入 LGESQL 的 10 条，不额外增加；不同检索策略也不各读一份 30 条。每项配额以来源 manifest 的 per_target_deep_read_limits 为准。
 
@@ -242,8 +318,9 @@ def export_handoff(run_dir: Path, output_dir: Path) -> dict[str, Any]:
     performed. The output must not exist. Every JSON envelope retains the source
     run_id, and the first five LGESQL deep-read entries form the pilot subset.
     Experiment/needs_review runs and invalid or incomplete sources fail before
-    creating the output directory. Optional chronology reviews keep their
-    original envelope and must belong to the same source run.
+    creating the output directory. Optional chronology reviews and metadata
+    supplements keep their original envelope and must belong to the source run.
+    Metadata supplements also retain their exact source bytes and joint keys.
     """
     run_dir, output_dir = Path(run_dir), Path(output_dir)
     if output_dir.exists() or output_dir.is_symlink():
@@ -256,6 +333,7 @@ def export_handoff(run_dir: Path, output_dir: Path) -> dict[str, Any]:
     chronology_reviews = _read_chronology_reviews(run_dir, parsed["scholar"].run_id)
     reading, pilot, limits = _queue(raw, parsed)
     run_id = parsed["scholar"].run_id
+    metadata_supplements = _read_metadata_supplements(run_dir, run_id, reading)
     timestamp = datetime.now(timezone.utc)
     reviews = [_review_entry(paper, run_id) for paper in reading]
     summary = {
@@ -282,14 +360,21 @@ def export_handoff(run_dir: Path, output_dir: Path) -> dict[str, Any]:
     if chronology_reviews is not None:
         summary["files"].append("chronology_reviews.json")
         contents["chronology_reviews.json"] = json.dumps(chronology_reviews, ensure_ascii=False, indent=2) + "\n"
+    if metadata_supplements is not None:
+        summary["files"].append("metadata_supplements.json")
+        contents["metadata_supplements.json"] = metadata_supplements[1]
     for name, payload in (("reading_queue", reading), ("pilot_queue", pilot), ("review_template", reviews)):
         contents[f"{name}.json"] = Envelope[Any](run_id=run_id, created_at=timestamp, data=payload).model_dump_json(indent=2) + "\n"
     contents["README.md"] = _readme(summary)
     try:
         output_dir.mkdir(parents=True, exist_ok=False)
         for filename, content in contents.items():
-            with (output_dir / filename).open("x", encoding="utf-8", newline="\n") as stream:
-                stream.write(content)
+            if isinstance(content, bytes):
+                with (output_dir / filename).open("xb") as stream:
+                    stream.write(content)
+            else:
+                with (output_dir / filename).open("x", encoding="utf-8", newline="\n") as stream:
+                    stream.write(content)
     except OSError:
         raise HandoffError("Cannot create handoff output; inspect the destination before retrying") from None
     return summary

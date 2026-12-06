@@ -1,0 +1,781 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-metadata-continuation",
+  "created_at": "2026-12-06T08:49:04.945776+00:00",
+  "data": [
+    {
+      "paper_id": "semantic_scholar:08a3986c595dc38147edf6425641de1fe0d796b3",
+      "title": "Mobile-Env: An Evaluation Platform and Benchmark for Interactive Agents in LLM Era",
+      "human_reviewed": false,
+      "status": "no_exact_match_in_top3",
+      "proposed_doi": null,
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=Mobile-Env%3A+An+Evaluation+Platform+and+Benchmark+for+Interactive+Agents+in+LLM+Era&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.18653/v1/2024.acl-long.478",
+          "title": [
+            "Mobile-Bench: An Evaluation Benchmark for LLM-based Mobile Agents"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/2025.findings-naacl.65",
+          "title": [
+            "ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.1145/3731599.3767582",
+          "title": [
+            "LLM Agents for Interactive Workflow Provenance: Reference Architecture and Evaluation Methodology"
+          ],
+          "type": "proceedings-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 0
+    },
+    {
+      "paper_id": "arxiv:2301.04790",
+      "title": "On the Structural Generalization in Text-to-SQL",
+      "human_reviewed": false,
+      "status": "no_exact_match_in_top3",
+      "proposed_doi": null,
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=On+the+Structural+Generalization+in+Text-to-SQL&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.18653/v1/2021.emnlp-main.702",
+          "title": [
+            "Exploring Underexplored Limitations of Cross-Domain Text-to-SQL Generalization"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/2023.findings-acl.43",
+          "title": [
+            "Exploring the Compositional Generalization in Context Dependent Text-to-SQL Parsing"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/2022.findings-naacl.62",
+          "title": [
+            "Measuring and Improving Compositional Generalization in Text-to-SQL via Component Alignment"
+          ],
+          "type": "proceedings-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 0
+    },
+    {
+      "paper_id": "arxiv:2310.18662",
+      "title": "ASTormer: An AST Structure-aware Transformer Decoder for Text-to-SQL",
+      "human_reviewed": false,
+      "status": "no_exact_match_in_top3",
+      "proposed_doi": null,
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=ASTormer%3A+An+AST+Structure-aware+Transformer+Decoder+for+Text-to-SQL&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.3390/app12010369",
+          "title": [
+            "Relation-Aware Graph Transformer for SQL-to-Text Generation"
+          ],
+          "type": "journal-article"
+        },
+        {
+          "doi": "10.1007/s10700-026-09478-0",
+          "title": [
+            "Structure-aware neural generation of text from SQL queries"
+          ],
+          "type": "journal-article"
+        },
+        {
+          "doi": "10.1007/978-3-030-91699-2_35",
+          "title": [
+            "mRAT-SQL+GAP: A Portuguese Text-to-SQL Transformer"
+          ],
+          "type": "book-chapter"
+        }
+      ],
+      "exact_title_named_author_candidates": 0
+    },
+    {
+      "paper_id": "arxiv:2305.08144",
+      "title": "Mobile-Env: A Universal Platform for Training and Evaluation of Mobile Interaction",
+      "human_reviewed": false,
+      "status": "no_exact_match_in_top3",
+      "proposed_doi": null,
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=Mobile-Env%3A+A+Universal+Platform+for+Training+and+Evaluation+of+Mobile+Interaction&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.1109/noms54207.2022.9789886",
+          "title": [
+            "mobile-env: An Open Platform for Reinforcement Learning in Wireless Mobile Networks"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.1007/978-3-319-31854-7_76",
+          "title": [
+            "iLearning: Mobile Training Platform"
+          ],
+          "type": "book-chapter"
+        },
+        {
+          "doi": "10.5120/ijca2017915595",
+          "title": [
+            "A Universal Mobile Money Transfer Platform"
+          ],
+          "type": "journal-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 0
+    },
+    {
+      "paper_id": "arxiv:2305.15891",
+      "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset",
+      "human_reviewed": false,
+      "status": "exact_title_doi_proposal",
+      "proposed_doi": "10.18653/v1/2023.findings-acl.435",
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=CSS%3A+A+Large-scale+Cross-schema+Chinese+Text-to-SQL+Medical+Dataset&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.18653/v1/2023.findings-acl.435",
+          "title": [
+            "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/2020.emnlp-main.562",
+          "title": [
+            "DuSQL: A Large-Scale and Pragmatic Chinese Text-to-SQL Dataset"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/2021.acl-long.180",
+          "title": [
+            "Chase: A Large-Scale and Pragmatic Chinese Dataset for Cross-Database Context-Dependent Text-to-SQL"
+          ],
+          "type": "proceedings-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 1,
+      "source_url": "https://api.crossref.org/works/10.18653/v1/2023.findings-acl.435",
+      "publisher_assessment": {
+        "status": "publisher_name_only",
+        "matched_authors": [
+          {
+            "given": "Lu",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label."
+      },
+      "limitation": "Exact normalized title and target name support this proposal; version equivalence and human ownership review remain pending."
+    },
+    {
+      "paper_id": "arxiv:2308.13149",
+      "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "human_reviewed": false,
+      "status": "exact_title_doi_proposal",
+      "proposed_doi": "10.1609/aaai.v38i17.29872",
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=SciEval%3A+A+Multi-Level+Large+Language+Model+Evaluation+Benchmark+for+Scientific+Research&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.1609/aaai.v38i17.29872",
+          "title": [
+            "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research"
+          ],
+          "type": "journal-article"
+        },
+        {
+          "doi": "10.5121/csit.2025.152001",
+          "title": [
+            "ENTERPRISE LARGE LANGUAGE MODEL EVALUATION BENCHMARK"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/2025.acl-long.670",
+          "title": [
+            "CRiskEval: A Chinese Multi-Level Risk Evaluation Benchmark Dataset for Large Language Models"
+          ],
+          "type": "proceedings-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 1,
+      "source_url": "https://api.crossref.org/works/10.1609/aaai.v38i17.29872",
+      "publisher_assessment": {
+        "status": "publisher_name_only",
+        "matched_authors": [
+          {
+            "given": "Lu",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label."
+      },
+      "limitation": "Exact normalized title and target name support this proposal; version equivalence and human ownership review remain pending."
+    },
+    {
+      "paper_id": "arxiv:2310.17342",
+      "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+      "human_reviewed": false,
+      "status": "exact_title_doi_proposal",
+      "proposed_doi": "10.18653/v1/2023.findings-emnlp.227",
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=ACT-SQL%3A+In-Context+Learning+for+Text-to-SQL+with+Automatically-Generated+Chain-of-Thought&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.18653/v1/2023.findings-emnlp.227",
+          "title": [
+            "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/2024.naacl-long.361",
+          "title": [
+            "CoE-SQL: In-Context Learning for Multi-Turn Text-to-SQL with Chain-of-Editions"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/2026.emnlp-main.2686",
+          "title": [
+            "VCoT-SQL: Enhancing Text-to-SQL Generation through Dual Chain-of-Thought Validation Training"
+          ],
+          "type": "proceedings-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 1,
+      "source_url": "https://api.crossref.org/works/10.18653/v1/2023.findings-emnlp.227",
+      "publisher_assessment": {
+        "status": "publisher_name_only",
+        "matched_authors": [
+          {
+            "given": "Lu",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label."
+      },
+      "limitation": "Exact normalized title and target name support this proposal; version equivalence and human ownership review remain pending."
+    },
+    {
+      "paper_id": "arxiv:2102.12671",
+      "title": "LET: Linguistic Knowledge Enhanced Graph Transformer for Chinese Short Text Matching",
+      "human_reviewed": false,
+      "status": "exact_title_doi_proposal",
+      "proposed_doi": "10.1609/aaai.v35i15.17592",
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=LET%3A+Linguistic+Knowledge+Enhanced+Graph+Transformer+for+Chinese+Short+Text+Matching&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.1609/aaai.v35i15.17592",
+          "title": [
+            "LET: Linguistic Knowledge Enhanced Graph Transformer for Chinese Short Text Matching"
+          ],
+          "type": "journal-article"
+        },
+        {
+          "doi": "10.1109/ainit61980.2024.10581474",
+          "title": [
+            "External Knowledge Enhanced Contrastive Learning for Chinese Short Text Matching"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/2020.acl-main.547",
+          "title": [
+            "Neural Graph Matching Networks for Chinese Short Text Matching"
+          ],
+          "type": "proceedings-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 1,
+      "source_url": "https://api.crossref.org/works/10.1609/aaai.v35i15.17592",
+      "publisher_assessment": {
+        "status": "publisher_name_only",
+        "matched_authors": [
+          {
+            "given": "Lu",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label."
+      },
+      "limitation": "Exact normalized title and target name support this proposal; version equivalence and human ownership review remain pending."
+    },
+    {
+      "paper_id": "arxiv:2009.10321",
+      "title": "Deep Reinforcement Learning for On-line Dialogue State Tracking",
+      "human_reviewed": false,
+      "status": "exact_title_doi_proposal",
+      "proposed_doi": "10.1007/978-981-99-2401-1_25",
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=Deep+Reinforcement+Learning+for+On-line+Dialogue+State+Tracking&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.1007/978-981-99-2401-1_25",
+          "title": [
+            "Deep Reinforcement Learning for On-line Dialogue State Tracking"
+          ],
+          "type": "book-chapter"
+        },
+        {
+          "doi": "10.65286/icic.v20i2.92412",
+          "title": [
+            "Value Imitation Reinforcement Learning in Self-Training Dialogue State Tracking"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/d16-1127",
+          "title": [
+            "Deep Reinforcement Learning for Dialogue Generation"
+          ],
+          "type": "proceedings-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 1,
+      "source_url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_25",
+      "publisher_assessment": {
+        "status": "publisher_name_only",
+        "matched_authors": [
+          {
+            "given": "Lu",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label."
+      },
+      "limitation": "Exact normalized title and target name support this proposal; version equivalence and human ownership review remain pending."
+    },
+    {
+      "paper_id": "arxiv:2009.03095",
+      "title": "Robust Spoken Language Understanding with RL-based Value Error Recovery",
+      "human_reviewed": false,
+      "status": "exact_title_doi_proposal",
+      "proposed_doi": "10.1007/978-3-030-60450-9_7",
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=Robust+Spoken+Language+Understanding+with+RL-based+Value+Error+Recovery&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.1007/978-3-030-60450-9_7",
+          "title": [
+            "Robust Spoken Language Understanding with RL-Based Value Error Recovery"
+          ],
+          "type": "book-chapter"
+        },
+        {
+          "doi": "10.21437/eurospeech.1999-501",
+          "title": [
+            "Error recovery for robust language understanding in spoken dialogue systems"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.21437/interspeech.2020-2844",
+          "title": [
+            "Towards an ASR Error Robust Spoken Language Understanding System"
+          ],
+          "type": "proceedings-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 1,
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-030-60450-9_7",
+      "publisher_assessment": {
+        "status": "publisher_name_only",
+        "matched_authors": [
+          {
+            "given": "Lu",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label."
+      },
+      "limitation": "Exact normalized title and target name support this proposal; version equivalence and human ownership review remain pending."
+    },
+    {
+      "paper_id": "arxiv:2009.10435",
+      "title": "CREDIT: Coarse-to-Fine Sequence Generation for Dialogue State Tracking",
+      "human_reviewed": false,
+      "status": "no_exact_match_in_top3",
+      "proposed_doi": null,
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=CREDIT%3A+Coarse-to-Fine+Sequence+Generation+for+Dialogue+State+Tracking&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.18653/v1/d19-1196",
+          "title": [
+            "Scalable and Accurate Dialogue State Tracking via Hierarchical Sequence Generation"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/2021.emnlp-main.593",
+          "title": [
+            "Effective Sequence-to-Sequence Dialogue State Tracking"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/2021.nlp4convai-1.8",
+          "title": [
+            "Amendable Generation for Dialogue State Tracking"
+          ],
+          "type": "proceedings-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 0
+    },
+    {
+      "paper_id": "arxiv:2009.10355",
+      "title": "Structured Hierarchical Dialogue Policy with Graph Neural Networks",
+      "human_reviewed": false,
+      "status": "exact_title_doi_proposal",
+      "proposed_doi": "10.1007/978-981-99-2401-1_24",
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=Structured+Hierarchical+Dialogue+Policy+with+Graph+Neural+Networks&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.1007/978-981-99-2401-1_24",
+          "title": [
+            "Structured Hierarchical Dialogue Policy with Graph Neural Networks"
+          ],
+          "type": "book-chapter"
+        },
+        {
+          "doi": "10.32473/flairs.39.1.141615",
+          "title": [
+            "Explainable Hierarchical Graph Neural Networks for Structured Decision Modeling"
+          ],
+          "type": "journal-article"
+        },
+        {
+          "doi": "10.1007/s11227-023-05666-6",
+          "title": [
+            "Simple hierarchical PageRank graph neural networks"
+          ],
+          "type": "journal-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 1,
+      "source_url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_24",
+      "publisher_assessment": {
+        "status": "publisher_name_only",
+        "matched_authors": [
+          {
+            "given": "Lu",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label."
+      },
+      "limitation": "Exact normalized title and target name support this proposal; version equivalence and human ownership review remain pending."
+    },
+    {
+      "paper_id": "arxiv:2009.10430",
+      "title": "Dual Learning for Dialogue State Tracking",
+      "human_reviewed": false,
+      "status": "exact_title_doi_proposal",
+      "proposed_doi": "10.1007/978-981-99-2401-1_26",
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=Dual+Learning+for+Dialogue+State+Tracking&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.1007/978-981-99-2401-1_26",
+          "title": [
+            "Dual Learning for Dialogue State Tracking"
+          ],
+          "type": "book-chapter"
+        },
+        {
+          "doi": "10.1145/3543507.3583238",
+          "title": [
+            "A Dual Prompt Learning Framework for Few-Shot Dialogue State Tracking"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.1609/aaai.v37i11.26620",
+          "title": [
+            "Dialogue State Distillation Network with Inter-slot Contrastive Learning for Dialogue State Tracking"
+          ],
+          "type": "journal-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 1,
+      "source_url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_26",
+      "publisher_assessment": {
+        "status": "publisher_name_only",
+        "matched_authors": [
+          {
+            "given": "Lu",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label."
+      },
+      "limitation": "Exact normalized title and target name support this proposal; version equivalence and human ownership review remain pending."
+    },
+    {
+      "paper_id": "arxiv:2009.09568",
+      "title": "Vector Projection Network for Few-shot Slot Tagging in Natural Language Understanding",
+      "human_reviewed": false,
+      "status": "no_exact_match_in_top3",
+      "proposed_doi": null,
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=Vector+Projection+Network+for+Few-shot+Slot+Tagging+in+Natural+Language+Understanding&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.18653/v1/2021.findings-acl.88",
+          "title": [
+            "Frustratingly Simple Few-Shot Slot Tagging"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/2020.acl-main.128",
+          "title": [
+            "Few-shot Slot Tagging with Collapsed Dependency Transfer and Label-enhanced Task-adaptive Projection Network"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/2021.eacl-main.134",
+          "title": [
+            "Few-shot Learning for Slot Tagging with Attentive Relational Network"
+          ],
+          "type": "proceedings-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 0
+    },
+    {
+      "paper_id": "arxiv:2005.11640",
+      "title": "Jointly Encoding Word Confusion Network and Dialogue Context with BERT for Spoken Language Understanding",
+      "human_reviewed": false,
+      "status": "exact_title_doi_proposal",
+      "proposed_doi": "10.21437/interspeech.2020-1632",
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=Jointly+Encoding+Word+Confusion+Network+and+Dialogue+Context+with+BERT+for+Spoken+Language+Understanding&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.21437/interspeech.2020-1632",
+          "title": [
+            "Jointly Encoding Word Confusion Network and Dialogue Context with BERT for Spoken Language Understanding"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.1109/slt.2012.6424218",
+          "title": [
+            "Discriminative spoken language understanding using word confusion networks"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.21437/icslp.2002-374",
+          "title": [
+            "Improving spoken language understanding using word confusion networks"
+          ],
+          "type": "proceedings-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 1,
+      "source_url": "https://api.crossref.org/works/10.21437/interspeech.2020-1632",
+      "publisher_assessment": {
+        "status": "publisher_name_only",
+        "matched_authors": [
+          {
+            "given": "Lu",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label."
+      },
+      "limitation": "Exact normalized title and target name support this proposal; version equivalence and human ownership review remain pending."
+    },
+    {
+      "paper_id": "semantic_scholar:477bc73a8a0a22158081b095437e49bcd108b10b",
+      "title": "統計的対話管理のための進化する対話状態追跡【Powered by NICT】",
+      "human_reviewed": false,
+      "status": "no_exact_match_in_top3",
+      "proposed_doi": null,
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=%E7%B5%B1%E8%A8%88%E7%9A%84%E5%AF%BE%E8%A9%B1%E7%AE%A1%E7%90%86%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E9%80%B2%E5%8C%96%E3%81%99%E3%82%8B%E5%AF%BE%E8%A9%B1%E7%8A%B6%E6%85%8B%E8%BF%BD%E8%B7%A1%E3%80%90Powered+by+NICT%E3%80%91&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.3156/jsoft.31.2_44_2",
+          "title": [
+            "対話型進化計算（Interactive Evolutionary Computation）の現状"
+          ],
+          "type": "journal-article"
+        },
+        {
+          "doi": "10.7222/marketing.1998.004",
+          "title": [
+            "対話型発想のすすめ"
+          ],
+          "type": "journal-article"
+        },
+        {
+          "doi": "10.3327/jaesjb.58.7_400",
+          "title": [
+            "リスク管理に‘協調的な対話’ の勧め"
+          ],
+          "type": "journal-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 0
+    },
+    {
+      "paper_id": "semantic_scholar:ae84d99d4eac9113804123c94c748cec1b13a7fe",
+      "title": "Dialogue state tracking in statistical dialogue management (音声) -- (第16回音声言語シンポジウム)",
+      "human_reviewed": false,
+      "status": "no_exact_match_in_top3",
+      "proposed_doi": null,
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=Dialogue+state+tracking+in+statistical+dialogue+management+%28%E9%9F%B3%E5%A3%B0%29+--+%28%E7%AC%AC16%E5%9B%9E%E9%9F%B3%E5%A3%B0%E8%A8%80%E8%AA%9E%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%29&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.3950/jibiinkoka.122.587",
+          "title": [
+            "第１４群 音声言語"
+          ],
+          "type": "journal-article"
+        },
+        {
+          "doi": "10.3950/jibiinkoka.121.552",
+          "title": [
+            "第１７群　音声言語"
+          ],
+          "type": "journal-article"
+        },
+        {
+          "doi": "10.3950/jibiinkoka.122.678",
+          "title": [
+            "P 第５群 音声言語"
+          ],
+          "type": "journal-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 0
+    },
+    {
+      "paper_id": "semantic_scholar:c5e62115ba93b5042b0db1eb6eeb5561cee42cee",
+      "title": "Cognitive Technology in Task-Oriented Dialogue Systems – Concepts , Advances and Future",
+      "human_reviewed": false,
+      "status": "no_exact_match_in_top3",
+      "proposed_doi": null,
+      "canonical_id_changed": false,
+      "search_url": "https://api.crossref.org/works?query.title=Cognitive+Technology+in+Task-Oriented+Dialogue+Systems+%E2%80%93+Concepts+%2C+Advances+and+Future&rows=3",
+      "returned_candidates": [
+        {
+          "doi": "10.1145/3139491.3139507",
+          "title": [
+            "Dialogue management in task-oriented dialogue systems"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.18653/v1/2022.findings-emnlp.17",
+          "title": [
+            "Dialogue Meaning Representation for Task-Oriented Dialogue Systems"
+          ],
+          "type": "proceedings-article"
+        },
+        {
+          "doi": "10.1145/3317612",
+          "title": [
+            "Memory-Augmented Dialogue Management for Task-Oriented Dialogue Systems"
+          ],
+          "type": "journal-article"
+        }
+      ],
+      "exact_title_named_author_candidates": 0
+    }
+  ]
+}

@@ -58,6 +58,20 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def metadata_attachment(values):
+    row = next(iter(values["citing_papers"].values()))[1]
+    row["external_ids"] = {"doi": "10.5555/legacy-issue"}
+    return {
+        "schema_version": "0.1", "run_id": "frozen-source", "created_at": "2026-12-05T02:00:00Z",
+        "data": {"source_audit_run_id": "metadata-audit",
+                 "abstract_supplements": [{"target_paper_id": row["target_paper_id"], "citing_id": row["citing_id"],
+                                           "abstract": "Synthetic supplementary abstract", "source_version": "preprint_unspecified"}],
+                 "identifier_corrections": [{"target_paper_id": row["target_paper_id"], "citing_id": row["citing_id"],
+                                             "original_doi": "10.5555/legacy-issue", "corrected_doi": "10.5555/article",
+                                             "source_urls": ["https://example.org/publisher"]}]},
+    }
+
+
 class HandoffTests(unittest.TestCase):
     def test_export_preserves_source_ids_order_and_cross_target_relations(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -232,6 +246,62 @@ class HandoffTests(unittest.TestCase):
             self.assertNotIn("chronology_reviews.json", summary["files"])
             self.assertFalse((output / "chronology_reviews.json").exists())
             self.assertNotIn("[chronology_reviews.json]", (output / "README.md").read_text(encoding="utf-8"))
+
+    def test_source_metadata_attachment_is_automatically_copied_byte_for_byte(self):
+        with tempfile.TemporaryDirectory() as folder:
+            source, output = Path(folder) / "run", Path(folder) / "handoff"
+            values = payloads()
+            attachment = metadata_attachment(values)
+            write_run(source, values)
+            # Non-default indentation and CRLF expose accidental reserialization.
+            data = (json.dumps(attachment, ensure_ascii=False, indent=3) + "\n").replace("\n", "\r\n").encode("utf-8")
+            (source / "metadata_supplements.json").write_bytes(data)
+            before = {path.name: path.read_bytes() for path in source.iterdir()}
+            summary = export_handoff(source, output)
+            self.assertIn("metadata_supplements.json", summary["files"])
+            self.assertEqual((output / "metadata_supplements.json").read_bytes(), data)
+            self.assertEqual(read_json(output / "metadata_supplements.json"), attachment)
+            expected = [row for group in values["citing_papers"].values() for row in group if row["selected_for_deep_read"]]
+            self.assertEqual(read_json(output / "reading_queue.json")["data"], expected)
+            self.assertEqual(before, {path.name: path.read_bytes() for path in source.iterdir()})
+            readme = (output / "README.md").read_text(encoding="utf-8")
+            self.assertIn("[metadata_supplements.json](metadata_supplements.json)", readme)
+            self.assertIn("原 citing_id/paper_id 仍是历史关联键", readme)
+
+    def test_invalid_metadata_attachment_rejected_before_any_output_is_created(self):
+        for case in ("run", "abstract_key", "correction_key", "duplicate", "original_doi", "corrected_doi",
+                     "same_doi", "source_url", "missing_audit_run", "bad_shape"):
+            with self.subTest(case=case), tempfile.TemporaryDirectory() as folder:
+                source, output = Path(folder) / "run", Path(folder) / "handoff"
+                values = payloads()
+                attachment = metadata_attachment(values)
+                data = attachment["data"]
+                correction = data["identifier_corrections"][0]
+                if case == "run":
+                    attachment["run_id"] = "different-run"
+                elif case == "abstract_key":
+                    data["abstract_supplements"][0]["citing_id"] = "outside-queue"
+                elif case == "correction_key":
+                    correction["target_paper_id"] = "outside-target"
+                elif case == "duplicate":
+                    data["identifier_corrections"] *= 2
+                elif case == "original_doi":
+                    correction["original_doi"] = "10.5555/not-the-original"
+                elif case == "corrected_doi":
+                    correction["corrected_doi"] = "not-a-doi"
+                elif case == "same_doi":
+                    correction["corrected_doi"] = correction["original_doi"]
+                elif case == "source_url":
+                    correction["source_urls"] = ["file:///unsupported"]
+                elif case == "missing_audit_run":
+                    data.pop("source_audit_run_id")
+                else:
+                    data["abstract_supplements"] = {}
+                write_run(source, values)
+                (source / "metadata_supplements.json").write_text(json.dumps(attachment), encoding="utf-8")
+                with self.assertRaises(HandoffError):
+                    export_handoff(source, output)
+                self.assertFalse(output.exists())
 
     def test_invalid_relations_and_incomplete_or_excess_budgets_fail_before_writing(self):
         invalid = []

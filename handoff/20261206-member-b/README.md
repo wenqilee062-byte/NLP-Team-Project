@@ -40,6 +40,8 @@
 
 ## 交接前新增的审核与使用工具
 
+后续[四项收尾报告](../../docs/成员A交接前四项收尾报告.md)补充了自动重导、隔离复现和评测流程。正式来源中的附表已与本包一致，重新导出也会保留；读取器显示 `locator_doi` 及来源，历史联合键不变。[网页补查记录](../../data/20261206-metadata-continuation/web_source_checks.json)另提供两条缺摘要记录的阅读入口，其中地质工程论文仅取得出版商搜索索引线索，直接打开出版页失败；不能据此标记正文已读。
+
 请同时阅读 [metadata_supplements.json](metadata_supplements.json)：其中原 `citing_id=doi:10.32473/flairs.36` 是历史关联键，原 DOI 对应整期；同一论文应使用补充记录里的单篇 DOI `10.32473/flairs.36.133072` 或已有 arXiv `2303.16252` 定位，规范参考文献不能沿用该错误 DOI。源队列与工作表联合主键继续保留，便于回查原始输出。
 
 补充文件还有 2 条深读摘要补查记录，其中 1 条取得明确来源的仓储摘要，另 1 条仍缺失。补查不等于已获取正文。书籍 *Neural Approaches to Conversational Information Retrieval* 仍需定位实际章节和引用位置。

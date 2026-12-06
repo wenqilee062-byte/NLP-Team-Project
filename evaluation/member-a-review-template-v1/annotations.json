@@ -1,0 +1,547 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_human_annotations",
+  "reference_sha256": "639f4e571e6156869b406d3d31a001e43fe7fce549be28eeea4a4c4ab68e4009",
+  "reference_version": "v1",
+  "source_run_id": "20261206-enriched",
+  "created_at": "2026-12-06T08:54:17.541341Z",
+  "split_lock": {
+    "status": "proposed",
+    "assignments": {
+      "identity-01": "development",
+      "identity-02": "development",
+      "identity-03": "development",
+      "direct_relation-01": "holdout",
+      "direct_relation-02": "development",
+      "direct_relation-03": "development",
+      "direct_relation-04": "development",
+      "direct_relation-05": "holdout",
+      "direct_relation-06": "holdout",
+      "direct_relation-07": "holdout",
+      "direct_relation-08": "development",
+      "deduplication-01": "development",
+      "deduplication-02": "development",
+      "deduplication-03": "development",
+      "deduplication-04": "development",
+      "deduplication-05": "holdout",
+      "date_order-01": "development",
+      "date_order-02": "development",
+      "date_order-03": "development",
+      "date_order-04": "development",
+      "publication_scope-01": "development",
+      "publication_scope-02": "development",
+      "publication_scope-03": "development",
+      "publication_scope-04": "holdout"
+    },
+    "locked_by": null,
+    "locked_at": null,
+    "no_holdout_tuning": false,
+    "notes": null
+  },
+  "cases": [
+    {
+      "case_id": "identity-01",
+      "task": "identity",
+      "question": "Does independently checked evidence connect this ORCID to the intended scholar?",
+      "objects": [
+        {
+          "author_id": "local:chen-lu-sjtu",
+          "name": "Lu Chen",
+          "institution": "Shanghai Jiao Tong University",
+          "identifier_family": "orcid"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "identity-02",
+      "task": "identity",
+      "question": "Do the two candidate OpenAlex author IDs contain mixed identities or one verified author?",
+      "objects": [
+        {
+          "author_id": "local:chen-lu-sjtu",
+          "name": "Lu Chen",
+          "institution": "Shanghai Jiao Tong University",
+          "identifier_family": "openalex"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "identity-03",
+      "task": "identity",
+      "question": "Does this author profile match the target's exact DOI authorship; is completeness independently established?",
+      "objects": [
+        {
+          "author_id": "local:chen-lu-sjtu",
+          "name": "Lu Chen",
+          "institution": "Shanghai Jiao Tong University",
+          "identifier_family": "semantic_scholar"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "direct_relation-01",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.3390/bdcc10080258",
+          "paper_id": "doi:10.3390/bdcc10080258",
+          "title": "A Governed NL-to-SQL Architecture for Reliable Clinical Data Querying and Outpatient Schedule Monitoring"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "direct_relation-02",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1145/3847445.3847476",
+          "paper_id": "doi:10.1145/3847445.3847476",
+          "title": "SCORE-SQL: Semantic Alignment and Continuous Relational Reasoning for Text-to-SQL"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "direct_relation-03",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.5210/dad.2025.305",
+          "paper_id": "doi:10.5210/dad.2025.305",
+          "title": "Prior Lessons of Incremental Dialogue and Robot Action Management for the Age of Language Models"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "direct_relation-04",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "openalex:W1581565558",
+          "paper_id": "openalex:W1581565558",
+          "title": "STATEGEN/STATENET: A METHODOLOGY TO ASSESS LOCAL-AREA ROUTING ALTERNATIVES"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "direct_relation-05",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+          "citing_id": "doi:10.1109/ictai66417.2025.00172",
+          "paper_id": "doi:10.1109/ictai66417.2025.00172",
+          "title": "Comparison of E2E and Pipeline Conversational Architectures for Production Line Rebalancing"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "direct_relation-06",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+          "citing_id": "arxiv:1910.03544",
+          "paper_id": "arxiv:1910.03544",
+          "title": "Find or Classify? Dual Strategy for Slot-Value Predictions on Multi-Domain Dialog State Tracking"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "direct_relation-07",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.1609/aaai.v40i40.40672",
+          "paper_id": "doi:10.1609/aaai.v40i40.40672",
+          "title": "AutoLink: Autonomous Schema Exploration and Expansion for Scalable Schema Linking in Text-to-SQL at Scale"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "direct_relation-08",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.18653/v1/2021.findings-acl.270",
+          "paper_id": "doi:10.18653/v1/2021.findings-acl.270",
+          "title": "Decoupled Dialogue Modeling and Semantic Parsing for Multi-Turn Text-to-SQL"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "deduplication-01",
+      "task": "deduplication",
+      "question": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "arxiv:2208.13629",
+          "paper_id": "arxiv:2208.13629",
+          "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions"
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "arxiv:2208.13629",
+          "paper_id": "arxiv:2208.13629",
+          "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "deduplication-02",
+      "task": "deduplication",
+      "question": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1002/hpm.70106",
+          "paper_id": "doi:10.1002/hpm.70106",
+          "title": "Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry"
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.1002/hpm.70106",
+          "paper_id": "doi:10.1002/hpm.70106",
+          "title": "Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "deduplication-03",
+      "task": "deduplication",
+      "question": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+          "paper_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+          "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought"
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+          "paper_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+          "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "deduplication-04",
+      "task": "deduplication",
+      "question": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1609/aaai.v37i11.26536",
+          "paper_id": "doi:10.1609/aaai.v37i11.26536",
+          "title": "Graphix-T5: Mixing Pre-trained Transformers with Graph-Aware Layers for Text-to-SQL Parsing"
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.1609/aaai.v37i11.26536",
+          "paper_id": "doi:10.1609/aaai.v37i11.26536",
+          "title": "Graphix-T5: Mixing Pre-trained Transformers with Graph-Aware Layers for Text-to-SQL Parsing"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "deduplication-05",
+      "task": "deduplication",
+      "question": "Does the saved publisher DOI/arXiv pair represent the same work, and which publication version supports the citation?",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2603.10367",
+          "paper_id": "arxiv:2603.10367",
+          "title": "Dynamic Knowledge Fusion for Multi-Domain Dialogue State Tracking"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "date_order-01",
+      "task": "date_order",
+      "question": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+          "paper_id": "doi:10.18653/v1/2021.emnlp-main.779",
+          "title": "PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "date_order-02",
+      "task": "date_order",
+      "question": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "arxiv:2410.01943",
+          "paper_id": "arxiv:2410.01943",
+          "title": "CHASE-SQL: Multi-Path Reasoning and Preference Optimized Candidate Selection in Text-to-SQL"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "date_order-03",
+      "task": "date_order",
+      "question": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.18653/v1/2024.findings-acl.324",
+          "paper_id": "doi:10.18653/v1/2024.findings-acl.324",
+          "title": "Before Generation, Align it! A Novel and Effective Strategy for Mitigating Hallucinations in Text-to-SQL Generation"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "date_order-04",
+      "task": "date_order",
+      "question": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.14778/3749646.3749723",
+          "paper_id": "doi:10.14778/3749646.3749723",
+          "title": "OmniSQL: Synthesizing High-Quality Text-to-SQL Data at Scale"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "publication_scope-01",
+      "task": "publication_scope",
+      "question": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.1007/978-3-031-23080-6",
+          "paper_id": "doi:10.1007/978-3-031-23080-6",
+          "title": "Neural Approaches to Conversational Information Retrieval"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "publication_scope-02",
+      "task": "publication_scope",
+      "question": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.32473/flairs.36",
+          "paper_id": "doi:10.32473/flairs.36",
+          "title": "Zero-Shot Generalizable End-to-End Task-Oriented Dialog System using Context Summarization and Domain Schema"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "publication_scope-03",
+      "task": "publication_scope",
+      "question": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1109/tkde.2025.3592032",
+          "paper_id": "doi:10.1109/tkde.2025.3592032",
+          "title": "A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    },
+    {
+      "case_id": "publication_scope-04",
+      "task": "publication_scope",
+      "question": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.70267/cai.v3n6.261276",
+          "paper_id": "doi:10.70267/cai.v3n6.261276",
+          "title": "A Review of Schema Representation and Compression Techniques in Large Language Models"
+        }
+      ],
+      "status": "pending",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "labels": null,
+      "evidence": [],
+      "notes": null
+    }
+  ]
+}

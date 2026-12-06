@@ -241,3 +241,17 @@ SCHOLAR_HTTP_PROXY=
 ```
 
 候选审核与参考样本生成命令见[审核及评测方案](./候选类型与版本审核及评测方案.md)；复制命令时改用新输出路径。未独立完成人工标签前，评测不计分。集中 API 运行共 80 次尝试、1 次缓存命中；离线复现 0 次网络、81 次缓存命中，预算停止的请求仍显式缺失，不比较缓存耗时当作速度提升。
+
+## 四项收尾的运行入口
+
+标准交接导出现在自动读取正式来源的 `metadata_supplements.json`，输出新包时保留附表原字节；读取器同时给出历史关联 ID 与定位用 DOI。已有正式包无需重新生成。
+
+```powershell
+.venv\Scripts\python.exe -m scholar_a handoff --source data/20261206-enriched --output runs/member-b-with-supplements
+.venv\Scripts\python.exe scripts/read_handoff.py --handoff runs/member-b-with-supplements
+.venv\Scripts\python.exe scripts/continue_publication_metadata.py --source data/20261206-enriched --previous data/20261206-prehandoff-metadata --output runs/replay-continuation --cache-dir data/http-cache-continuation --offline
+```
+
+续查回放使用 42 份公开成功响应，无需密钥；原 404 没有成功缓存，回放仍保留失败原因。原在线续查实际 43 次网络尝试、0 次缓存命中，查询结果不直接改变正式 ID 或阅读队列。需要再次在线续查时，应使用新输出目录、移除 `--offline`，并按环境需要设置 `--proxy`；仍受脚本 80 次/600 秒共享预算约束。
+
+全新机器/环境从安装到缓存回放的完整验收见[全新环境复现说明](./成员A全新环境复现说明.md)。人工标注、锁定分组、准备预测和质量计分入口见[人工核验与评测说明](./成员A人工核验与评测说明.md)。未完成真实人工标签时，评分入口会拒绝计分，这属于预期行为。

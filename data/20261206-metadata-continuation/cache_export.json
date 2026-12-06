@@ -1,0 +1,302 @@
+{
+  "cache_dir": "data/http-cache-continuation",
+  "count": 42,
+  "total_bytes": 472474,
+  "records": [
+    {
+      "file": "7fc7dd9813c497cb8b3824d5c1cfaae428a8f8bf636c89f1aca07004a34d8cf3.json",
+      "sha256": "d6e88b8c77b81ba63e6e34d42ba63c625e638d752771a583dd4e047b3671a6d3",
+      "bytes": 19022,
+      "url": "https://api.crossref.org/works/10.1007/s11704-015-5209-4",
+      "retrieved_at": "2026-12-06T08:49:05.789334Z"
+    },
+    {
+      "file": "03f6006547d6c35fae72fac46caa4d9911acff25a05399a710ea75da675794f9.json",
+      "sha256": "f0556e7c1acb24b426696b3197653be63b83cd747964669c07cc0cb91728f89b",
+      "bytes": 6404,
+      "url": "https://api.crossref.org/works/10.1109/slt.2014.7078596",
+      "retrieved_at": "2026-12-06T08:49:06.080268Z"
+    },
+    {
+      "file": "69f3c9595365340e05901457aff2576a6b38024f89f9f5f9f046592b6e175872.json",
+      "sha256": "0f477a187ac9ca54915dae03ef05e709596a83e2f8895eb9093ac94008fd7441",
+      "bytes": 4319,
+      "url": "https://api.crossref.org/works/10.1109/slt.2014.7078597",
+      "retrieved_at": "2026-12-06T08:49:06.360994Z"
+    },
+    {
+      "file": "14dac9790feadab6dde8c440e3bf11cd943d47ce8319c941b073fb9db8b1af71.json",
+      "sha256": "4d846750ad9e66b59b496316439fd05ae2bbe2fe3e31679e7b272a73d80786fe",
+      "bytes": 6549,
+      "url": "https://api.crossref.org/works/10.1109/taslp.2015.2470597",
+      "retrieved_at": "2026-12-06T08:49:06.646740Z"
+    },
+    {
+      "file": "069449a337dede01ac1c99bd76dd151de455c25e86e3ba69d235247d16decedf.json",
+      "sha256": "22d9900ebd37192f0bf356629677c9a45ccf543ac88ae14ac1a5672e85df3465",
+      "bytes": 14163,
+      "url": "https://api.crossref.org/works/10.1109/taslpro.2025.3542294",
+      "retrieved_at": "2026-12-06T08:49:06.954299Z"
+    },
+    {
+      "file": "713e32a6bee8e56db8253187e63523534be720c555bf4ba3cba30f6ef2738522.json",
+      "sha256": "4125835cb4bcf757245cb7a7726262e9a14a5503eefc5808d80429a5d4edbeb0",
+      "bytes": 15695,
+      "url": "https://api.crossref.org/works/10.1109/taslpro.2026.3705693",
+      "retrieved_at": "2026-12-06T08:49:07.247559Z"
+    },
+    {
+      "file": "8bd66d2cba3e5c2c6003ea0f686d802a8adac08cf9e4229c6dffa0025cb6ec39.json",
+      "sha256": "baf29181febfe61c1cff8d0a9510ebbf7e4d71e1702df12ac981296776f20ac7",
+      "bytes": 2448,
+      "url": "https://api.crossref.org/works/10.18653/v1/d17-1234",
+      "retrieved_at": "2026-12-06T08:49:08.008084Z"
+    },
+    {
+      "file": "1d5ed32b6f991d21d9aec3651a4ada540a20f2bed10f996c5b9a31aa6ffbf954.json",
+      "sha256": "c16c1140e9595719af408689b0598e94bdc2b7b5f2e760d25467adfefdd0eea5",
+      "bytes": 2506,
+      "url": "https://api.crossref.org/works/10.18653/v1/d17-1260",
+      "retrieved_at": "2026-12-06T08:49:08.299832Z"
+    },
+    {
+      "file": "707f5478243c8be0bc6f545a34cfa5b15ae93b5cb33ba12230ddb0ae840ebfed.json",
+      "sha256": "9d6000c0e1bd8e6d5008eb39fd84d33af2e97399c7dfa22cbaa908cbd1ba66f1",
+      "bytes": 2703,
+      "url": "https://api.crossref.org/works/10.18653/v1/e17-2032",
+      "retrieved_at": "2026-12-06T08:49:08.581528Z"
+    },
+    {
+      "file": "995fe3f2f56ed0c55dbc4cdabb1fb9d1ba78e753e3c5f60c6f1041598f2b621d.json",
+      "sha256": "f48519d1d48efbb9d8bf7a2080b433542c365b0e882ab1e1a20723988c375e32",
+      "bytes": 2481,
+      "url": "https://api.crossref.org/works/10.18653/v1/w15-4641",
+      "retrieved_at": "2026-12-06T08:49:08.859810Z"
+    },
+    {
+      "file": "976c76ab3adea990683cafc85ed55814a23d5f859e449edb8355306367ee82e1.json",
+      "sha256": "b2fe3a2cfaac09219ae8beae3f1886d1e56cb9324408b2e2f4e76ced456d35c3",
+      "bytes": 2235,
+      "url": "https://api.crossref.org/works/10.18653/v1/w15-4653",
+      "retrieved_at": "2026-12-06T08:49:09.150939Z"
+    },
+    {
+      "file": "71961e137db0d9d0035518643f96fbbb6706cc7a7c9e842a85661104255478cc.json",
+      "sha256": "c2ad7c9c725d76604ec0718cebd51c864e75dc9f23d2485a3d0959d379139808",
+      "bytes": 2411,
+      "url": "https://api.crossref.org/works/10.21437/interspeech.2016-949",
+      "retrieved_at": "2026-12-06T08:49:09.431891Z"
+    },
+    {
+      "file": "20c9c3d565f264b3600bf6162710a6c460203d2e0c9dad3e8bb1fdba9b1c4055.json",
+      "sha256": "8740db71b9042e35d95a7b3da5da8d712fd16edd1febd7d893f0550bdb0ee66a",
+      "bytes": 2308,
+      "url": "https://api.crossref.org/works/10.3115/v1/w14-4343",
+      "retrieved_at": "2026-12-06T08:49:09.733947Z"
+    },
+    {
+      "file": "d381be6cb6a663ec3d6ead9102c7a5fe564c5c734bf9a96ae462252d5d959065.json",
+      "sha256": "a72b1b0186ed9d703a210bd0c74e31d99c9ae18719553b424805ad9893e9ce01",
+      "bytes": 8561,
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.1810.09587",
+      "retrieved_at": "2026-12-06T08:49:11.187309Z"
+    },
+    {
+      "file": "1709d24b710586618175228a7eadf0b52e5e6e019bb320b32c67923b2c598d89.json",
+      "sha256": "ec3069f4b751e550327b4ef08ac53a44c5ca18088e01877b84a3eebdca2b8b76",
+      "bytes": 10948,
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2602.01274",
+      "retrieved_at": "2026-12-06T08:49:11.562403Z"
+    },
+    {
+      "file": "fe51855a4213b7a9414b50d76f8fdfa34ec85683c9ae4f9dec7d301df410a9bb.json",
+      "sha256": "f8f59474d99f3e106ea39b2a7bc0b85758f9de391c7705725e7662e723adc779",
+      "bytes": 17777,
+      "url": "https://api.crossref.org/works?query.title=Mobile-Env%3A+An+Evaluation+Platform+and+Benchmark+for+Interactive+Agents+in+LLM+Era&rows=3",
+      "retrieved_at": "2026-12-06T08:49:14.605057Z"
+    },
+    {
+      "file": "83d28fbd59e70d8da4ea0c479dff762aeb75a488040c68f6be488bcdb03990d4.json",
+      "sha256": "8113444e1834e60f447cb8aacc6bb2e66379cb0c65afad6086b8c18a4d9d8a6b",
+      "bytes": 6716,
+      "url": "https://api.crossref.org/works?query.title=On+the+Structural+Generalization+in+Text-to-SQL&rows=3",
+      "retrieved_at": "2026-12-06T08:49:16.416362Z"
+    },
+    {
+      "file": "88e9fb39aaa55637089c03254f8c3c5824a53a88a981d2282cb5ecb44620ebb0.json",
+      "sha256": "9bcffbdbdd1122376aee822a8a2b7afe2e7289d7f51449eb28c4c34ae08a39c8",
+      "bytes": 56007,
+      "url": "https://api.crossref.org/works?query.title=ASTormer%3A+An+AST+Structure-aware+Transformer+Decoder+for+Text-to-SQL&rows=3",
+      "retrieved_at": "2026-12-06T08:49:18.604963Z"
+    },
+    {
+      "file": "798ed8ab108bcb4ab8540d536f0be91720f0faae79a0725908041b1a8e6c5088.json",
+      "sha256": "602ee989cc6d79d74030e5705258a7c31be76dd44eb566a27516e29cc72d62d9",
+      "bytes": 9801,
+      "url": "https://api.crossref.org/works?query.title=Mobile-Env%3A+A+Universal+Platform+for+Training+and+Evaluation+of+Mobile+Interaction&rows=3",
+      "retrieved_at": "2026-12-06T08:49:20.678658Z"
+    },
+    {
+      "file": "1cbede7b35110993f3bd8dbb7dec6bf64eb69496e0667d232337fa18d64f6515.json",
+      "sha256": "407b95db40e677ea494f0f590556f10f5e8a0ec864b617ca2a669bad9be05fe7",
+      "bytes": 8273,
+      "url": "https://api.crossref.org/works?query.title=CSS%3A+A+Large-scale+Cross-schema+Chinese+Text-to-SQL+Medical+Dataset&rows=3",
+      "retrieved_at": "2026-12-06T08:49:22.857808Z"
+    },
+    {
+      "file": "19f3bfad51e4ecc2a8c9b14d4bc6c209f7042ed578e944275eb0639d58e7654e.json",
+      "sha256": "263c400ec799c561e41ccd5e18031375cb9caabe96487734b083d3775e4c81c5",
+      "bytes": 2876,
+      "url": "https://api.crossref.org/works/10.18653/v1/2023.findings-acl.435",
+      "retrieved_at": "2026-12-06T08:49:23.157781Z"
+    },
+    {
+      "file": "3c08810d46c98926b8d8094aa6fa609741f9fa994021a10095ac872a216c8825.json",
+      "sha256": "cb8816a1871d9da216231a73c6be09486aa0abc950e89cc0589c8b529a196c5c",
+      "bytes": 9997,
+      "url": "https://api.crossref.org/works?query.title=SciEval%3A+A+Multi-Level+Large+Language+Model+Evaluation+Benchmark+for+Scientific+Research&rows=3",
+      "retrieved_at": "2026-12-06T08:49:24.882337Z"
+    },
+    {
+      "file": "d0e182360f6f1214361a8e27936b8d624272fad982651afbe8ded36dadf27abf.json",
+      "sha256": "bec001b933580ed9b73a490a5f202cd3e799cfd14399c73600fabc4833b51786",
+      "bytes": 4741,
+      "url": "https://api.crossref.org/works/10.1609/aaai.v38i17.29872",
+      "retrieved_at": "2026-12-06T08:49:25.161631Z"
+    },
+    {
+      "file": "b10a55f357ad9db1936c0977afccb97c031d8a3eb427e28ff39a32623bffaaac.json",
+      "sha256": "ddcd2ff7ef84cd9f5b88ac6466da5d5a64339c0be658d5e148b35c3d1b9ee178",
+      "bytes": 7093,
+      "url": "https://api.crossref.org/works?query.title=ACT-SQL%3A+In-Context+Learning+for+Text-to-SQL+with+Automatically-Generated+Chain-of-Thought&rows=3",
+      "retrieved_at": "2026-12-06T08:49:26.730130Z"
+    },
+    {
+      "file": "56f7732eddbeb2823814572dc23665e762519622ea326b29c3980cf3802c185a.json",
+      "sha256": "58fcd58acbe0237251aeed50a54282b599e315281f1ed8996cedfbb394fc3004",
+      "bytes": 2518,
+      "url": "https://api.crossref.org/works/10.18653/v1/2023.findings-emnlp.227",
+      "retrieved_at": "2026-12-06T08:49:27.017088Z"
+    },
+    {
+      "file": "b897694aaacc46a8231dbb9f7519acf5ce093bca0c34de830ea4e948205a1734.json",
+      "sha256": "9c694811f9c4b29a77f911e7671a72b02f7a2739c67e81a58553e2fadfb635e1",
+      "bytes": 9732,
+      "url": "https://api.crossref.org/works?query.title=LET%3A+Linguistic+Knowledge+Enhanced+Graph+Transformer+for+Chinese+Short+Text+Matching&rows=3",
+      "retrieved_at": "2026-12-06T08:49:29.198160Z"
+    },
+    {
+      "file": "b480ba75a78aa11da45c8557d65f82b44ab1bd57f3b8e5bea4d375425fc84ce7.json",
+      "sha256": "c44b661b31f1110a9d2beaf78c7bea3a39664d9ed9f839429399eb644ec02743",
+      "bytes": 3710,
+      "url": "https://api.crossref.org/works/10.1609/aaai.v35i15.17592",
+      "retrieved_at": "2026-12-06T08:49:29.478377Z"
+    },
+    {
+      "file": "5f7c8d4fbc76a29f65f6fc3d6551797e47bc543f40ca7d5ccbfe82dfb5e29457.json",
+      "sha256": "70cebe3115d12f1e08a1381e704fef483985877239d5d02438af0254cdba78ce",
+      "bytes": 19630,
+      "url": "https://api.crossref.org/works?query.title=Deep+Reinforcement+Learning+for+On-line+Dialogue+State+Tracking&rows=3",
+      "retrieved_at": "2026-12-06T08:49:32.137583Z"
+    },
+    {
+      "file": "db12d0e1724c74e01fbfc45f556e97889d7235e1759159a9618cb93cb2319f47.json",
+      "sha256": "93230b51206ad31859b085016cd5c68bbd06495a692ceeb1de2534afeba23960",
+      "bytes": 14610,
+      "url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_25",
+      "retrieved_at": "2026-12-06T08:49:32.442676Z"
+    },
+    {
+      "file": "bb602371ac910baade56ab2896856855bd6b4e6e6cb6b169e67425e5d6513b52.json",
+      "sha256": "f6b36ce9ca768a9c3b16e5ea8ab4f39ce473cb294c7e3fcdb2ac2fa76f2b673c",
+      "bytes": 15944,
+      "url": "https://api.crossref.org/works?query.title=Robust+Spoken+Language+Understanding+with+RL-based+Value+Error+Recovery&rows=3",
+      "retrieved_at": "2026-12-06T08:49:34.081612Z"
+    },
+    {
+      "file": "123315f3c1f176909385f53a7d87182fd2e5a12709eeaef7a40aa8107d62f79e.json",
+      "sha256": "1ede430c574585bb44a85242dbba8a00b863718b9e83678dad4b7d837c814f40",
+      "bytes": 12340,
+      "url": "https://api.crossref.org/works/10.1007/978-3-030-60450-9_7",
+      "retrieved_at": "2026-12-06T08:49:34.377411Z"
+    },
+    {
+      "file": "65f45289d37e752baf76a91a1a0cfc9cbea5f594d0ddde99b7bfa211c7d3b834.json",
+      "sha256": "8be709d0719739be250552f2442e6f842f72010a5372ea357df00dea89410060",
+      "bytes": 7309,
+      "url": "https://api.crossref.org/works?query.title=CREDIT%3A+Coarse-to-Fine+Sequence+Generation+for+Dialogue+State+Tracking&rows=3",
+      "retrieved_at": "2026-12-06T08:49:36.832987Z"
+    },
+    {
+      "file": "34d8c8af5012852d4b1f39ccf6017678d4117044cbdb95682990e57d0f1e4ea2.json",
+      "sha256": "d8f23e512085e1af05268c9ec2848738ba8c00f94d21add8f42969186f0f91a4",
+      "bytes": 37833,
+      "url": "https://api.crossref.org/works?query.title=Structured+Hierarchical+Dialogue+Policy+with+Graph+Neural+Networks&rows=3",
+      "retrieved_at": "2026-12-06T08:49:39.419710Z"
+    },
+    {
+      "file": "e501c84e473218a9ac864cbb067b0e5fe317411cc1b5806e45c8cc77e4be1533.json",
+      "sha256": "f1a1c80a1c7b960874ecf715d08969b1b6a39ef14f4db819f12de2fdff69ab2a",
+      "bytes": 11520,
+      "url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_24",
+      "retrieved_at": "2026-12-06T08:49:39.713618Z"
+    },
+    {
+      "file": "5d5dbc3ae0a48e93bbcd5bd71324684f57a5abb96e75afabba9f8ff847d97c92.json",
+      "sha256": "fdac9ec01be93aadc3f091e9e762b04f844a8d9cb34899a2567bb0115ede6433",
+      "bytes": 30649,
+      "url": "https://api.crossref.org/works?query.title=Dual+Learning+for+Dialogue+State+Tracking&rows=3",
+      "retrieved_at": "2026-12-06T08:49:43.035239Z"
+    },
+    {
+      "file": "3f2e1eecfd285e963d828575e961a2835de2a53d572553d45d0010f665a40eeb.json",
+      "sha256": "d2a4b81021db4a9ea9ed95dae25817f9747d033975651a87b031ddc8b12e73a9",
+      "bytes": 13148,
+      "url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_26",
+      "retrieved_at": "2026-12-06T08:49:43.327151Z"
+    },
+    {
+      "file": "0310c16d362c6846e98a0be9c1d6a7bb79b2cb42f82f9aec877505d92ee1718a.json",
+      "sha256": "077cd880bb0b0a03efa8347e4d720937ed08d45cf0cf0bf18b4af1c30e22fd2a",
+      "bytes": 6629,
+      "url": "https://api.crossref.org/works?query.title=Vector+Projection+Network+for+Few-shot+Slot+Tagging+in+Natural+Language+Understanding&rows=3",
+      "retrieved_at": "2026-12-06T08:49:45.245363Z"
+    },
+    {
+      "file": "2b0ef7b666b2e4b956bc80be0da689f1411af640c82e01512fab4591a960b3a9.json",
+      "sha256": "9277047d4d421a813290fc6d5b174a001fc6c63b7667d1d8aa9b3002aba2273d",
+      "bytes": 10835,
+      "url": "https://api.crossref.org/works?query.title=Jointly+Encoding+Word+Confusion+Network+and+Dialogue+Context+with+BERT+for+Spoken+Language+Understanding&rows=3",
+      "retrieved_at": "2026-12-06T08:49:47.426850Z"
+    },
+    {
+      "file": "0dd670857349eb73675f2be990d7e5f806278f4733336f1ed75e8f8361af18ed.json",
+      "sha256": "c92a57dd76f077c50e9e65e9c204f9ce30c8456f49b7850a157f83723269966b",
+      "bytes": 2459,
+      "url": "https://api.crossref.org/works/10.21437/interspeech.2020-1632",
+      "retrieved_at": "2026-12-06T08:49:47.717847Z"
+    },
+    {
+      "file": "505dd60fb1b41daa19d958d4cdc0fcf27fc5a0c15030700d749b223ab6657829.json",
+      "sha256": "6a0376e88ced60c5bcef2442b98bc92167a7a353e8938a9b10276bf6c88fd51c",
+      "bytes": 10730,
+      "url": "https://api.crossref.org/works?query.title=%E7%B5%B1%E8%A8%88%E7%9A%84%E5%AF%BE%E8%A9%B1%E7%AE%A1%E7%90%86%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E9%80%B2%E5%8C%96%E3%81%99%E3%82%8B%E5%AF%BE%E8%A9%B1%E7%8A%B6%E6%85%8B%E8%BF%BD%E8%B7%A1%E3%80%90Powered+by+NICT%E3%80%91&rows=3",
+      "retrieved_at": "2026-12-06T08:49:50.162992Z"
+    },
+    {
+      "file": "823fdca3d158dc5e3f200048bb9f428dfe401b6a4004e9dc1cd910295532f967.json",
+      "sha256": "684e7c4892a7572ee94caead1c6f06f8062aadce09af7595689ef19b2dfa5392",
+      "bytes": 5455,
+      "url": "https://api.crossref.org/works?query.title=Dialogue+state+tracking+in+statistical+dialogue+management+%28%E9%9F%B3%E5%A3%B0%29+--+%28%E7%AC%AC16%E5%9B%9E%E9%9F%B3%E5%A3%B0%E8%A8%80%E8%AA%9E%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%29&rows=3",
+      "retrieved_at": "2026-12-06T08:49:52.573066Z"
+    },
+    {
+      "file": "acabb111369095a659add53aee18e7e5cc85c68d497519d0fc35cf36a23a115f.json",
+      "sha256": "49e623c29aab93cc723056f658f8bca68a2019b027c48f1bc082756943b8727f",
+      "bytes": 31389,
+      "url": "https://api.crossref.org/works?query.title=Cognitive+Technology+in+Task-Oriented+Dialogue+Systems+%E2%80%93+Concepts+%2C+Advances+and+Future&rows=3",
+      "retrieved_at": "2026-12-06T08:49:55.521518Z"
+    }
+  ],
+  "limitation": "Only successful public responses are cached. The recorded HTTP 404 becomes offline_cache_miss during replay."
+}

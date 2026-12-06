@@ -10,7 +10,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from scholar_a.consumer import ConsumerError, handoff_summary, read_handoff, validate_review_results
+from scholar_a.consumer import ConsumerError, handoff_summary, paper_locator, read_handoff, validate_review_results
 from scholar_a.handoff import export_handoff
 
 
@@ -38,6 +38,7 @@ def make_handoff(root):
         for j in range(count):
             key = "shared" if i < 2 and j == 0 else f"{i}-{j}"
             rows.append({"paper_id": f"paper:{key}", "citing_id": f"citing:{key}", "target_paper_id": target,
+                         "external_ids": {"doi": f"10.5555/{key}"},
                          "title": f"Synthetic paper {key}", "abstract": "Synthetic abstract" if j == 0 else None,
                          "candidate_selected": True, "selected_for_deep_read": True,
                          "relation_status": "database_confirmed", "chronological_order": "later",
@@ -133,7 +134,7 @@ class ConsumerTests(unittest.TestCase):
                                                    "abstract": "Synthetic supplemental abstract", "source_url": "https://example.org/arxiv-record",
                                                    "source_version": "arxiv_version_unspecified"}],
                          "identifier_corrections": [{"target_paper_id": first["target_paper_id"], "citing_id": first["citing_id"],
-                                                     "original_doi": "10.5555/old", "corrected_doi": "10.5555/new",
+                                                     "original_doi": "10.5555/0-1", "corrected_doi": "10.5555/new",
                                                      "source_urls": ["https://example.org/publisher"]}]}}
 
     def test_optional_supplements_are_separate_and_never_mutate_frozen_records(self):
@@ -152,6 +153,54 @@ class ConsumerTests(unittest.TestCase):
         self.assertIsNone(package.reading_queue[1].abstract)
         self.assertEqual(package.reading_queue[1].citing_id, "citing:0-1")
         self.assertEqual((self.handoff / "reading_queue.json").read_bytes(), before)
+        locator = paper_locator(package, "target:0", "citing:0-1")
+        self.assertEqual(locator["locator_doi"], "10.5555/new")
+        self.assertEqual(locator["locator_url"], "https://doi.org/10.5555/new")
+        self.assertEqual(locator["original_doi"], "10.5555/0-1")
+        self.assertEqual(locator["paper_id"], "paper:0-1")
+        self.assertEqual(locator["citing_id"], "citing:0-1")
+        self.assertEqual(package.reading_queue[1].external_ids["doi"], "10.5555/0-1")
+        self.assertEqual(summary["identifier_corrections"][0], locator)
+
+    def test_source_attachment_survives_reexport_and_produces_actionable_locator(self):
+        source = self.root / "source"
+        attachment = source / "metadata_supplements.json"
+        write_json(attachment, self.supplement_envelope())
+        source_before = {path.name: path.read_bytes() for path in source.iterdir()}
+        handoff_before = {path.name: path.read_bytes() for path in self.handoff.iterdir()}
+        new_output = self.root / "handoff-regenerated"
+        summary = export_handoff(source, new_output)
+        self.assertIn("metadata_supplements.json", summary["files"])
+        self.assertEqual((new_output / "metadata_supplements.json").read_bytes(), attachment.read_bytes())
+        package = read_handoff(new_output)
+        locator = paper_locator(package, "target:0", "citing:0-1")
+        self.assertEqual(locator["locator_doi"], "10.5555/new")
+        self.assertEqual(locator["locator_doi_source"], "metadata_supplement")
+        self.assertEqual(locator["locator_source_urls"], ["https://example.org/publisher"])
+        self.assertIn("not citation-edge or semantic verification", locator["limitation"])
+        self.assertEqual([row.model_dump() for row in package.reading_queue], [row.model_dump() for row in self.package.reading_queue])
+        self.assertEqual(source_before, {path.name: path.read_bytes() for path in source.iterdir()})
+        self.assertEqual(handoff_before, {path.name: path.read_bytes() for path in self.handoff.iterdir()})
+
+    def test_full_summary_exposes_correction_even_outside_lgesql_pilot(self):
+        envelope = self.supplement_envelope()
+        correction = envelope["data"]["identifier_corrections"][0]
+        other = self.template["data"][11]
+        correction.update(target_paper_id=other["target_paper_id"], citing_id=other["citing_id"], original_doi="10.5555/1-1")
+        envelope["data"]["abstract_supplements"] = []
+        write_json(self.handoff / "metadata_supplements.json", envelope)
+        summary = handoff_summary(read_handoff(self.handoff))
+        self.assertFalse(any(row["identifier_correction_available"] for row in summary["pilot"]))
+        self.assertEqual(summary["identifier_corrections"][0]["citing_id"], "citing:1-1")
+        self.assertEqual(summary["identifier_corrections"][0]["locator_doi"], "10.5555/new")
+
+    def test_locator_without_supplement_retains_source_doi_and_rejects_unknown_relation(self):
+        locator = paper_locator(self.package, "target:0", "citing:0-1")
+        self.assertEqual(locator["locator_doi"], "10.5555/0-1")
+        self.assertEqual(locator["locator_doi_source"], "source_record")
+        self.assertIsNone(locator["corrected_doi"])
+        with self.assertRaises(ConsumerError):
+            paper_locator(self.package, "target:0", "unknown-citing")
 
     def test_optional_supplements_reject_wrong_run_outside_queue_and_duplicate_keys(self):
         for mutation in ("run", "abstract_scope", "correction_scope", "duplicate", "shape"):

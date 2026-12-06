@@ -1,0 +1,738 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-metadata-continuation",
+  "created_at": "2026-12-06T08:49:04.945776+00:00",
+  "data": [
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/s11704-015-5209-4",
+      "timestamp": "2026-12-06T08:49:04.956395Z",
+      "attempt": 1,
+      "request_count": 1
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/s11704-015-5209-4",
+      "timestamp": "2026-12-06T08:49:05.788356Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.8280000000086147
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/slt.2014.7078596",
+      "timestamp": "2026-12-06T08:49:05.795559Z",
+      "attempt": 1,
+      "request_count": 2
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/slt.2014.7078596",
+      "timestamp": "2026-12-06T08:49:06.080268Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.29699999999138527
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/slt.2014.7078597",
+      "timestamp": "2026-12-06T08:49:06.080268Z",
+      "attempt": 1,
+      "request_count": 3
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/slt.2014.7078597",
+      "timestamp": "2026-12-06T08:49:06.360994Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.28200000000651926
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/taslp.2015.2470597",
+      "timestamp": "2026-12-06T08:49:06.363994Z",
+      "attempt": 1,
+      "request_count": 4
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/taslp.2015.2470597",
+      "timestamp": "2026-12-06T08:49:06.646740Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.28099999998812564
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/taslpro.2025.3542294",
+      "timestamp": "2026-12-06T08:49:06.653471Z",
+      "attempt": 1,
+      "request_count": 5
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/taslpro.2025.3542294",
+      "timestamp": "2026-12-06T08:49:06.952281Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.2970000000204891
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/taslpro.2026.3705693",
+      "timestamp": "2026-12-06T08:49:06.954299Z",
+      "attempt": 1,
+      "request_count": 6
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/taslpro.2026.3705693",
+      "timestamp": "2026-12-06T08:49:07.245552Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.28200000000651926
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/C18-1107",
+      "timestamp": "2026-12-06T08:49:07.251316Z",
+      "attempt": 1,
+      "request_count": 7
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/C18-1107",
+      "timestamp": "2026-12-06T08:49:07.522361Z",
+      "status_code": 404,
+      "attempt": 1,
+      "elapsed_seconds": 0.2659999999741558
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/d17-1234",
+      "timestamp": "2026-12-06T08:49:07.522361Z",
+      "attempt": 1,
+      "request_count": 8
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/d17-1234",
+      "timestamp": "2026-12-06T08:49:08.007084Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.4840000000258442
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/d17-1260",
+      "timestamp": "2026-12-06T08:49:08.011143Z",
+      "attempt": 1,
+      "request_count": 9
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/d17-1260",
+      "timestamp": "2026-12-06T08:49:08.298781Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.29699999999138527
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/e17-2032",
+      "timestamp": "2026-12-06T08:49:08.307823Z",
+      "attempt": 1,
+      "request_count": 10
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/e17-2032",
+      "timestamp": "2026-12-06T08:49:08.581005Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.28099999998812564
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/w15-4641",
+      "timestamp": "2026-12-06T08:49:08.583761Z",
+      "attempt": 1,
+      "request_count": 11
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/w15-4641",
+      "timestamp": "2026-12-06T08:49:08.859810Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.26600000000325963
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/w15-4653",
+      "timestamp": "2026-12-06T08:49:08.863223Z",
+      "attempt": 1,
+      "request_count": 12
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/w15-4653",
+      "timestamp": "2026-12-06T08:49:09.150939Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.28099999998812564
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.21437/interspeech.2016-949",
+      "timestamp": "2026-12-06T08:49:09.155634Z",
+      "attempt": 1,
+      "request_count": 13
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.21437/interspeech.2016-949",
+      "timestamp": "2026-12-06T08:49:09.431560Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.28100000001722947
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.3115/v1/w14-4343",
+      "timestamp": "2026-12-06T08:49:09.435645Z",
+      "attempt": 1,
+      "request_count": 14
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.3115/v1/w14-4343",
+      "timestamp": "2026-12-06T08:49:09.732937Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.29699999999138527
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.1810.09587",
+      "timestamp": "2026-12-06T08:49:09.737745Z",
+      "attempt": 1,
+      "request_count": 15
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.1810.09587",
+      "timestamp": "2026-12-06T08:49:11.187309Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 1.437000000005355
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2602.01274",
+      "timestamp": "2026-12-06T08:49:11.190542Z",
+      "attempt": 1,
+      "request_count": 16
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2602.01274",
+      "timestamp": "2026-12-06T08:49:11.559639Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.35899999999674037
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Mobile-Env%3A+An+Evaluation+Platform+and+Benchmark+for+Interactive+Agents+in+LLM+Era&rows=3",
+      "timestamp": "2026-12-06T08:49:11.567660Z",
+      "attempt": 1,
+      "request_count": 17
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Mobile-Env%3A+An+Evaluation+Platform+and+Benchmark+for+Interactive+Agents+in+LLM+Era&rows=3",
+      "timestamp": "2026-12-06T08:49:14.600735Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 3.0309999999881256
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=On+the+Structural+Generalization+in+Text-to-SQL&rows=3",
+      "timestamp": "2026-12-06T08:49:14.612298Z",
+      "attempt": 1,
+      "request_count": 18
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=On+the+Structural+Generalization+in+Text-to-SQL&rows=3",
+      "timestamp": "2026-12-06T08:49:16.416362Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 1.7960000000020955
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=ASTormer%3A+An+AST+Structure-aware+Transformer+Decoder+for+Text-to-SQL&rows=3",
+      "timestamp": "2026-12-06T08:49:16.420333Z",
+      "attempt": 1,
+      "request_count": 19
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=ASTormer%3A+An+AST+Structure-aware+Transformer+Decoder+for+Text-to-SQL&rows=3",
+      "timestamp": "2026-12-06T08:49:18.604458Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 2.187999999994645
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Mobile-Env%3A+A+Universal+Platform+for+Training+and+Evaluation+of+Mobile+Interaction&rows=3",
+      "timestamp": "2026-12-06T08:49:18.612944Z",
+      "attempt": 1,
+      "request_count": 20
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Mobile-Env%3A+A+Universal+Platform+for+Training+and+Evaluation+of+Mobile+Interaction&rows=3",
+      "timestamp": "2026-12-06T08:49:20.678658Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 2.062000000005355
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=CSS%3A+A+Large-scale+Cross-schema+Chinese+Text-to-SQL+Medical+Dataset&rows=3",
+      "timestamp": "2026-12-06T08:49:20.684265Z",
+      "attempt": 1,
+      "request_count": 21
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=CSS%3A+A+Large-scale+Cross-schema+Chinese+Text-to-SQL+Medical+Dataset&rows=3",
+      "timestamp": "2026-12-06T08:49:22.857808Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 2.1719999999913853
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2023.findings-acl.435",
+      "timestamp": "2026-12-06T08:49:22.875372Z",
+      "attempt": 1,
+      "request_count": 22
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2023.findings-acl.435",
+      "timestamp": "2026-12-06T08:49:23.155997Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.28099999998812564
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=SciEval%3A+A+Multi-Level+Large+Language+Model+Evaluation+Benchmark+for+Scientific+Research&rows=3",
+      "timestamp": "2026-12-06T08:49:23.157781Z",
+      "attempt": 1,
+      "request_count": 23
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=SciEval%3A+A+Multi-Level+Large+Language+Model+Evaluation+Benchmark+for+Scientific+Research&rows=3",
+      "timestamp": "2026-12-06T08:49:24.880876Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 1.7190000000118744
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1609/aaai.v38i17.29872",
+      "timestamp": "2026-12-06T08:49:24.885666Z",
+      "attempt": 1,
+      "request_count": 24
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1609/aaai.v38i17.29872",
+      "timestamp": "2026-12-06T08:49:25.160759Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.28099999998812564
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=ACT-SQL%3A+In-Context+Learning+for+Text-to-SQL+with+Automatically-Generated+Chain-of-Thought&rows=3",
+      "timestamp": "2026-12-06T08:49:25.165247Z",
+      "attempt": 1,
+      "request_count": 25
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=ACT-SQL%3A+In-Context+Learning+for+Text-to-SQL+with+Automatically-Generated+Chain-of-Thought&rows=3",
+      "timestamp": "2026-12-06T08:49:26.729124Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 1.562999999994645
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2023.findings-emnlp.227",
+      "timestamp": "2026-12-06T08:49:26.744311Z",
+      "attempt": 1,
+      "request_count": 26
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2023.findings-emnlp.227",
+      "timestamp": "2026-12-06T08:49:27.017088Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.28099999998812564
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=LET%3A+Linguistic+Knowledge+Enhanced+Graph+Transformer+for+Chinese+Short+Text+Matching&rows=3",
+      "timestamp": "2026-12-06T08:49:27.018838Z",
+      "attempt": 1,
+      "request_count": 27
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=LET%3A+Linguistic+Knowledge+Enhanced+Graph+Transformer+for+Chinese+Short+Text+Matching&rows=3",
+      "timestamp": "2026-12-06T08:49:29.197150Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 2.172000000020489
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1609/aaai.v35i15.17592",
+      "timestamp": "2026-12-06T08:49:29.203439Z",
+      "attempt": 1,
+      "request_count": 28
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1609/aaai.v35i15.17592",
+      "timestamp": "2026-12-06T08:49:29.478377Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.28099999998812564
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Deep+Reinforcement+Learning+for+On-line+Dialogue+State+Tracking&rows=3",
+      "timestamp": "2026-12-06T08:49:29.478377Z",
+      "attempt": 1,
+      "request_count": 29
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Deep+Reinforcement+Learning+for+On-line+Dialogue+State+Tracking&rows=3",
+      "timestamp": "2026-12-06T08:49:32.132607Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 2.6560000000172295
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_25",
+      "timestamp": "2026-12-06T08:49:32.145325Z",
+      "attempt": 1,
+      "request_count": 30
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_25",
+      "timestamp": "2026-12-06T08:49:32.442676Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.2970000000204891
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Robust+Spoken+Language+Understanding+with+RL-based+Value+Error+Recovery&rows=3",
+      "timestamp": "2026-12-06T08:49:32.447582Z",
+      "attempt": 1,
+      "request_count": 31
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Robust+Spoken+Language+Understanding+with+RL-based+Value+Error+Recovery&rows=3",
+      "timestamp": "2026-12-06T08:49:34.079603Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 1.639999999984866
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-3-030-60450-9_7",
+      "timestamp": "2026-12-06T08:49:34.086519Z",
+      "attempt": 1,
+      "request_count": 32
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-3-030-60450-9_7",
+      "timestamp": "2026-12-06T08:49:34.377411Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.2970000000204891
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=CREDIT%3A+Coarse-to-Fine+Sequence+Generation+for+Dialogue+State+Tracking&rows=3",
+      "timestamp": "2026-12-06T08:49:34.383459Z",
+      "attempt": 1,
+      "request_count": 33
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=CREDIT%3A+Coarse-to-Fine+Sequence+Generation+for+Dialogue+State+Tracking&rows=3",
+      "timestamp": "2026-12-06T08:49:36.832085Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 2.452999999979511
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Structured+Hierarchical+Dialogue+Policy+with+Graph+Neural+Networks&rows=3",
+      "timestamp": "2026-12-06T08:49:36.838829Z",
+      "attempt": 1,
+      "request_count": 34
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Structured+Hierarchical+Dialogue+Policy+with+Graph+Neural+Networks&rows=3",
+      "timestamp": "2026-12-06T08:49:39.419710Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 2.5780000000086147
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_24",
+      "timestamp": "2026-12-06T08:49:39.430264Z",
+      "attempt": 1,
+      "request_count": 35
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_24",
+      "timestamp": "2026-12-06T08:49:39.713618Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.28099999998812564
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Dual+Learning+for+Dialogue+State+Tracking&rows=3",
+      "timestamp": "2026-12-06T08:49:39.715805Z",
+      "attempt": 1,
+      "request_count": 36
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Dual+Learning+for+Dialogue+State+Tracking&rows=3",
+      "timestamp": "2026-12-06T08:49:43.035239Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 3.3280000000086147
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_26",
+      "timestamp": "2026-12-06T08:49:43.035239Z",
+      "attempt": 1,
+      "request_count": 37
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-981-99-2401-1_26",
+      "timestamp": "2026-12-06T08:49:43.325050Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.28200000000651926
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Vector+Projection+Network+for+Few-shot+Slot+Tagging+in+Natural+Language+Understanding&rows=3",
+      "timestamp": "2026-12-06T08:49:43.338755Z",
+      "attempt": 1,
+      "request_count": 38
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Vector+Projection+Network+for+Few-shot+Slot+Tagging+in+Natural+Language+Understanding&rows=3",
+      "timestamp": "2026-12-06T08:49:45.245363Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 1.9070000000065193
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Jointly+Encoding+Word+Confusion+Network+and+Dialogue+Context+with+BERT+for+Spoken+Language+Understanding&rows=3",
+      "timestamp": "2026-12-06T08:49:45.252010Z",
+      "attempt": 1,
+      "request_count": 39
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Jointly+Encoding+Word+Confusion+Network+and+Dialogue+Context+with+BERT+for+Spoken+Language+Understanding&rows=3",
+      "timestamp": "2026-12-06T08:49:47.423638Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 2.1719999999913853
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.21437/interspeech.2020-1632",
+      "timestamp": "2026-12-06T08:49:47.431835Z",
+      "attempt": 1,
+      "request_count": 40
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.21437/interspeech.2020-1632",
+      "timestamp": "2026-12-06T08:49:47.717847Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.28099999998812564
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=%E7%B5%B1%E8%A8%88%E7%9A%84%E5%AF%BE%E8%A9%B1%E7%AE%A1%E7%90%86%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E9%80%B2%E5%8C%96%E3%81%99%E3%82%8B%E5%AF%BE%E8%A9%B1%E7%8A%B6%E6%85%8B%E8%BF%BD%E8%B7%A1%E3%80%90Powered+by+NICT%E3%80%91&rows=3",
+      "timestamp": "2026-12-06T08:49:47.717847Z",
+      "attempt": 1,
+      "request_count": 41
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=%E7%B5%B1%E8%A8%88%E7%9A%84%E5%AF%BE%E8%A9%B1%E7%AE%A1%E7%90%86%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E9%80%B2%E5%8C%96%E3%81%99%E3%82%8B%E5%AF%BE%E8%A9%B1%E7%8A%B6%E6%85%8B%E8%BF%BD%E8%B7%A1%E3%80%90Powered+by+NICT%E3%80%91&rows=3",
+      "timestamp": "2026-12-06T08:49:50.161607Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 2.4530000000086147
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Dialogue+state+tracking+in+statistical+dialogue+management+%28%E9%9F%B3%E5%A3%B0%29+--+%28%E7%AC%AC16%E5%9B%9E%E9%9F%B3%E5%A3%B0%E8%A8%80%E8%AA%9E%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%29&rows=3",
+      "timestamp": "2026-12-06T08:49:50.170179Z",
+      "attempt": 1,
+      "request_count": 42
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Dialogue+state+tracking+in+statistical+dialogue+management+%28%E9%9F%B3%E5%A3%B0%29+--+%28%E7%AC%AC16%E5%9B%9E%E9%9F%B3%E5%A3%B0%E8%A8%80%E8%AA%9E%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%29&rows=3",
+      "timestamp": "2026-12-06T08:49:52.571921Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 2.4070000000065193
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Cognitive+Technology+in+Task-Oriented+Dialogue+Systems+%E2%80%93+Concepts+%2C+Advances+and+Future&rows=3",
+      "timestamp": "2026-12-06T08:49:52.575602Z",
+      "attempt": 1,
+      "request_count": 43
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works?query.title=Cognitive+Technology+in+Task-Oriented+Dialogue+Systems+%E2%80%93+Concepts+%2C+Advances+and+Future&rows=3",
+      "timestamp": "2026-12-06T08:49:55.518254Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 2.952999999979511
+    }
+  ]
+}

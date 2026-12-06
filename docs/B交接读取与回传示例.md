@@ -12,11 +12,26 @@
 
 脚本验证所有必需 JSON Envelope 的 schema_version 和 run_id 一致，四篇目标与 10/10/5/5 分配一致，30 条联合主键各不重复，跨目标为 29 个 citing ID，pilot 是原顺序中的 LGESQL 前 5 条。它还检查工作表的源论文 ID 和关系范围；若有 `chronology_reviews.json`，其 Envelope 也必须属于同一运行。
 
-输出包含总数和 5 条 pilot 的题名、`target_paper_id`、`citing_id`、来源论文 `paper_id`、元数据来源 URL、全文候选 URL 以及摘要是否可用。URL 只是来源记录中的访问线索，脚本不会访问它们；29 个 ID 不能解释成 29 个独立团队。这里的 30/29/5 是当前冻结包的边界，重新选择队列需要另行更新交付约定，不能默默放宽这个校验。
+输出包含总数和 5 条 pilot 的题名、`target_paper_id`、`citing_id`、来源论文 `paper_id`、元数据来源 URL、全文候选 URL 以及摘要是否可用。`locator_doi` 和 `locator_url` 提供文献定位标识；`original_doi`、`corrected_doi` 与 `locator_doi_source` 说明使用了哪个来源。URL 只是来源记录中的访问线索，脚本不会访问它们；29 个 ID 不能解释成 29 个独立团队。这里的 30/29/5 是当前冻结包的边界，重新选择队列需要另行更新交付约定，不能默默放宽这个校验。
 
-若包内附有 `metadata_supplements.json`，读取器会校验其 Envelope 使用原交付 run_id，并要求 `abstract_supplements` 与 `identifier_corrections` 的每项联合主键都属于这 30 条阅读关系。`source_audit_run_id` 单独保留补查来源，不替代交付 run_id。其他候选的补查不放入本包。
+若包内附有 `metadata_supplements.json`，读取器和导出器使用同一校验：Envelope 使用原交付 run_id，`abstract_supplements` 与 `identifier_corrections` 的每项联合主键都属于这 30 条阅读关系，同类条目不重复。DOI 纠错必须保留可与冻结记录对应的 `original_doi`、不同且有效的 `corrected_doi` 和 HTTP(S) 依据链接。`source_audit_run_id` 单独保留补查来源，不替代交付 run_id。其他候选的补查不放入本包。
 
-补查只作为附加记录展示，不自动替换冻结记录：`abstract_available` 仍表示原摘要，`abstract_supplement_available` 与 `identifier_correction_available` 分开显示。`still_missing` 记录不计为摘要已取得；版本标注 `version_unspecified` 不能当作精确 arXiv 修订号。DOI 修正不自动改变原 `citing_id`、`paper_id` 或联合主键，B 应结合补查来源人工理解差异。缺少该可选文件时原包照常可读。
+补查只作为附加记录展示，不自动替换冻结记录：`abstract_available` 仍表示原摘要，`abstract_supplement_available` 与 `identifier_correction_available` 分开显示。`still_missing` 记录不计为摘要已取得；版本标注 `version_unspecified` 不能当作精确 arXiv 修订号。DOI 修正不自动改变原 `citing_id`、`paper_id` 或联合主键。缺少该可选文件时原包照常可读。
+
+读取输出另有全包的 `identifier_corrections` 清单，因此 StateNet 的纠错即使不属于 5 条 LGESQL pilot，也会直接显示。当前这一项仍使用历史键 `citing_id=doi:10.32473/flairs.36`，但定位使用 `locator_doi=10.32473/flairs.36.133072` 和 `https://doi.org/10.32473/flairs.36.133072`。这条 DOI 来自已保存的来源纠错依据，不说明引用关系、正文语义或作者头衔已经核实。
+
+模块消费者也可调用 `paper_locator(package, target_paper_id, citing_id)` 获取同样的定位字段及依据 URL；关系不属于本交接包时会报错。没有纠错条目时使用原来源 DOI，并标记 `locator_doi_source=source_record`；无可用 DOI 时保持 null。回传工作表始终使用原始联合键，不能用 `locator_doi` 重写 `citing_id`。
+
+## 从正式来源重新导出
+
+正式来源新增[metadata_supplements.json](../data/20261206-enriched/metadata_supplements.json)，与既有交接附表逐字节相同。核心数据、原始 ID 与 80/30 选择标记保持冻结。该文件成为可复现的导出输入，不再依赖导出后手动复制附表。
+
+```powershell
+.\.venv\Scripts\scholar-a.exe handoff --source data/20261206-enriched --output handoff/20261206-member-b-reexport
+.\.venv\Scripts\python.exe scripts/read_handoff.py --handoff handoff/20261206-member-b-reexport
+```
+
+命令中的新输出目录必须不存在；已有目录会被拒绝。导出器自动发现正式来源目录中的附表，在创建输出目录前完成格式、运行 ID、联合键和纠错原值校验，再逐字节附带原 Envelope，并在生成的交接 README 中加入链接。它不改写源目录或既有交接包；缺少附表的旧来源仍可按原方式导出。
 
 ## 复制工作表并回传
 
@@ -54,3 +69,5 @@ Copy-Item handoff/20261206-member-b/review_template.json work/member_b/review_re
 ## 本次本地试运行
 
 2026-12-06 已对现有交接包实际运行上述两条脚本，均成功退出：来源为 `20261206-enriched`，读取 30 条关系、29 个引用论文 ID 和 5 条 pilot；原模板校验显示 30 条未开始、0 条 `verified`，`all_relations_marked_verified=false`。可选补查包中有 2 条摘要记录，其中 1 条取得摘要，另有 1 条 DOI 修正记录；冻结基础记录未改动。这是结构消费试运行，不是 B 正文核查结果。
+
+随后已在独立临时目录真实重导并读取：附表自动携带且 SHA-256 为 `94ff6d9e8bf1af30c27f6b52b064274bb058d2a3bd0fecd02f316c33b1578c13`，保持 30/29/5 与 30 条未开始；StateNet 旧键正确输出单篇定位 DOI `10.32473/flairs.36.133072`。正式来源原有文件和现交接包全部文件的前后哈希均一致。本项针对性运行交接、读取和 CLI 测试共 60 项通过。
