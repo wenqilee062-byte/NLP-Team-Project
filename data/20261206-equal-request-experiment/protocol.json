@@ -1,0 +1,111 @@
+{
+  "artifact_type": "equal_actual_request_budget_experiment",
+  "run_role": "experiment",
+  "created_at": "2026-12-06T10:46:48.638990+00:00",
+  "script_sha256": "dd94244bc1d38150a41bc5960bb13bb4560201dc9faa2dedfca8d142268f9281",
+  "shared_protocol_sha256": "c1da1d8900a48f034e0e6b030f1967296f310d6625b28692c0d997375a8f9300",
+  "source_sha256": "602fb99cfb6a7919dc9eb60c08e3953038780a8d513c3aedefb6c4e47b7d7904",
+  "config_sha256": "ed3ccc7bff3898d5b1923bfdfbbe4f865237c97d6057dc82452617a6fe2a4157",
+  "cutoff_date": "2026-12-05",
+  "arms": {
+    "single_source": "OA page1 top20 + OA page2 next20 per target",
+    "multisource": "OA page1 top20 + S2 page1 top20 per target"
+  },
+  "shared_incoming_operations": {
+    "doi:10.18653/v1/2021.acl-long.198": {
+      "oa_incoming": {
+        "operation_id": "C01",
+        "cache_file": "9947e47ec8a95a2c5636bc38a13c731d20b17bb3f3c723a6592ea2c5fe6be3f1.json",
+        "cache_sha256": "e59a1a26aa7e4b6ef59e177749900b0bcb8da8a835211fc9de13ae37f9408e65",
+        "retrieved_at": "2026-12-06T10:38:40.269022Z"
+      },
+      "s2_incoming": {
+        "operation_id": "C05",
+        "cache_file": "428dbf6c1275bac358ac1b033bb0c1b09bc3519342b27a1ae975104873f3277a.json",
+        "cache_sha256": "290d4684c3ff77302e68b97fc228fe82cca24ec13bf32b29b51965085921b1ce",
+        "retrieved_at": "2026-12-06T10:38:44.069094Z"
+      }
+    },
+    "doi:10.18653/v1/d18-1299": {
+      "oa_incoming": {
+        "operation_id": "C14",
+        "cache_file": "6a79af2a50ab6c82f8c44b3605e8619b06e26a52246f23d4e6138a4eeaa973f8.json",
+        "cache_sha256": "aad10464f9949f168e22a335e2ff0687b24b0894ed07c8b8eb1c4a72b40bfc94",
+        "retrieved_at": "2026-12-06T10:38:50.975734Z"
+      },
+      "s2_incoming": {
+        "operation_id": "C02",
+        "cache_file": "9a2dc860e146ec1a2043ce221f95941c9ca953536862a253fd4864a680885c85.json",
+        "cache_sha256": "dd2eec65bad9ad1d0e15b8a84e18ca14f560c3191204f27ca137d79174df62d6",
+        "retrieved_at": "2026-12-06T10:38:41.601825Z"
+      }
+    },
+    "doi:10.1609/aaai.v34i05.6250": {
+      "oa_incoming": {
+        "operation_id": "C07",
+        "cache_file": "f9b0db6ab691997f390803ce8b6fece204467e6a42074a32fdcee708d9f5bfde.json",
+        "cache_sha256": "31f9e1b15844cab3588ea123725cebb72569693d65d2d197c4d0323a49e0ae00",
+        "retrieved_at": "2026-12-06T10:38:45.558270Z"
+      },
+      "s2_incoming": {
+        "operation_id": "C11",
+        "cache_file": "802e4d98448825a85bd813c40e39850d57008a93e771c19c9afad050672963c2.json",
+        "cache_sha256": "abe1a914625bad905507f00bef1e5b84b8714e24c6ff3a39fc88a9cefa2327b4",
+        "retrieved_at": "2026-12-06T10:38:48.064305Z"
+      }
+    },
+    "doi:10.18653/v1/2021.naacl-main.441": {
+      "oa_incoming": {
+        "operation_id": "C04",
+        "cache_file": "6d466422d808809a772d68e1cb025ea81239b9b1fcad48ef3a5058e490e2388b.json",
+        "cache_sha256": "0f42033f8e9f051e2c95c36cc41fb4a31070046646dd29286dc83d81333ddcaf",
+        "retrieved_at": "2026-12-06T10:38:43.493013Z"
+      },
+      "s2_incoming": {
+        "operation_id": "C08",
+        "cache_file": "a84e6dee7b157409ea4c5a497cc11fa95b471b29f5d88f4261c7fa03734a1ff3.json",
+        "cache_sha256": "1efaf6c42f927a518ec3fa340f5ca27737d0255d1fa98d07cfdd37d0a036eee9",
+        "retrieved_at": "2026-12-06T10:38:46.071125Z"
+      }
+    }
+  },
+  "new_operations": [
+    {
+      "operation_id": "P01",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "url": "https://api.openalex.org/works?filter=cites%3AW3175488485&page=2&per_page=20&sort=cited_by_count%3Adesc",
+      "shared_first_page_operation_id": "C01",
+      "shared_first_page_cache_sha256": "e59a1a26aa7e4b6ef59e177749900b0bcb8da8a835211fc9de13ae37f9408e65"
+    },
+    {
+      "operation_id": "P02",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "url": "https://api.openalex.org/works?filter=cites%3AW2963641152&page=2&per_page=20&sort=cited_by_count%3Adesc",
+      "shared_first_page_operation_id": "C14",
+      "shared_first_page_cache_sha256": "aad10464f9949f168e22a335e2ff0687b24b0894ed07c8b8eb1c4a72b40bfc94"
+    },
+    {
+      "operation_id": "P03",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "url": "https://api.openalex.org/works?filter=cites%3AW2998228050&page=2&per_page=20&sort=cited_by_count%3Adesc",
+      "shared_first_page_operation_id": "C07",
+      "shared_first_page_cache_sha256": "31f9e1b15844cab3588ea123725cebb72569693d65d2d197c4d0323a49e0ae00"
+    },
+    {
+      "operation_id": "P04",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "url": "https://api.openalex.org/works?filter=cites%3AW3170698273&page=2&per_page=20&sort=cited_by_count%3Adesc",
+      "shared_first_page_operation_id": "C04",
+      "shared_first_page_cache_sha256": "0f42033f8e9f051e2c95c36cc41fb4a31070046646dd29286dc83d81333ddcaf"
+    }
+  ],
+  "new_budget": {
+    "max_network_attempts": 4,
+    "max_seconds": 120,
+    "retries": 0,
+    "timeout_seconds": 20
+  },
+  "limitation": "second pages acquired later than shared first pages; equal request counts, unequal API work/bytes and no randomized acquisition",
+  "currency_cost": null,
+  "llm_calls": 0
+}

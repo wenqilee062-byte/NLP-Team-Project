@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_evaluation_split_lock",
+  "reference_sha256": "639f4e571e6156869b406d3d31a001e43fe7fce549be28eeea4a4c4ab68e4009",
+  "reference_version": "v1",
+  "source_run_id": "20261206-enriched",
+  "created_at": "2026-12-06T10:34:53.037902Z",
+  "split_lock": {
+    "status": "locked",
+    "assignments": {
+      "identity-01": "development",
+      "identity-02": "development",
+      "identity-03": "development",
+      "direct_relation-01": "holdout",
+      "direct_relation-02": "development",
+      "direct_relation-03": "development",
+      "direct_relation-04": "development",
+      "direct_relation-05": "holdout",
+      "direct_relation-06": "holdout",
+      "direct_relation-07": "holdout",
+      "direct_relation-08": "development",
+      "deduplication-01": "development",
+      "deduplication-02": "development",
+      "deduplication-03": "development",
+      "deduplication-04": "development",
+      "deduplication-05": "holdout",
+      "date_order-01": "development",
+      "date_order-02": "development",
+      "date_order-03": "development",
+      "date_order-04": "development",
+      "publication_scope-01": "development",
+      "publication_scope-02": "development",
+      "publication_scope-03": "development",
+      "publication_scope-04": "holdout"
+    },
+    "locked_by": "project owner (confirmed in chat; recorded by Codex)",
+    "locked_at": "2026-12-06T10:35:10.550749+00:00",
+    "no_holdout_tuning": true,
+    "notes": "User explicitly confirmed the existing 18 development / 6 holdout assignment and designated member C as primary human reviewer. Member C has not yet supplied labels. Freeze predictions before human review; do not use holdout labels for tuning. Existing metadata and development seeds have been seen; this is not a new blind independent test set."
+  }
+}

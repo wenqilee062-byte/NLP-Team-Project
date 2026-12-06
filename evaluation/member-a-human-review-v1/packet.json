@@ -1,0 +1,2021 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_human_review_packet",
+  "reference_sha256": "639f4e571e6156869b406d3d31a001e43fe7fce549be28eeea4a4c4ab68e4009",
+  "reference_version": "v1",
+  "source_run_id": "20261206-enriched",
+  "created_at": "2026-12-06T10:42:31.055738+00:00",
+  "split_status": "locked",
+  "human_reviewed": false,
+  "independent_blind_test_claimed": false,
+  "live_url_checks_performed": false,
+  "prediction_files_read": false,
+  "cases": [
+    {
+      "case_id": "identity-01",
+      "task": "identity",
+      "question": "Does independently checked evidence connect this ORCID to the intended scholar?",
+      "objects": [
+        {
+          "author_id": "local:chen-lu-sjtu",
+          "name": "Lu Chen",
+          "institution": "Shanghai Jiao Tong University",
+          "identifier_family": "orcid"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/chenlu.html",
+          "label": "待查学者官方主页入口",
+          "provenance": "locator-only:data/20261206-enriched/scholar.json"
+        },
+        {
+          "url": "https://orcid.org/0000-0001-8687-4806",
+          "label": "原始 ORCID 记录入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0005/response"
+        },
+        {
+          "url": "https://doi.org/10.1145/3616855.3635753",
+          "label": "原始记录 DOI 入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0006/response"
+        },
+        {
+          "url": "https://dl.acm.org/doi/10.1145/3616855.3635753",
+          "label": "原始记录全文入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0006/response"
+        },
+        {
+          "url": "https://dl.acm.org/doi/pdf/10.1145/3616855.3635753",
+          "label": "原始记录全文入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0006/response"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0005/response"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0006/response"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "identity-02",
+      "task": "identity",
+      "question": "Do the two candidate OpenAlex author IDs contain mixed identities or one verified author?",
+      "objects": [
+        {
+          "author_id": "local:chen-lu-sjtu",
+          "name": "Lu Chen",
+          "institution": "Shanghai Jiao Tong University",
+          "identifier_family": "openalex"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/chenlu.html",
+          "label": "待查学者官方主页入口",
+          "provenance": "locator-only:data/20261206-enriched/scholar.json"
+        },
+        {
+          "url": "https://doi.org/10.18653/v1/2021.acl-long.198",
+          "label": "原始记录 DOI 入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0001/response"
+        },
+        {
+          "url": "https://openalex.org/W3175488485",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0001/response"
+        },
+        {
+          "url": "https://arxiv.org/abs/2106.01093",
+          "label": "原始记录标识入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0001/response"
+        },
+        {
+          "url": "https://aclanthology.org/2021.acl-long.198.pdf",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0001/response"
+        },
+        {
+          "url": "http://arxiv.org/abs/2106.01093",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0001/response"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2106.01093",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0001/response"
+        },
+        {
+          "url": "https://openalex.org/A5101471992",
+          "label": "候选作者档案（原始署名 Lu Chen；平台显示 Lu Chen）；待核验",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0001/response"
+        },
+        {
+          "url": "https://orcid.org/0000-0002-5284-5393",
+          "label": "候选作者档案（原始署名 Lu Chen；平台显示 Lu Chen）；待核验",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0001/response"
+        },
+        {
+          "url": "https://doi.org/10.18653/v1/d18-1299",
+          "label": "原始记录 DOI 入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0003/response"
+        },
+        {
+          "url": "https://openalex.org/W2963641152",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0003/response"
+        },
+        {
+          "url": "https://arxiv.org/abs/1810.09587",
+          "label": "原始记录标识入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0003/response"
+        },
+        {
+          "url": "https://www.aclweb.org/anthology/D18-1299.pdf",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0003/response"
+        },
+        {
+          "url": "http://arxiv.org/abs/1810.09587",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0003/response"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1810.09587",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0003/response"
+        },
+        {
+          "url": "https://openalex.org/A5100605099",
+          "label": "候选作者档案（原始署名 Lu Chen；平台显示 Chen Lü）；待核验",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0003/response"
+        },
+        {
+          "url": "https://orcid.org/0000-0003-1927-2391",
+          "label": "候选作者档案（原始署名 Lu Chen；平台显示 Chen Lü）；待核验",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0003/response"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0001/response"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0003/response"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "identity-03",
+      "task": "identity",
+      "question": "Does this author profile match the target's exact DOI authorship; is completeness independently established?",
+      "objects": [
+        {
+          "author_id": "local:chen-lu-sjtu",
+          "name": "Lu Chen",
+          "institution": "Shanghai Jiao Tong University",
+          "identifier_family": "semantic_scholar"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/chenlu.html",
+          "label": "待查学者官方主页入口",
+          "provenance": "locator-only:data/20261206-enriched/scholar.json"
+        },
+        {
+          "url": "https://www.semanticscholar.org/paper/92aec98baa6ad60dd137f28b14fbb3aede32c739",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0004/response"
+        },
+        {
+          "url": "https://arxiv.org/abs/1810.09587",
+          "label": "由原始记录标识生成的入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0004/response"
+        },
+        {
+          "url": "https://doi.org/10.18653/v1/D18-1299",
+          "label": "由原始记录标识生成的入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0004/response"
+        },
+        {
+          "url": "https://www.aclweb.org/anthology/D18-1299.pdf",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0004/response"
+        },
+        {
+          "url": "https://www.semanticscholar.org/author/1390833791",
+          "label": "由同名作者标识生成的候选档案入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0004/response"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0004/response"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0008/response"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "direct_relation-01",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.3390/bdcc10080258",
+          "paper_id": "doi:10.3390/bdcc10080258",
+          "title": "A Governed NL-to-SQL Architecture for Reliable Clinical Data Querying and Outpatient Schedule Monitoring"
+        }
+      ],
+      "split": "holdout",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.acl-long.198",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.3390/bdcc10080258",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://www.semanticscholar.org/paper/39b759d118782336cda8519c9a182b873627c7d8",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0018/response/data/13/citingPaper"
+        },
+        {
+          "url": "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0018/response/data/13/citingPaper"
+        },
+        {
+          "url": "https://openalex.org/W7172271400",
+          "label": "原始记录页面",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/23"
+        },
+        {
+          "url": "https://doaj.org/article/bd3a41a6d5904bb09fa6fb0ba64938d2",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/23"
+        },
+        {
+          "url": "https://repositorio.unab.cl/handle/ria/72844",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/23"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0018/response/data/13/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/23"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/results/23"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/45"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/102"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "direct_relation-02",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1145/3847445.3847476",
+          "paper_id": "doi:10.1145/3847445.3847476",
+          "title": "SCORE-SQL: Semantic Alignment and Continuous Relational Reasoning for Text-to-SQL"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.acl-long.198",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.1145/3847445.3847476",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://www.semanticscholar.org/paper/263fd6e25f71f54796f0a8007d3e496e9c9ea84a",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0018/response/data/17/citingPaper"
+        },
+        {
+          "url": "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476?download=true",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0018/response/data/17/citingPaper"
+        },
+        {
+          "url": "https://openalex.org/W7223680680",
+          "label": "原始记录页面",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/25"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0018/response/data/17/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/25"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/results/25"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/47"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/104"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "direct_relation-03",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.5210/dad.2025.305",
+          "paper_id": "doi:10.5210/dad.2025.305",
+          "title": "Prior Lessons of Incremental Dialogue and Robot Action Management for the Age of Language Models"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/d18-1299",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.5210/dad.2025.305",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://www.semanticscholar.org/paper/dcf982de6caa6c6f8e2df26dafde7138642d75ad",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0022/response/data/3/citingPaper"
+        },
+        {
+          "url": "https://arxiv.org/abs/2501.00953",
+          "label": "由原始记录标识生成的入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0022/response/data/3/citingPaper"
+        },
+        {
+          "url": "https://journals.uic.edu/ojs/index.php/dad/article/download/13353/12124",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0022/response/data/3/citingPaper"
+        },
+        {
+          "url": "https://openalex.org/W4417356858",
+          "label": "原始记录页面",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/4"
+        },
+        {
+          "url": "http://arxiv.org/abs/2501.00953",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/4"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2501.00953",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/4"
+        },
+        {
+          "url": "https://hdl.handle.net/11250/5358228",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/4"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0022/response/data/3/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/4"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/results/4"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/31"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/88"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "direct_relation-04",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "openalex:W1581565558",
+          "paper_id": "openalex:W1581565558",
+          "title": "STATEGEN/STATENET: A METHODOLOGY TO ASSESS LOCAL-AREA ROUTING ALTERNATIVES"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/d18-1299",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://openalex.org/W1581565558",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://trid.trb.org/view/287157",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0023/response/results/4"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0023/response/results/4"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "direct_relation-05",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+          "citing_id": "doi:10.1109/ictai66417.2025.00172",
+          "paper_id": "doi:10.1109/ictai66417.2025.00172",
+          "title": "Comparison of E2E and Pipeline Conversational Architectures for Production Line Rebalancing"
+        }
+      ],
+      "split": "holdout",
+      "links": [
+        {
+          "url": "https://doi.org/10.1609/aaai.v34i05.6250",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.1109/ictai66417.2025.00172",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://www.semanticscholar.org/paper/4e44b808b9aee458cd0ad94f987563dd76b6271a",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0026/response/data/1/citingPaper"
+        },
+        {
+          "url": "https://doi.org/10.1109/ICTAI66417.2025.00172",
+          "label": "由原始记录标识生成的入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0026/response/data/1/citingPaper"
+        },
+        {
+          "url": "https://hal.science/hal-05565676v1/document",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0026/response/data/1/citingPaper"
+        },
+        {
+          "url": "https://openalex.org/W4417339104",
+          "label": "原始记录页面",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/20"
+        },
+        {
+          "url": "https://hal.science/hal-05565676",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/20"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0026/response/data/1/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/20"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/results/20"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/43"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/100"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "direct_relation-06",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+          "citing_id": "arxiv:1910.03544",
+          "paper_id": "arxiv:1910.03544",
+          "title": "Find or Classify? Dual Strategy for Slot-Value Predictions on Multi-Domain Dialog State Tracking"
+        }
+      ],
+      "split": "holdout",
+      "links": [
+        {
+          "url": "https://doi.org/10.1609/aaai.v34i05.6250",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://arxiv.org/abs/1910.03544",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://doi.org/10.48550/arxiv.1910.03544",
+          "label": "原始记录 DOI 入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0025/response/results/10"
+        },
+        {
+          "url": "https://openalex.org/W2979318799",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0025/response/results/10"
+        },
+        {
+          "url": "http://arxiv.org/abs/1910.03544",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0025/response/results/10"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1910.03544",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0025/response/results/10"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0025/response/results/10"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "direct_relation-07",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.1609/aaai.v40i40.40672",
+          "paper_id": "doi:10.1609/aaai.v40i40.40672",
+          "title": "AutoLink: Autonomous Schema Exploration and Expansion for Scalable Schema Linking in Text-to-SQL at Scale"
+        }
+      ],
+      "split": "holdout",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.naacl-main.441",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.1609/aaai.v40i40.40672",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://openalex.org/W7139106599",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0028/response/results/18"
+        },
+        {
+          "url": "https://arxiv.org/abs/2511.17190",
+          "label": "原始记录标识入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0028/response/results/18"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/40672/44633",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0028/response/results/18"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40672",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0028/response/results/18"
+        },
+        {
+          "url": "http://arxiv.org/abs/2511.17190",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0028/response/results/18"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2511.17190",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0028/response/results/18"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0028/response/results/18"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/3/response/results/7"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/114"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "direct_relation-08",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.18653/v1/2021.findings-acl.270",
+          "paper_id": "doi:10.18653/v1/2021.findings-acl.270",
+          "title": "Decoupled Dialogue Modeling and Semantic Parsing for Multi-Turn Text-to-SQL"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.naacl-main.441",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.18653/v1/2021.findings-acl.270",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://www.semanticscholar.org/paper/633489316d298b0316e2e33338cd120dfe379dd0",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0007/response/results/25"
+        },
+        {
+          "url": "https://arxiv.org/abs/2106.02282",
+          "label": "由原始记录标识生成的入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0007/response/results/25"
+        },
+        {
+          "url": "https://doi.org/10.48550/arXiv.2106.02282",
+          "label": "由原始记录标识生成的入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0007/response/results/25"
+        },
+        {
+          "url": "http://arxiv.org/pdf/2106.02282",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0007/response/results/25"
+        },
+        {
+          "url": "https://openalex.org/W3174921180",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0028/response/results/19"
+        },
+        {
+          "url": "https://aclanthology.org/2021.findings-acl.270.pdf",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0028/response/results/19"
+        },
+        {
+          "url": "http://arxiv.org/abs/2106.02282",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0028/response/results/19"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2106.02282",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0028/response/results/19"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0007/response/results/25"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0008/response/results/25"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0028/response/results/19"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/batches/1/response/results/5"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/results/33"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/0/response/results/21"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/3/response/results/24"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/131"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/21"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+          "file_sha256": "3dbca46b83aaefd8db5499d62cd8a10512a363c51f2d6bd112a6318f446305fc",
+          "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.18653~1v1~12021.findings-acl.270/message"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "deduplication-01",
+      "task": "deduplication",
+      "question": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "arxiv:2208.13629",
+          "paper_id": "arxiv:2208.13629",
+          "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions"
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "arxiv:2208.13629",
+          "paper_id": "arxiv:2208.13629",
+          "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.acl-long.198",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://arxiv.org/abs/2208.13629",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://doi.org/10.18653/v1/2021.naacl-main.441",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.48550/arxiv.2208.13629",
+          "label": "原始记录 DOI 入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/15"
+        },
+        {
+          "url": "https://openalex.org/W4293819888",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/15"
+        },
+        {
+          "url": "http://arxiv.org/abs/2208.13629",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/15"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2208.13629",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/15"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0017/response/results/15"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0028/response/results/3"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0030/response/results/3"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/16"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/73"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "deduplication-02",
+      "task": "deduplication",
+      "question": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1002/hpm.70106",
+          "paper_id": "doi:10.1002/hpm.70106",
+          "title": "Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry"
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.1002/hpm.70106",
+          "paper_id": "doi:10.1002/hpm.70106",
+          "title": "Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.acl-long.198",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.1002/hpm.70106",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://doi.org/10.18653/v1/2021.naacl-main.441",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://www.semanticscholar.org/paper/cdcbef4b60df6a782b2399b6027b1e27bf54a82d",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0018/response/data/14/citingPaper"
+        },
+        {
+          "url": "https://openalex.org/W7172003622",
+          "label": "原始记录页面",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/7"
+        },
+        {
+          "url": "http://dx.doi.org/10.21203/rs.3.rs-3990012/v1",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/7"
+        },
+        {
+          "url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/7"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13730248/",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/7"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13730248/pdf/HPM-41-1136.pdf",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/7"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42536800",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/7"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0018/response/data/14/citingPaper"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0029/response/data/0/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/7"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/results/7"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/33"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/90"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "deduplication-03",
+      "task": "deduplication",
+      "question": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+          "paper_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+          "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought"
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+          "paper_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+          "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.acl-long.198",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.227",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://doi.org/10.18653/v1/2021.naacl-main.441",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://www.semanticscholar.org/paper/ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0007/response/results/11"
+        },
+        {
+          "url": "https://arxiv.org/abs/2310.17342",
+          "label": "由原始记录标识生成的入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0007/response/results/11"
+        },
+        {
+          "url": "https://doi.org/10.48550/arXiv.2310.17342",
+          "label": "由原始记录标识生成的入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0007/response/results/11"
+        },
+        {
+          "url": "https://openalex.org/W4389519829",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/17"
+        },
+        {
+          "url": "https://aclanthology.org/2023.findings-emnlp.227.pdf",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/17"
+        },
+        {
+          "url": "http://arxiv.org/abs/2310.17342",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/17"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2310.17342",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/17"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0007/response/results/11"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0008/response/results/11"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0017/response/results/17"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0028/response/results/5"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/0/response/results/2"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/2"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "deduplication-04",
+      "task": "deduplication",
+      "question": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1609/aaai.v37i11.26536",
+          "paper_id": "doi:10.1609/aaai.v37i11.26536",
+          "title": "Graphix-T5: Mixing Pre-trained Transformers with Graph-Aware Layers for Text-to-SQL Parsing"
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.1609/aaai.v37i11.26536",
+          "paper_id": "doi:10.1609/aaai.v37i11.26536",
+          "title": "Graphix-T5: Mixing Pre-trained Transformers with Graph-Aware Layers for Text-to-SQL Parsing"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.acl-long.198",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.1609/aaai.v37i11.26536",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://doi.org/10.18653/v1/2021.naacl-main.441",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://openalex.org/W4382202695",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/11"
+        },
+        {
+          "url": "https://arxiv.org/abs/2301.07507",
+          "label": "原始记录标识入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/11"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/26536/26308",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/11"
+        },
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26536",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/11"
+        },
+        {
+          "url": "http://arxiv.org/abs/2301.07507",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2301.07507",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/11"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0017/response/results/11"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0028/response/results/2"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0030/response/results/2"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/3/response/results/3"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/110"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "deduplication-05",
+      "task": "deduplication",
+      "question": "Does the saved publisher DOI/arXiv pair represent the same work, and which publication version supports the citation?",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2603.10367",
+          "paper_id": "arxiv:2603.10367",
+          "title": "Dynamic Knowledge Fusion for Multi-Domain Dialogue State Tracking"
+        }
+      ],
+      "split": "holdout",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/d18-1299",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://arxiv.org/abs/2603.10367",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://www.semanticscholar.org/paper/e9a4300c746db3410826504c7ec2d6e5c60d1c2f",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0022/response/data/0/citingPaper"
+        },
+        {
+          "url": "https://doi.org/10.48550/arXiv.2603.10367",
+          "label": "由原始记录标识生成的入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0022/response/data/0/citingPaper"
+        },
+        {
+          "url": "https://doi.org/10.1007/s44336-026-00037-0",
+          "label": "原始记录 DOI 入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/5"
+        },
+        {
+          "url": "https://openalex.org/W7138857392",
+          "label": "原始记录页面",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/5"
+        },
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007/s44336-026-00037-0.pdf",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/5"
+        },
+        {
+          "url": "http://arxiv.org/abs/2603.10367",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/5"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2603.10367",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/5"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0022/response/data/0/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/5"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/results/5"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/32"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/89"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "date_order-01",
+      "task": "date_order",
+      "question": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+          "paper_id": "doi:10.18653/v1/2021.emnlp-main.779",
+          "title": "PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.acl-long.198",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.18653/v1/2021.emnlp-main.779",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://openalex.org/W3200285169",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/2"
+        },
+        {
+          "url": "https://arxiv.org/abs/2109.05093",
+          "label": "原始记录标识入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/2"
+        },
+        {
+          "url": "https://aclanthology.org/2021.emnlp-main.779.pdf",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/2"
+        },
+        {
+          "url": "http://arxiv.org/abs/2109.05093",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/2"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2109.05093",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/2"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0017/response/results/2"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/batches/1/response/results/0"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/results/28"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/0"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/57"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "date_order-02",
+      "task": "date_order",
+      "question": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "arxiv:2410.01943",
+          "paper_id": "arxiv:2410.01943",
+          "title": "CHASE-SQL: Multi-Path Reasoning and Preference Optimized Candidate Selection in Text-to-SQL"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.acl-long.198",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://arxiv.org/abs/2410.01943",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://doi.org/10.48550/arxiv.2410.01943",
+          "label": "原始记录 DOI 入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/9"
+        },
+        {
+          "url": "https://openalex.org/W4403854021",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/9"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/974ff7b5bf08dbf9400b5d599a39c77f-Abstract-Conference.html",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/9"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/974ff7b5bf08dbf9400b5d599a39c77f-Paper-Conference.pdf",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/9"
+        },
+        {
+          "url": "http://arxiv.org/abs/2410.01943",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/9"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.01943",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/9"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0017/response/results/9"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/9"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/66"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "date_order-03",
+      "task": "date_order",
+      "question": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.18653/v1/2024.findings-acl.324",
+          "paper_id": "doi:10.18653/v1/2024.findings-acl.324",
+          "title": "Before Generation, Align it! A Novel and Effective Strategy for Mitigating Hallucinations in Text-to-SQL Generation"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.acl-long.198",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.18653/v1/2024.findings-acl.324",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://openalex.org/W4402670291",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/16"
+        },
+        {
+          "url": "https://arxiv.org/abs/2405.15307",
+          "label": "原始记录标识入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/16"
+        },
+        {
+          "url": "https://aclanthology.org/2024.findings-acl.324.pdf",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/16"
+        },
+        {
+          "url": "http://arxiv.org/abs/2405.15307",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/16"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2405.15307",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/16"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0017/response/results/16"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/18"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/75"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "date_order-04",
+      "task": "date_order",
+      "question": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.14778/3749646.3749723",
+          "paper_id": "doi:10.14778/3749646.3749723",
+          "title": "OmniSQL: Synthesizing High-Quality Text-to-SQL Data at Scale"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.acl-long.198",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.14778/3749646.3749723",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://openalex.org/W4413978227",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/13"
+        },
+        {
+          "url": "https://arxiv.org/abs/2503.02240",
+          "label": "原始记录标识入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/13"
+        },
+        {
+          "url": "http://arxiv.org/abs/2503.02240",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/13"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2503.02240",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/13"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0017/response/results/13"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/14"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/71"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "publication_scope-01",
+      "task": "publication_scope",
+      "question": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.1007/978-3-031-23080-6",
+          "paper_id": "doi:10.1007/978-3-031-23080-6",
+          "title": "Neural Approaches to Conversational Information Retrieval"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/d18-1299",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.1007/978-3-031-23080-6",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://openalex.org/W4327640211",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0021/response/results/12"
+        },
+        {
+          "url": "https://arxiv.org/abs/2201.05176",
+          "label": "原始记录标识入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0021/response/results/12"
+        },
+        {
+          "url": "http://arxiv.org/abs/2201.05176",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0021/response/results/12"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2201.05176",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0021/response/results/12"
+        },
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007/978-3-031-23080-6.pdf",
+          "label": "原始记录全文入口",
+          "provenance": "data/20261206-prehandoff-metadata/source_snapshots.json#/data/https:~1~1api.crossref.org~1works~110.1007~1978-3-031-23080-6/message"
+        },
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007/978-3-031-23080-6",
+          "label": "原始记录全文入口",
+          "provenance": "data/20261206-prehandoff-metadata/source_snapshots.json#/data/https:~1~1api.crossref.org~1works~110.1007~1978-3-031-23080-6/message"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0021/response/results/12"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/batches/1/response/results/3"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/results/31"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0002/response/batches/0/response/results/2"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0002/response/results/2"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/17"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/74"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+          "file_sha256": "3dbca46b83aaefd8db5499d62cd8a10512a363c51f2d6bd112a6318f446305fc",
+          "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.1007~1978-3-031-23080-6/message"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "publication_scope-02",
+      "task": "publication_scope",
+      "question": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.32473/flairs.36",
+          "paper_id": "doi:10.32473/flairs.36",
+          "title": "Zero-Shot Generalizable End-to-End Task-Oriented Dialog System using Context Summarization and Domain Schema"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/d18-1299",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.32473/flairs.36",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://www.semanticscholar.org/paper/8d492f7c20591ed4d20d5a609bacdc7c2c6d21f5",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0022/response/data/18/citingPaper"
+        },
+        {
+          "url": "https://arxiv.org/abs/2303.16252",
+          "label": "由原始记录标识生成的入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0022/response/data/18/citingPaper"
+        },
+        {
+          "url": "http://dx.doi.org/10.32473/flairs.36",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0022/response/data/18/citingPaper"
+        },
+        {
+          "url": "https://openalex.org/W4375861817",
+          "label": "原始记录页面",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/17"
+        },
+        {
+          "url": "http://arxiv.org/abs/2303.16252",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/17"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2303.16252",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/17"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0022/response/data/18/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/17"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/results/17"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/40"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/97"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+          "file_sha256": "3dbca46b83aaefd8db5499d62cd8a10512a363c51f2d6bd112a6318f446305fc",
+          "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.32473~1flairs.36/message"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "publication_scope-03",
+      "task": "publication_scope",
+      "question": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1109/tkde.2025.3592032",
+          "paper_id": "doi:10.1109/tkde.2025.3592032",
+          "title": "A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?"
+        }
+      ],
+      "split": "development",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.acl-long.198",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.1109/tkde.2025.3592032",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://openalex.org/W4412623423",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/7"
+        },
+        {
+          "url": "https://arxiv.org/abs/2408.05109",
+          "label": "原始记录标识入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/7"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2408.05109",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0017/response/results/7"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0017/response/results/7"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/7"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/64"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    },
+    {
+      "case_id": "publication_scope-04",
+      "task": "publication_scope",
+      "question": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.70267/cai.v3n6.261276",
+          "paper_id": "doi:10.70267/cai.v3n6.261276",
+          "title": "A Review of Schema Representation and Compression Techniques in Large Language Models"
+        }
+      ],
+      "split": "holdout",
+      "links": [
+        {
+          "url": "https://doi.org/10.18653/v1/2021.acl-long.198",
+          "label": "目标论文入口",
+          "provenance": "object.target_paper_id"
+        },
+        {
+          "url": "https://doi.org/10.70267/cai.v3n6.261276",
+          "label": "调查对象标识入口",
+          "provenance": "object.citing_id"
+        },
+        {
+          "url": "https://www.semanticscholar.org/paper/11e9c3ecd4bf32715d80f2f1ec3feaffcfb222ee",
+          "label": "原始记录页面",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0018/response/data/0/citingPaper"
+        },
+        {
+          "url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+          "label": "原始记录全文/落地页入口",
+          "provenance": "data/20261205-enhanced/source_snapshots.json#/data/A0018/response/data/0/citingPaper"
+        },
+        {
+          "url": "https://openalex.org/W7240081761",
+          "label": "原始记录页面",
+          "provenance": "data/20261206-enriched/source_snapshots.json#/data/A0001/response/batches/0/response/results/27"
+        }
+      ],
+      "raw_source_locators": [
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "file_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+          "json_pointer": "/data/A0018/response/data/0/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/27"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "file_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+          "json_pointer": "/data/A0001/response/results/27"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/batches/2/response/results/49"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "file_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+          "json_pointer": "/data/results/106"
+        }
+      ],
+      "source_status": "navigation_only_not_live_checked",
+      "labels": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "evidence": []
+    }
+  ]
+}

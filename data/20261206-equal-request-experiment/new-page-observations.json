@@ -1,0 +1,139 @@
+{
+  "operations": [
+    {
+      "operation_id": "P01",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "url": "https://api.openalex.org/works?filter=cites%3AW3175488485&page=2&per_page=20&sort=cited_by_count%3Adesc",
+      "shared_first_page_operation_id": "C01",
+      "shared_first_page_cache_sha256": "e59a1a26aa7e4b6ef59e177749900b0bcb8da8a835211fc9de13ae37f9408e65",
+      "status": "ok",
+      "error_code": null,
+      "raw_record_count": 20,
+      "cache_file": "80af4b7ae7f5a0f2a9e1a5694d6f0315dbf4ca8c22f9bac7201369beba76575f.json",
+      "elapsed_seconds": 1.63183,
+      "network_attempts": 1,
+      "cache_hits": 0,
+      "events": [
+        {
+          "event": "request",
+          "method": "GET",
+          "url": "https://api.openalex.org/works?filter=cites%3AW3175488485&page=2&per_page=20&sort=cited_by_count%3Adesc",
+          "timestamp": "2026-12-06T10:46:50.134915Z",
+          "attempt": 1,
+          "request_count": 1
+        },
+        {
+          "event": "response",
+          "method": "GET",
+          "url": "https://api.openalex.org/works?filter=cites%3AW3175488485&page=2&per_page=20&sort=cited_by_count%3Adesc",
+          "timestamp": "2026-12-06T10:46:51.581064Z",
+          "status_code": 200,
+          "attempt": 1,
+          "elapsed_seconds": 1.452999999979511
+        }
+      ]
+    },
+    {
+      "operation_id": "P02",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "url": "https://api.openalex.org/works?filter=cites%3AW2963641152&page=2&per_page=20&sort=cited_by_count%3Adesc",
+      "shared_first_page_operation_id": "C14",
+      "shared_first_page_cache_sha256": "aad10464f9949f168e22a335e2ff0687b24b0894ed07c8b8eb1c4a72b40bfc94",
+      "status": "ok",
+      "error_code": null,
+      "raw_record_count": 20,
+      "cache_file": "45a5074d39ff966ab96ca781c102fbaa8c3c1381de964c159156365fc7963aa2.json",
+      "elapsed_seconds": 0.989243,
+      "network_attempts": 1,
+      "cache_hits": 0,
+      "events": [
+        {
+          "event": "request",
+          "method": "GET",
+          "url": "https://api.openalex.org/works?filter=cites%3AW2963641152&page=2&per_page=20&sort=cited_by_count%3Adesc",
+          "timestamp": "2026-12-06T10:46:51.764611Z",
+          "attempt": 1,
+          "request_count": 2
+        },
+        {
+          "event": "response",
+          "method": "GET",
+          "url": "https://api.openalex.org/works?filter=cites%3AW2963641152&page=2&per_page=20&sort=cited_by_count%3Adesc",
+          "timestamp": "2026-12-06T10:46:52.567595Z",
+          "status_code": 200,
+          "attempt": 1,
+          "elapsed_seconds": 0.8129999999946449
+        }
+      ]
+    },
+    {
+      "operation_id": "P03",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "url": "https://api.openalex.org/works?filter=cites%3AW2998228050&page=2&per_page=20&sort=cited_by_count%3Adesc",
+      "shared_first_page_operation_id": "C07",
+      "shared_first_page_cache_sha256": "31f9e1b15844cab3588ea123725cebb72569693d65d2d197c4d0323a49e0ae00",
+      "status": "ok",
+      "error_code": null,
+      "raw_record_count": 20,
+      "cache_file": "f7cb647a06a86bfd50a35eb12d5e67efdcfa5ab8e22bc1c607527c4f421599da.json",
+      "elapsed_seconds": 1.028434,
+      "network_attempts": 1,
+      "cache_hits": 0,
+      "events": [
+        {
+          "event": "request",
+          "method": "GET",
+          "url": "https://api.openalex.org/works?filter=cites%3AW2998228050&page=2&per_page=20&sort=cited_by_count%3Adesc",
+          "timestamp": "2026-12-06T10:46:52.754861Z",
+          "attempt": 1,
+          "request_count": 3
+        },
+        {
+          "event": "response",
+          "method": "GET",
+          "url": "https://api.openalex.org/works?filter=cites%3AW2998228050&page=2&per_page=20&sort=cited_by_count%3Adesc",
+          "timestamp": "2026-12-06T10:46:53.597690Z",
+          "status_code": 200,
+          "attempt": 1,
+          "elapsed_seconds": 0.8439999999827705
+        }
+      ]
+    },
+    {
+      "operation_id": "P04",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "url": "https://api.openalex.org/works?filter=cites%3AW3170698273&page=2&per_page=20&sort=cited_by_count%3Adesc",
+      "shared_first_page_operation_id": "C04",
+      "shared_first_page_cache_sha256": "0f42033f8e9f051e2c95c36cc41fb4a31070046646dd29286dc83d81333ddcaf",
+      "status": "ok",
+      "error_code": null,
+      "raw_record_count": 20,
+      "cache_file": "ad0d504c1a3173a987798c329227c5d77827b6fbc001a6322edf32aeecda8385.json",
+      "elapsed_seconds": 0.922857,
+      "network_attempts": 1,
+      "cache_hits": 0,
+      "events": [
+        {
+          "event": "request",
+          "method": "GET",
+          "url": "https://api.openalex.org/works?filter=cites%3AW3170698273&page=2&per_page=20&sort=cited_by_count%3Adesc",
+          "timestamp": "2026-12-06T10:46:53.784430Z",
+          "attempt": 1,
+          "request_count": 4
+        },
+        {
+          "event": "response",
+          "method": "GET",
+          "url": "https://api.openalex.org/works?filter=cites%3AW3170698273&page=2&per_page=20&sort=cited_by_count%3Adesc",
+          "timestamp": "2026-12-06T10:46:54.490611Z",
+          "status_code": 200,
+          "attempt": 1,
+          "elapsed_seconds": 0.7039999999979045
+        }
+      ]
+    }
+  ],
+  "network_attempts": 4,
+  "cache_hits": 0,
+  "elapsed_seconds": 4.572844
+}

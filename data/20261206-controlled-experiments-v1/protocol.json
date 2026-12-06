@@ -1,0 +1,528 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_controlled_offline_experiment",
+  "started_at": "2026-12-06T10:37:25.076243+00:00",
+  "cache_snapshot": {
+    "file_count": 29,
+    "total_bytes": 2886414,
+    "files": [
+      {
+        "file": "014fe2cfb8eb468abb1ad229d4a9415e49e5451c44b49a7e73d11305d130ab6d.json",
+        "sha256": "9aec6204415380137ff51db6ffa96280ffad105a1487630355ed1245e1394d5c",
+        "bytes": 22575,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1109/taslp.2019.2919872"
+        },
+        "retrieved_at": "2026-12-05T08:38:33.448502Z",
+        "response_sha256": "dc4dcff0be377b72c3582a517cb434f798e98924c49b2a0d9bdef8afb8d0f0e6"
+      },
+      {
+        "file": "24cf07488cccb4cd62e7a33fc3f7a763c90c41d3fbfde6b0768f37ea2b538119.json",
+        "sha256": "662cd7aac74cca2c66e77b5b1a6b01cca0a0535eb1a2fd2e94210567a46c5506",
+        "bytes": 103689,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works?page=1&per_page=5&search=LGESQL"
+        },
+        "retrieved_at": "2026-12-05T08:41:03.530367Z",
+        "response_sha256": "ceeccfd820d2f8b35063549e568396cc2fe420fbafd1aa254716b99c2567d37b"
+      },
+      {
+        "file": "2d11933626e1819c6c8eb84bc95c398e2232e99d11f6bfae1cdeac34747efb83.json",
+        "sha256": "55a3933e3c2d010a342b9ff078181e145869b9284b96a71cf0a3cb0245ee5fe6",
+        "bytes": 46178,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works?page=1&per_page=5&search=StateNet"
+        },
+        "retrieved_at": "2026-12-05T08:41:06.030539Z",
+        "response_sha256": "b77b121d9614f55855a74a66bac7ac3842a72719e3dca3f6cd36f3cc82aa7025"
+      },
+      {
+        "file": "31ec111a17dbef33e6ef76b5099544b850315b5fb79fe9ce451db50a652eb817.json",
+        "sha256": "731393d0a9039d751fa8f17c22b7991a083dca49c5540dd80c70093407f61102",
+        "bytes": 1161,
+        "request": {
+          "method": "GET",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653%2Fv1%2FD18-1299?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf"
+        },
+        "retrieved_at": "2026-12-05T08:38:28.273717Z",
+        "response_sha256": "74711af1960ff7a831bddeedebdf00e316e414f42c22e363bfcb00abc86f5433"
+      },
+      {
+        "file": "3a300406f4acf4a2cbf6a2171184b0b17f47d3aa5e24087c733cddbea0376056.json",
+        "sha256": "24fdb984728bca038f949ee29591a668a82b038919456929d6066926988ed039",
+        "bytes": 24959,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works/https://doi.org/10.18653/v1/2021.naacl-main.441"
+        },
+        "retrieved_at": "2026-12-05T08:38:34.021616Z",
+        "response_sha256": "0b73f16098633e988f4d19f96b726b0d2967022a7874284ce36a63a2288d0021"
+      },
+      {
+        "file": "428dbf6c1275bac358ac1b033bb0c1b09bc3519342b27a1ae975104873f3277a.json",
+        "sha256": "ad5dbf71f2d5528d76f51d19e9b1fa76fb277367253a61700244000ae7e1c525",
+        "bytes": 21743,
+        "request": {
+          "method": "GET",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/50db74aa7e662b640ccbf37788af62cd8af3e930/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0"
+        },
+        "retrieved_at": "2026-12-05T08:41:02.793448Z",
+        "response_sha256": "90f0e2ce33e00c89a69ad1076c05a166411c7cb8509cec915edca9328cfcb7f7"
+      },
+      {
+        "file": "487fa9dc865fe29ad444801b4762164c81c3be26f34af5b9c40be0e47ae76321.json",
+        "sha256": "2a618f83ddccb0aba0f7003759bc0165e4577edee21ee0b487344937e008b1c5",
+        "bytes": 19809,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1109/taslpro.2025.3542294"
+        },
+        "retrieved_at": "2026-12-05T08:38:32.193949Z",
+        "response_sha256": "15c38508528fe213eafccf51ab7e15822217a010a00a719b92413d9a4a07b74b"
+      },
+      {
+        "file": "4bf81cdb0efa4d1b6749747ce9e721502702535d29e320dbb1fbcae71f0c2451.json",
+        "sha256": "83509524c5fb6f1c0c9c36224ac1851c7816007d87a25a6b6667d7a040ea818b",
+        "bytes": 91639,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works?page=1&per_page=5&search=Schema-Guided+Multi-Domain+Dialogue+State+Tracking+with+Graph+Attention+Neural+Networks"
+        },
+        "retrieved_at": "2026-12-05T08:41:22.065279Z",
+        "response_sha256": "00c5c41352f583517430c63bd401518e7cdbaf04a60d68f07626a424910439cc"
+      },
+      {
+        "file": "54466e0027c1def7bf46b00b903e9139f8ff9c82959dcd76282bd17246750948.json",
+        "sha256": "42ec3496bf32a34d7d2ee2f0113b95c7f12934b5b9e2c87d9ac39d5ed006cb60",
+        "bytes": 19457,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1609/aaai.v34i05.6250"
+        },
+        "retrieved_at": "2026-12-05T08:38:36.314763Z",
+        "response_sha256": "5961a4759d5147feb5a0d31c89b96758c883e55903cbc653707f7d07c21e3658"
+      },
+      {
+        "file": "558e1a575f1250466d8caa826fe18574c2e22aafb3c7c4e82049be9bf87b0a6d.json",
+        "sha256": "0e7abb2e3ae21e8e1e0db87383950beadc2a2318cd33d439e73e67d1dece3837",
+        "bytes": 540,
+        "request": {
+          "method": "GET",
+          "url": "https://api.semanticscholar.org/graph/v1/author/1390833791?fields=authorId%2CexternalIds%2Curl%2Cname%2Caffiliations%2Chomepage%2CpaperCount%2CcitationCount%2ChIndex"
+        },
+        "retrieved_at": "2026-12-05T08:30:51.866836Z",
+        "response_sha256": "a2eaeae9f7c678887d711534260ef5ca450ed87121c112d44360d8041c85cc48"
+      },
+      {
+        "file": "6a79af2a50ab6c82f8c44b3605e8619b06e26a52246f23d4e6138a4eeaa973f8.json",
+        "sha256": "c16ee001cfe625328b2b7f7fa864f455c284e80d03174e515f9eee8d2343b58f",
+        "bytes": 466019,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works?filter=cites%3AW2963641152&page=1&per_page=20&sort=cited_by_count%3Adesc"
+        },
+        "retrieved_at": "2026-12-05T08:38:35.777313Z",
+        "response_sha256": "69caea8d61fb617dff8103e649bccad547baa90a73bdb033df2380f8b0e17b84"
+      },
+      {
+        "file": "6d466422d808809a772d68e1cb025ea81239b9b1fcad48ef3a5058e490e2388b.json",
+        "sha256": "2fda8273757bc58bbd6a9582f5eea7a395d2bced3790196a01885a3caca3be0c",
+        "bytes": 484112,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works?filter=cites%3AW3170698273&page=1&per_page=20&sort=cited_by_count%3Adesc"
+        },
+        "retrieved_at": "2026-12-05T08:48:23.760970Z",
+        "response_sha256": "7e9a8996c757ad3a0d65922fb1e9b67d2777f996a5228e712c135ab52b5d53ea"
+      },
+      {
+        "file": "714dba755b3703144badc82fedf059be2f4bef0f758655a6c7d1aeea491d4e69.json",
+        "sha256": "9c7786a75f5b3524aff5cfbb095f609b1b729e7991e50094e35b74cdcba33cf5",
+        "bytes": 23832,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works/https://doi.org/10.18653/v1/D18-1299"
+        },
+        "retrieved_at": "2026-12-05T08:35:05.701949Z",
+        "response_sha256": "13939a33d1bed6133a5b2d78346514ae5618d11dbb5d5673e69d47d791ad7693"
+      },
+      {
+        "file": "802e4d98448825a85bd813c40e39850d57008a93e771c19c9afad050672963c2.json",
+        "sha256": "eb9578ffeedef986ab1c7aa9cc4b5b855bf69f22c805a969c51662928e85ca5d",
+        "bytes": 25597,
+        "request": {
+          "method": "GET",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/713a4babdac190abb2fba619e449105b7f6f0fed/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0"
+        },
+        "retrieved_at": "2026-12-05T08:41:20.741508Z",
+        "response_sha256": "f2cf8927f8b4fe3ca2d1fc057e8905c81fa1e3f9144e4fe079a763a58df1c7a9"
+      },
+      {
+        "file": "8af32221b964fc647287613e96a6dd82a57661879a82dd7c574f1df4b3be02fa.json",
+        "sha256": "ec370084f1dc47aa113c8167fb23519b4c71ee89243f5ec8a6e3b044e5f7f08d",
+        "bytes": 13161,
+        "request": {
+          "method": "GET",
+          "url": "https://pub.orcid.org/v3.0/0000-0001-8687-4806/record"
+        },
+        "retrieved_at": "2026-12-05T08:35:20.940948Z",
+        "response_sha256": "e50ff9561b669420567786579e8f2df4c9e93f53d95e8cf152d41086da49af87"
+      },
+      {
+        "file": "97bf154dea7ae42581f1502c4363efc2741ca4131195fe67cc344c8299fac6a7.json",
+        "sha256": "16a83031757f1d403fe9de31fb8b57dcfa801b06668d80d9111d91022f0cb9c3",
+        "bytes": 84347,
+        "request": {
+          "method": "GET",
+          "url": "https://api.semanticscholar.org/graph/v1/author/1390833791/papers?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf&limit=100&offset=0"
+        },
+        "retrieved_at": "2026-12-05T08:30:54.316968Z",
+        "response_sha256": "05620f535e1711c4b017074a1928da81faa061240cb5ec9f0617e93f02ba6c4f"
+      },
+      {
+        "file": "9947e47ec8a95a2c5636bc38a13c731d20b17bb3f3c723a6592ea2c5fe6be3f1.json",
+        "sha256": "d6cc18141c522224cb2103bea50c4e982cd744d6f962a547f6d7fb0fb6d80ea1",
+        "bytes": 436885,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works?filter=cites%3AW3175488485&page=1&per_page=20&sort=cited_by_count%3Adesc"
+        },
+        "retrieved_at": "2026-12-05T08:48:21.792920Z",
+        "response_sha256": "650a89c314b2bf7d08e935439129d32fe68f62ff0ef4c69279ecc6874e93c1c3"
+      },
+      {
+        "file": "9a2dc860e146ec1a2043ce221f95941c9ca953536862a253fd4864a680885c85.json",
+        "sha256": "daf5fd6eeec11a8dde3761f0992e9c87bf652b4fb65d2c1c76cc44e90e5c3837",
+        "bytes": 21625,
+        "request": {
+          "method": "GET",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/92aec98baa6ad60dd137f28b14fbb3aede32c739/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0"
+        },
+        "retrieved_at": "2026-12-05T08:41:05.475354Z",
+        "response_sha256": "d9ee0fbcf75339b465fcbe1ba483ea19553e8c62ebb4b11bf5042c3d54b55d8c"
+      },
+      {
+        "file": "9c7dc1bc8f3af564f6fd309308ce6605d747cc48fcd2606e0fa5c607fef46e11.json",
+        "sha256": "bc7f84e623d1e49b1a1f8ee132684e00cf00efc1d21557d6722ba242f70ae7a2",
+        "bytes": 109540,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works?page=1&per_page=5&search=Line+Graph+Enhanced+Text-to-SQL"
+        },
+        "retrieved_at": "2026-12-05T08:41:04.295511Z",
+        "response_sha256": "edd2cbd4ec7a7cf672c15c281c3fe6997486407525336e60ac02080afa504e13"
+      },
+      {
+        "file": "9cba314e3dc03cd7c9aeab41bcc276b69c8a9a53a9bab784b1241ffa2d022484.json",
+        "sha256": "65d82569f679ce5a28e0912682bed16958c8d8f06ab29d1db8fe0b3e681a864f",
+        "bytes": 120967,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works?page=1&per_page=5&search=ShadowGNN%3A+Graph+Projection+Neural+Network+for+Text-to-SQL+Parser"
+        },
+        "retrieved_at": "2026-12-05T08:41:24.427860Z",
+        "response_sha256": "9f253012a1b392b47fe142c5ee273d33f49c10c818b5d3d7df8d61f1fef1b80c"
+      },
+      {
+        "file": "a84e6dee7b157409ea4c5a497cc11fa95b471b29f5d88f4261c7fa03734a1ff3.json",
+        "sha256": "26309eb7ffb0f0873c4ffcd90862be62eabe9110afba63033c44a47b6165c481",
+        "bytes": 21813,
+        "request": {
+          "method": "GET",
+          "url": "https://api.semanticscholar.org/graph/v1/paper/c114db5f1c38cbe6797bc74ef98072cac71f6cc6/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0"
+        },
+        "retrieved_at": "2026-12-05T08:43:21.961476Z",
+        "response_sha256": "c17d18e3765b2408d40cefb2f9f605e567ccae736d14ae31b56dcb14f49fa808"
+      },
+      {
+        "file": "b9a99f3364fb6b08cc9020f0ad5a52fe3f87709fa6dfa8a4c8ee8ee92634f0c2.json",
+        "sha256": "a80e9e3582bb96d66a9ac6dc1ed1a4c8fafb4e50337419353de90f85c39f52cd",
+        "bytes": 31882,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.aiopen.2025.04.001"
+        },
+        "retrieved_at": "2026-12-05T08:38:31.775909Z",
+        "response_sha256": "749123ff44f1780ebfcd0f700ee4d29b0abe85b71f13eca3cb0d47fc7a06f34b"
+      },
+      {
+        "file": "c7adb2ff89c4185dfa2582e0a31026b02fc1175fc80ac5a3029f41acb1349a99.json",
+        "sha256": "2d00846879115e22f71ae7af78258c0fb18a0e528a3bd2c7819b6c4c791d4443",
+        "bytes": 26170,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1109/tpami.2023.3298895"
+        },
+        "retrieved_at": "2026-12-05T08:38:33.049698Z",
+        "response_sha256": "8686e94ac73c263887d60accddf6294f13baa52ae240a70db139288a3bfb5021"
+      },
+      {
+        "file": "c83d30af7804578125dc36d54e4990c1625a5708f45368c3b0873e58a498967d.json",
+        "sha256": "33fa3c5940f95caceb10fedd67d3d34dd25c75a3b6d64572913ec321b6da9add",
+        "bytes": 24132,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works/https://doi.org/10.18653/v1/2021.acl-long.198"
+        },
+        "retrieved_at": "2026-12-05T08:34:51.481783Z",
+        "response_sha256": "0d26e4937a3b2623a5df71bc2368766bfd08f9d6cf38b68441d937c94c7a314b"
+      },
+      {
+        "file": "d37298cbe1e5894d2054281823c1902789682d67330a78bc864eb11143d39f02.json",
+        "sha256": "e92a8668dcefff2ed550c3d88101fa413b47ac464a761c96ce03a58e7967a0d8",
+        "bytes": 24174,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1145/3616855.3635753"
+        },
+        "retrieved_at": "2026-12-05T08:38:32.563568Z",
+        "response_sha256": "1db771362155ac2eac332c248bd4d015a5590c847bf6e4434d87049167917bff"
+      },
+      {
+        "file": "d46199e62b70940168b92fdd58dafcf082265c553dce4e706209f112c8f7f29e.json",
+        "sha256": "6e10e586f82a6b7c71b8e7845da4f9c51049256dd472cd84662253671517dc7e",
+        "bytes": 26170,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works/https://doi.org/10.1109/taslpro.2026.3705693"
+        },
+        "retrieved_at": "2026-12-05T08:48:20.672144Z",
+        "response_sha256": "3ab019cc18b01570b8c0e1e1ba0aa3504cb59f0b22a6868dc569073c14383c22"
+      },
+      {
+        "file": "d9ef8fec96dc28a4a129c03a63652be9b6f5d903af6b1c1a87e70e0ad89baf7c.json",
+        "sha256": "8aa0cb631d4b631ed82f36bf04c50b8d1dc13691da39343656368e7ff2e35c7c",
+        "bytes": 16384,
+        "request": {
+          "method": "GET",
+          "url": "https://api.crossref.org/works/10.1145/3616855.3635753"
+        },
+        "retrieved_at": "2026-12-05T08:48:19.493314Z",
+        "response_sha256": "608bae787380dc0b1280d2af6200967c71ebb7dec84edf1d92a0c4a38e83778e"
+      },
+      {
+        "file": "f54f841ae27ba6112500001e3e893c10eb1b64905c6b88b37dd9d5ebfd9cc05e.json",
+        "sha256": "17cf5ec7a1ff5f6de13821ceb1a7bdc62698d10d51d2e3f58868877bcbfed363",
+        "bytes": 105282,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works?page=1&per_page=5&search=Towards+Universal+Dialogue+State+Tracking"
+        },
+        "retrieved_at": "2026-12-05T08:41:06.793662Z",
+        "response_sha256": "ddc08288c8a9feab2ce7969dff3513b94f20c3bed3c87f0ad21f40228644ad66"
+      },
+      {
+        "file": "f9b0db6ab691997f390803ce8b6fece204467e6a42074a32fdcee708d9f5bfde.json",
+        "sha256": "20214f0d2b80fcf840717d9c980dfb1a2d326c772ead92a00b865dd031a82796",
+        "bytes": 472572,
+        "request": {
+          "method": "GET",
+          "url": "https://api.openalex.org/works?filter=cites%3AW2998228050&page=1&per_page=20&sort=cited_by_count%3Adesc"
+        },
+        "retrieved_at": "2026-12-05T08:48:22.960744Z",
+        "response_sha256": "8eba19a4e1c7f791fcd52ff3dcedb313d4d6e6c47860f8621a6a757afdf951f1"
+      }
+    ],
+    "sha256": "6074414da3a4a2b408b765f906bd65e2f2cff60b8615263dcd625c082515143f"
+  },
+  "config_sha256": "ed3ccc7bff3898d5b1923bfdfbbe4f865237c97d6057dc82452617a6fe2a4157",
+  "code_sha256": {
+    "src/scholar_a/cli.py": "fe079e93264b3086e463d4c42970b1cdffabe37ecf67a05ddee0ea465a6c4785",
+    "src/scholar_a/pipeline.py": "30fd86cccf9ba9640d9591654103a7f7db916a90d9b452f25ec4c28b86ed5e72",
+    "src/scholar_a/http.py": "d969da10d6d15fb5849098e5019b07c83da475e286497974b66888dbf3cb64b1",
+    "src/scholar_a/identity.py": "5168df499f5bf94a520b09d02998b53ba0404c628ec4ab86e92054ef9179575d",
+    "src/scholar_a/models.py": "6b967da3ad0f8117d279162909beadc756cef902d6683512a341f43b41f628ca",
+    "src/scholar_a/normalize.py": "a3066f92bdd1cb39ad4358cbc3476220e4b284c0af652dae6f2e05cc613b0264",
+    "src/scholar_a/ranking.py": "dafd754cfbb4488f6c0a2963d68382eacdf42a423eb62a88395f79717f336dd0",
+    "src/scholar_a/sources.py": "1d78951406168c22e57627907d032b446c70b631000ef9d065b591cd8936dd5e",
+    "src/scholar_a/refine.py": "6301586c77f2842227ce5e47dd17c49fb1d34bb00fb034344cd93c11d967e2ff",
+    "src/scholar_a/handoff.py": "02a7aebcf196764a894945937ce0c0b1812f30d20aee4d0780eaa24cd9d93932",
+    "scripts/benchmark_member_a.py": "362d226f9318c6c6206ddab81792a039ada9f26272945f4459307513fd556a19"
+  },
+  "plan": [
+    {
+      "trial_id": "warmup-baseline",
+      "phase": "warmup",
+      "block": 0,
+      "position": 1,
+      "strategy": "baseline"
+    },
+    {
+      "trial_id": "warmup-multisource",
+      "phase": "warmup",
+      "block": 0,
+      "position": 2,
+      "strategy": "multisource"
+    },
+    {
+      "trial_id": "warmup-enhanced",
+      "phase": "warmup",
+      "block": 0,
+      "position": 3,
+      "strategy": "enhanced"
+    },
+    {
+      "trial_id": "block-1-1-baseline",
+      "phase": "measured",
+      "block": 1,
+      "position": 1,
+      "strategy": "baseline"
+    },
+    {
+      "trial_id": "block-1-2-multisource",
+      "phase": "measured",
+      "block": 1,
+      "position": 2,
+      "strategy": "multisource"
+    },
+    {
+      "trial_id": "block-1-3-enhanced",
+      "phase": "measured",
+      "block": 1,
+      "position": 3,
+      "strategy": "enhanced"
+    },
+    {
+      "trial_id": "block-2-1-baseline",
+      "phase": "measured",
+      "block": 2,
+      "position": 1,
+      "strategy": "baseline"
+    },
+    {
+      "trial_id": "block-2-2-enhanced",
+      "phase": "measured",
+      "block": 2,
+      "position": 2,
+      "strategy": "enhanced"
+    },
+    {
+      "trial_id": "block-2-3-multisource",
+      "phase": "measured",
+      "block": 2,
+      "position": 3,
+      "strategy": "multisource"
+    },
+    {
+      "trial_id": "block-3-1-multisource",
+      "phase": "measured",
+      "block": 3,
+      "position": 1,
+      "strategy": "multisource"
+    },
+    {
+      "trial_id": "block-3-2-baseline",
+      "phase": "measured",
+      "block": 3,
+      "position": 2,
+      "strategy": "baseline"
+    },
+    {
+      "trial_id": "block-3-3-enhanced",
+      "phase": "measured",
+      "block": 3,
+      "position": 3,
+      "strategy": "enhanced"
+    },
+    {
+      "trial_id": "block-4-1-multisource",
+      "phase": "measured",
+      "block": 4,
+      "position": 1,
+      "strategy": "multisource"
+    },
+    {
+      "trial_id": "block-4-2-enhanced",
+      "phase": "measured",
+      "block": 4,
+      "position": 2,
+      "strategy": "enhanced"
+    },
+    {
+      "trial_id": "block-4-3-baseline",
+      "phase": "measured",
+      "block": 4,
+      "position": 3,
+      "strategy": "baseline"
+    },
+    {
+      "trial_id": "block-5-1-enhanced",
+      "phase": "measured",
+      "block": 5,
+      "position": 1,
+      "strategy": "enhanced"
+    },
+    {
+      "trial_id": "block-5-2-baseline",
+      "phase": "measured",
+      "block": 5,
+      "position": 2,
+      "strategy": "baseline"
+    },
+    {
+      "trial_id": "block-5-3-multisource",
+      "phase": "measured",
+      "block": 5,
+      "position": 3,
+      "strategy": "multisource"
+    },
+    {
+      "trial_id": "block-6-1-enhanced",
+      "phase": "measured",
+      "block": 6,
+      "position": 1,
+      "strategy": "enhanced"
+    },
+    {
+      "trial_id": "block-6-2-multisource",
+      "phase": "measured",
+      "block": 6,
+      "position": 2,
+      "strategy": "multisource"
+    },
+    {
+      "trial_id": "block-6-3-baseline",
+      "phase": "measured",
+      "block": 6,
+      "position": 3,
+      "strategy": "baseline"
+    }
+  ],
+  "request_budget": 80,
+  "time_budget_seconds": 600,
+  "run_role": "experiment",
+  "mode": "full",
+  "cutoff_date": "2026-12-05",
+  "warmups": 3,
+  "measured_trials_per_strategy": 6,
+  "order_method": "All six lexicographic permutations; no randomized seed. PYTHONHASHSEED=0.",
+  "cache_state": "Same immutable complete cache directory for every trial, normal OS cache; no OS cache flushing.",
+  "environment": {
+    "python": "3.12.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "logical_cpu_count": 16,
+    "dependencies": {
+      "pydantic": "2.14.4",
+      "httpx": "0.28.1"
+    }
+  },
+  "timer_definitions": {
+    "process_wall_seconds": "Parent perf_counter around subprocess, includes Python startup, imports, pipeline, validation, fingerprint generation, result writing and process shutdown.",
+    "worker_execution_seconds": "Child perf_counter before project imports through pipeline.run; excludes post-run validation and fingerprint generation.",
+    "worker_cpu_seconds": "Child process_time over worker_execution interval; excludes waiting, subprocesses and post-run reporting.",
+    "manifest_duration_seconds": "Existing pipeline UTC-wall duration, rounded to 0.001s; excludes imports/client construction and writing its final manifest."
+  },
+  "limitations": [
+    "One Windows machine; CPU/filesystem not exclusively reserved. Results are six observations, not significance estimates.",
+    "Measures warm-cache processing only, never live HTTP latency or total internet retrieval cost.",
+    "Equal maximum budgets do not imply equal actual requests, payload sizes or operations.",
+    "Public snapshot contains successes only; offline cache misses are explicit failures, not timed replays of previous live errors.",
+    "Identity and publication stages use multiple sources in all three strategies; only incoming-citation discovery is ablated.",
+    "No human gold labels; confirmed means database relation, not positive impact or full-text verification."
+  ]
+}

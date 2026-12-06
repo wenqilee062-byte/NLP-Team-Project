@@ -1,0 +1,1535 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_predictions",
+  "reference_sha256": "639f4e571e6156869b406d3d31a001e43fe7fce549be28eeea4a4c4ab68e4009",
+  "reference_version": "v1",
+  "source_run_id": "20261206-enriched",
+  "created_at": "2026-12-06T10:35:28.074103Z",
+  "split_lock_sha256": "b5828d2734b331f8b31e7834640bee2223143797ad54faa2ba8a639d4d618fdf",
+  "producer": {
+    "name": "member-a-structured-baseline",
+    "version": "0.1",
+    "method": "rules",
+    "description": "Frozen system_current machine-field mapping; scoped identity, explicit version context, ambiguous-type abstention; no annotation file or human labels read.",
+    "human_gold_used_as_input": false,
+    "holdout_labels_used_for_tuning": false
+  },
+  "cases": [
+    {
+      "case_id": "identity-01",
+      "task": "identity",
+      "status": "produced",
+      "labels": {
+        "task": "identity",
+        "verdict": "insufficient_evidence",
+        "profile_completeness": "unknown"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "verdict",
+          "rule_id": "identity.scoped_status_only",
+          "source_fields": [
+            "system_current.orcid_identity_status",
+            "system_current.identity_status"
+          ],
+          "source_values": {
+            "orcid_identity_status": null,
+            "identity_status": "verified"
+          },
+          "rationale": "Only a machine field specific to orcid is usable; global verified status and prose identity_notes are not interpreted."
+        },
+        {
+          "field": "profile_completeness",
+          "rule_id": "identity.explicit_completeness_only",
+          "source_fields": [
+            "system_current.profile_completeness"
+          ],
+          "source_values": {
+            "profile_completeness": null
+          },
+          "rationale": "Identity verification does not establish profile completeness."
+        }
+      ]
+    },
+    {
+      "case_id": "identity-02",
+      "task": "identity",
+      "status": "produced",
+      "labels": {
+        "task": "identity",
+        "verdict": "insufficient_evidence",
+        "profile_completeness": "unknown"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "verdict",
+          "rule_id": "identity.scoped_status_only",
+          "source_fields": [
+            "system_current.openalex_identity_status",
+            "system_current.identity_status"
+          ],
+          "source_values": {
+            "openalex_identity_status": null,
+            "identity_status": "verified"
+          },
+          "rationale": "Only a machine field specific to openalex is usable; global verified status and prose identity_notes are not interpreted."
+        },
+        {
+          "field": "profile_completeness",
+          "rule_id": "identity.explicit_completeness_only",
+          "source_fields": [
+            "system_current.profile_completeness"
+          ],
+          "source_values": {
+            "profile_completeness": null
+          },
+          "rationale": "Identity verification does not establish profile completeness."
+        }
+      ]
+    },
+    {
+      "case_id": "identity-03",
+      "task": "identity",
+      "status": "produced",
+      "labels": {
+        "task": "identity",
+        "verdict": "insufficient_evidence",
+        "profile_completeness": "unknown"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "verdict",
+          "rule_id": "identity.scoped_status_only",
+          "source_fields": [
+            "system_current.semantic_scholar_identity_status",
+            "system_current.identity_status"
+          ],
+          "source_values": {
+            "semantic_scholar_identity_status": null,
+            "identity_status": "verified"
+          },
+          "rationale": "Only a machine field specific to semantic_scholar is usable; global verified status and prose identity_notes are not interpreted."
+        },
+        {
+          "field": "profile_completeness",
+          "rule_id": "identity.explicit_completeness_only",
+          "source_fields": [
+            "system_current.profile_completeness"
+          ],
+          "source_values": {
+            "profile_completeness": null
+          },
+          "rationale": "Identity verification does not establish profile completeness."
+        }
+      ]
+    },
+    {
+      "case_id": "direct_relation-01",
+      "task": "direct_relation",
+      "status": "produced",
+      "labels": {
+        "task": "direct_relation",
+        "verdict": "direct_reference"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "verdict",
+          "rule_id": "relation.database_metadata_baseline",
+          "source_fields": [
+            "system_current.relation_status"
+          ],
+          "source_values": {
+            "relation_status": "database_confirmed"
+          },
+          "rationale": "A database-confirmed edge becomes a baseline prediction only, never human gold or citation intent; unverified/absent edges are unknown, not negative."
+        }
+      ]
+    },
+    {
+      "case_id": "direct_relation-02",
+      "task": "direct_relation",
+      "status": "produced",
+      "labels": {
+        "task": "direct_relation",
+        "verdict": "direct_reference"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "verdict",
+          "rule_id": "relation.database_metadata_baseline",
+          "source_fields": [
+            "system_current.relation_status"
+          ],
+          "source_values": {
+            "relation_status": "database_confirmed"
+          },
+          "rationale": "A database-confirmed edge becomes a baseline prediction only, never human gold or citation intent; unverified/absent edges are unknown, not negative."
+        }
+      ]
+    },
+    {
+      "case_id": "direct_relation-03",
+      "task": "direct_relation",
+      "status": "produced",
+      "labels": {
+        "task": "direct_relation",
+        "verdict": "direct_reference"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "verdict",
+          "rule_id": "relation.database_metadata_baseline",
+          "source_fields": [
+            "system_current.relation_status"
+          ],
+          "source_values": {
+            "relation_status": "database_confirmed"
+          },
+          "rationale": "A database-confirmed edge becomes a baseline prediction only, never human gold or citation intent; unverified/absent edges are unknown, not negative."
+        }
+      ]
+    },
+    {
+      "case_id": "direct_relation-04",
+      "task": "direct_relation",
+      "status": "produced",
+      "labels": {
+        "task": "direct_relation",
+        "verdict": "insufficient_evidence"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "verdict",
+          "rule_id": "relation.database_metadata_baseline",
+          "source_fields": [
+            "system_current.relation_status"
+          ],
+          "source_values": {
+            "relation_status": "needs_verification"
+          },
+          "rationale": "A database-confirmed edge becomes a baseline prediction only, never human gold or citation intent; unverified/absent edges are unknown, not negative."
+        }
+      ]
+    },
+    {
+      "case_id": "direct_relation-05",
+      "task": "direct_relation",
+      "status": "produced",
+      "labels": {
+        "task": "direct_relation",
+        "verdict": "direct_reference"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "verdict",
+          "rule_id": "relation.database_metadata_baseline",
+          "source_fields": [
+            "system_current.relation_status"
+          ],
+          "source_values": {
+            "relation_status": "database_confirmed"
+          },
+          "rationale": "A database-confirmed edge becomes a baseline prediction only, never human gold or citation intent; unverified/absent edges are unknown, not negative."
+        }
+      ]
+    },
+    {
+      "case_id": "direct_relation-06",
+      "task": "direct_relation",
+      "status": "produced",
+      "labels": {
+        "task": "direct_relation",
+        "verdict": "insufficient_evidence"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "verdict",
+          "rule_id": "relation.database_metadata_baseline",
+          "source_fields": [
+            "system_current.relation_status"
+          ],
+          "source_values": {
+            "relation_status": "needs_verification"
+          },
+          "rationale": "A database-confirmed edge becomes a baseline prediction only, never human gold or citation intent; unverified/absent edges are unknown, not negative."
+        }
+      ]
+    },
+    {
+      "case_id": "direct_relation-07",
+      "task": "direct_relation",
+      "status": "produced",
+      "labels": {
+        "task": "direct_relation",
+        "verdict": "direct_reference"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "verdict",
+          "rule_id": "relation.database_metadata_baseline",
+          "source_fields": [
+            "system_current.relation_status"
+          ],
+          "source_values": {
+            "relation_status": "database_confirmed"
+          },
+          "rationale": "A database-confirmed edge becomes a baseline prediction only, never human gold or citation intent; unverified/absent edges are unknown, not negative."
+        }
+      ]
+    },
+    {
+      "case_id": "direct_relation-08",
+      "task": "direct_relation",
+      "status": "produced",
+      "labels": {
+        "task": "direct_relation",
+        "verdict": "direct_reference"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "verdict",
+          "rule_id": "relation.database_metadata_baseline",
+          "source_fields": [
+            "system_current.relation_status"
+          ],
+          "source_values": {
+            "relation_status": "database_confirmed"
+          },
+          "rationale": "A database-confirmed edge becomes a baseline prediction only, never human gold or citation intent; unverified/absent edges are unknown, not negative."
+        }
+      ]
+    },
+    {
+      "case_id": "deduplication-01",
+      "task": "deduplication",
+      "status": "produced",
+      "labels": {
+        "task": "deduplication",
+        "same_work_family": "yes",
+        "same_relation": "no"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "same_work_family",
+          "rule_id": "dedup.explicit_upstream_id_link",
+          "source_fields": [
+            "system_current.explicit_shared_id_group",
+            "system_current.saved_version_aliases",
+            "system_current.multiple_publisher_dois"
+          ],
+          "source_values": {
+            "explicit_shared_id_group": "work-group-196f1f6a89f1",
+            "saved_version_aliases": null,
+            "multiple_publisher_dois": false
+          },
+          "rationale": "Predict from the saved explicit ID linkage; conflicting publisher IDs abstain. No title matching or human version confirmation is inferred."
+        },
+        {
+          "field": "same_relation",
+          "rule_id": "dedup.relation_keys_separate",
+          "source_fields": [
+            "system_current.cross_target",
+            "system_current.different_citing_ids"
+          ],
+          "source_values": {
+            "cross_target": true,
+            "different_citing_ids": false
+          },
+          "rationale": "Different targets are different relations even for one work; a single saved alias list does not prove a relation pair identical."
+        }
+      ]
+    },
+    {
+      "case_id": "deduplication-02",
+      "task": "deduplication",
+      "status": "produced",
+      "labels": {
+        "task": "deduplication",
+        "same_work_family": "yes",
+        "same_relation": "no"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "same_work_family",
+          "rule_id": "dedup.explicit_upstream_id_link",
+          "source_fields": [
+            "system_current.explicit_shared_id_group",
+            "system_current.saved_version_aliases",
+            "system_current.multiple_publisher_dois"
+          ],
+          "source_values": {
+            "explicit_shared_id_group": "work-group-b9d9024fce32",
+            "saved_version_aliases": null,
+            "multiple_publisher_dois": false
+          },
+          "rationale": "Predict from the saved explicit ID linkage; conflicting publisher IDs abstain. No title matching or human version confirmation is inferred."
+        },
+        {
+          "field": "same_relation",
+          "rule_id": "dedup.relation_keys_separate",
+          "source_fields": [
+            "system_current.cross_target",
+            "system_current.different_citing_ids"
+          ],
+          "source_values": {
+            "cross_target": true,
+            "different_citing_ids": false
+          },
+          "rationale": "Different targets are different relations even for one work; a single saved alias list does not prove a relation pair identical."
+        }
+      ]
+    },
+    {
+      "case_id": "deduplication-03",
+      "task": "deduplication",
+      "status": "produced",
+      "labels": {
+        "task": "deduplication",
+        "same_work_family": "yes",
+        "same_relation": "no"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "same_work_family",
+          "rule_id": "dedup.explicit_upstream_id_link",
+          "source_fields": [
+            "system_current.explicit_shared_id_group",
+            "system_current.saved_version_aliases",
+            "system_current.multiple_publisher_dois"
+          ],
+          "source_values": {
+            "explicit_shared_id_group": "work-group-3075a5652d10",
+            "saved_version_aliases": null,
+            "multiple_publisher_dois": false
+          },
+          "rationale": "Predict from the saved explicit ID linkage; conflicting publisher IDs abstain. No title matching or human version confirmation is inferred."
+        },
+        {
+          "field": "same_relation",
+          "rule_id": "dedup.relation_keys_separate",
+          "source_fields": [
+            "system_current.cross_target",
+            "system_current.different_citing_ids"
+          ],
+          "source_values": {
+            "cross_target": true,
+            "different_citing_ids": false
+          },
+          "rationale": "Different targets are different relations even for one work; a single saved alias list does not prove a relation pair identical."
+        }
+      ]
+    },
+    {
+      "case_id": "deduplication-04",
+      "task": "deduplication",
+      "status": "produced",
+      "labels": {
+        "task": "deduplication",
+        "same_work_family": "yes",
+        "same_relation": "no"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "same_work_family",
+          "rule_id": "dedup.explicit_upstream_id_link",
+          "source_fields": [
+            "system_current.explicit_shared_id_group",
+            "system_current.saved_version_aliases",
+            "system_current.multiple_publisher_dois"
+          ],
+          "source_values": {
+            "explicit_shared_id_group": "work-group-2e111b0edced",
+            "saved_version_aliases": null,
+            "multiple_publisher_dois": false
+          },
+          "rationale": "Predict from the saved explicit ID linkage; conflicting publisher IDs abstain. No title matching or human version confirmation is inferred."
+        },
+        {
+          "field": "same_relation",
+          "rule_id": "dedup.relation_keys_separate",
+          "source_fields": [
+            "system_current.cross_target",
+            "system_current.different_citing_ids"
+          ],
+          "source_values": {
+            "cross_target": true,
+            "different_citing_ids": false
+          },
+          "rationale": "Different targets are different relations even for one work; a single saved alias list does not prove a relation pair identical."
+        }
+      ]
+    },
+    {
+      "case_id": "deduplication-05",
+      "task": "deduplication",
+      "status": "produced",
+      "labels": {
+        "task": "deduplication",
+        "same_work_family": "yes",
+        "same_relation": "unknown"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "same_work_family",
+          "rule_id": "dedup.explicit_upstream_id_link",
+          "source_fields": [
+            "system_current.explicit_shared_id_group",
+            "system_current.saved_version_aliases",
+            "system_current.multiple_publisher_dois"
+          ],
+          "source_values": {
+            "explicit_shared_id_group": null,
+            "saved_version_aliases": [
+              "arxiv:2603.10367",
+              "corpusid:286457512",
+              "dblp:journals/corr/abs-2603-10367",
+              "doi:10.1007/s44336-026-00037-0",
+              "openalex:W7138857392",
+              "semantic_scholar:e9a4300c746db3410826504c7ec2d6e5c60d1c2f"
+            ],
+            "multiple_publisher_dois": null
+          },
+          "rationale": "Predict from the saved explicit ID linkage; conflicting publisher IDs abstain. No title matching or human version confirmation is inferred."
+        },
+        {
+          "field": "same_relation",
+          "rule_id": "dedup.relation_keys_separate",
+          "source_fields": [
+            "system_current.cross_target",
+            "system_current.different_citing_ids"
+          ],
+          "source_values": {
+            "cross_target": null,
+            "different_citing_ids": null
+          },
+          "rationale": "Different targets are different relations even for one work; a single saved alias list does not prove a relation pair identical."
+        }
+      ]
+    },
+    {
+      "case_id": "date_order-01",
+      "task": "date_order",
+      "status": "produced",
+      "labels": {
+        "task": "date_order",
+        "order": "insufficient_precision",
+        "version_pair": "unknown",
+        "citing_version_id": null,
+        "target_version_id": null,
+        "version_note": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone.",
+        "citing_precision": "unknown",
+        "target_precision": "unknown"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "order",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2021,
+              "value": "2021-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "version_pair",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2021,
+              "value": "2021-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "citing_version_id",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2021,
+              "value": "2021-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "target_version_id",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2021,
+              "value": "2021-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "citing_precision",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2021,
+              "value": "2021-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "target_precision",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2021,
+              "value": "2021-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "version_note",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2021,
+              "value": "2021-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        }
+      ]
+    },
+    {
+      "case_id": "date_order-02",
+      "task": "date_order",
+      "status": "produced",
+      "labels": {
+        "task": "date_order",
+        "order": "insufficient_precision",
+        "version_pair": "unknown",
+        "citing_version_id": null,
+        "target_version_id": null,
+        "version_note": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone.",
+        "citing_precision": "unknown",
+        "target_precision": "unknown"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "order",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-05-01",
+              "precision": null,
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "version_pair",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-05-01",
+              "precision": null,
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "citing_version_id",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-05-01",
+              "precision": null,
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "target_version_id",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-05-01",
+              "precision": null,
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "citing_precision",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-05-01",
+              "precision": null,
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "target_precision",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-05-01",
+              "precision": null,
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "version_note",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-05-01",
+              "precision": null,
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        }
+      ]
+    },
+    {
+      "case_id": "date_order-03",
+      "task": "date_order",
+      "status": "produced",
+      "labels": {
+        "task": "date_order",
+        "order": "insufficient_precision",
+        "version_pair": "unknown",
+        "citing_version_id": null,
+        "target_version_id": null,
+        "version_note": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone.",
+        "citing_precision": "unknown",
+        "target_precision": "unknown"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "order",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2024,
+              "value": "2024-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "version_pair",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2024,
+              "value": "2024-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "citing_version_id",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2024,
+              "value": "2024-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "target_version_id",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2024,
+              "value": "2024-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "citing_precision",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2024,
+              "value": "2024-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "target_precision",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2024,
+              "value": "2024-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "version_note",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2024,
+              "value": "2024-01-01",
+              "precision": "year",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        }
+      ]
+    },
+    {
+      "case_id": "date_order-04",
+      "task": "date_order",
+      "status": "produced",
+      "labels": {
+        "task": "date_order",
+        "order": "insufficient_precision",
+        "version_pair": "unknown",
+        "citing_version_id": null,
+        "target_version_id": null,
+        "version_note": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone.",
+        "citing_precision": "unknown",
+        "target_precision": "unknown"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "order",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-07-01",
+              "precision": "month",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "version_pair",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-07-01",
+              "precision": "month",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "citing_version_id",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-07-01",
+              "precision": "month",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "target_version_id",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-07-01",
+              "precision": "month",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "citing_precision",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-07-01",
+              "precision": "month",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "target_precision",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-07-01",
+              "precision": "month",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        },
+        {
+          "field": "version_note",
+          "rule_id": "date.explicit_version_context_or_abstain",
+          "source_fields": [
+            "system_current.version_pair",
+            "system_current.citing_version_id",
+            "system_current.target_version_id",
+            "system_current.citing",
+            "system_current.target"
+          ],
+          "source_values": {
+            "version_pair": null,
+            "citing_version_id": null,
+            "target_version_id": null,
+            "citing": {
+              "year": 2025,
+              "value": "2025-07-01",
+              "precision": "month",
+              "chronological_order": "later"
+            },
+            "target": {
+              "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+              "year": 2021,
+              "publication_date": "2021-01-01",
+              "publication_date_precision": "year"
+            }
+          },
+          "rationale": "No explicit comparable machine version pair with both date precisions; do not infer formal publication or arXiv v1 from a date/DOI alone."
+        }
+      ]
+    },
+    {
+      "case_id": "publication_scope-01",
+      "task": "publication_scope",
+      "status": "produced",
+      "labels": {
+        "task": "publication_scope",
+        "scope": "book"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "scope",
+          "rule_id": "scope.unanimous_structured_types",
+          "source_fields": [
+            "system_current.source_work_types"
+          ],
+          "source_values": {
+            "source_work_types": [
+              "book"
+            ]
+          },
+          "rationale": "Use an unambiguous structured type mapping only; conflicting/unsupported types abstain. Ignore title heuristics and sidecar corrections as labels."
+        }
+      ]
+    },
+    {
+      "case_id": "publication_scope-02",
+      "task": "publication_scope",
+      "status": "produced",
+      "labels": {
+        "task": "publication_scope",
+        "scope": "insufficient_evidence"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "scope",
+          "rule_id": "scope.unanimous_structured_types",
+          "source_fields": [
+            "system_current.source_work_types"
+          ],
+          "source_values": {
+            "source_work_types": [
+              "conference-paper",
+              "journal-issue"
+            ]
+          },
+          "rationale": "Use an unambiguous structured type mapping only; conflicting/unsupported types abstain. Ignore title heuristics and sidecar corrections as labels."
+        }
+      ]
+    },
+    {
+      "case_id": "publication_scope-03",
+      "task": "publication_scope",
+      "status": "produced",
+      "labels": {
+        "task": "publication_scope",
+        "scope": "paper"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "scope",
+          "rule_id": "scope.unanimous_structured_types",
+          "source_fields": [
+            "system_current.source_work_types"
+          ],
+          "source_values": {
+            "source_work_types": [
+              "article"
+            ]
+          },
+          "rationale": "Use an unambiguous structured type mapping only; conflicting/unsupported types abstain. Ignore title heuristics and sidecar corrections as labels."
+        }
+      ]
+    },
+    {
+      "case_id": "publication_scope-04",
+      "task": "publication_scope",
+      "status": "produced",
+      "labels": {
+        "task": "publication_scope",
+        "scope": "paper"
+      },
+      "generated_at": "2026-12-06T10:35:28.074103Z",
+      "notes": "Conservative machine-field baseline prediction, not a human label or a quality claim.",
+      "mapping_trace": [
+        {
+          "field": "scope",
+          "rule_id": "scope.unanimous_structured_types",
+          "source_fields": [
+            "system_current.source_work_types"
+          ],
+          "source_values": {
+            "source_work_types": [
+              "article"
+            ]
+          },
+          "rationale": "Use an unambiguous structured type mapping only; conflicting/unsupported types abstain. Ignore title heuristics and sidecar corrections as labels."
+        }
+      ]
+    }
+  ]
+}

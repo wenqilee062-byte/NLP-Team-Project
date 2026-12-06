@@ -4,9 +4,11 @@
 
 ## 当前状态与文件
 
-[冻结参照 v1](../evaluation/member-a-reference-v1.json)保持不变，共 24 项：身份 3、直接引用关系 8、去重/版本 5、日期顺序 4、文献粒度 4。所有人工 gold 仍为 pending。拟划分是开发 18 项、保留候选 6 项，尚未锁定；四篇目标论文及部分样例已用于开发，元数据已经被查看，不能称为新建的独立盲测集。
+[冻结参照 v1](../evaluation/member-a-reference-v1.json)保持不变，共 24 项：身份 3、直接引用关系 8、去重/版本 5、日期顺序 4、文献粒度 4。2026-12-06 用户已确认锁定开发 18 项、留出 6 项，并指定成员 C 主核验；实际工作文件见[本轮评测目录](../evaluation/member-a-review-working-20261206/README.md)。24 项基线预测已在锁定后生成，人工 gold 仍全部 pending。四篇目标论文及部分样例已用于开发，元数据已经被查看，不能称为新建的独立盲测集。
 
-已准备可复制的待填文件：
+留出 6 项包括直接引用 4、去重/版本 1、文献粒度 1；身份和日期没有留出案例，不能声称这两类已有留出评测。交给 C 的[人工核验包](../evaluation/member-a-human-review-v1/)不含系统预测；C 完成标签前不要查看工作目录中的预测文件。当前 [readiness](../evaluation/member-a-review-working-20261206/readiness.json)仅剩 `human_annotations_pending`，没有质量分数。
+
+以下是历史初始模板，保留 proposed/pending 原状，不能当作本轮最新状态：
 
 - [annotations.json](../evaluation/member-a-review-template-v1/annotations.json)：保留问题及调查对象，24 项人工状态均为 pending，复核者、时间和标签为空，证据列表为空。
 - [predictions.json](../evaluation/member-a-review-template-v1/predictions.json)：24 项预测均为 pending，生产者和预测值未填写。
@@ -84,7 +86,7 @@
 .venv\Scripts\python.exe scripts/evaluate_member_a.py predict-baseline --reference evaluation/member-a-reference-v1.json --split-lock evaluation/member-a-review-working-01/split-lock.json --output evaluation/member-a-review-working-01/predictions-baseline.json
 ```
 
-该命令只打开冻结参照和独立分组文件，不打开 `annotations.json`。未锁分组时返回 2，明确说明未生成预测，且不写输出；已有输出也拒绝覆盖。当前分组未锁定，所以仓库里仍只有 pending 预测模板，没有真实 produced 基线文件。
+该命令只打开冻结参照和独立分组文件，不打开 `annotations.json`。未锁分组时返回 2，明确说明未生成预测，且不写输出；已有输出也拒绝覆盖。本轮已使用用户确认的分组生成 `evaluation/member-a-review-working-20261206/predictions-baseline.json`，24 项均为 produced；原初始预测模板继续保持 pending。
 
 规则有意保守，每个输出字段保存 `mapping_trace`（源字段、当前值、规则编号与说明）：
 
@@ -126,4 +128,4 @@
 
 ## 验证记录
 
-新增针对测试 37 项通过，实际计分仅使用测试内的合成标签，结果标记 `synthetic_test=true`；另外验证了基线仅读两个指定输入、逐字段映射、上下文不足弃答和未锁分组拒写。真实项目模板仍是 24 项人工 pending、24 项预测 pending；目前只保存了 readiness，没有生成项目准确率、precision、recall 或性能收益。
+原评测模块针对测试 37 项通过，测试计分仅使用合成标签，结果标记 `synthetic_test=true`；另外验证了基线仅读两个指定输入、逐字段映射、上下文不足弃答和未锁分组拒写。本轮真实工作目录已有 24 项 produced 预测、24 项 pending 人工标注；已运行 readiness，并验证人工未完成时 score 仍只输出未就绪状态，没有生成项目准确率、precision、recall 或性能收益。初始模板和冻结参照保持不变。

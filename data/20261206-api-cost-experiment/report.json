@@ -1,0 +1,484 @@
+{
+  "protocol_sha256": "c1da1d8900a48f034e0e6b030f1967296f310d6625b28692c0d997375a8f9300",
+  "openalex_key_present": true,
+  "semantic_scholar_key_present": false,
+  "cold_actual_network_attempts": 14,
+  "cold_cache_hits": 0,
+  "cold_elapsed_seconds": 12.886395,
+  "warm_elapsed_seconds": 0.174815,
+  "strategy_attributed_costs": {
+    "baseline": {
+      "operation_ids": [
+        "C01",
+        "C04",
+        "C07",
+        "C14"
+      ],
+      "logical_operations": 4,
+      "successful_operations": 4,
+      "failed_operations": 0,
+      "network_attempts": 4,
+      "cache_hits": 0,
+      "elapsed_seconds": 5.93854,
+      "network_response_seconds": 4.938,
+      "wait_seconds": 0,
+      "time_definition": "sum of measured shared-operation durations, not end-to-end strategy runtime"
+    },
+    "multisource": {
+      "operation_ids": [
+        "C01",
+        "C02",
+        "C04",
+        "C05",
+        "C07",
+        "C08",
+        "C11",
+        "C14"
+      ],
+      "logical_operations": 8,
+      "successful_operations": 8,
+      "failed_operations": 0,
+      "network_attempts": 8,
+      "cache_hits": 0,
+      "elapsed_seconds": 8.602765,
+      "network_response_seconds": 7.548,
+      "wait_seconds": 0,
+      "time_definition": "sum of measured shared-operation durations, not end-to-end strategy runtime"
+    },
+    "enhanced": {
+      "operation_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "logical_operations": 14,
+      "successful_operations": 14,
+      "failed_operations": 0,
+      "network_attempts": 14,
+      "cache_hits": 0,
+      "elapsed_seconds": 12.884541,
+      "network_response_seconds": 11.502,
+      "wait_seconds": 0,
+      "time_definition": "sum of measured shared-operation durations, not end-to-end strategy runtime"
+    }
+  },
+  "replay_comparison": {
+    "operations": [
+      {
+        "operation_id": "C01",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      },
+      {
+        "operation_id": "C02",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      },
+      {
+        "operation_id": "C03",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      },
+      {
+        "operation_id": "C04",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      },
+      {
+        "operation_id": "C05",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      },
+      {
+        "operation_id": "C06",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      },
+      {
+        "operation_id": "C07",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      },
+      {
+        "operation_id": "C08",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      },
+      {
+        "operation_id": "C09",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      },
+      {
+        "operation_id": "C10",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      },
+      {
+        "operation_id": "C11",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      },
+      {
+        "operation_id": "C12",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      },
+      {
+        "operation_id": "C13",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      },
+      {
+        "operation_id": "C14",
+        "cold_status": "ok",
+        "warm_status": "ok",
+        "successful_response_identical": true
+      }
+    ],
+    "all_operations_successful_and_identical": true,
+    "warm_network_attempts": 0,
+    "observed_workload_speed_ratio": 73.714,
+    "ratio_scope": "one observed cold retrieval vs one local cache replay; not a population estimate or standalone algorithm speedup"
+  },
+  "normalization_from_shared_snapshot": {
+    "baseline": {
+      "unique_relations": 80,
+      "database_confirmed": 79,
+      "candidate_selected": 80,
+      "deep_read_allocated": 30,
+      "network_attempts": 0,
+      "cache_hits": 4,
+      "issues": [
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "arxiv:1910.03544",
+          "target": "doi:10.1609/aaai.v34i05.6250"
+        }
+      ],
+      "per_target": {
+        "doi:10.18653/v1/2021.acl-long.198": {
+          "openalex": {
+            "complete": false,
+            "reason": "limit_reached",
+            "total": 268,
+            "pages": 1
+          },
+          "raw_records": 20,
+          "unique_relations": 20,
+          "candidate_selected": 20,
+          "selected_for_deep_read": 10,
+          "relation_unverified": 0,
+          "chronology_unresolved": 1
+        },
+        "doi:10.18653/v1/d18-1299": {
+          "openalex": {
+            "complete": false,
+            "reason": "limit_reached",
+            "total": 160,
+            "pages": 1
+          },
+          "raw_records": 20,
+          "unique_relations": 20,
+          "candidate_selected": 20,
+          "selected_for_deep_read": 10,
+          "relation_unverified": 0,
+          "chronology_unresolved": 0
+        },
+        "doi:10.1609/aaai.v34i05.6250": {
+          "openalex": {
+            "complete": false,
+            "reason": "limit_reached",
+            "total": 168,
+            "pages": 1
+          },
+          "raw_records": 20,
+          "unique_relations": 20,
+          "candidate_selected": 20,
+          "selected_for_deep_read": 5,
+          "relation_unverified": 1,
+          "chronology_unresolved": 1
+        },
+        "doi:10.18653/v1/2021.naacl-main.441": {
+          "openalex": {
+            "complete": false,
+            "reason": "limit_reached",
+            "total": 79,
+            "pages": 1
+          },
+          "raw_records": 20,
+          "unique_relations": 20,
+          "candidate_selected": 20,
+          "selected_for_deep_read": 5,
+          "relation_unverified": 0,
+          "chronology_unresolved": 3
+        }
+      }
+    },
+    "multisource": {
+      "unique_relations": 159,
+      "database_confirmed": 158,
+      "candidate_selected": 80,
+      "deep_read_allocated": 30,
+      "network_attempts": 0,
+      "cache_hits": 8,
+      "issues": [
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "arxiv:1910.03544",
+          "target": "doi:10.1609/aaai.v34i05.6250"
+        }
+      ],
+      "per_target": {
+        "doi:10.18653/v1/2021.acl-long.198": {
+          "openalex": {
+            "complete": false,
+            "reason": "limit_reached",
+            "total": 268,
+            "pages": 1
+          },
+          "semantic_scholar": {
+            "observed": 20,
+            "complete": false,
+            "next": 20
+          },
+          "raw_records": 40,
+          "unique_relations": 40,
+          "candidate_selected": 20,
+          "selected_for_deep_read": 10,
+          "relation_unverified": 0,
+          "chronology_unresolved": 1
+        },
+        "doi:10.18653/v1/d18-1299": {
+          "openalex": {
+            "complete": false,
+            "reason": "limit_reached",
+            "total": 160,
+            "pages": 1
+          },
+          "semantic_scholar": {
+            "observed": 20,
+            "complete": false,
+            "next": 20
+          },
+          "raw_records": 40,
+          "unique_relations": 40,
+          "candidate_selected": 20,
+          "selected_for_deep_read": 10,
+          "relation_unverified": 0,
+          "chronology_unresolved": 0
+        },
+        "doi:10.1609/aaai.v34i05.6250": {
+          "openalex": {
+            "complete": false,
+            "reason": "limit_reached",
+            "total": 168,
+            "pages": 1
+          },
+          "semantic_scholar": {
+            "observed": 20,
+            "complete": false,
+            "next": 20
+          },
+          "raw_records": 40,
+          "unique_relations": 40,
+          "candidate_selected": 20,
+          "selected_for_deep_read": 5,
+          "relation_unverified": 1,
+          "chronology_unresolved": 1
+        },
+        "doi:10.18653/v1/2021.naacl-main.441": {
+          "openalex": {
+            "complete": false,
+            "reason": "limit_reached",
+            "total": 79,
+            "pages": 1
+          },
+          "semantic_scholar": {
+            "observed": 20,
+            "complete": false,
+            "next": 20
+          },
+          "raw_records": 40,
+          "unique_relations": 39,
+          "candidate_selected": 20,
+          "selected_for_deep_read": 5,
+          "relation_unverified": 0,
+          "chronology_unresolved": 3
+        }
+      }
+    },
+    "enhanced": {
+      "unique_relations": 178,
+      "database_confirmed": 169,
+      "candidate_selected": 80,
+      "deep_read_allocated": 30,
+      "network_attempts": 0,
+      "cache_hits": 14,
+      "issues": [
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "openalex:W2808987592",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "doi:10.1016/0196-4399(93)90043-m",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "openalex:W1551491718",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "openalex:W3214419137",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "openalex:W1581565558",
+          "target": "doi:10.18653/v1/d18-1299"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "arxiv:1910.03544",
+          "target": "doi:10.1609/aaai.v34i05.6250"
+        },
+        {
+          "reason": "citation_date_conflict",
+          "paper_id": "arxiv:1911.06192",
+          "target": "doi:10.1609/aaai.v34i05.6250"
+        }
+      ],
+      "per_target": {
+        "doi:10.18653/v1/2021.acl-long.198": {
+          "openalex": {
+            "complete": false,
+            "reason": "limit_reached",
+            "total": 268,
+            "pages": 1
+          },
+          "semantic_scholar": {
+            "observed": 20,
+            "complete": false,
+            "next": 20
+          },
+          "raw_records": 48,
+          "unique_relations": 47,
+          "candidate_selected": 20,
+          "selected_for_deep_read": 10,
+          "relation_unverified": 0,
+          "chronology_unresolved": 1
+        },
+        "doi:10.18653/v1/d18-1299": {
+          "openalex": {
+            "complete": false,
+            "reason": "limit_reached",
+            "total": 160,
+            "pages": 1
+          },
+          "semantic_scholar": {
+            "observed": 20,
+            "complete": false,
+            "next": 20
+          },
+          "raw_records": 49,
+          "unique_relations": 48,
+          "candidate_selected": 20,
+          "selected_for_deep_read": 10,
+          "relation_unverified": 6,
+          "chronology_unresolved": 0
+        },
+        "doi:10.1609/aaai.v34i05.6250": {
+          "openalex": {
+            "complete": false,
+            "reason": "limit_reached",
+            "total": 168,
+            "pages": 1
+          },
+          "semantic_scholar": {
+            "observed": 20,
+            "complete": false,
+            "next": 20
+          },
+          "raw_records": 44,
+          "unique_relations": 44,
+          "candidate_selected": 20,
+          "selected_for_deep_read": 5,
+          "relation_unverified": 3,
+          "chronology_unresolved": 2
+        },
+        "doi:10.18653/v1/2021.naacl-main.441": {
+          "openalex": {
+            "complete": false,
+            "reason": "limit_reached",
+            "total": 79,
+            "pages": 1
+          },
+          "semantic_scholar": {
+            "observed": 20,
+            "complete": false,
+            "next": 20
+          },
+          "raw_records": 44,
+          "unique_relations": 39,
+          "candidate_selected": 20,
+          "selected_for_deep_read": 5,
+          "relation_unverified": 0,
+          "chronology_unresolved": 3
+        }
+      }
+    }
+  },
+  "cache_file_sha256": {
+    "24cf07488cccb4cd62e7a33fc3f7a763c90c41d3fbfde6b0768f37ea2b538119.json": "baaed290f21ea46a31f6fe59b9980b4bbefa41879f8dbb1966a080253107976e",
+    "2d11933626e1819c6c8eb84bc95c398e2232e99d11f6bfae1cdeac34747efb83.json": "0e8db21b0e56585e11539a11bf3550296d3b5557af57ca55db5bc892040fdac8",
+    "428dbf6c1275bac358ac1b033bb0c1b09bc3519342b27a1ae975104873f3277a.json": "290d4684c3ff77302e68b97fc228fe82cca24ec13bf32b29b51965085921b1ce",
+    "4bf81cdb0efa4d1b6749747ce9e721502702535d29e320dbb1fbcae71f0c2451.json": "9a902b9a153118a50a191258b3d7a9148e93b0478602ff409be92a77b53c1d1f",
+    "6a79af2a50ab6c82f8c44b3605e8619b06e26a52246f23d4e6138a4eeaa973f8.json": "aad10464f9949f168e22a335e2ff0687b24b0894ed07c8b8eb1c4a72b40bfc94",
+    "6d466422d808809a772d68e1cb025ea81239b9b1fcad48ef3a5058e490e2388b.json": "0f42033f8e9f051e2c95c36cc41fb4a31070046646dd29286dc83d81333ddcaf",
+    "802e4d98448825a85bd813c40e39850d57008a93e771c19c9afad050672963c2.json": "abe1a914625bad905507f00bef1e5b84b8714e24c6ff3a39fc88a9cefa2327b4",
+    "9947e47ec8a95a2c5636bc38a13c731d20b17bb3f3c723a6592ea2c5fe6be3f1.json": "e59a1a26aa7e4b6ef59e177749900b0bcb8da8a835211fc9de13ae37f9408e65",
+    "9a2dc860e146ec1a2043ce221f95941c9ca953536862a253fd4864a680885c85.json": "dd2eec65bad9ad1d0e15b8a84e18ca14f560c3191204f27ca137d79174df62d6",
+    "9c7dc1bc8f3af564f6fd309308ce6605d747cc48fcd2606e0fa5c607fef46e11.json": "d041fa304be66b1e44909abe632892ad9f426f789a46ec9cddc9f17a18f4e8d3",
+    "9cba314e3dc03cd7c9aeab41bcc276b69c8a9a53a9bab784b1241ffa2d022484.json": "94b443caad5c41cf92e32c02c19d991523b256de3aea792833aa2a92fdeb5f82",
+    "a84e6dee7b157409ea4c5a497cc11fa95b471b29f5d88f4261c7fa03734a1ff3.json": "1efaf6c42f927a518ec3fa340f5ca27737d0255d1fa98d07cfdd37d0a036eee9",
+    "f54f841ae27ba6112500001e3e893c10eb1b64905c6b88b37dd9d5ebfd9cc05e.json": "e008645c8db9f705c401f87fa52fdb2790e59c86852f1ac759acf32057f67a79",
+    "f9b0db6ab691997f390803ce8b6fece204467e6a42074a32fdcee708d9f5bfde.json": "31f9e1b15844cab3588ea123725cebb72569693d65d2d197c4d0323a49e0ae00"
+  },
+  "limitations": [
+    "Shared operation subsets overlap: never sum strategy costs as actual experiment cost.",
+    "Only one live observation; network/load/source changes prevent general speed claims.",
+    "Retries disabled: 401/403/429/other failures are recorded, not bypassed.",
+    "A failure is missing evidence, not zero true citations. Uncached failures become offline misses.",
+    "Metadata counts are not human precision/recall or positive citation evidence.",
+    "No currency cost was measured; LLM calls/tokens alone are exactly zero.",
+    "This new snapshot may differ from the older published comparison; formal queues are unchanged."
+  ]
+}

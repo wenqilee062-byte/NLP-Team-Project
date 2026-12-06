@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_prediction_freeze_record",
+  "created_at": "2026-12-06T10:37:34.726588+00:00",
+  "code_base_commit": "18363fba76176917f475a8390d7cca23cf14fe66",
+  "reference_sha256": "639f4e571e6156869b406d3d31a001e43fe7fce549be28eeea4a4c4ab68e4009",
+  "split_lock_sha256": "b5828d2734b331f8b31e7834640bee2223143797ad54faa2ba8a639d4d618fdf",
+  "locked_at": "2026-12-06T10:35:10.550749+00:00",
+  "prediction_time_range": [
+    "2026-12-06T10:35:28.074103+00:00",
+    "2026-12-06T10:35:28.074103+00:00"
+  ],
+  "cases": 24,
+  "human_completed": 0,
+  "human_primary_reviewer_assignment": "member C (user confirmed; not yet reviewed)",
+  "human_gold_read_for_prediction": false,
+  "holdout_tuning_prohibited": true,
+  "artifact_sha256": {
+    "evaluation/member-a-reference-v1.json": "639f4e571e6156869b406d3d31a001e43fe7fce549be28eeea4a4c4ab68e4009",
+    "src/scholar_a/evaluation.py": "b71ba89ef64ed8c5ba36d19557c726398e160b3cb54ea64abb450b60fe626bff",
+    "scripts/evaluate_member_a.py": "43b874ad5d05a61fca61d97f2b1503aec27ebb6453335f4326e1f51571ec3e46",
+    "evaluation/member-a-review-working-20261206/split-lock.json": "9ad22b49612453c5142fcc340afb4b91589b204ff6e84bcde5ddf85ae5e17efe",
+    "evaluation/member-a-review-working-20261206/predictions-baseline.json": "07bd3f1f857d59a67d9fdc3b157869bccf19994b36459038bd73508e3a3328d0",
+    "evaluation/member-a-review-working-20261206/annotations.json": "4f311731d5a4d32a6b2ee46d7d0a6d7f9f51e88506ef120f74e16afe8a92c654",
+    "evaluation/member-a-review-working-20261206/readiness.json": "386f54db372d6c5b23bb90e09717eb84f23254fc3170589b7d245c3fa4ed4af4",
+    "evaluation/member-a-review-working-20261206/score-refusal.json": "6f7556039f1a368cb32575b8e98e81cbf4ddb22c8246ed4af21903a08e16c59b"
+  },
+  "reference_source_sha256_verified": {
+    "data/20261206-enriched/scholar.json": "6d66047a2ba5f91efb8f913f58d2e01618828ccde0756305c3f92fd9c3485b7e",
+    "data/20261206-enriched/representative_papers.json": "602fb99cfb6a7919dc9eb60c08e3953038780a8d513c3aedefb6c4e47b7d7904",
+    "data/20261206-enriched/citing_papers.json": "53bce4a011ed8cba44854d2f2acff0078c02a70a802f87b1a3ac5387896130f3",
+    "data/20261206-enriched/manifest.json": "8e2b6ae7e67bb2c217a692b1d7b0cfbe6995d66729aede5e82d0ab263a09a2c5",
+    "data/20261206-prehandoff-metadata/manifest.json": "127dccbebe0b299bb726459961f19c95ab8496b58775277b826ed4f4ab296538",
+    "data/20261206-prehandoff-metadata/abstract_supplements.json": "cfaede716be3dbb68700deefc2181209a76773be65b00a47daecdb49125bb611",
+    "data/20261206-prehandoff-metadata/publication_checks.json": "30f291a5b3e4fb71064d600de91703e8a2b9990f68dffd45dde0fe2c411dbae0",
+    "data/20261205-enhanced/source_snapshots.json": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+    "data/20261206-enriched/source_snapshots.json": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+    "data/20261206-prehandoff-metadata/source_snapshots.json": "3dbca46b83aaefd8db5499d62cd8a10512a363c51f2d6bd112a6318f446305fc",
+    "data/20261206-prehandoff-metadata/openalex_batch.json": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e"
+  },
+  "limitations": [
+    "Hash record documents these exact bytes; it is not third-party timestamp notarization.",
+    "Assigning member C does not attest that member C received or reviewed the material.",
+    "Human labels remain pending; no project quality metrics are computed."
+  ]
+}
