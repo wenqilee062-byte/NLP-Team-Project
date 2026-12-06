@@ -1,0 +1,271 @@
+{
+  "schema_version": "1",
+  "artifact_type": "member_a_clean_environment_validation",
+  "created_at": "2026-12-06T09:05:22.559811+00:00",
+  "status": "passed_full",
+  "source_commit": "2b946d298ae2a16281255f21513555518cfdd99f",
+  "snapshot_kind": "git_commit_snapshot",
+  "overlay_file_count": 0,
+  "runner_sha256": "104b51688ed629361b0dd1ffc39c89c768c942d1c81dd0e2e1ac100da3fc0f9f",
+  "runner_matches_committed_snapshot": true,
+  "snapshot_manifest_sha256": "521d9b89b0b0e5c1a0443331ddb1cae259f45fefe21af74422f90b644b84a1c9",
+  "snapshot_file_count": 360,
+  "source_archive_sha256": "7012c907fbee66e2e35fab55e62079ffe36c11efdb18ecac49c81bfb2a4fa144",
+  "full_local_report_sha256": "666d0bab3e4393fbcdb9d5b253b9245c1d521527fe830f1f3d2a6a927a545f85",
+  "full_local_report_relative_path": "runs/20261206-clean-env-2b946d2/acceptance_report.json",
+  "runtime": {
+    "python_version": "3.12.7",
+    "uv_version": "uv 0.11.15 (3cffe97c2 2026-05-18 x86_64-pc-windows-msvc)",
+    "installed_distributions": {
+      "Pygments": "2.21.0",
+      "annotated-types": "0.8.0",
+      "anyio": "4.16.0",
+      "certifi": "2026.11.20",
+      "colorama": "0.4.6",
+      "h11": "0.16.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.28.1",
+      "idna": "3.21",
+      "iniconfig": "2.3.1",
+      "packaging": "26.4",
+      "pluggy": "1.7.0",
+      "pydantic": "2.14.4",
+      "pydantic_core": "2.50.5",
+      "pytest": "8.4.2",
+      "scholar-citation-a": "0.1.0",
+      "typing-inspection": "0.4.5",
+      "typing_extensions": "4.16.0"
+    },
+    "locked_dependency_count_verified": 17,
+    "requirements_lock_sha256": "6f062e61422edecd52e6860d7f2fba60ec8f768e4d547313e38c709fe49762bc",
+    "editable_build_resolution_versions": {
+      "hatchling": "1.33.0",
+      "packaging": "26.4",
+      "pathspec": "1.1.1",
+      "pluggy": "1.7.0",
+      "tomlkit": "0.15.3",
+      "trove-classifiers": "2026.9.21.13",
+      "editables": "0.6"
+    }
+  },
+  "steps": [
+    {
+      "label": "git-ref",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": false,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "git-file-list",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": false,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "git-archive",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": false,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "uv-version",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": false,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "create-venv",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": false,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "install-lock",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": false,
+      "installation_network_allowed": true
+    },
+    {
+      "label": "install-project",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": false,
+      "installation_network_allowed": true
+    },
+    {
+      "label": "verify-installation",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": false,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "read-handoff",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": true,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "validate-empty-template",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": true,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "export-handoff",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": true,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "read-regenerated-handoff",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": true,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "replay-refine",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": true,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "validate-replayed-run",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": true,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "replay-metadata-audit",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": true,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "replay-metadata-continuation",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": true,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "evaluation-prepare",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": true,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "evaluation-refuses-unlocked-baseline",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "socket_guard": true,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "evaluation-readiness",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": true,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "evaluation-refuses-unlabeled-score",
+      "exit_code": 2,
+      "expected_exit_code": 2,
+      "socket_guard": true,
+      "installation_network_allowed": false
+    },
+    {
+      "label": "pytest",
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "socket_guard": true,
+      "installation_network_allowed": false
+    }
+  ],
+  "tests": {
+    "passed": 353,
+    "failed": 0,
+    "summary": "353 passed in 7.58s"
+  },
+  "handoff_acceptance": {
+    "reading_relations": 30,
+    "unique_citing_ids": 29,
+    "pilot_relations": 5,
+    "empty_template_not_started": 30,
+    "empty_template_verified": 0,
+    "supplement_bytes_preserved": true,
+    "corrected_doi_locator_verified": true,
+    "regenerated_reading_records_equal": true
+  },
+  "cache_replays": {
+    "offline_refine": {
+      "network_attempts": 0,
+      "cache_hits": 3
+    },
+    "offline_metadata_audit": {
+      "network_attempts": 0,
+      "cache_hits": 81
+    },
+    "offline_metadata_continuation": {
+      "network_attempts": 0,
+      "cache_hits": 42
+    }
+  },
+  "assertions": {
+    "frozen_queue_signature_equal": true,
+    "candidate_selected": 80,
+    "selected_for_deep_read": 30,
+    "continuation_data_equal": [
+      "publication_checks",
+      "identifier_proposals",
+      "source_snapshots"
+    ],
+    "source_snapshot_files_unchanged": true,
+    "unlocked_baseline_prediction_refused": true,
+    "unlabeled_quality_scoring_refused": true
+  },
+  "evaluation_readiness": {
+    "ready": false,
+    "blockers": [
+      "split_not_locked",
+      "human_annotations_pending",
+      "explicit_predictions_pending"
+    ],
+    "counts": {
+      "reference_cases": 24,
+      "human_completed": 0,
+      "human_pending": 24,
+      "predictions_produced": 0,
+      "predictions_pending": 24
+    },
+    "split_counts": {
+      "development": 18,
+      "holdout": 6
+    },
+    "quality_metrics_computed": false
+  },
+  "scope_note": "This validates the recorded code/data commit. A later documentation-and-summary commit is distinct and does not change the code snapshot tested here.",
+  "limitations": [
+    "Runtime/test versions are pinned but requirements.lock has no artifact hashes.",
+    "Build requirements (including hatchling) are ranges, resolved in uv's isolated build environment.",
+    "API cache replay verifies saved metadata, not live services, B's reading or citation semantics.",
+    "Only dependency installation was allowed network access; no live scholarly API acceptance is claimed.",
+    "A prior HTTP 404 has no successful cache entry and appears as offline_cache_miss in replay; core saved data equality does not imply identical failure logs.",
+    "Full local logs and absolute interpreter/workspace paths are retained only in the local run directory; this public summary omits them."
+  ]
+}

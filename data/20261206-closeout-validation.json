@@ -1,0 +1,58 @@
+{
+  "schema_version": "0.1",
+  "checked_on": "2026-12-06",
+  "code_commit": "2b946d298ae2a16281255f21513555518cfdd99f",
+  "previous_delivery_commit": "8cfe593",
+  "checks": {
+    "previous_frozen_json_unchanged": {
+      "data/20261206-enriched/chronology_reviews.json": true,
+      "data/20261206-enriched/citing_papers.json": true,
+      "data/20261206-enriched/coverage.json": true,
+      "data/20261206-enriched/http_events.json": true,
+      "data/20261206-enriched/lineage.json": true,
+      "data/20261206-enriched/manifest.json": true,
+      "data/20261206-enriched/metadata_changes.json": true,
+      "data/20261206-enriched/publication_records.json": true,
+      "data/20261206-enriched/quality.json": true,
+      "data/20261206-enriched/representative_papers.json": true,
+      "data/20261206-enriched/retrieval_log.json": true,
+      "data/20261206-enriched/review_queue.json": true,
+      "data/20261206-enriched/run_config.json": true,
+      "data/20261206-enriched/scholar.json": true,
+      "data/20261206-enriched/source_snapshots.json": true,
+      "handoff/20261206-member-b/chronology_reviews.json": true,
+      "handoff/20261206-member-b/metadata_supplements.json": true,
+      "handoff/20261206-member-b/pilot_queue.json": true,
+      "handoff/20261206-member-b/reading_queue.json": true,
+      "handoff/20261206-member-b/representative_papers.json": true,
+      "handoff/20261206-member-b/review_template.json": true,
+      "handoff/20261206-member-b/scholar.json": true
+    },
+    "reference_v1_bytes_unchanged": true,
+    "source_and_handoff_supplements_bytes_equal": true,
+    "tracked_files_scanned_for_configured_credentials": 360,
+    "configured_credential_occurrences": 0,
+    "changed_documents_link_checked": 10,
+    "broken_local_links": 0,
+    "independent_human_gold_completed": 0,
+    "reference_cases": 24,
+    "quality_metrics_computed": false
+  },
+  "metadata_continuation": {
+    "network_attempts": 43,
+    "public_success_caches": 42,
+    "replay_network_attempts": 0,
+    "replay_cache_hits": 42,
+    "data_equality": {
+      "publication_checks": true,
+      "identifier_proposals": true,
+      "source_snapshots": true
+    },
+    "failed_request_replay_difference": "Original HTTP 404 has no successful cache and replays as offline_cache_miss."
+  },
+  "limitations": [
+    "Independent human review and B/C actual module acceptance remain pending.",
+    "Quality metrics were not computed.",
+    "Clean-environment validation is recorded separately for the exact code commit."
+  ]
+}

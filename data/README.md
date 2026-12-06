@@ -55,6 +55,8 @@ B 将模板复制为 `review_results.json` 后填写，保留 `(target_paper_id,
 
 最新四项收尾另增加 [20261206-metadata-continuation](./20261206-metadata-continuation/)（43 次实际请求、原预算停止请求全部尝试、9 个 DOI 提案）与 [http-cache-continuation](./http-cache-continuation/)（42 份成功响应，472,474 字节）。离线回放不联网，三份主要结果的 `data` 相同，原 404 改记缓存缺失。正式来源只新增 [metadata_supplements.json](./20261206-enriched/metadata_supplements.json) 以支持自动导出，原核心文件不变。网页阅读入口、原有标识核查结果和 DOI 提案分别记录，不能混合计算已核实发表数。详见[四项收尾报告](../docs/成员A交接前四项收尾报告.md)。
 
+最终验收见 [20261206-clean-environment-validation.json](./20261206-clean-environment-validation.json)（代码提交 `2b946d2`、无覆盖层、353 项测试通过）及 [20261206-closeout-validation.json](./20261206-closeout-validation.json)（原冻结文件、凭据扫描、文档链接和人工标签状态）。二者是工程/交付检查，不能当作引文语义质量评测。
+
 - [20261206-candidate-quality-audit.json](./20261206-candidate-quality-audit.json)：文献类型、版本关联、日期和来源粒度审核；不修改正式候选。
 - [20261206-prehandoff-metadata](./20261206-prehandoff-metadata/)：69 条发表候选逐条核查状态、6 条摘要缺口补查、原始响应与 API 预算停止记录。4 条取得来源摘要；元数据来源核对不等于独立人工金标准。
 - [20261206-ranking-policy-comparison.json](./20261206-ranking-policy-comparison.json)：同一冻结池的三种排序规则比较，均保持实验 80/30，不形成额外阅读预算。
