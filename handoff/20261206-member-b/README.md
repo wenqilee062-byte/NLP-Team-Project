@@ -37,3 +37,11 @@
 ## 成员 C 统计提示
 
 本包有 30 条引用关系，按来源 citing_id 跨目标去重为 29 个论文记录 ID；ID 去重仍不等于人工确认的全部版本归并，也不等于独立研究团队数。覆盖率须分别报告关系数、唯一论文数与实际完成阅读/可判定数量，并说明分母。pilot 是开发联调样例，不是独立测试集。
+
+## 交接前新增的审核与使用工具
+
+请同时阅读 [metadata_supplements.json](metadata_supplements.json)：其中原 `citing_id=doi:10.32473/flairs.36` 是历史关联键，原 DOI 对应整期；同一论文应使用补充记录里的单篇 DOI `10.32473/flairs.36.133072` 或已有 arXiv `2303.16252` 定位，规范参考文献不能沿用该错误 DOI。源队列与工作表联合主键继续保留，便于回查原始输出。
+
+补充文件还有 2 条深读摘要补查记录，其中 1 条取得明确来源的仓储摘要，另 1 条仍缺失。补查不等于已获取正文。书籍 *Neural Approaches to Conversational Information Retrieval* 仍需定位实际章节和引用位置。
+
+从仓库根目录执行 `.venv\Scripts\python.exe scripts/read_handoff.py --handoff handoff/20261206-member-b` 可检查本包并查看首批 5 条；工作表回传校验见[读取与回传示例](../../docs/B交接读取与回传示例.md)。完整审核及实验入口见[交接前完善报告](../../docs/成员A交接前完善报告.md)。

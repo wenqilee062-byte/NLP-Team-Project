@@ -50,3 +50,13 @@ B 将模板复制为 `review_results.json` 后填写，保留 `(target_paper_id,
 ```
 
 本轮全套测试 226 项通过；工程测试不能替代 B/C 消费验收或正文语义评测。详见[首轮四篇比较报告](../docs/成员A首轮运行与四篇比较报告.md)、[第二轮推进与交接报告](../docs/成员A第二轮推进与交接报告.md)及[运行说明](../docs/运行与API配置说明.md)。元数据来自 OpenAlex、Semantic Scholar、ORCID 与 Crossref，来源和时间随记录保留；这些文件不包含全文核查结论。
+
+## 交接前完善附表与实验
+
+- [20261206-candidate-quality-audit.json](./20261206-candidate-quality-audit.json)：文献类型、版本关联、日期和来源粒度审核；不修改正式候选。
+- [20261206-prehandoff-metadata](./20261206-prehandoff-metadata/)：69 条发表候选逐条核查状态、6 条摘要缺口补查、原始响应与 API 预算停止记录。4 条取得来源摘要；元数据来源核对不等于独立人工金标准。
+- [20261206-ranking-policy-comparison.json](./20261206-ranking-policy-comparison.json)：同一冻结池的三种排序规则比较，均保持实验 80/30，不形成额外阅读预算。
+- [B 交接补充信息](../handoff/20261206-member-b/metadata_supplements.json)：只含现有深读关系的摘要补查和 DOI 纠正，用原交付 run_id 关联。
+- [http-cache-prehandoff](./http-cache-prehandoff/)：81 份公开成功响应，约 4.1 MB；导出清单及哈希见补查目录 cache_export.json。未执行请求在离线回放中保留 cache miss。
+
+本轮全文取得数和人工语义评测数没有因摘要、链接或工作表结构校验而增加。完整说明见[交接前完善报告](../docs/成员A交接前完善报告.md)。

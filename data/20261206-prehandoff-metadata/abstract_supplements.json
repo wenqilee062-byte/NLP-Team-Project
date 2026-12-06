@@ -1,0 +1,67 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-prehandoff-metadata",
+  "created_at": "2026-12-06T08:25:30.878154+00:00",
+  "data": [
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "title": "Agent-orchestrated domain-specific large language model for large-scale database-driven geotechnical site characterizations",
+      "abstract": null,
+      "source_url": null,
+      "source_version": null,
+      "status": "still_missing",
+      "limitation": "Source metadata abstract; not a citation passage. Exact arXiv revision not asserted. Frozen delivery record is unchanged."
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "title": "Neural Approaches to Conversational Information Retrieval",
+      "abstract": "A conversational information retrieval (CIR) system is an information retrieval (IR) system with a conversational interface which allows users to interact with the system to seek information via multi-turn conversations of natural language, in spoken or written form. Recent progress in deep learning has brought tremendous improvements in natural language processing (NLP) and conversational AI, leading to a plethora of commercial conversational services that allow naturally spoken and typed interaction, increasing the need for more human-centric interactions in IR. As a result, we have witnessed a resurgent interest in developing modern CIR systems in both research communities and industry. This book surveys recent advances in CIR, focusing on neural approaches that have been developed in the last few years. This book is based on the authors' tutorial at SIGIR'2020 (Gao et al., 2020b), with IR and NLP communities as the primary target audience. However, audiences with other background, such as machine learning and human-computer interaction, will also find it an accessible introduction to CIR. We hope that this book will prove a valuable resource for students, researchers, and software developers. This manuscript is a working draft. Comments are welcome.",
+      "source_url": "https://api.datacite.org/dois/10.48550/arXiv.2201.05176",
+      "source_version": "arxiv_datacite_record_version_unspecified",
+      "status": "source_abstract_available",
+      "limitation": "Source metadata abstract; not a citation passage. Exact arXiv revision not asserted. Frozen delivery record is unchanged."
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10462-022-10248-8",
+      "title": "Recent advances in deep learning based dialogue systems: a systematic survey",
+      "abstract": "Dialogue systems are a popular natural language processing (NLP) task as it is promising in real-life applications. It is also a complicated task since many NLP tasks deserving study are involved. As a result, a multitude of novel works on this task are carried out, and most of them are deep learning based due to the outstanding performance. In this survey, we mainly focus on the deep learning based dialogue systems. We comprehensively review state-of-the-art research outcomes in dialogue systems and analyze them from two angles: model type and system type. Specifically, from the angle of model type, we discuss the principles, characteristics, and applications of different models that are widely used in dialogue systems. This will help researchers acquaint these models and see how they are applied in state-of-the-art frameworks, which is rather helpful when designing a new dialogue system. From the angle of system type, we discuss task-oriented and open-domain dialogue systems as two streams of research, providing insight into the hot topics related. Furthermore, we comprehensively review the evaluation methods and datasets for dialogue systems to pave the way for future research. Finally, some possible research trends are identified based on the recent research outcomes. To the best of our knowledge, this survey is the most comprehensive and up-to-date one at present for deep learning based dialogue systems, extensively covering the popular techniques. We speculate that this work is a good starting point for academics who are new to the dialogue systems or those who want to quickly grasp up-to-date techniques in this area.",
+      "source_url": "https://api.datacite.org/dois/10.48550/arXiv.2105.04387",
+      "source_version": "arxiv_datacite_record_version_unspecified",
+      "status": "source_abstract_available",
+      "limitation": "Source metadata abstract; not a citation passage. Exact arXiv revision not asserted. Frozen delivery record is unchanged."
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s11431-020-1692-3",
+      "title": "Recent advances and challenges in task-oriented dialog systems",
+      "abstract": "Due to the significance and value in human-computer interaction and natural language processing, task-oriented dialog systems are attracting more and more attention in both academic and industrial communities. In this paper, we survey recent advances and challenges in task-oriented dialog systems. We also discuss three critical topics for task-oriented dialog systems: (1) improving data efficiency to facilitate dialog modeling in low-resource settings, (2) modeling multi-turn dynamics for dialog policy learning to achieve better task-completion performance, and (3) integrating domain ontology knowledge into the dialog model. Besides, we review the recent progresses in dialog evaluation and some widely-used corpora. We believe that this survey, though incomplete, can shed a light on future research in task-oriented dialog systems.",
+      "source_url": "https://api.datacite.org/dois/10.48550/arXiv.2003.07490",
+      "source_version": "arxiv_datacite_record_version_unspecified",
+      "status": "source_abstract_available",
+      "limitation": "Source metadata abstract; not a citation passage. Exact arXiv revision not asserted. Frozen delivery record is unchanged."
+    },
+    {
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1016/j.knosys.2024.112754",
+      "title": "Multi-domain dialogue state tracking via dual dynamic graph with hierarchical slot selector",
+      "abstract": null,
+      "source_url": null,
+      "source_version": null,
+      "status": "still_missing",
+      "limitation": "Source metadata abstract; not a citation passage. Exact arXiv revision not asserted. Frozen delivery record is unchanged."
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1007/978-981-99-7022-3_23",
+      "title": "Prompting GPT-3.5 for Text-to-SQL with De-semanticization and Skeleton Retrieval",
+      "abstract": "Text-to-SQL is a task that converts a natural language question into a structured query language (SQL) to retrieve information from a database. Large language models (LLMs) work well in natural language generation tasks, but they are not specifically pre-trained to understand the syntax and semantics of SQL commands. In this paper, we propose an LLM-based framework for Text-to-SQL which retrieves helpful demonstration examples to prompt LLMs. However, questions with different database schemes can vary widely, even if the intentions behind them are similar and the corresponding SQL queries exhibit similarities. Consequently, it becomes crucial to identify the appropriate SQL demonstrations that align with our requirements. We design a de-semanticization mechanism that extracts question skeletons, allowing us to retrieve similar examples based on their structural similarity. We also model the relationships between question tokens and database schema items (i.e., tables and columns) to filter out scheme-related information. Our framework adapts the range of the database schema in prompts to balance length and valuable information. A fallback mechanism allows for a more detailed schema to be provided if the generated SQL query fails. Ours outperforms state-of-the-art models and demonstrates strong generalization ability on three cross-domain Text-to-SQL benchmarks.",
+      "source_url": "https://api.datacite.org/dois/10.48550/arXiv.2304.13301",
+      "source_version": "arxiv_datacite_record_version_unspecified",
+      "status": "source_abstract_available",
+      "limitation": "Source metadata abstract; not a citation passage. Exact arXiv revision not asserted. Frozen delivery record is unchanged."
+    }
+  ]
+}

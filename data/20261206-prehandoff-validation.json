@@ -1,0 +1,173 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-prehandoff-validation",
+  "created_at": "2026-12-06T08:35:58.789596+00:00",
+  "data": {
+    "tests_passed": 285,
+    "delivery_validation": {
+      "valid": true,
+      "run_id": "20261206-enriched",
+      "representatives": 4,
+      "candidate_selected": 80,
+      "selected_for_deep_read": 30,
+      "run_role": "delivery",
+      "status": "ready_for_metadata_handoff"
+    },
+    "handoff_summary": {
+      "run_id": "20261206-enriched",
+      "reading_relations": 30,
+      "unique_citing_ids": 29,
+      "pilot_relations": 5,
+      "pilot": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.3390/bdcc10080258",
+          "paper_id": "doi:10.3390/bdcc10080258",
+          "title": "A Governed NL-to-SQL Architecture for Reliable Clinical Data Querying and Outpatient Schedule Monitoring",
+          "source_urls": [
+            "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+            "https://api.openalex.org/works/W7172271400"
+          ],
+          "full_text_candidates": [
+            "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+            "https://doi.org/10.3390/bdcc10080258"
+          ],
+          "abstract_available": true,
+          "metadata_supplement_available": false,
+          "abstract_supplement_available": false,
+          "identifier_correction_available": false
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1109/tkde.2025.3592032",
+          "paper_id": "doi:10.1109/tkde.2025.3592032",
+          "title": "A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?",
+          "source_urls": [
+            "https://api.openalex.org/works/W4412623423"
+          ],
+          "full_text_candidates": [
+            "https://arxiv.org/pdf/2408.05109",
+            "https://arxiv.org/abs/2408.05109"
+          ],
+          "abstract_available": true,
+          "metadata_supplement_available": false,
+          "abstract_supplement_available": false,
+          "identifier_correction_available": false
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1145/3605098.3636065",
+          "paper_id": "doi:10.1145/3605098.3636065",
+          "title": "Ar-Spider: Text-to-SQL in Arabic",
+          "source_urls": [
+            "https://api.openalex.org/works/W4392182010"
+          ],
+          "full_text_candidates": [
+            "https://arxiv.org/pdf/2402.15012",
+            "http://arxiv.org/abs/2402.15012"
+          ],
+          "abstract_available": true,
+          "metadata_supplement_available": false,
+          "abstract_supplement_available": false,
+          "identifier_correction_available": false
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "arxiv:2303.13547",
+          "paper_id": "arxiv:2303.13547",
+          "title": "A comprehensive evaluation of ChatGPT's zero-shot Text-to-SQL capability",
+          "source_urls": [
+            "https://api.openalex.org/works/W4361019453"
+          ],
+          "full_text_candidates": [
+            "https://arxiv.org/pdf/2303.13547",
+            "http://arxiv.org/abs/2303.13547"
+          ],
+          "abstract_available": true,
+          "metadata_supplement_available": false,
+          "abstract_supplement_available": false,
+          "identifier_correction_available": false
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "arxiv:2208.13629",
+          "paper_id": "arxiv:2208.13629",
+          "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions",
+          "source_urls": [
+            "https://api.openalex.org/works/W4293819888"
+          ],
+          "full_text_candidates": [
+            "https://arxiv.org/pdf/2208.13629",
+            "http://arxiv.org/abs/2208.13629"
+          ],
+          "abstract_available": true,
+          "metadata_supplement_available": false,
+          "abstract_supplement_available": false,
+          "identifier_correction_available": false
+        }
+      ],
+      "metadata_supplements": {
+        "present": true,
+        "source_audit_run_id": "20261206-prehandoff-metadata",
+        "abstract_records": 2,
+        "abstracts_available": 1,
+        "identifier_correction_records": 1,
+        "base_records_modified": false
+      },
+      "limitation": "Metadata and structural checks only. Links are not fetched; 29 IDs do not mean 29 independent teams."
+    },
+    "original_template_return_validation": {
+      "worksheet_valid": true,
+      "run_id": "20261206-enriched",
+      "expected_relations": 30,
+      "returned_relations": 30,
+      "omitted_relations": 0,
+      "return_scope": "full_queue",
+      "not_started_relations": 30,
+      "without_check_status": 30,
+      "check_status_counts": {
+        "verified": 0,
+        "partial": 0,
+        "full_text_unavailable": 0,
+        "parse_failed": 0,
+        "citation_not_located": 0,
+        "budget_stopped": 0
+      },
+      "all_relations_marked_verified": false,
+      "missing_joint_keys": [],
+      "formal_evidence_schema_validated": false,
+      "mapping": "Formal evidence target paper_id comes from target_paper_id. Worksheet paper_id retains A's citing-paper ID.",
+      "limitation": "Validates structure and declared state only, not quotation fidelity, semantic support, source accessibility or author honors."
+    },
+    "exported_cache_offline_replay": {
+      "network_attempts": 0,
+      "cache_hits": 81,
+      "data_equal_to_live": {
+        "abstract_supplements": true,
+        "publication_checks": true,
+        "publisher_records": true,
+        "source_snapshots": true,
+        "openalex_batch": true
+      },
+      "note": "Budget-stopped source calls become offline_cache_miss, with the same publisher-unavailable results."
+    },
+    "reference_cases": 24,
+    "independent_human_gold_completed": 0,
+    "input_hashes_valid": true,
+    "broken_doc_links": 0,
+    "configured_credential_occurrences": 0,
+    "formal_delivery_files_unchanged": true,
+    "input_sha256": {
+      "scripts/check_publication_metadata.py": "c3b2455359a506500de84e06855f069d474b7270d0e5c713f16768605847225d",
+      "scripts/audit_candidate_queue.py": "4aac631ad387b5b7877eeee31063199c8c202bea80c9ba094e2c2272dc6e3e1d",
+      "scripts/compare_ranking_policies.py": "371ab3bf86a7528c97a9fb15e27872563e5f8e15298791daa70beb44505a6f79",
+      "src/scholar_a/consumer.py": "a6e5dfc747bb4f35906beb0dc3c0092ffecd701324de29593d1413ce67a52696",
+      "data/20261206-enriched/citing_papers.json": "53bce4a011ed8cba44854d2f2acff0078c02a70a802f87b1a3ac5387896130f3",
+      "data/20261206-candidate-quality-audit.json": "98b69fcfdd60aca68b63ac0c32b302588ce1b01a4a7d01a01ef3cdde2620c492",
+      "data/20261206-ranking-policy-comparison.json": "0ae790cb8480619c41f8d7efdce80f6038a3f60f9f54008347842e7c68202968",
+      "evaluation/member-a-reference-v1.json": "639f4e571e6156869b406d3d31a001e43fe7fce549be28eeea4a4c4ab68e4009",
+      "handoff/20261206-member-b/metadata_supplements.json": "94ff6d9e8bf1af30c27f6b52b064274bb058d2a3bd0fecd02f316c33b1578c13"
+    },
+    "limitation": "Structural validation and metadata source checks only; B/C have not independently consumed the handoff, and no citation-intent gold evaluation is claimed."
+  }
+}

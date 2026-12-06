@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-enriched",
+  "created_at": "2026-12-06T08:28:16.636344+00:00",
+  "data": {
+    "source_audit_run_id": "20261206-prehandoff-metadata",
+    "abstract_supplements": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.1016/j.autcon.2026.107064",
+        "title": "Agent-orchestrated domain-specific large language model for large-scale database-driven geotechnical site characterizations",
+        "abstract": null,
+        "source_url": null,
+        "source_version": null,
+        "status": "still_missing",
+        "limitation": "Source metadata abstract; not a citation passage. Exact arXiv revision not asserted. Frozen delivery record is unchanged."
+      },
+      {
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.1007/978-3-031-23080-6",
+        "title": "Neural Approaches to Conversational Information Retrieval",
+        "abstract": "A conversational information retrieval (CIR) system is an information retrieval (IR) system with a conversational interface which allows users to interact with the system to seek information via multi-turn conversations of natural language, in spoken or written form. Recent progress in deep learning has brought tremendous improvements in natural language processing (NLP) and conversational AI, leading to a plethora of commercial conversational services that allow naturally spoken and typed interaction, increasing the need for more human-centric interactions in IR. As a result, we have witnessed a resurgent interest in developing modern CIR systems in both research communities and industry. This book surveys recent advances in CIR, focusing on neural approaches that have been developed in the last few years. This book is based on the authors' tutorial at SIGIR'2020 (Gao et al., 2020b), with IR and NLP communities as the primary target audience. However, audiences with other background, such as machine learning and human-computer interaction, will also find it an accessible introduction to CIR. We hope that this book will prove a valuable resource for students, researchers, and software developers. This manuscript is a working draft. Comments are welcome.",
+        "source_url": "https://api.datacite.org/dois/10.48550/arXiv.2201.05176",
+        "source_version": "arxiv_datacite_record_version_unspecified",
+        "status": "source_abstract_available",
+        "limitation": "Source metadata abstract; not a citation passage. Exact arXiv revision not asserted. Frozen delivery record is unchanged."
+      }
+    ],
+    "identifier_corrections": [
+      {
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.32473/flairs.36",
+        "original_doi": "10.32473/flairs.36",
+        "corrected_doi": "10.32473/flairs.36.133072",
+        "status": "source_identifier_correction_available",
+        "source_urls": [
+          "https://scholars.uky.edu/en/publications/zero-shot-generalizable-end-to-end-task-oriented-dialog-system-us/",
+          "https://journals.flvc.org/FLAIRS/article/download/133072/137935/247085",
+          "https://arxiv.org/abs/2303.16252"
+        ],
+        "source_evidence": "Crossref says original DOI is journal-issue with empty title; University of Kentucky record lists the exact article title/authors and corrected article DOI. Publisher PDF title/authors corroborate the work.",
+        "source_verification": "AI-assisted primary-source metadata check, not human gold",
+        "action": "Use the article DOI or the existing arXiv version to locate this same paper. Retain the frozen citing_id as an interface key; it is a legacy erroneous DOI and must not be used as the normalized bibliographic DOI.",
+        "does_not_verify": "Citation intent, author honors and correctness of every database citation edge are still pending B."
+      }
+    ],
+    "queue_policy": "Annotations for existing keys only; no replacement reading allocation or ID rewrite."
+  }
+}

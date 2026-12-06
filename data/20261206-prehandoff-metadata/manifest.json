@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-prehandoff-metadata",
+  "created_at": "2026-12-06T08:25:30.878154+00:00",
+  "data": {
+    "source_run_id": "20261206-enriched",
+    "operation": "read_only_metadata_audit",
+    "run_role": "audit",
+    "network_attempts": 80,
+    "cache_hits": 1,
+    "max_requests": 80,
+    "max_seconds": 600,
+    "retries_after_initial": 1,
+    "duration_seconds": 38.483,
+    "publications_checked": 69,
+    "publisher_status_counts": {
+      "publisher_unavailable": 32,
+      "publisher_name_only": 29,
+      "target_orcid_corroborated": 4,
+      "target_name_sjtu_corroborated": 4
+    },
+    "abstract_gaps_checked": 6,
+    "source_abstracts_available": 4,
+    "issues": 16,
+    "input_sha256": {
+      "publication_records": "5d08eb7d986bb44c1a29d3ecf1f21d908142b48018ec5048e316dc8687f40c5d",
+      "citing_papers": "53bce4a011ed8cba44854d2f2acff0078c02a70a802f87b1a3ac5387896130f3",
+      "scholar": "6d66047a2ba5f91efb8f913f58d2e01618828ccde0756305c3f92fd9c3485b7e",
+      "representative_papers": "602fb99cfb6a7919dc9eb60c08e3953038780a8d513c3aedefb6c4e47b7d7904"
+    },
+    "queue_modified": false,
+    "llm_calls": 0,
+    "paid_model_cost": 0,
+    "limitations": [
+      "Publisher name-only matches are not confirmed target identity.",
+      "Publication pool remains partial; these are not independent human gold labels.",
+      "Abstract supplements do not verify full text, citation intent or author honors."
+    ]
+  }
+}

@@ -1,0 +1,1487 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-prehandoff-metadata",
+  "created_at": "2026-12-06T08:25:30.878154+00:00",
+  "data": [
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1016/j.autcon.2026.107064",
+      "timestamp": "2026-12-06T08:25:32.368417Z",
+      "attempt": 1,
+      "request_count": 1
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1016/j.autcon.2026.107064",
+      "timestamp": "2026-12-06T08:25:33.327696Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.9530000000086147
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-3-031-23080-6",
+      "timestamp": "2026-12-06T08:25:33.336001Z",
+      "attempt": 1,
+      "request_count": 2
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-3-031-23080-6",
+      "timestamp": "2026-12-06T08:25:33.649481Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2201.05176",
+      "timestamp": "2026-12-06T08:25:33.655551Z",
+      "attempt": 1,
+      "request_count": 3
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2201.05176",
+      "timestamp": "2026-12-06T08:25:35.290895Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 1.6400000000139698
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/s10462-022-10248-8",
+      "timestamp": "2026-12-06T08:25:35.298764Z",
+      "attempt": 1,
+      "request_count": 4
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/s10462-022-10248-8",
+      "timestamp": "2026-12-06T08:25:35.893876Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.5939999999827705
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2105.04387",
+      "timestamp": "2026-12-06T08:25:35.906915Z",
+      "attempt": 1,
+      "request_count": 5
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2105.04387",
+      "timestamp": "2026-12-06T08:25:36.282454Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.39000000001396984
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/s11431-020-1692-3",
+      "timestamp": "2026-12-06T08:25:36.298007Z",
+      "attempt": 1,
+      "request_count": 6
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/s11431-020-1692-3",
+      "timestamp": "2026-12-06T08:25:36.707080Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.40599999998812564
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2003.07490",
+      "timestamp": "2026-12-06T08:25:36.715292Z",
+      "attempt": 1,
+      "request_count": 7
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2003.07490",
+      "timestamp": "2026-12-06T08:25:37.086246Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1016/j.knosys.2024.112754",
+      "timestamp": "2026-12-06T08:25:37.090495Z",
+      "attempt": 1,
+      "request_count": 8
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1016/j.knosys.2024.112754",
+      "timestamp": "2026-12-06T08:25:37.406128Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-981-99-7022-3_23",
+      "timestamp": "2026-12-06T08:25:37.412353Z",
+      "attempt": 1,
+      "request_count": 9
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-981-99-7022-3_23",
+      "timestamp": "2026-12-06T08:25:37.729134Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2304.13301",
+      "timestamp": "2026-12-06T08:25:37.737091Z",
+      "attempt": 1,
+      "request_count": 10
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2304.13301",
+      "timestamp": "2026-12-06T08:25:38.127897Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.39000000001396984
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.32473/flairs.36",
+      "timestamp": "2026-12-06T08:25:38.132599Z",
+      "attempt": 1,
+      "request_count": 11
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.32473/flairs.36",
+      "timestamp": "2026-12-06T08:25:38.443055Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=doi%3A%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2023.findings-acl.87%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2301.04790%22%7C%22https%3A%2F%2Fdoi.org%2F10.52202%2F075280-3419%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2310.18662%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2305.08144%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2305.15891%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Fapp13042262%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2308.13149%22%7C%22https%3A%2F%2Fdoi.org%2F10.21437%2Finterspeech.2023-1466%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2310.17342%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2205.06435%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2205.11764%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2022.emnlp-main.728%22%7C%22https%3A%2F%2Fdoi.org%2F10.1162%2Ftacl_a_00534%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2205.11029%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2204.04637%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficassp43922.2022.9746796%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2021.findings-emnlp.386%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2F978-3-030-88480-2_65%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2021.acl-long.198%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2021.emnlp-main.343%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2106.02282%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2F978-3-030-88480-2_40%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2104.04689%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Fapp12010369%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2102.12671%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2005.13485%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ftaslp.2020.3013392%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficassp40776.2020.9053503%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2009.10321%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2009.03095%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2004.03386%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2009.10435%22%7C%22https%3A%2F%2Fdoi.org%2F10.1609%2Faaai.v34i05.6250%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2009.10355%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2020.acl-main.67%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficassp40776.2020.9054109%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2F978-3-030-60450-9_29%22%7C%22https%3A%2F%2Fdoi.org%2F10.1609%2Faaai.v34i05.6515%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2020.acl-main.547%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2009.10430%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2F978-3-030-60450-9_4%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2009.09568%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2005.11640%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fw18-5022%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficassp.2018.8462272%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fd18-1299%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fd17-1234%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fe17-2032%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fd17-1260%22&page=1&per_page=100",
+      "timestamp": "2026-12-06T08:25:38.450628Z",
+      "attempt": 1,
+      "request_count": 12
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=doi%3A%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2023.findings-acl.87%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2301.04790%22%7C%22https%3A%2F%2Fdoi.org%2F10.52202%2F075280-3419%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2310.18662%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2305.08144%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2305.15891%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Fapp13042262%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2308.13149%22%7C%22https%3A%2F%2Fdoi.org%2F10.21437%2Finterspeech.2023-1466%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2310.17342%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2205.06435%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2205.11764%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2022.emnlp-main.728%22%7C%22https%3A%2F%2Fdoi.org%2F10.1162%2Ftacl_a_00534%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2205.11029%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2204.04637%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficassp43922.2022.9746796%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2021.findings-emnlp.386%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2F978-3-030-88480-2_65%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2021.acl-long.198%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2021.emnlp-main.343%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2106.02282%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2F978-3-030-88480-2_40%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2104.04689%22%7C%22https%3A%2F%2Fdoi.org%2F10.3390%2Fapp12010369%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2102.12671%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2005.13485%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ftaslp.2020.3013392%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficassp40776.2020.9053503%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2009.10321%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2009.03095%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2004.03386%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2009.10435%22%7C%22https%3A%2F%2Fdoi.org%2F10.1609%2Faaai.v34i05.6250%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2009.10355%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2020.acl-main.67%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficassp40776.2020.9054109%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2F978-3-030-60450-9_29%22%7C%22https%3A%2F%2Fdoi.org%2F10.1609%2Faaai.v34i05.6515%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2F2020.acl-main.547%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2009.10430%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2F978-3-030-60450-9_4%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2009.09568%22%7C%22https%3A%2F%2Fdoi.org%2F10.48550%2Farxiv.2005.11640%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fw18-5022%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ficassp.2018.8462272%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fd18-1299%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fd17-1234%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fe17-2032%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fd17-1260%22&page=1&per_page=100",
+      "timestamp": "2026-12-06T08:25:40.354231Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 1.9059999999881256
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=doi%3A%22https%3A%2F%2Fdoi.org%2F10.21437%2Finterspeech.2016-949%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ftaslp.2015.2470597%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fw15-4641%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fw15-4653%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2Fs11704-015-5209-4%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Fslt.2014.7078596%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Fslt.2014.7078597%22%7C%22https%3A%2F%2Fdoi.org%2F10.3115%2Fv1%2Fw14-4343%22&page=1&per_page=100",
+      "timestamp": "2026-12-06T08:25:40.833238Z",
+      "attempt": 1,
+      "request_count": 13
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=doi%3A%22https%3A%2F%2Fdoi.org%2F10.21437%2Finterspeech.2016-949%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Ftaslp.2015.2470597%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fw15-4641%22%7C%22https%3A%2F%2Fdoi.org%2F10.18653%2Fv1%2Fw15-4653%22%7C%22https%3A%2F%2Fdoi.org%2F10.1007%2Fs11704-015-5209-4%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Fslt.2014.7078596%22%7C%22https%3A%2F%2Fdoi.org%2F10.1109%2Fslt.2014.7078597%22%7C%22https%3A%2F%2Fdoi.org%2F10.3115%2Fv1%2Fw14-4343%22&page=1&per_page=100",
+      "timestamp": "2026-12-06T08:25:41.306793Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.46900000001187436
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=ids.openalex%3AW7172271400%7CW4412623423%7CW4392182010%7CW4361019453%7CW4293819888%7CW3200285169%7CW7240081761%7CW7163148334%7CW7218507785%7CW7172003622%7CW7223680680%7CW7224111748%7CW4403854021%7CW4413978227%7CW4417222331%7CW4402670291%7CW4399115971%7CW4399175046%7CW4404782579%7CW4400909496%7CW4417356858%7CW4401335915%7CW4382318248%7CW4294833327%7CW3174076858%7CW3094540663%7CW2972777589%7CW7138857392%7CW4327640211%7CW4384807881%7CW4375861817%7CW3161207330%7CW3156909481%7CW3045703328%7CW3103611182%7CW3088273075%7CW2998228050%7CW3017231514%7CW3021096583%7CW2955711416%7CW4417339104%7CW4407737202%7CW4317931697%7CW4224131719%7CW3212604410%7CW3021016503%7CW7160527000%7CW4399330903%7CW4404625590%7CW4402415429&page=1&per_page=100",
+      "timestamp": "2026-12-06T08:25:41.382512Z",
+      "attempt": 1,
+      "request_count": 14
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=ids.openalex%3AW7172271400%7CW4412623423%7CW4392182010%7CW4361019453%7CW4293819888%7CW3200285169%7CW7240081761%7CW7163148334%7CW7218507785%7CW7172003622%7CW7223680680%7CW7224111748%7CW4403854021%7CW4413978227%7CW4417222331%7CW4402670291%7CW4399115971%7CW4399175046%7CW4404782579%7CW4400909496%7CW4417356858%7CW4401335915%7CW4382318248%7CW4294833327%7CW3174076858%7CW3094540663%7CW2972777589%7CW7138857392%7CW4327640211%7CW4384807881%7CW4375861817%7CW3161207330%7CW3156909481%7CW3045703328%7CW3103611182%7CW3088273075%7CW2998228050%7CW3017231514%7CW3021096583%7CW2955711416%7CW4417339104%7CW4407737202%7CW4317931697%7CW4224131719%7CW3212604410%7CW3021016503%7CW7160527000%7CW4399330903%7CW4404625590%7CW4402415429&page=1&per_page=100",
+      "timestamp": "2026-12-06T08:25:42.422472Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 1.0309999999881256
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=ids.openalex%3AW4402703032%7CW4400047235%7CW4283455204%7CW4385574370%7CW3201659492%7CW3166143260%7CW3166797128%7CW3200895474%7CW3168491067%7CW7139106599%7CW7124288756%7CW4403344290%7CW4387782510%7CW3174921180%7CW7154494356%7CW7165848495%7CW7140105060%7CW4416429074%7CW4396886508%7CW4408145759%7CW4404244577%7CW4404344612%7CW4414244629%7CW4382202695%7CW4377372223%7CW4319862210%7CW4388551928%7CW4385281245%7CW4411965829%7CW2946824041%7CW7165518657%7CW4407575001%7CW4392384696&page=1&per_page=100",
+      "timestamp": "2026-12-06T08:25:42.921936Z",
+      "attempt": 1,
+      "request_count": 15
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.openalex.org/works?filter=ids.openalex%3AW4402703032%7CW4400047235%7CW4283455204%7CW4385574370%7CW3201659492%7CW3166143260%7CW3166797128%7CW3200895474%7CW3168491067%7CW7139106599%7CW7124288756%7CW4403344290%7CW4387782510%7CW3174921180%7CW7154494356%7CW7165848495%7CW7140105060%7CW4416429074%7CW4396886508%7CW4408145759%7CW4404244577%7CW4404344612%7CW4414244629%7CW4382202695%7CW4377372223%7CW4319862210%7CW4388551928%7CW4385281245%7CW4411965829%7CW2946824041%7CW7165518657%7CW4407575001%7CW4392384696&page=1&per_page=100",
+      "timestamp": "2026-12-06T08:25:43.818536Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.9070000000065193
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2023.findings-acl.87",
+      "timestamp": "2026-12-06T08:25:44.958540Z",
+      "attempt": 1,
+      "request_count": 16
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2023.findings-acl.87",
+      "timestamp": "2026-12-06T08:25:45.888855Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.9220000000204891
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2301.04790",
+      "timestamp": "2026-12-06T08:25:45.896826Z",
+      "attempt": 1,
+      "request_count": 17
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2301.04790",
+      "timestamp": "2026-12-06T08:25:47.298870Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 1.4060000000172295
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/tpami.2023.3298895",
+      "timestamp": "2026-12-06T08:25:47.305493Z",
+      "attempt": 1,
+      "request_count": 18
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/tpami.2023.3298895",
+      "timestamp": "2026-12-06T08:25:47.621942Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.52202/075280-3419",
+      "timestamp": "2026-12-06T08:25:47.629090Z",
+      "attempt": 1,
+      "request_count": 19
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.52202/075280-3419",
+      "timestamp": "2026-12-06T08:25:47.951890Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2306.07929",
+      "timestamp": "2026-12-06T08:25:47.957747Z",
+      "attempt": 1,
+      "request_count": 20
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2306.07929",
+      "timestamp": "2026-12-06T08:25:48.328631Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.360000000015134
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2310.18662",
+      "timestamp": "2026-12-06T08:25:48.342102Z",
+      "attempt": 1,
+      "request_count": 21
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2310.18662",
+      "timestamp": "2026-12-06T08:25:48.706265Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2305.08144",
+      "timestamp": "2026-12-06T08:25:48.714657Z",
+      "attempt": 1,
+      "request_count": 22
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2305.08144",
+      "timestamp": "2026-12-06T08:25:49.085696Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2305.15891",
+      "timestamp": "2026-12-06T08:25:49.089893Z",
+      "attempt": 1,
+      "request_count": 23
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2305.15891",
+      "timestamp": "2026-12-06T08:25:49.630664Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.5470000000204891
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.3390/app13042262",
+      "timestamp": "2026-12-06T08:25:49.634026Z",
+      "attempt": 1,
+      "request_count": 24
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.3390/app13042262",
+      "timestamp": "2026-12-06T08:25:49.978062Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.34399999998277053
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2308.13149",
+      "timestamp": "2026-12-06T08:25:49.992061Z",
+      "attempt": 1,
+      "request_count": 25
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2308.13149",
+      "timestamp": "2026-12-06T08:25:50.354895Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.35899999999674037
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.21437/interspeech.2023-1466",
+      "timestamp": "2026-12-06T08:25:50.360939Z",
+      "attempt": 1,
+      "request_count": 26
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.21437/interspeech.2023-1466",
+      "timestamp": "2026-12-06T08:25:50.687010Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3120000000053551
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2310.17342",
+      "timestamp": "2026-12-06T08:25:50.690074Z",
+      "attempt": 1,
+      "request_count": 27
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2310.17342",
+      "timestamp": "2026-12-06T08:25:51.054702Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.35899999999674037
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2022.naacl-main.132",
+      "timestamp": "2026-12-06T08:25:51.060203Z",
+      "attempt": 1,
+      "request_count": 28
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2022.naacl-main.132",
+      "timestamp": "2026-12-06T08:25:51.376009Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.32800000000861473
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2205.06435",
+      "timestamp": "2026-12-06T08:25:51.389239Z",
+      "attempt": 1,
+      "request_count": 29
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2205.06435",
+      "timestamp": "2026-12-06T08:25:51.756620Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2022.emnlp-main.156",
+      "timestamp": "2026-12-06T08:25:51.763051Z",
+      "attempt": 1,
+      "request_count": 30
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2022.emnlp-main.156",
+      "timestamp": "2026-12-06T08:25:52.070849Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2205.11764",
+      "timestamp": "2026-12-06T08:25:52.074616Z",
+      "attempt": 1,
+      "request_count": 31
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2205.11764",
+      "timestamp": "2026-12-06T08:25:52.438465Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2022.emnlp-main.728",
+      "timestamp": "2026-12-06T08:25:52.444449Z",
+      "attempt": 1,
+      "request_count": 32
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2022.emnlp-main.728",
+      "timestamp": "2026-12-06T08:25:52.755708Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3120000000053551
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1162/tacl_a_00534",
+      "timestamp": "2026-12-06T08:25:52.762569Z",
+      "attempt": 1,
+      "request_count": 33
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1162/tacl_a_00534",
+      "timestamp": "2026-12-06T08:25:53.119447Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.35999999998603016
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2022.emnlp-main.449",
+      "timestamp": "2026-12-06T08:25:53.127637Z",
+      "attempt": 1,
+      "request_count": 34
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2022.emnlp-main.449",
+      "timestamp": "2026-12-06T08:25:53.437811Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.29699999999138527
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2205.11029",
+      "timestamp": "2026-12-06T08:25:53.441710Z",
+      "attempt": 1,
+      "request_count": 35
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2205.11029",
+      "timestamp": "2026-12-06T08:25:53.805693Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.35899999999674037
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1016/j.aiopen.2025.04.001",
+      "timestamp": "2026-12-06T08:25:53.809924Z",
+      "attempt": 1,
+      "request_count": 36
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1016/j.aiopen.2025.04.001",
+      "timestamp": "2026-12-06T08:25:54.128534Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.32800000000861473
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2022.sigdial-1.43",
+      "timestamp": "2026-12-06T08:25:54.146164Z",
+      "attempt": 1,
+      "request_count": 37
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2022.sigdial-1.43",
+      "timestamp": "2026-12-06T08:25:54.467325Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3120000000053551
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2204.04637",
+      "timestamp": "2026-12-06T08:25:54.471505Z",
+      "attempt": 1,
+      "request_count": 38
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2204.04637",
+      "timestamp": "2026-12-06T08:25:54.831319Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.35899999999674037
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/icassp43922.2022.9746796",
+      "timestamp": "2026-12-06T08:25:54.835045Z",
+      "attempt": 1,
+      "request_count": 39
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/icassp43922.2022.9746796",
+      "timestamp": "2026-12-06T08:25:55.145363Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2021.findings-emnlp.386",
+      "timestamp": "2026-12-06T08:25:55.159929Z",
+      "attempt": 1,
+      "request_count": 40
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2021.findings-emnlp.386",
+      "timestamp": "2026-12-06T08:25:55.465160Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.29699999999138527
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-3-030-88480-2_65",
+      "timestamp": "2026-12-06T08:25:55.479195Z",
+      "attempt": 1,
+      "request_count": 41
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-3-030-88480-2_65",
+      "timestamp": "2026-12-06T08:25:55.798008Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.32800000000861473
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2021.acl-long.198",
+      "timestamp": "2026-12-06T08:25:55.804823Z",
+      "attempt": 1,
+      "request_count": 42
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2021.acl-long.198",
+      "timestamp": "2026-12-06T08:25:56.114039Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2106.01093",
+      "timestamp": "2026-12-06T08:25:56.118617Z",
+      "attempt": 1,
+      "request_count": 43
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2106.01093",
+      "timestamp": "2026-12-06T08:25:56.483248Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.35899999999674037
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2021.emnlp-main.343",
+      "timestamp": "2026-12-06T08:25:56.492353Z",
+      "attempt": 1,
+      "request_count": 44
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2021.emnlp-main.343",
+      "timestamp": "2026-12-06T08:25:56.801420Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3120000000053551
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2101.09465",
+      "timestamp": "2026-12-06T08:25:56.814506Z",
+      "attempt": 1,
+      "request_count": 45
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2101.09465",
+      "timestamp": "2026-12-06T08:25:57.175458Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.35899999999674037
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2021.findings-acl.270",
+      "timestamp": "2026-12-06T08:25:57.180062Z",
+      "attempt": 1,
+      "request_count": 46
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2021.findings-acl.270",
+      "timestamp": "2026-12-06T08:25:57.497408Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2106.02282",
+      "timestamp": "2026-12-06T08:25:57.501037Z",
+      "attempt": 1,
+      "request_count": 47
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2106.02282",
+      "timestamp": "2026-12-06T08:25:57.866500Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.35999999998603016
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-3-030-88480-2_40",
+      "timestamp": "2026-12-06T08:25:57.870645Z",
+      "attempt": 1,
+      "request_count": 48
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-3-030-88480-2_40",
+      "timestamp": "2026-12-06T08:25:58.190655Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.32800000000861473
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2112.04999",
+      "timestamp": "2026-12-06T08:25:58.206035Z",
+      "attempt": 1,
+      "request_count": 49
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2112.04999",
+      "timestamp": "2026-12-06T08:25:58.566592Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.360000000015134
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2021.naacl-main.441",
+      "timestamp": "2026-12-06T08:25:58.570672Z",
+      "attempt": 1,
+      "request_count": 50
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2021.naacl-main.441",
+      "timestamp": "2026-12-06T08:25:58.877810Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3120000000053551
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2104.04689",
+      "timestamp": "2026-12-06T08:25:58.881372Z",
+      "attempt": 1,
+      "request_count": 51
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2104.04689",
+      "timestamp": "2026-12-06T08:25:59.233788Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.34399999998277053
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.3390/app12010369",
+      "timestamp": "2026-12-06T08:25:59.239489Z",
+      "attempt": 1,
+      "request_count": 52
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.3390/app12010369",
+      "timestamp": "2026-12-06T08:25:59.568639Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.32800000000861473
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2102.12671",
+      "timestamp": "2026-12-06T08:25:59.585582Z",
+      "attempt": 1,
+      "request_count": 53
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2102.12671",
+      "timestamp": "2026-12-06T08:25:59.950815Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.360000000015134
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2020.acl-main.608",
+      "timestamp": "2026-12-06T08:25:59.955163Z",
+      "attempt": 1,
+      "request_count": 54
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2020.acl-main.608",
+      "timestamp": "2026-12-06T08:26:00.268677Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2005.13485",
+      "timestamp": "2026-12-06T08:26:00.274049Z",
+      "attempt": 1,
+      "request_count": 55
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2005.13485",
+      "timestamp": "2026-12-06T08:26:00.643878Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/taslp.2020.3013392",
+      "timestamp": "2026-12-06T08:26:00.651119Z",
+      "attempt": 1,
+      "request_count": 56
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/taslp.2020.3013392",
+      "timestamp": "2026-12-06T08:26:00.964368Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3120000000053551
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.10326",
+      "timestamp": "2026-12-06T08:26:00.980299Z",
+      "attempt": 1,
+      "request_count": 57
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.10326",
+      "timestamp": "2026-12-06T08:26:01.338465Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.35899999999674037
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/icassp40776.2020.9053503",
+      "timestamp": "2026-12-06T08:26:01.340474Z",
+      "attempt": 1,
+      "request_count": 58
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/icassp40776.2020.9053503",
+      "timestamp": "2026-12-06T08:26:01.677135Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.34400000001187436
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.10321",
+      "timestamp": "2026-12-06T08:26:01.683437Z",
+      "attempt": 1,
+      "request_count": 59
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.10321",
+      "timestamp": "2026-12-06T08:26:02.051936Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.03095",
+      "timestamp": "2026-12-06T08:26:02.057875Z",
+      "attempt": 1,
+      "request_count": 60
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.03095",
+      "timestamp": "2026-12-06T08:26:02.422291Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.35899999999674037
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2020.findings-emnlp.68",
+      "timestamp": "2026-12-06T08:26:02.430712Z",
+      "attempt": 1,
+      "request_count": 61
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2020.findings-emnlp.68",
+      "timestamp": "2026-12-06T08:26:02.741875Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2004.03386",
+      "timestamp": "2026-12-06T08:26:02.746000Z",
+      "attempt": 1,
+      "request_count": 62
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2004.03386",
+      "timestamp": "2026-12-06T08:26:03.111826Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.10435",
+      "timestamp": "2026-12-06T08:26:03.115882Z",
+      "attempt": 1,
+      "request_count": 63
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.10435",
+      "timestamp": "2026-12-06T08:26:03.475501Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.35899999999674037
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1609/aaai.v34i05.6250",
+      "timestamp": "2026-12-06T08:26:03.475501Z",
+      "attempt": 1,
+      "request_count": 64
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1609/aaai.v34i05.6250",
+      "timestamp": "2026-12-06T08:26:03.827121Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.34400000001187436
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.10355",
+      "timestamp": "2026-12-06T08:26:03.833226Z",
+      "attempt": 1,
+      "request_count": 65
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.10355",
+      "timestamp": "2026-12-06T08:26:04.192120Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.360000000015134
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2020.acl-main.67",
+      "timestamp": "2026-12-06T08:26:04.196141Z",
+      "attempt": 1,
+      "request_count": 66
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2020.acl-main.67",
+      "timestamp": "2026-12-06T08:26:04.503217Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3120000000053551
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/icassp40776.2020.9054109",
+      "timestamp": "2026-12-06T08:26:04.505227Z",
+      "attempt": 1,
+      "request_count": 67
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/icassp40776.2020.9054109",
+      "timestamp": "2026-12-06T08:26:04.821336Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-3-030-60450-9_29",
+      "timestamp": "2026-12-06T08:26:04.828867Z",
+      "attempt": 1,
+      "request_count": 68
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-3-030-60450-9_29",
+      "timestamp": "2026-12-06T08:26:05.142959Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3279999999795109
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2010.07109",
+      "timestamp": "2026-12-06T08:26:05.150644Z",
+      "attempt": 1,
+      "request_count": 69
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2010.07109",
+      "timestamp": "2026-12-06T08:26:05.514339Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3590000000258442
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1609/aaai.v34i05.6515",
+      "timestamp": "2026-12-06T08:26:05.520141Z",
+      "attempt": 1,
+      "request_count": 70
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1609/aaai.v34i05.6515",
+      "timestamp": "2026-12-06T08:26:05.827694Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.2970000000204891
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2004.14693",
+      "timestamp": "2026-12-06T08:26:05.830856Z",
+      "attempt": 1,
+      "request_count": 71
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2004.14693",
+      "timestamp": "2026-12-06T08:26:06.205215Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2020.acl-main.547",
+      "timestamp": "2026-12-06T08:26:06.209233Z",
+      "attempt": 1,
+      "request_count": 72
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/2020.acl-main.547",
+      "timestamp": "2026-12-06T08:26:06.525709Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.10430",
+      "timestamp": "2026-12-06T08:26:06.531887Z",
+      "attempt": 1,
+      "request_count": 73
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.10430",
+      "timestamp": "2026-12-06T08:26:06.894961Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-3-030-60450-9_4",
+      "timestamp": "2026-12-06T08:26:06.900201Z",
+      "attempt": 1,
+      "request_count": 74
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/978-3-030-60450-9_4",
+      "timestamp": "2026-12-06T08:26:07.217155Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3120000000053551
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.09568",
+      "timestamp": "2026-12-06T08:26:07.225706Z",
+      "attempt": 1,
+      "request_count": 75
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2009.09568",
+      "timestamp": "2026-12-06T08:26:07.586769Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.35899999999674037
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2005.11640",
+      "timestamp": "2026-12-06T08:26:07.586769Z",
+      "attempt": 1,
+      "request_count": 76
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2005.11640",
+      "timestamp": "2026-12-06T08:26:07.959687Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.375
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/taslp.2019.2919872",
+      "timestamp": "2026-12-06T08:26:07.964441Z",
+      "attempt": 1,
+      "request_count": 77
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/taslp.2019.2919872",
+      "timestamp": "2026-12-06T08:26:08.292645Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.32800000000861473
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/w18-5022",
+      "timestamp": "2026-12-06T08:26:08.300288Z",
+      "attempt": 1,
+      "request_count": 78
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/w18-5022",
+      "timestamp": "2026-12-06T08:26:08.611819Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/icassp.2018.8462272",
+      "timestamp": "2026-12-06T08:26:08.615437Z",
+      "attempt": 1,
+      "request_count": 79
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/icassp.2018.8462272",
+      "timestamp": "2026-12-06T08:26:08.956285Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.34299999999348074
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/d18-1299",
+      "timestamp": "2026-12-06T08:26:08.963142Z",
+      "attempt": 1,
+      "request_count": 80
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/d18-1299",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.3129999999946449
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.1810.09587",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/C18-1107",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/d17-1234",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/e17-2032",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/d17-1260",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.21437/interspeech.2016-949",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/taslp.2015.2470597",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/w15-4641",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.18653/v1/w15-4653",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1007/s11704-015-5209-4",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/slt.2014.7078596",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/slt.2014.7078597",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.3115/v1/w14-4343",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/taslpro.2026.3705693",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2602.01274",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "budget_exceeded",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1109/taslpro.2025.3542294",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "event": "cache_hit",
+      "method": "GET",
+      "url": "https://api.crossref.org/works/10.1145/3616855.3635753",
+      "timestamp": "2026-12-06T08:26:09.274025Z",
+      "retrieved_at": "2026-12-05T08:48:19.493314Z",
+      "cache_key": "d9ef8fec96dc28a4a129c03a63652be9b6f5d903af6b1c1a87e70e0ad89baf7c"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-prehandoff-metadata",
+  "created_at": "2026-12-06T08:25:30.878154+00:00",
+  "data": [
+    {
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.1810.09587",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.18653/v1/C18-1107",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.18653/v1/d17-1234",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.18653/v1/e17-2032",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.18653/v1/d17-1260",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.21437/interspeech.2016-949",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1109/taslp.2015.2470597",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.18653/v1/w15-4641",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.18653/v1/w15-4653",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1007/s11704-015-5209-4",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1109/slt.2014.7078596",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1109/slt.2014.7078597",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.3115/v1/w14-4343",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1109/taslpro.2026.3705693",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.datacite.org/dois/10.48550/arXiv.2602.01274",
+      "reason": "request_budget_exceeded"
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1109/taslpro.2025.3542294",
+      "reason": "request_budget_exceeded"
+    }
+  ]
+}

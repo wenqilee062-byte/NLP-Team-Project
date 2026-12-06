@@ -1,0 +1,2339 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-prehandoff-metadata",
+  "created_at": "2026-12-06T08:25:30.878154+00:00",
+  "data": [
+    {
+      "paper_id": "semantic_scholar:08a3986c595dc38147edf6425641de1fe0d796b3",
+      "title": "Mobile-Env: An Evaluation Platform and Benchmark for Interactive Agents in LLM Era",
+      "external_ids": {
+        "semantic_scholar": "08a3986c595dc38147edf6425641de1fe0d796b3",
+        "corpusid": "259164957"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2023.findings-acl.87",
+      "title": "Exploring Schema Generalizability of Text-to-SQL",
+      "external_ids": {
+        "semantic_scholar": "0e5902c3e895df1b1927fa28f3cc9c5870983067",
+        "dblp": "conf/acl/LiCCZX0Z023",
+        "doi": "10.18653/v1/2023.findings-acl.87",
+        "corpusid": "259858951"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2023.findings-acl.87",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2023.findings-acl.87",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2301.04790",
+      "title": "On the Structural Generalization in Text-to-SQL",
+      "external_ids": {
+        "semantic_scholar": "1f3172d24efa88940e170e3fbcc826e86aac2246",
+        "arxiv": "2301.04790",
+        "dblp": "journals/corr/abs-2301-04790",
+        "corpusid": "255749421",
+        "arxiv_doi": "10.48550/arxiv.2301.04790"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2301.04790",
+        "titles": [
+          {
+            "title": "On the Structural Generalization in Text-to-SQL"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1109/tpami.2023.3298895",
+      "title": "A Heterogeneous Graph to Abstract Syntax Tree Framework for Text-to-SQL",
+      "external_ids": {
+        "semantic_scholar": "45806c90fe4cf9574d35814b4f85f6fac8abe167",
+        "dblp": "journals/pami/CaoCLZXZY23",
+        "doi": "10.1109/tpami.2023.3298895",
+        "corpusid": "260201484",
+        "pubmed": "37494163",
+        "openalex": "W4385281245"
+      },
+      "publisher_doi_lookup": "10.1109/tpami.2023.3298895",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1109/tpami.2023.3298895",
+      "status": "target_orcid_corroborated",
+      "matched_authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-8687-4806",
+          "authenticated-orcid": false,
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "X-LANCE Lab, Department of Computer Science and Engineering, MoE Key Lab of Artificial Intelligence, AI Institute, Shanghai Jiao Tong University, Shanghai, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.52202/075280-3419",
+      "title": "Large Language Models Are Semi-Parametric Reinforcement Learning Agents",
+      "external_ids": {
+        "semantic_scholar": "60e6e3767c36bf9e16b58b7221c5712b4d3d5293",
+        "dblp": "conf/nips/ZhangCZXZ023",
+        "arxiv": "2306.07929",
+        "doi": "10.52202/075280-3419",
+        "corpusid": "259145016"
+      },
+      "publisher_doi_lookup": "10.52202/075280-3419",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.52202/075280-3419",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2306.07929",
+        "titles": [
+          {
+            "title": "Large Language Models Are Semi-Parametric Reinforcement Learning Agents"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2310.18662",
+      "title": "ASTormer: An AST Structure-aware Transformer Decoder for Text-to-SQL",
+      "external_ids": {
+        "semantic_scholar": "901fedcff9e8c5a564d469d4fd5e8db9aed80f83",
+        "arxiv": "2310.18662",
+        "dblp": "journals/corr/abs-2310-18662",
+        "corpusid": "264590489",
+        "arxiv_doi": "10.48550/arxiv.2310.18662"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2310.18662",
+        "titles": [
+          {
+            "title": "ASTormer: An AST Structure-aware Transformer Decoder for Text-to-SQL"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2305.08144",
+      "title": "Mobile-Env: A Universal Platform for Training and Evaluation of Mobile Interaction",
+      "external_ids": {
+        "semantic_scholar": "af79cd9f424fe7305f62181f5d20d2b6b21967ea",
+        "dblp": "journals/corr/abs-2305-08144",
+        "corpusid": "258686561",
+        "arxiv_doi": "10.48550/arxiv.2305.08144",
+        "arxiv": "2305.08144"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2305.08144",
+        "titles": [
+          {
+            "title": "Mobile-Env: Building Qualified Evaluation Benchmarks for LLM-GUI Interaction"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2305.15891",
+      "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset",
+      "external_ids": {
+        "semantic_scholar": "da92d6c0e1fcc15a69c7ba89392c788f92fa8b38",
+        "dblp": "journals/corr/abs-2305-15891",
+        "arxiv": "2305.15891",
+        "corpusid": "258888071",
+        "arxiv_doi": "10.48550/arxiv.2305.15891"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2305.15891",
+        "titles": [
+          {
+            "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.3390/app13042262",
+      "title": "DIR: A Large-Scale Dialogue Rewrite Dataset for Cross-Domain Conversational Text-to-SQL",
+      "external_ids": {
+        "semantic_scholar": "dc739c1ced2fd7d73aa30396671ff20348c6feb3",
+        "doi": "10.3390/app13042262",
+        "corpusid": "256796734"
+      },
+      "publisher_doi_lookup": "10.3390/app13042262",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.3390/app13042262",
+      "status": "target_name_sjtu_corroborated",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "X-LANCE Lab, MoE Key Lab of Artificial Intelligence, AI Institute, Department of Computer Science and Engineering, Shanghai Jiao Tong University, Shanghai 200240, China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2308.13149",
+      "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "external_ids": {
+        "semantic_scholar": "f53a955ea1812fb0481504fdfd8febcb2a553a45",
+        "dblp": "journals/corr/abs-2308-13149",
+        "arxiv": "2308.13149",
+        "corpusid": "261214653",
+        "arxiv_doi": "10.48550/arxiv.2308.13149"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2308.13149",
+        "titles": [
+          {
+            "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.21437/interspeech.2023-1466",
+      "title": "How ChatGPT is Robust for Spoken Language Understanding?",
+      "external_ids": {
+        "semantic_scholar": "fc667b8705a35a637142dc1d9270326ebc952475",
+        "dblp": "conf/interspeech/LiCY23",
+        "doi": "10.21437/interspeech.2023-1466",
+        "corpusid": "260911674"
+      },
+      "publisher_doi_lookup": "10.21437/interspeech.2023-1466",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.21437/interspeech.2023-1466",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2310.17342",
+      "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+      "external_ids": {
+        "semantic_scholar": "ff3dbed244fc5f1787a9f92a6b91be27855d4adc",
+        "arxiv": "2310.17342",
+        "dblp": "conf/emnlp/ZhangCCX023",
+        "corpusid": "264491000",
+        "arxiv_doi": "10.48550/arxiv.2310.17342"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2310.17342",
+        "titles": [
+          {
+            "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2205.06435",
+      "title": "TIE: Topological Information Enhanced Structural Reading Comprehension on Web Pages",
+      "external_ids": {
+        "semantic_scholar": "11e680848c3e65a7fe64ffc10afa4003cd9c4e14",
+        "dblp": "journals/corr/abs-2205-06435",
+        "acl": "2022.naacl-main.132",
+        "arxiv": "2205.06435",
+        "corpusid": "248798649",
+        "arxiv_doi": "10.48550/arxiv.2205.06435"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2022.naacl-main.132",
+      "lookup_derived_from_acl_id": true,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2022.naacl-main.132",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2205.06435",
+        "titles": [
+          {
+            "title": "TIE: Topological Information Enhanced Structural Reading Comprehension on Web Pages"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2205.11764",
+      "title": "D4: a Chinese Dialogue Dataset for Depression-Diagnosis-Oriented Chat",
+      "external_ids": {
+        "semantic_scholar": "29a1f9942b7b7070bfced1bdb7d33142afb61ca2",
+        "dblp": "conf/emnlp/YaoSZDWCWY22",
+        "arxiv": "2205.11764",
+        "acl": "2022.emnlp-main.156",
+        "corpusid": "249017946",
+        "arxiv_doi": "10.48550/arxiv.2205.11764"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2022.emnlp-main.156",
+      "lookup_derived_from_acl_id": true,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2022.emnlp-main.156",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2205.11764",
+        "titles": [
+          {
+            "title": "D4: a Chinese Dialogue Dataset for Depression-Diagnosis-Oriented Chat"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2022.emnlp-main.728",
+      "title": "AdapterShare: Task Correlation Modeling with Adapter Differentiation",
+      "external_ids": {
+        "semantic_scholar": "3de1538acb641deeed5bd88ea6231508b7cc9944",
+        "acl": "2022.emnlp-main.728",
+        "dblp": "conf/emnlp/ChenC00L22",
+        "doi": "10.18653/v1/2022.emnlp-main.728",
+        "corpusid": "256461083"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2022.emnlp-main.728",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2022.emnlp-main.728",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1162/tacl_a_00534",
+      "title": "OPAL: Ontology-Aware Pretrained Language Model for End-to-End Task-Oriented Dialogue",
+      "external_ids": {
+        "semantic_scholar": "5db7d2b1b537fa5eea0108fac477677448531d0d",
+        "acl": "2023.tacl-1.5",
+        "dblp": "journals/corr/abs-2209-04595",
+        "arxiv": "2209.04595",
+        "doi": "10.1162/tacl_a_00534",
+        "corpusid": "252200101"
+      },
+      "publisher_doi_lookup": "10.1162/tacl_a_00534",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1162/tacl_a_00534",
+      "status": "target_name_sjtu_corroborated",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "X-LANCE Lab, Department of Computer Science and Engineering MoE Key Lab of Artificial Intelligence, AI Institute, Shanghai Jiao Tong University State Key Lab of Media Convergence Production Technology and Systems, Beijing, China. chenlusz@sjtu.edu.cn"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2205.11029",
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "external_ids": {
+        "semantic_scholar": "780d4919f861ca68825d264bccf47411772e17c0",
+        "dblp": "conf/emnlp/SunCCDZY22",
+        "arxiv": "2205.11029",
+        "acl": "2022.emnlp-main.449",
+        "corpusid": "248986378",
+        "arxiv_doi": "10.48550/arxiv.2205.11029"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2022.emnlp-main.449",
+      "lookup_derived_from_acl_id": true,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2022.emnlp-main.449",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2205.11029",
+        "titles": [
+          {
+            "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2205.12662",
+      "title": "DialogZoo: Large-Scale Dialog-Oriented Task Learning",
+      "external_ids": {
+        "semantic_scholar": "7e582b03b597d8865f6641c511c1a63b6255b821",
+        "dblp": "journals/corr/abs-2205-12662",
+        "corpusid": "249062672",
+        "arxiv_doi": "10.48550/arxiv.2205.12662",
+        "arxiv": "2205.12662",
+        "semantic_scholar_alias_1": "a6880a4c3f4b2f0a1d492d689569683ffbc03076",
+        "dblp_alias_1": "journals/aiopen/ChenMLCJLCWZDGMLFY25",
+        "doi": "10.1016/j.aiopen.2025.04.001",
+        "corpusid_alias_1": "252780014",
+        "paper_id_alias_1": "doi:10.1016/j.aiopen.2025.04.001",
+        "openalex": "W4411965829"
+      },
+      "publisher_doi_lookup": "10.1016/j.aiopen.2025.04.001",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1016/j.aiopen.2025.04.001",
+      "status": "target_orcid_corroborated",
+      "matched_authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-8687-4806",
+          "authenticated-orcid": false,
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2204.04637",
+      "title": "UniDU: Towards A Unified Generative Dialogue Understanding Framework",
+      "external_ids": {
+        "semantic_scholar": "913b800c774e9fdf1c2280b116b26ac1118de363",
+        "arxiv": "2204.04637",
+        "acl": "2022.sigdial-1.43",
+        "dblp": "conf/sigdial/ChenCCQLZL022",
+        "corpusid": "248085733",
+        "arxiv_doi": "10.48550/arxiv.2204.04637"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2022.sigdial-1.43",
+      "lookup_derived_from_acl_id": true,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2022.sigdial-1.43",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2204.04637",
+        "titles": [
+          {
+            "title": "UniDU: Towards A Unified Generative Dialogue Understanding Framework"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1109/icassp43922.2022.9746796",
+      "title": "LatticeBART: Lattice-to-Lattice Pre-Training for Speech Recognition",
+      "external_ids": {
+        "semantic_scholar": "9d7078e9de2cf6fb420f4be952c17c3bce4dd17e",
+        "dblp": "conf/icassp/DaiCZY22",
+        "doi": "10.1109/icassp43922.2022.9746796",
+        "corpusid": "249436786"
+      },
+      "publisher_doi_lookup": "10.1109/icassp43922.2022.9746796",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1109/icassp43922.2022.9746796",
+      "status": "target_name_sjtu_corroborated",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Shanghai Jiao Tong University Shanghai Jiao Tong University,X-LANCE Lab,Department of Computer Science and Engineering MoE Key Lab of Artificial Intelligence, AI Institute,Shanghai,China"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2021.findings-emnlp.386",
+      "title": "Glyph Enhanced Chinese Character Pre-Training for Lexical Sememe Prediction",
+      "external_ids": {
+        "semantic_scholar": "3424cf291603b1c9c9507746b788522ef835110d",
+        "dblp": "conf/emnlp/LyuC021",
+        "doi": "10.18653/v1/2021.findings-emnlp.386",
+        "corpusid": "244119816"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2021.findings-emnlp.386",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2021.findings-emnlp.386",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1007/978-3-030-88480-2_65",
+      "title": "Relation-Aware Multi-hop Reasoning forVisual Dialog",
+      "external_ids": {
+        "semantic_scholar": "35d7b9067ef57db46cde8251c44e95a4ee6a45de",
+        "dblp": "conf/nlpcc/ZhaoCY21",
+        "doi": "10.1007/978-3-030-88480-2_65",
+        "corpusid": "238862933"
+      },
+      "publisher_doi_lookup": "10.1007/978-3-030-88480-2_65",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1007/978-3-030-88480-2_65",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+      "external_ids": {
+        "semantic_scholar": "50db74aa7e662b640ccbf37788af62cd8af3e930",
+        "dblp": "journals/corr/abs-2106-01093",
+        "arxiv": "2106.01093",
+        "acl": "2021.acl-long.198",
+        "doi": "10.18653/v1/2021.acl-long.198",
+        "corpusid": "235293802"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2021.acl-long.198",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2021.acl-long.198",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2106.01093",
+        "titles": [
+          {
+            "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2021.emnlp-main.343",
+      "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+      "external_ids": {
+        "semantic_scholar": "54dd1600ad9e0b2d5a2899c3b7a7a403087823ae",
+        "arxiv": "2101.09465",
+        "acl": "2021.emnlp-main.343",
+        "dblp": "journals/corr/abs-2101-09465",
+        "doi": "10.18653/v1/2021.emnlp-main.343",
+        "corpusid": "231698419"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2021.emnlp-main.343",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2021.emnlp-main.343",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2101.09465",
+        "titles": [
+          {
+            "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2106.02282",
+      "title": "Decoupled Dialogue Modeling and Semantic Parsing for Multi-Turn Text-to-SQL",
+      "external_ids": {
+        "semantic_scholar": "633489316d298b0316e2e33338cd120dfe379dd0",
+        "dblp": "conf/acl/ChenCLCMWY21",
+        "arxiv": "2106.02282",
+        "acl": "2021.findings-acl.270",
+        "corpusid": "235352985",
+        "arxiv_doi": "10.48550/arxiv.2106.02282"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2021.findings-acl.270",
+      "lookup_derived_from_acl_id": true,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2021.findings-acl.270",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2106.02282",
+        "titles": [
+          {
+            "title": "Decoupled Dialogue Modeling and Semantic Parsing for Multi-Turn Text-to-SQL"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1007/978-3-030-88480-2_40",
+      "title": "Few-Shot NLU with Vector Projection Distance and Abstract Triangular CRF",
+      "external_ids": {
+        "semantic_scholar": "86fbd7630912f785d4c315727d779413fdc60989",
+        "arxiv": "2112.04999",
+        "dblp": "conf/nlpcc/ZhuCCCMY21",
+        "doi": "10.1007/978-3-030-88480-2_40",
+        "corpusid": "238862016"
+      },
+      "publisher_doi_lookup": "10.1007/978-3-030-88480-2_40",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1007/978-3-030-88480-2_40",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2112.04999",
+        "titles": [
+          {
+            "title": "Few-Shot NLU with Vector Projection Distance and Abstract Triangular CRF"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2104.04689",
+      "title": "ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser",
+      "external_ids": {
+        "semantic_scholar": "c114db5f1c38cbe6797bc74ef98072cac71f6cc6",
+        "arxiv": "2104.04689",
+        "acl": "2021.naacl-main.441",
+        "dblp": "journals/corr/abs-2104-04689",
+        "mag": "3170698273",
+        "corpusid": "233210172",
+        "arxiv_doi": "10.48550/arxiv.2104.04689"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2021.naacl-main.441",
+      "lookup_derived_from_acl_id": true,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2021.naacl-main.441",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2104.04689",
+        "titles": [
+          {
+            "title": "ShadowGNN: Graph Projection Neural Network for Text-to-SQL Parser"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.3390/app12010369",
+      "title": "Relation-Aware Graph Transformer for SQL-to-Text Generation",
+      "external_ids": {
+        "semantic_scholar": "ca1d71b52b3b81a7e1cca297f19d47f353cf3340",
+        "doi": "10.3390/app12010369",
+        "corpusid": "245728768"
+      },
+      "publisher_doi_lookup": "10.3390/app12010369",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.3390/app12010369",
+      "status": "target_name_sjtu_corroborated",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "X-LANCE Lab, MoE Key Lab of Artificial Intelligence, AI Institute, Department of Computer Science and Engineering, Shanghai Jiao Tong University, Shanghai 200240, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2102.12671",
+      "title": "LET: Linguistic Knowledge Enhanced Graph Transformer for Chinese Short Text Matching",
+      "external_ids": {
+        "semantic_scholar": "d8e8e35bf4cf8821ade2d58b34d9ae23a9b08ab2",
+        "arxiv": "2102.12671",
+        "dblp": "conf/aaai/LyuCZ021",
+        "corpusid": "232046400",
+        "arxiv_doi": "10.48550/arxiv.2102.12671"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2102.12671",
+        "titles": [
+          {
+            "title": "LET: Linguistic Knowledge Enhanced Graph Transformer for Chinese Short Text Matching"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2005.13485",
+      "title": "Unsupervised Dual Paraphrasing for Two-stage Semantic Parsing",
+      "external_ids": {
+        "semantic_scholar": "0bfb508fd350cc988e8880f37215e10f02c835cd",
+        "mag": "3034475786",
+        "acl": "2020.acl-main.608",
+        "arxiv": "2005.13485",
+        "dblp": "conf/acl/CaoZYLMZCY20",
+        "corpusid": "218900918",
+        "arxiv_doi": "10.48550/arxiv.2005.13485"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2020.acl-main.608",
+      "lookup_derived_from_acl_id": true,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2020.acl-main.608",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2005.13485",
+        "titles": [
+          {
+            "title": "Unsupervised Dual Paraphrasing for Two-stage Semantic Parsing"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1109/taslp.2020.3013392",
+      "title": "Distributed Structured Actor-Critic Reinforcement Learning for Universal Dialogue Management",
+      "external_ids": {
+        "semantic_scholar": "16c95b42de36ae0adcce10e0de5e42cce2bf2993",
+        "arxiv": "2009.10326",
+        "mag": "3046799624",
+        "dblp": "journals/corr/abs-2009-10326",
+        "doi": "10.1109/taslp.2020.3013392",
+        "corpusid": "221281669"
+      },
+      "publisher_doi_lookup": "10.1109/taslp.2020.3013392",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1109/taslp.2020.3013392",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2009.10326",
+        "titles": [
+          {
+            "title": "Distributed Structured Actor-Critic Reinforcement Learning for Universal Dialogue Management"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1109/icassp40776.2020.9053503",
+      "title": "Addressing the Polysemy Problem in Language Modeling with Attentional Multi-Sense Embeddings",
+      "external_ids": {
+        "semantic_scholar": "405e4b6cfbb9262750bf2175953b96d355fafd34",
+        "mag": "3015524320",
+        "dblp": "conf/icassp/MaJLCY20",
+        "doi": "10.1109/icassp40776.2020.9053503",
+        "corpusid": "216304849"
+      },
+      "publisher_doi_lookup": "10.1109/icassp40776.2020.9053503",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1109/icassp40776.2020.9053503",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2009.10321",
+      "title": "Deep Reinforcement Learning for On-line Dialogue State Tracking",
+      "external_ids": {
+        "semantic_scholar": "53724e2ea2820953ccd59109aeeded38a7f24456",
+        "mag": "3088989771",
+        "dblp": "journals/corr/abs-2009-10321",
+        "arxiv": "2009.10321",
+        "corpusid": "221836057",
+        "arxiv_doi": "10.48550/arxiv.2009.10321"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2009.10321",
+        "titles": [
+          {
+            "title": "Deep Reinforcement Learning for On-line Dialogue State Tracking"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2009.03095",
+      "title": "Robust Spoken Language Understanding with RL-based Value Error Recovery",
+      "external_ids": {
+        "semantic_scholar": "5443bfea6668638619ba8761b12078bb15b14504",
+        "mag": "3083012508",
+        "dblp": "journals/corr/abs-2009-03095",
+        "arxiv": "2009.03095",
+        "corpusid": "221516507",
+        "arxiv_doi": "10.48550/arxiv.2009.03095"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2009.03095",
+        "titles": [
+          {
+            "title": "Robust Spoken Language Understanding with RL-based Value Error Recovery"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2004.03386",
+      "title": "Efficient Context and Schema Fusion Networks for Multi-Domain Dialogue State Tracking",
+      "external_ids": {
+        "semantic_scholar": "5ea80372e20cae0e74f96fe14fa5b4075179dfd9",
+        "mag": "3106495716",
+        "acl": "2020.findings-emnlp.68",
+        "dblp": "journals/corr/abs-2004-03386",
+        "arxiv": "2004.03386",
+        "corpusid": "215238689",
+        "arxiv_doi": "10.48550/arxiv.2004.03386"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2020.findings-emnlp.68",
+      "lookup_derived_from_acl_id": true,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2020.findings-emnlp.68",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2004.03386",
+        "titles": [
+          {
+            "title": "Efficient Context and Schema Fusion Networks for Multi-Domain Dialogue State Tracking"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2009.10435",
+      "title": "CREDIT: Coarse-to-Fine Sequence Generation for Dialogue State Tracking",
+      "external_ids": {
+        "semantic_scholar": "69b6d2b98a695abc1ab2ff3741a14ebbc8a48192",
+        "mag": "3088415854",
+        "arxiv": "2009.10435",
+        "dblp": "journals/corr/abs-2009-10435",
+        "corpusid": "221836685",
+        "arxiv_doi": "10.48550/arxiv.2009.10435"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2009.10435",
+        "titles": [
+          {
+            "title": "CREDIT: Coarse-to-Fine Sequence Generation for Dialogue State Tracking"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+      "external_ids": {
+        "semantic_scholar": "713a4babdac190abb2fba619e449105b7f6f0fed",
+        "mag": "2998228050",
+        "dblp": "conf/aaai/0002LWZT020",
+        "doi": "10.1609/aaai.v34i05.6250",
+        "corpusid": "213466962"
+      },
+      "publisher_doi_lookup": "10.1609/aaai.v34i05.6250",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1609/aaai.v34i05.6250",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2009.10355",
+      "title": "Structured Hierarchical Dialogue Policy with Graph Neural Networks",
+      "external_ids": {
+        "semantic_scholar": "8913e3ba5efb3bbd3b7fd67ef40195381201eb95",
+        "arxiv": "2009.10355",
+        "dblp": "journals/corr/abs-2009-10355",
+        "mag": "3088963376",
+        "corpusid": "221836412",
+        "arxiv_doi": "10.48550/arxiv.2009.10355"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2009.10355",
+        "titles": [
+          {
+            "title": "Structured Hierarchical Dialogue Policy with Graph Neural Networks"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2020.acl-main.67",
+      "title": "Line Graph Enhanced AMR-to-Text Generation with Mix-Order Graph Attention Networks",
+      "external_ids": {
+        "semantic_scholar": "894db7570ed652673a18248375714aaa839a5434",
+        "acl": "2020.acl-main.67",
+        "mag": "3035521632",
+        "dblp": "conf/acl/ZhaoCCCZY20",
+        "doi": "10.18653/v1/2020.acl-main.67",
+        "corpusid": "220047360"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2020.acl-main.67",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2020.acl-main.67",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1109/icassp40776.2020.9054109",
+      "title": "Neural Lattice Search for Speech Recognition",
+      "external_ids": {
+        "semantic_scholar": "8a586a593d0e8802758f81e3e41edcf7f5ead0f8",
+        "mag": "3015723703",
+        "dblp": "conf/icassp/MaLLCY20",
+        "doi": "10.1109/icassp40776.2020.9054109",
+        "corpusid": "216273886"
+      },
+      "publisher_doi_lookup": "10.1109/icassp40776.2020.9054109",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1109/icassp40776.2020.9054109",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1007/978-3-030-60450-9_29",
+      "title": "An Investigation on Different Underlying Quantization Schemes for Pre-trained Language Models",
+      "external_ids": {
+        "semantic_scholar": "9169f9afdd42aaa60e34f57ff89c882a50e71229",
+        "dblp": "conf/nlpcc/ZhaoLCLMY20",
+        "mag": "3091912781",
+        "arxiv": "2010.07109",
+        "doi": "10.1007/978-3-030-60450-9_29",
+        "corpusid": "222214187"
+      },
+      "publisher_doi_lookup": "10.1007/978-3-030-60450-9_29",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1007/978-3-030-60450-9_29",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2010.07109",
+        "titles": [
+          {
+            "title": "An Investigation on Different Underlying Quantization Schemes for Pre-trained Language Models"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1609/aaai.v34i05.6515",
+      "title": "Semi-Supervised Text Simplification with Back-Translation and Asymmetric Denoising Autoencoders",
+      "external_ids": {
+        "semantic_scholar": "a188bedd23e5972f0db50d14c0270e9801a597ec",
+        "dblp": "conf/aaai/ZhaoCCY20",
+        "mag": "3021689855",
+        "arxiv": "2004.14693",
+        "doi": "10.1609/aaai.v34i05.6515",
+        "corpusid": "214132380"
+      },
+      "publisher_doi_lookup": "10.1609/aaai.v34i05.6515",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1609/aaai.v34i05.6515",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": {
+        "doi": "10.48550/arxiv.2004.14693",
+        "titles": [
+          {
+            "title": "Semi-Supervised Text Simplification with Back-Translation and Asymmetric Denoising Autoencoders"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2020.acl-main.547",
+      "title": "Neural Graph Matching Networks for Chinese Short Text Matching",
+      "external_ids": {
+        "semantic_scholar": "a962bbddb77d0dbcf5da45b90bce96c1551f22fb",
+        "dblp": "conf/acl/ChenZLJCZY20",
+        "mag": "3035490055",
+        "acl": "2020.acl-main.547",
+        "doi": "10.18653/v1/2020.acl-main.547",
+        "corpusid": "220045829"
+      },
+      "publisher_doi_lookup": "10.18653/v1/2020.acl-main.547",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/2020.acl-main.547",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2009.10430",
+      "title": "Dual Learning for Dialogue State Tracking",
+      "external_ids": {
+        "semantic_scholar": "bec08aefecfd23d47a180be73e19d895dba431d3",
+        "mag": "3088505551",
+        "arxiv": "2009.10430",
+        "dblp": "journals/corr/abs-2009-10430",
+        "corpusid": "221836238",
+        "arxiv_doi": "10.48550/arxiv.2009.10430"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2009.10430",
+        "titles": [
+          {
+            "title": "Dual Learning for Dialogue State Tracking"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1007/978-3-030-60450-9_4",
+      "title": "Memory Attention Neural Network for Multi-domain Dialogue State Tracking",
+      "external_ids": {
+        "semantic_scholar": "c445e4f5fc7544a4093b92b40694042c93c4c147",
+        "dblp": "conf/nlpcc/XuCCZY20",
+        "mag": "3091799245",
+        "doi": "10.1007/978-3-030-60450-9_4",
+        "corpusid": "222211299"
+      },
+      "publisher_doi_lookup": "10.1007/978-3-030-60450-9_4",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1007/978-3-030-60450-9_4",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2009.09568",
+      "title": "Vector Projection Network for Few-shot Slot Tagging in Natural Language Understanding",
+      "external_ids": {
+        "semantic_scholar": "cfcd464e0caed244c9fa916355bbef43b7f9b818",
+        "dblp": "journals/corr/abs-2009-09568",
+        "arxiv": "2009.09568",
+        "mag": "3087547404",
+        "corpusid": "221818738",
+        "arxiv_doi": "10.48550/arxiv.2009.09568"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2009.09568",
+        "titles": [
+          {
+            "title": "Vector Projection Network for Few-shot Slot Tagging in Natural Language Understanding"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "arxiv:2005.11640",
+      "title": "Jointly Encoding Word Confusion Network and Dialogue Context with BERT for Spoken Language Understanding",
+      "external_ids": {
+        "semantic_scholar": "f059c27d171649512c3a7c27a38833f80c61e5f1",
+        "mag": "3095711142",
+        "arxiv": "2005.11640",
+        "dblp": "conf/interspeech/LiuZZC0020",
+        "corpusid": "218869853",
+        "arxiv_doi": "10.48550/arxiv.2005.11640"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": {
+        "doi": "10.48550/arxiv.2005.11640",
+        "titles": [
+          {
+            "title": "Jointly Encoding Word Confusion Network and Dialogue Context with BERT for Spoken Language Understanding"
+          }
+        ],
+        "target_named_creators": [
+          {
+            "name": "Chen, Lu",
+            "nameType": "Personal",
+            "givenName": "Lu",
+            "familyName": "Chen",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "limitation": "Repository-deposited author metadata; name match alone does not settle identity."
+      },
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1109/taslp.2019.2919872",
+      "title": "AgentGraph: Toward Universal Dialogue Management With Structured Deep Reinforcement Learning",
+      "external_ids": {
+        "semantic_scholar": "669a3acb96562533da978c2ad54799eaa21b3193",
+        "arxiv": "1905.11259",
+        "dblp": "journals/corr/abs-1905-11259",
+        "mag": "2946824041",
+        "doi": "10.1109/taslp.2019.2919872",
+        "corpusid": "166228346",
+        "openalex": "W2946824041"
+      },
+      "publisher_doi_lookup": "10.1109/taslp.2019.2919872",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1109/taslp.2019.2919872",
+      "status": "target_orcid_corroborated",
+      "matched_authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-8687-4806",
+          "authenticated-orcid": false,
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/w18-5022",
+      "title": "Cost-Sensitive Active Learning for Dialogue State Tracking",
+      "external_ids": {
+        "semantic_scholar": "043e5b35fd19aed8eead0f60c5899b1a36a94b56",
+        "mag": "2888868336",
+        "dblp": "conf/sigdial/XieCRCY18",
+        "acl": "W18-5022",
+        "doi": "10.18653/v1/w18-5022",
+        "corpusid": "51918710"
+      },
+      "publisher_doi_lookup": "10.18653/v1/w18-5022",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/w18-5022",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1109/icassp.2018.8462272",
+      "title": "Policy Adaptation for Deep Reinforcement Learning-Based Dialogue Management",
+      "external_ids": {
+        "semantic_scholar": "67aea7cde8cf7fa01a0cadc536b0200c5d44c29d",
+        "dblp": "conf/icassp/ChenCCTGY18",
+        "mag": "2892176966",
+        "doi": "10.1109/icassp.2018.8462272",
+        "corpusid": "52284362"
+      },
+      "publisher_doi_lookup": "10.1109/icassp.2018.8462272",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1109/icassp.2018.8462272",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "title": "Towards Universal Dialogue State Tracking",
+      "external_ids": {
+        "semantic_scholar": "92aec98baa6ad60dd137f28b14fbb3aede32c739",
+        "dblp": "conf/emnlp/RenXCY18",
+        "acl": "D18-1299",
+        "mag": "2951506799",
+        "arxiv": "1810.09587",
+        "doi": "10.18653/v1/d18-1299",
+        "corpusid": "53035038"
+      },
+      "publisher_doi_lookup": "10.18653/v1/d18-1299",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/d18-1299",
+      "status": "publisher_name_only",
+      "matched_authors": [
+        {
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "semantic_scholar:9cc0f0311aa1dc009281f0481bf655cf7eae3c54",
+      "title": "Structured Dialogue Policy with Graph Neural Networks",
+      "external_ids": {
+        "semantic_scholar": "9cc0f0311aa1dc009281f0481bf655cf7eae3c54",
+        "dblp": "conf/coling/ChenTLY18",
+        "mag": "2882101086",
+        "acl": "C18-1107",
+        "corpusid": "52012539"
+      },
+      "publisher_doi_lookup": "10.18653/v1/C18-1107",
+      "lookup_derived_from_acl_id": true,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/C18-1107",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/d17-1234",
+      "title": "Affordable On-line Dialogue Policy Learning",
+      "external_ids": {
+        "semantic_scholar": "104f9b2cf5bab0537fe61bbfff4e4a849b18a112",
+        "dblp": "conf/emnlp/ChangYCZY17",
+        "acl": "D17-1234",
+        "mag": "2759567155",
+        "doi": "10.18653/v1/d17-1234",
+        "corpusid": "1156825"
+      },
+      "publisher_doi_lookup": "10.18653/v1/d17-1234",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/d17-1234",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/e17-2032",
+      "title": "On-line Dialogue Policy Learning with Companion Teaching",
+      "external_ids": {
+        "semantic_scholar": "6a659ee6b6f2a85dfd0bf58ac7530db8ab94c57a",
+        "acl": "E17-2032",
+        "dblp": "conf/eacl/ChenYCYZY17",
+        "mag": "2740191615",
+        "doi": "10.18653/v1/e17-2032",
+        "corpusid": "6848450"
+      },
+      "publisher_doi_lookup": "10.18653/v1/e17-2032",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/e17-2032",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/d17-1260",
+      "title": "Agent-Aware Dropout DQN for Safe and Efficient On-line Dialogue Policy Learning",
+      "external_ids": {
+        "semantic_scholar": "8295624ea9923dcef0802d185676638ed2efe6c6",
+        "dblp": "conf/emnlp/ChenZCYY17",
+        "acl": "D17-1260",
+        "mag": "2759104452",
+        "doi": "10.18653/v1/d17-1260",
+        "corpusid": "7972126"
+      },
+      "publisher_doi_lookup": "10.18653/v1/d17-1260",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/d17-1260",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "semantic_scholar:477bc73a8a0a22158081b095437e49bcd108b10b",
+      "title": "統計的対話管理のための進化する対話状態追跡【Powered by NICT】",
+      "external_ids": {
+        "semantic_scholar": "477bc73a8a0a22158081b095437e49bcd108b10b",
+        "mag": "2751159381",
+        "corpusid": "186681845"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.21437/interspeech.2016-949",
+      "title": "Hybrid Dialogue State Tracking for Real World Human-to-Human Dialogues",
+      "external_ids": {
+        "semantic_scholar": "9a8d521fd1d3f291468abafbd81eb5b4c6871326",
+        "dblp": "conf/interspeech/SunZCYWY16",
+        "mag": "2511044633",
+        "doi": "10.21437/interspeech.2016-949",
+        "corpusid": "556395"
+      },
+      "publisher_doi_lookup": "10.21437/interspeech.2016-949",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.21437/interspeech.2016-949",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1109/taslp.2015.2470597",
+      "title": "Constrained Markov Bayesian Polynomial for Efficient Dialogue State Tracking",
+      "external_ids": {
+        "semantic_scholar": "0a054c3a1e394487457a690caa3a3c045e95ea34",
+        "mag": "1604102475",
+        "dblp": "journals/taslp/YuSCZ15",
+        "doi": "10.1109/taslp.2015.2470597",
+        "corpusid": "13975720"
+      },
+      "publisher_doi_lookup": "10.1109/taslp.2015.2470597",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1109/taslp.2015.2470597",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/w15-4641",
+      "title": "Recurrent Polynomial Network for Dialogue State Tracking with Mismatched Semantic Parsers",
+      "external_ids": {
+        "semantic_scholar": "a185f4e288dade76e89436b52ae2f4d793b5ba55",
+        "acl": "W15-4641",
+        "mag": "2251937901",
+        "dblp": "conf/sigdial/XieSZCY15",
+        "doi": "10.18653/v1/w15-4641",
+        "corpusid": "2824660"
+      },
+      "publisher_doi_lookup": "10.18653/v1/w15-4641",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/w15-4641",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.18653/v1/w15-4653",
+      "title": "Hyper-parameter Optimisation of Gaussian Process Reinforcement Learning for Statistical Dialogue Management",
+      "external_ids": {
+        "semantic_scholar": "b94cb444cf34b9f4aa725c10addfb3bbfceda90f",
+        "dblp": "conf/sigdial/ChenSG15",
+        "acl": "W15-4653",
+        "mag": "2251221343",
+        "doi": "10.18653/v1/w15-4653",
+        "corpusid": "2109507"
+      },
+      "publisher_doi_lookup": "10.18653/v1/w15-4653",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.18653/v1/w15-4653",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1007/s11704-015-5209-4",
+      "title": "Evolvable dialogue state tracking for statistical dialogue management",
+      "external_ids": {
+        "semantic_scholar": "cd9f304dcac64c105259b0dc7de2b8334ea7a6c7",
+        "mag": "2286478544",
+        "dblp": "journals/fcsc/YuCSXZ16",
+        "doi": "10.1007/s11704-015-5209-4",
+        "corpusid": "3402565"
+      },
+      "publisher_doi_lookup": "10.1007/s11704-015-5209-4",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1007/s11704-015-5209-4",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1109/slt.2014.7078596",
+      "title": "A generalized rule based tracker for dialogue state tracking",
+      "external_ids": {
+        "semantic_scholar": "141c5952fcc61d96af6ef03db3a26da8bcc05c4d",
+        "dblp": "conf/slt/SunCZY14",
+        "mag": "1986362700",
+        "doi": "10.1109/slt.2014.7078596",
+        "corpusid": "6355073"
+      },
+      "publisher_doi_lookup": "10.1109/slt.2014.7078596",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1109/slt.2014.7078596",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1109/slt.2014.7078597",
+      "title": "Semantic parser enhancement for dialogue domain extension with little data",
+      "external_ids": {
+        "semantic_scholar": "3d8af11c3ac45f697a35770cec17f4505df96fad",
+        "mag": "2044704181",
+        "dblp": "conf/slt/ZhuCSZY14",
+        "doi": "10.1109/slt.2014.7078597",
+        "corpusid": "11667126"
+      },
+      "publisher_doi_lookup": "10.1109/slt.2014.7078597",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1109/slt.2014.7078597",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "semantic_scholar:ae84d99d4eac9113804123c94c748cec1b13a7fe",
+      "title": "Dialogue state tracking in statistical dialogue management (音声) -- (第16回音声言語シンポジウム)",
+      "external_ids": {
+        "semantic_scholar": "ae84d99d4eac9113804123c94c748cec1b13a7fe",
+        "mag": "575762845",
+        "corpusid": "61591853"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "semantic_scholar:c5e62115ba93b5042b0db1eb6eeb5561cee42cee",
+      "title": "Cognitive Technology in Task-Oriented Dialogue Systems – Concepts , Advances and Future",
+      "external_ids": {
+        "semantic_scholar": "c5e62115ba93b5042b0db1eb6eeb5561cee42cee",
+        "corpusid": "16374757"
+      },
+      "publisher_doi_lookup": null,
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": null,
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.3115/v1/w14-4343",
+      "title": "The SJTU System for Dialog State Tracking Challenge 2",
+      "external_ids": {
+        "semantic_scholar": "f56f21818fe8dd91352e14b612df40b15f177d38",
+        "acl": "W14-4343",
+        "dblp": "conf/sigdial/SunCZY14",
+        "mag": "2250456405",
+        "doi": "10.3115/v1/w14-4343",
+        "corpusid": "2502837"
+      },
+      "publisher_doi_lookup": "10.3115/v1/w14-4343",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.3115/v1/w14-4343",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1109/taslpro.2026.3705693",
+      "title": "Pacer: Blockwise Pre-Verification for Speculative Decoding With Adaptive Length",
+      "external_ids": {
+        "openalex": "W7165518657",
+        "doi": "10.1109/taslpro.2026.3705693",
+        "arxiv": "2602.01274"
+      },
+      "publisher_doi_lookup": "10.1109/taslpro.2026.3705693",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1109/taslpro.2026.3705693",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1109/taslpro.2025.3542294",
+      "title": "EveMRC: Two-Stage Bidirectional Evidence Modeling for Multi-Choice Machine Reading Comprehension",
+      "external_ids": {
+        "openalex": "W4407575001",
+        "doi": "10.1109/taslpro.2025.3542294"
+      },
+      "publisher_doi_lookup": "10.1109/taslpro.2025.3542294",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1109/taslpro.2025.3542294",
+      "status": "publisher_unavailable",
+      "matched_authors": [],
+      "datacite": null,
+      "human_reviewed": false
+    },
+    {
+      "paper_id": "doi:10.1145/3616855.3635753",
+      "title": "Hierarchical Multimodal Pre-training for Visually Rich Webpage Understanding",
+      "external_ids": {
+        "openalex": "W4392384696",
+        "doi": "10.1145/3616855.3635753",
+        "arxiv": "2402.18262"
+      },
+      "publisher_doi_lookup": "10.1145/3616855.3635753",
+      "lookup_derived_from_acl_id": false,
+      "crossref_url": "https://api.crossref.org/works/10.1145/3616855.3635753",
+      "status": "target_orcid_corroborated",
+      "matched_authors": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-8687-4806",
+          "authenticated-orcid": false,
+          "given": "Lu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "X-LANCE lab, Shanghai Jiao Tong University, Shanghai, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "limitation": "Name-only matches do not resolve a homonym; affiliation/ORCID are publication-specific corroboration, not a manual gold label.",
+      "datacite": null,
+      "human_reviewed": false
+    }
+  ]
+}

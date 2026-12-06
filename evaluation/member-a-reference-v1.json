@@ -1,0 +1,1564 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_reference_preparation",
+  "reference_version": "v1",
+  "created_at": "2026-12-06T08:34:58.709384+00:00",
+  "source_run_id": "20261206-enriched",
+  "input_sha256": {
+    "data/20261206-enriched/scholar.json": "6d66047a2ba5f91efb8f913f58d2e01618828ccde0756305c3f92fd9c3485b7e",
+    "data/20261206-enriched/representative_papers.json": "602fb99cfb6a7919dc9eb60c08e3953038780a8d513c3aedefb6c4e47b7d7904",
+    "data/20261206-enriched/citing_papers.json": "53bce4a011ed8cba44854d2f2acff0078c02a70a802f87b1a3ac5387896130f3",
+    "data/20261206-enriched/manifest.json": "8e2b6ae7e67bb2c217a692b1d7b0cfbe6995d66729aede5e82d0ab263a09a2c5",
+    "data/20261206-prehandoff-metadata/manifest.json": "127dccbebe0b299bb726459961f19c95ab8496b58775277b826ed4f4ab296538",
+    "data/20261206-prehandoff-metadata/abstract_supplements.json": "cfaede716be3dbb68700deefc2181209a76773be65b00a47daecdb49125bb611",
+    "data/20261206-prehandoff-metadata/publication_checks.json": "30f291a5b3e4fb71064d600de91703e8a2b9990f68dffd45dde0fe2c411dbae0",
+    "data/20261205-enhanced/source_snapshots.json": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+    "data/20261206-enriched/source_snapshots.json": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+    "data/20261206-prehandoff-metadata/source_snapshots.json": "3dbca46b83aaefd8db5499d62cd8a10512a363c51f2d6bd112a6318f446305fc",
+    "data/20261206-prehandoff-metadata/openalex_batch.json": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e"
+  },
+  "human_reviewed": false,
+  "gold_status": "all_pending",
+  "split_status": "proposed_not_locked",
+  "holdout_tuning_prohibited_after_lock": true,
+  "independent_test_set_claimed": false,
+  "source_metadata_already_seen": true,
+  "target_papers_are_development_anchors": true,
+  "sampling": "Purposive difficulty/coverage sample, not random population sampling; metadata was inspected while preparing it.",
+  "label_guidance": {
+    "identity": "same_person / mixed_or_different / insufficient_evidence; scope and profile completeness separately explained",
+    "direct_relation": "direct_reference / no_direct_reference / insufficient_evidence",
+    "deduplication": "same_work_family and same_relation are separate nullable human fields; record version evidence",
+    "date_order": "later / same_or_later / earlier / insufficient_precision; specify version pair",
+    "publication_scope": "paper / chapter / book / proceedings / other / insufficient_evidence"
+  },
+  "cases": [
+    {
+      "case_id": "identity-01",
+      "task": "identity",
+      "question": "Does independently checked evidence connect this ORCID to the intended scholar?",
+      "objects": [
+        {
+          "author_id": "local:chen-lu-sjtu",
+          "name": "Lu Chen",
+          "institution": "Shanghai Jiao Tong University",
+          "identifier_family": "orcid"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/scholar.json",
+          "json_pointer": "/data"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0005"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0006"
+        }
+      ],
+      "system_current": {
+        "identity_status": "verified",
+        "identity_notes": [
+          "OpenAlex assigns the two verified anchor authorships to conflicting author IDs; their profile ORCIDs are not accepted automatically.",
+          "Public ORCID employments are empty or unavailable; no ORCID employment verification is claimed.",
+          "Crossref authenticated-orcid=false; publisher-linked ORCID is not an authenticated ORCID assertion.",
+          "Identity linked through one publisher author entry and shared DOI 10.1145/3616855.3635753; this does not validate every work in an external author profile or prove current employment.",
+          "The candidate S2 author profile was checked against the exact DOI and target authorship of both anchors after singleton lookup failures; profile completeness is not assumed."
+        ],
+        "identifiers": {},
+        "orcid": "0000-0001-8687-4806"
+      },
+      "leakage_keys": [
+        "identity:chen-lu"
+      ],
+      "known_development_seed": true,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-b88dd6471776",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "identity-02",
+      "task": "identity",
+      "question": "Do the two candidate OpenAlex author IDs contain mixed identities or one verified author?",
+      "objects": [
+        {
+          "author_id": "local:chen-lu-sjtu",
+          "name": "Lu Chen",
+          "institution": "Shanghai Jiao Tong University",
+          "identifier_family": "openalex"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/scholar.json",
+          "json_pointer": "/data"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0001"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0003"
+        }
+      ],
+      "system_current": {
+        "identity_status": "verified",
+        "identity_notes": [
+          "OpenAlex assigns the two verified anchor authorships to conflicting author IDs; their profile ORCIDs are not accepted automatically.",
+          "Public ORCID employments are empty or unavailable; no ORCID employment verification is claimed.",
+          "Crossref authenticated-orcid=false; publisher-linked ORCID is not an authenticated ORCID assertion.",
+          "Identity linked through one publisher author entry and shared DOI 10.1145/3616855.3635753; this does not validate every work in an external author profile or prove current employment.",
+          "The candidate S2 author profile was checked against the exact DOI and target authorship of both anchors after singleton lookup failures; profile completeness is not assumed."
+        ],
+        "identifiers": {
+          "openalex_candidate_1": "A5100605099",
+          "openalex_candidate_2": "A5101471992"
+        }
+      },
+      "leakage_keys": [
+        "identity:chen-lu"
+      ],
+      "known_development_seed": true,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-b88dd6471776",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "identity-03",
+      "task": "identity",
+      "question": "Does this author profile match the target's exact DOI authorship; is completeness independently established?",
+      "objects": [
+        {
+          "author_id": "local:chen-lu-sjtu",
+          "name": "Lu Chen",
+          "institution": "Shanghai Jiao Tong University",
+          "identifier_family": "semantic_scholar"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/scholar.json",
+          "json_pointer": "/data"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0004"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0008"
+        }
+      ],
+      "system_current": {
+        "identity_status": "verified",
+        "identity_notes": [
+          "OpenAlex assigns the two verified anchor authorships to conflicting author IDs; their profile ORCIDs are not accepted automatically.",
+          "Public ORCID employments are empty or unavailable; no ORCID employment verification is claimed.",
+          "Crossref authenticated-orcid=false; publisher-linked ORCID is not an authenticated ORCID assertion.",
+          "Identity linked through one publisher author entry and shared DOI 10.1145/3616855.3635753; this does not validate every work in an external author profile or prove current employment.",
+          "The candidate S2 author profile was checked against the exact DOI and target authorship of both anchors after singleton lookup failures; profile completeness is not assumed."
+        ],
+        "identifiers": {
+          "semantic_scholar": "1390833791"
+        }
+      },
+      "leakage_keys": [
+        "identity:chen-lu"
+      ],
+      "known_development_seed": true,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-b88dd6471776",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "direct_relation-01",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.3390/bdcc10080258",
+          "paper_id": "doi:10.3390/bdcc10080258",
+          "title": "A Governed NL-to-SQL Architecture for Reliable Clinical Data Querying and Outpatient Schedule Monitoring"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.acl-long.198/0"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0018/response/data/13/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/23"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/results/23"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/45"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/102"
+        }
+      ],
+      "system_current": {
+        "relation_status": "database_confirmed",
+        "chronological_order": "later"
+      },
+      "leakage_keys": [
+        "work-group-1e469775c6b7"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-cfe95d3d2924",
+      "proposed_split": "holdout_candidate"
+    },
+    {
+      "case_id": "direct_relation-02",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1145/3847445.3847476",
+          "paper_id": "doi:10.1145/3847445.3847476",
+          "title": "SCORE-SQL: Semantic Alignment and Continuous Relational Reasoning for Text-to-SQL"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.acl-long.198/10"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0018/response/data/17/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/25"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/results/25"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/47"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/104"
+        }
+      ],
+      "system_current": {
+        "relation_status": "database_confirmed",
+        "chronological_order": "later"
+      },
+      "leakage_keys": [
+        "work-group-7bb983f2a427"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-e0bac20c7e60",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "direct_relation-03",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.5210/dad.2025.305",
+          "paper_id": "doi:10.5210/dad.2025.305",
+          "title": "Prior Lessons of Incremental Dialogue and Robot Action Management for the Age of Language Models"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~1d18-1299/0"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0022/response/data/3/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/4"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/results/4"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/31"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/88"
+        }
+      ],
+      "system_current": {
+        "relation_status": "database_confirmed",
+        "chronological_order": "later"
+      },
+      "leakage_keys": [
+        "work-group-42258984739a"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-8f5c74b9845d",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "direct_relation-04",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "openalex:W1581565558",
+          "paper_id": "openalex:W1581565558",
+          "title": "STATEGEN/STATENET: A METHODOLOGY TO ASSESS LOCAL-AREA ROUTING ALTERNATIVES"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~1d18-1299/35"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0023/response/results/4"
+        }
+      ],
+      "system_current": {
+        "relation_status": "needs_verification",
+        "chronological_order": "earlier"
+      },
+      "leakage_keys": [
+        "work-group-537c03219a3e"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-7d90fc845c9e",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "direct_relation-05",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+          "citing_id": "doi:10.1109/ictai66417.2025.00172",
+          "paper_id": "doi:10.1109/ictai66417.2025.00172",
+          "title": "Comparison of E2E and Pipeline Conversational Architectures for Production Line Rebalancing"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.1609~1aaai.v34i05.6250/0"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0026/response/data/1/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/20"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/results/20"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/43"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/100"
+        }
+      ],
+      "system_current": {
+        "relation_status": "database_confirmed",
+        "chronological_order": "later"
+      },
+      "leakage_keys": [
+        "work-group-9807f94a71ce"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-0d6f77ccf031",
+      "proposed_split": "holdout_candidate"
+    },
+    {
+      "case_id": "direct_relation-06",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+          "citing_id": "arxiv:1910.03544",
+          "paper_id": "arxiv:1910.03544",
+          "title": "Find or Classify? Dual Strategy for Slot-Value Predictions on Multi-Domain Dialog State Tracking"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.1609~1aaai.v34i05.6250/26"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0025/response/results/10"
+        }
+      ],
+      "system_current": {
+        "relation_status": "needs_verification",
+        "chronological_order": "earlier"
+      },
+      "leakage_keys": [
+        "work-group-2f57273ede3e"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-badf089f3308",
+      "proposed_split": "holdout_candidate"
+    },
+    {
+      "case_id": "direct_relation-07",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.1609/aaai.v40i40.40672",
+          "paper_id": "doi:10.1609/aaai.v40i40.40672",
+          "title": "AutoLink: Autonomous Schema Exploration and Expansion for Scalable Schema Linking in Text-to-SQL at Scale"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.naacl-main.441/0"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0028/response/results/18"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/3/response/results/7"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/114"
+        }
+      ],
+      "system_current": {
+        "relation_status": "database_confirmed",
+        "chronological_order": "later"
+      },
+      "leakage_keys": [
+        "work-group-06126fff6ff1"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-c5fb1a841ef5",
+      "proposed_split": "holdout_candidate"
+    },
+    {
+      "case_id": "direct_relation-08",
+      "task": "direct_relation",
+      "question": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.18653/v1/2021.findings-acl.270",
+          "paper_id": "doi:10.18653/v1/2021.findings-acl.270",
+          "title": "Decoupled Dialogue Modeling and Semantic Parsing for Multi-Turn Text-to-SQL"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.naacl-main.441/5"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0007/response/results/25"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0008/response/results/25"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0028/response/results/19"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/batches/1/response/results/5"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/results/33"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/0/response/results/21"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/3/response/results/24"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/131"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/21"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+          "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.18653~1v1~12021.findings-acl.270/message"
+        }
+      ],
+      "system_current": {
+        "relation_status": "database_confirmed",
+        "chronological_order": "same_year_order_unknown"
+      },
+      "leakage_keys": [
+        "work-group-3e46d0d79084"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-990441d422cc",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "deduplication-01",
+      "task": "deduplication",
+      "question": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "arxiv:2208.13629",
+          "paper_id": "arxiv:2208.13629",
+          "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions"
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "arxiv:2208.13629",
+          "paper_id": "arxiv:2208.13629",
+          "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.acl-long.198/4"
+        },
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.naacl-main.441/4"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0017/response/results/15"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0028/response/results/3"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0030/response/results/3"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/16"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/73"
+        }
+      ],
+      "system_current": {
+        "explicit_shared_id_group": "work-group-196f1f6a89f1",
+        "different_citing_ids": false,
+        "cross_target": true,
+        "multiple_publisher_dois": false
+      },
+      "leakage_keys": [
+        "work-group-196f1f6a89f1"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-decd90afb525",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "deduplication-02",
+      "task": "deduplication",
+      "question": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1002/hpm.70106",
+          "paper_id": "doi:10.1002/hpm.70106",
+          "title": "Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry"
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.1002/hpm.70106",
+          "paper_id": "doi:10.1002/hpm.70106",
+          "title": "Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.acl-long.198/9"
+        },
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.naacl-main.441/7"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0018/response/data/14/citingPaper"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0029/response/data/0/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/7"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/results/7"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/33"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/90"
+        }
+      ],
+      "system_current": {
+        "explicit_shared_id_group": "work-group-b9d9024fce32",
+        "different_citing_ids": false,
+        "cross_target": true,
+        "multiple_publisher_dois": false
+      },
+      "leakage_keys": [
+        "work-group-b9d9024fce32"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-9d3e0ec397db",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "deduplication-03",
+      "task": "deduplication",
+      "question": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+          "paper_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+          "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought"
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+          "paper_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+          "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.acl-long.198/22"
+        },
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.naacl-main.441/21"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0007/response/results/11"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0008/response/results/11"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0017/response/results/17"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0028/response/results/5"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/0/response/results/2"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/2"
+        }
+      ],
+      "system_current": {
+        "explicit_shared_id_group": "work-group-3075a5652d10",
+        "different_citing_ids": false,
+        "cross_target": true,
+        "multiple_publisher_dois": false
+      },
+      "leakage_keys": [
+        "work-group-3075a5652d10"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-61399337baec",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "deduplication-04",
+      "task": "deduplication",
+      "question": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1609/aaai.v37i11.26536",
+          "paper_id": "doi:10.1609/aaai.v37i11.26536",
+          "title": "Graphix-T5: Mixing Pre-trained Transformers with Graph-Aware Layers for Text-to-SQL Parsing"
+        },
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.1609/aaai.v37i11.26536",
+          "paper_id": "doi:10.1609/aaai.v37i11.26536",
+          "title": "Graphix-T5: Mixing Pre-trained Transformers with Graph-Aware Layers for Text-to-SQL Parsing"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.acl-long.198/31"
+        },
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.naacl-main.441/16"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0017/response/results/11"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0028/response/results/2"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0030/response/results/2"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/3/response/results/3"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/110"
+        }
+      ],
+      "system_current": {
+        "explicit_shared_id_group": "work-group-2e111b0edced",
+        "different_citing_ids": false,
+        "cross_target": true,
+        "multiple_publisher_dois": false
+      },
+      "leakage_keys": [
+        "work-group-2e111b0edced"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-e7290dd720dd",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "deduplication-05",
+      "task": "deduplication",
+      "question": "Does the saved publisher DOI/arXiv pair represent the same work, and which publication version supports the citation?",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2603.10367",
+          "paper_id": "arxiv:2603.10367",
+          "title": "Dynamic Knowledge Fusion for Multi-Domain Dialogue State Tracking"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~1d18-1299/7"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0022/response/data/0/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/5"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/results/5"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/32"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/89"
+        }
+      ],
+      "system_current": {
+        "saved_version_aliases": [
+          "arxiv:2603.10367",
+          "corpusid:286457512",
+          "dblp:journals/corr/abs-2603-10367",
+          "doi:10.1007/s44336-026-00037-0",
+          "openalex:W7138857392",
+          "semantic_scholar:e9a4300c746db3410826504c7ec2d6e5c60d1c2f"
+        ]
+      },
+      "leakage_keys": [
+        "work-group-60578419dff2"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-4ff642d7eb50",
+      "proposed_split": "holdout_candidate"
+    },
+    {
+      "case_id": "date_order-01",
+      "task": "date_order",
+      "question": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+          "paper_id": "doi:10.18653/v1/2021.emnlp-main.779",
+          "title": "PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.acl-long.198/5"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0017/response/results/2"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/batches/1/response/results/0"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/results/28"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/0"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/57"
+        },
+        {
+          "file": "data/20261206-enriched/representative_papers.json",
+          "json_pointer": "/data/0"
+        },
+        {
+          "file": "data/20261206-enriched/chronology_reviews.json",
+          "json_pointer": "/data"
+        }
+      ],
+      "system_current": {
+        "citing": {
+          "year": 2021,
+          "value": "2021-01-01",
+          "precision": "year",
+          "chronological_order": "later"
+        },
+        "target": {
+          "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "year": 2021,
+          "publication_date": "2021-01-01",
+          "publication_date_precision": "year"
+        }
+      },
+      "leakage_keys": [
+        "work-group-7d4c6684dade"
+      ],
+      "known_development_seed": true,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-0ae864bf2697",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "date_order-02",
+      "task": "date_order",
+      "question": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "arxiv:2410.01943",
+          "paper_id": "arxiv:2410.01943",
+          "title": "CHASE-SQL: Multi-Path Reasoning and Preference Optimized Candidate Selection in Text-to-SQL"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.acl-long.198/12"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0017/response/results/9"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/9"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/66"
+        },
+        {
+          "file": "data/20261206-enriched/representative_papers.json",
+          "json_pointer": "/data/0"
+        },
+        {
+          "file": "data/20261206-enriched/chronology_reviews.json",
+          "json_pointer": "/data"
+        }
+      ],
+      "system_current": {
+        "citing": {
+          "year": 2025,
+          "value": "2025-05-01",
+          "precision": null,
+          "chronological_order": "later"
+        },
+        "target": {
+          "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "year": 2021,
+          "publication_date": "2021-01-01",
+          "publication_date_precision": "year"
+        }
+      },
+      "leakage_keys": [
+        "work-group-6f66b88356a7"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-dcde548b717c",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "date_order-03",
+      "task": "date_order",
+      "question": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.18653/v1/2024.findings-acl.324",
+          "paper_id": "doi:10.18653/v1/2024.findings-acl.324",
+          "title": "Before Generation, Align it! A Novel and Effective Strategy for Mitigating Hallucinations in Text-to-SQL Generation"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.acl-long.198/15"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0017/response/results/16"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/18"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/75"
+        },
+        {
+          "file": "data/20261206-enriched/representative_papers.json",
+          "json_pointer": "/data/0"
+        },
+        {
+          "file": "data/20261206-enriched/chronology_reviews.json",
+          "json_pointer": "/data"
+        }
+      ],
+      "system_current": {
+        "citing": {
+          "year": 2024,
+          "value": "2024-01-01",
+          "precision": "year",
+          "chronological_order": "later"
+        },
+        "target": {
+          "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "year": 2021,
+          "publication_date": "2021-01-01",
+          "publication_date_precision": "year"
+        }
+      },
+      "leakage_keys": [
+        "work-group-b61872cee254"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-bdfb7e9fe9fe",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "date_order-04",
+      "task": "date_order",
+      "question": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.14778/3749646.3749723",
+          "paper_id": "doi:10.14778/3749646.3749723",
+          "title": "OmniSQL: Synthesizing High-Quality Text-to-SQL Data at Scale"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.acl-long.198/13"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0017/response/results/13"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/14"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/71"
+        },
+        {
+          "file": "data/20261206-enriched/representative_papers.json",
+          "json_pointer": "/data/0"
+        },
+        {
+          "file": "data/20261206-enriched/chronology_reviews.json",
+          "json_pointer": "/data"
+        }
+      ],
+      "system_current": {
+        "citing": {
+          "year": 2025,
+          "value": "2025-07-01",
+          "precision": "month",
+          "chronological_order": "later"
+        },
+        "target": {
+          "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "year": 2021,
+          "publication_date": "2021-01-01",
+          "publication_date_precision": "year"
+        }
+      },
+      "leakage_keys": [
+        "work-group-e595586a4c83"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-a6b0e104f998",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "publication_scope-01",
+      "task": "publication_scope",
+      "question": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.1007/978-3-031-23080-6",
+          "paper_id": "doi:10.1007/978-3-031-23080-6",
+          "title": "Neural Approaches to Conversational Information Retrieval"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~1d18-1299/8"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0021/response/results/12"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/batches/1/response/results/3"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/results/31"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0002/response/batches/0/response/results/2"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0002/response/results/2"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/17"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/74"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+          "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.1007~1978-3-031-23080-6/message"
+        }
+      ],
+      "system_current": {
+        "source_work_types": [
+          "book"
+        ],
+        "rule_clues": [
+          "aggregate_work_type_observed",
+          "isbn_like_doi_hint",
+          "date_not_day_precision",
+          "jan01_not_exact_day"
+        ],
+        "sidecar_correction_not_human_gold": null
+      },
+      "leakage_keys": [
+        "work-group-c8b53b565cbd"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-c3b1a8f872ac",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "publication_scope-02",
+      "task": "publication_scope",
+      "question": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.32473/flairs.36",
+          "paper_id": "doi:10.32473/flairs.36",
+          "title": "Zero-Shot Generalizable End-to-End Task-Oriented Dialog System using Context Summarization and Domain Schema"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~1d18-1299/10"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0022/response/data/18/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/17"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/results/17"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/40"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/97"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/source_snapshots.json",
+          "json_pointer": "/data/https:~1~1api.crossref.org~1works~110.32473~1flairs.36/message"
+        }
+      ],
+      "system_current": {
+        "source_work_types": [
+          "conference-paper",
+          "journal-issue"
+        ],
+        "rule_clues": [
+          "aggregate_work_type_observed",
+          "source_type_granularity_conflict",
+          "publisher_issue_or_volume_identifier",
+          "series_volume_shaped_doi_hint",
+          "source_title_unavailable"
+        ],
+        "sidecar_correction_not_human_gold": {
+          "relation_key": [
+            "doi:10.18653/v1/d18-1299",
+            "doi:10.32473/flairs.36"
+          ],
+          "current_doi": "10.32473/flairs.36",
+          "current_registration_type": "journal-issue",
+          "current_registration_title": [],
+          "suggested_article_doi": "10.32473/flairs.36.133072",
+          "primary_urls": [
+            "https://journals.flvc.org/FLAIRS/article/download/133072/137935/247085",
+            "https://scholars.uky.edu/en/publications/zero-shot-generalizable-end-to-end-task-oriented-dialog-system-us/"
+          ],
+          "basis": "Crossref raw metadata plus root agent's publisher-PDF search text (title/authors only) and university publication page (explicit article DOI/title/authors); not independent human gold.",
+          "landing_page_open_succeeded": false,
+          "correction_status": "wrong_article_identifier_corrected_in_sidecar_only",
+          "queue_modified": false,
+          "human_reviewed": false,
+          "remaining_check": "Reconfirm the article-version direct reference and downstream joins before any separately authorized ID migration."
+        }
+      },
+      "leakage_keys": [
+        "work-group-b2efb866360d"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-0910b661d92c",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "publication_scope-03",
+      "task": "publication_scope",
+      "question": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1109/tkde.2025.3592032",
+          "paper_id": "doi:10.1109/tkde.2025.3592032",
+          "title": "A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.acl-long.198/1"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0017/response/results/7"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/7"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/64"
+        }
+      ],
+      "system_current": {
+        "source_work_types": [
+          "article"
+        ],
+        "rule_clues": [
+          "survey_or_review_title_hint"
+        ],
+        "sidecar_correction_not_human_gold": null
+      },
+      "leakage_keys": [
+        "work-group-24cbacc251af"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-9cb77db7e5b8",
+      "proposed_split": "development"
+    },
+    {
+      "case_id": "publication_scope-04",
+      "task": "publication_scope",
+      "question": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+      "objects": [
+        {
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.70267/cai.v3n6.261276",
+          "paper_id": "doi:10.70267/cai.v3n6.261276",
+          "title": "A Review of Schema Representation and Compression Techniques in Large Language Models"
+        }
+      ],
+      "source_locators": [
+        {
+          "file": "data/20261206-enriched/citing_papers.json",
+          "json_pointer": "/data/doi:10.18653~1v1~12021.acl-long.198/6"
+        },
+        {
+          "file": "data/20261205-enhanced/source_snapshots.json",
+          "json_pointer": "/data/A0018/response/data/0/citingPaper"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/batches/0/response/results/27"
+        },
+        {
+          "file": "data/20261206-enriched/source_snapshots.json",
+          "json_pointer": "/data/A0001/response/results/27"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/batches/2/response/results/49"
+        },
+        {
+          "file": "data/20261206-prehandoff-metadata/openalex_batch.json",
+          "json_pointer": "/data/results/106"
+        }
+      ],
+      "system_current": {
+        "source_work_types": [
+          "article"
+        ],
+        "rule_clues": [
+          "survey_or_review_title_hint",
+          "no_explicit_pdf_path_hint"
+        ],
+        "sidecar_correction_not_human_gold": null
+      },
+      "leakage_keys": [
+        "work-group-fe2181f08988"
+      ],
+      "known_development_seed": false,
+      "human_gold": {
+        "status": "pending",
+        "human_reviewed": false,
+        "labels": null,
+        "reviewer": null,
+        "reviewed_at": null,
+        "evidence_locators": null
+      },
+      "split_group_id": "split-group-95b7d8fa0e13",
+      "proposed_split": "holdout_candidate"
+    }
+  ],
+  "summary": {
+    "cases": 24,
+    "tasks": {
+      "identity": 3,
+      "direct_relation": 8,
+      "deduplication": 5,
+      "date_order": 4,
+      "publication_scope": 4
+    },
+    "proposed_splits": {
+      "development": 18,
+      "holdout_candidate": 6
+    },
+    "human_gold_completed": 0
+  },
+  "evaluation_policy": [
+    "All human labels are pending. No precision, recall, accuracy or quality gain may be computed from system_current.",
+    "An independent reviewer must inspect primary-source locators, record labels/evidence/name/time, and resolve disagreements.",
+    "Lock work/version groups and splits before labeling or tuning; keep all cross-target relations and tasks for a work in one split.",
+    "Known identity/chronology development cases remain development. Proposed holdout is not yet a blind or independent test set.",
+    "Do not tune rules/prompts on locked holdout labels; any prior exposure must be disclosed and affected groups moved to development."
+  ]
+}

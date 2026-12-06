@@ -228,3 +228,16 @@ SCHOLAR_HTTP_PROXY=
 `candidate_selected=true` 只表示入选候选；`relation_status=database_confirmed` 只表示来源数据库确认了引用关系。两者都不意味着读过全文、采用了原方法、获得正面评价，或引用者具有已核实的 Fellow 等头衔。B 仍需定位原文、核查用途和身份，并保留失败、局限与未知记录。
 
 这些字段是后续工作的输入。本说明不声明 B 已经读取、完成核查或消费过任何运行目录。
+
+## 交接前完善的复现入口
+
+下面均写入新输出目录，保留已有正式文件。读取与回传脚本完全离线，不加载凭据；原空模板校验通过时仍为 0 条已核查。
+
+```powershell
+.venv\Scripts\python.exe scripts/read_handoff.py --handoff handoff/20261206-member-b
+.venv\Scripts\python.exe scripts/validate_review_results.py --handoff handoff/20261206-member-b --results handoff/20261206-member-b/review_template.json
+.venv\Scripts\python.exe scripts/check_publication_metadata.py --source data/20261206-enriched --output runs/replay-prehandoff-metadata --cache-dir data/http-cache-prehandoff --offline
+.venv\Scripts\python.exe scripts/compare_ranking_policies.py --run-dir data/20261206-paged-experiment --output runs/replay-ranking-policies.json
+```
+
+候选审核与参考样本生成命令见[审核及评测方案](./候选类型与版本审核及评测方案.md)；复制命令时改用新输出路径。未独立完成人工标签前，评测不计分。集中 API 运行共 80 次尝试、1 次缓存命中；离线复现 0 次网络、81 次缓存命中，预算停止的请求仍显式缺失，不比较缓存耗时当作速度提升。
