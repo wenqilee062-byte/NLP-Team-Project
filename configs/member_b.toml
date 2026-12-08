@@ -1,0 +1,27 @@
+# Member B full-text retrieval and evidence orchestration.
+#
+# model/provider fields are intentionally blank: this round runs deterministic
+# rules and does not call a paid LLM (per the shared plan). They are filled only
+# after the ~10 human-checked example comparison selects a provisioned model.
+provider = ""
+model_id = ""
+model_api_base = ""
+model_temperature = 0.0
+
+# Shared retrieval budget: the same 80 attempts / 600 s ceiling as member A's
+# metadata runs, applied to full-text (binary) fetches here.
+max_requests = 80
+max_seconds = 600
+network_retries = 3
+pdf_timeout_seconds = 60
+
+# Parsing: PyMuPDF first; GROBID is optional and not deployed.
+parser = "pymupdf"
+grobid_endpoint = ""
+
+# At most two extra version attempts per relation after the first candidate.
+semantic_followup_rounds = 2
+
+# Honor verification must cite the official grantor list; nothing is inferred
+# from an author name, institution or a model's memory.
+strict_honors = ["Nobel Laureate", "Turing Award", "Academician", "ACL Fellow", "IEEE Fellow", "ACM Fellow", "ISCA Fellow"]
