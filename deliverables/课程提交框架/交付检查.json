@@ -15,5 +15,14 @@
     "A 修正 E13/E14 的粒度映射",
     "B 按语义反例修订分类输出",
     "最终课程报告与 PPT 审定"
-  ]
+  ],
+  "reports": {
+    "design_main_pages": 8,
+    "design_total_pages": 10,
+    "survey_total_pages": 21,
+    "tex_compiled": true,
+    "all_pages_visually_checked": true
+  },
+  "n02_database_evidence": "Semantic Scholar incoming citations response /response/data/8; original body pending",
+  "revision_date": "2026-12-09"
 }

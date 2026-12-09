@@ -1,0 +1,63 @@
+{
+  "target": "doi:10.18653/v1/2021.acl-long.198",
+  "target_s2_id": "50db74aa7e662b640ccbf37788af62cd8af3e930",
+  "cache_path": "data\\http-cache\\428dbf6c1275bac358ac1b033bb0c1b09bc3519342b27a1ae975104873f3277a.json",
+  "cache_sha256": "ad5dbf71f2d5528d76f51d19e9b1fa76fb277367253a61700244000ae7e1c525",
+  "json_pointer": "/response/data/8",
+  "retrieved_at": "2026-12-05T08:41:02.793448Z",
+  "request": {
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/50db74aa7e662b640ccbf37788af62cd8af3e930/citations?fields=paperId%2CexternalIds%2Ctitle%2Cyear%2Cvenue%2Curl%2Cauthors%2CcitationCount%2CreferenceCount%2CisOpenAccess%2CopenAccessPdf%2Ccontexts%2Cintents%2CisInfluential&limit=20&offset=0"
+  },
+  "database_record": {
+    "isInfluential": false,
+    "contexts": [],
+    "intents": [],
+    "citingPaper": {
+      "paperId": "8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+      "externalIds": {
+        "DOI": "10.1016/j.autcon.2026.107064",
+        "CorpusId": 288946509
+      },
+      "url": "https://www.semanticscholar.org/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+      "title": "Agent-orchestrated domain-specific large language model for large-scale database-driven geotechnical site characterizations",
+      "venue": "Automation in Construction",
+      "year": 2026,
+      "referenceCount": 57,
+      "citationCount": 1,
+      "isOpenAccess": true,
+      "openAccessPdf": {
+        "url": "https://doi.org/10.2139/ssrn.5781602",
+        "status": "GREEN",
+        "license": null
+      },
+      "authors": [
+        {
+          "authorId": "2306220835",
+          "name": "Qiujing Pan"
+        },
+        {
+          "authorId": "2370627311",
+          "name": "Guang-Can Sun"
+        },
+        {
+          "authorId": "2311021480",
+          "name": "Ze-Hang Qian"
+        },
+        {
+          "authorId": "143754807",
+          "name": "Xiao-Song Tang"
+        },
+        {
+          "authorId": "2143577966",
+          "name": "Ming Lei"
+        },
+        {
+          "authorId": "2327972881",
+          "name": "Chao Shi"
+        }
+      ]
+    }
+  },
+  "conclusion": "数据库入向引用接口收录此关系；尚未用原始正文和参考文献独立核实，引用用途未知。"
+}

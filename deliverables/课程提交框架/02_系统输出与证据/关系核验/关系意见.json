@@ -51,7 +51,9 @@
         ]
       }
     ],
-    "sha256": "5f9f6d02c11493e36ba929c9964c4ddc3238d69884430f5ec0734aaf1717ddf1"
+    "sha256": "5f9f6d02c11493e36ba929c9964c4ddc3238d69884430f5ec0734aaf1717ddf1",
+    "acceptance_decision": "仅保留二手转述，暂缓采用归因",
+    "main_claim_candidate": false
   },
   {
     "code": "E02",
@@ -125,7 +127,9 @@
         ]
       }
     ],
-    "sha256": "63cbb99277c75f3838722582eeda3ad10c9ec59eb26b9ddc578c9573d11523ca"
+    "sha256": "63cbb99277c75f3838722582eeda3ad10c9ec59eb26b9ddc578c9573d11523ca",
+    "acceptance_decision": "建议纳入采用候选",
+    "main_claim_candidate": true
   },
   {
     "code": "E03",
@@ -189,7 +193,9 @@
         ]
       }
     ],
-    "sha256": "db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d"
+    "sha256": "db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d",
+    "acceptance_decision": "修正后保留集体评价",
+    "main_claim_candidate": true
   },
   {
     "code": "E04",
@@ -240,7 +246,9 @@
         ]
       }
     ],
-    "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e"
+    "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e",
+    "acceptance_decision": "可归档背景证据",
+    "main_claim_candidate": false
   },
   {
     "code": "E05",
@@ -295,7 +303,9 @@
         ]
       }
     ],
-    "sha256": "500a85a62dd245a2a3ce17e2117e22c35a4a6fb38dc02a4f5e51e7f0ea5cc4d6"
+    "sha256": "500a85a62dd245a2a3ce17e2117e22c35a4a6fb38dc02a4f5e51e7f0ea5cc4d6",
+    "acceptance_decision": "可归档性能比较证据",
+    "main_claim_candidate": false
   },
   {
     "code": "E06",
@@ -347,7 +357,9 @@
         ]
       }
     ],
-    "sha256": "51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6"
+    "sha256": "51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6",
+    "acceptance_decision": "可归档方法介绍证据",
+    "main_claim_candidate": false
   },
   {
     "code": "E07",
@@ -398,7 +410,9 @@
         ]
       }
     ],
-    "sha256": "046d8ab87d77052ac4f2eee7acb2f8dda3aeffb0a0c5608394d9b94b3920af49"
+    "sha256": "046d8ab87d77052ac4f2eee7acb2f8dda3aeffb0a0c5608394d9b94b3920af49",
+    "acceptance_decision": "可归档方法介绍证据",
+    "main_claim_candidate": false
   },
   {
     "code": "E08",
@@ -451,7 +465,9 @@
         ]
       }
     ],
-    "sha256": "a8c8d3c02ec751307572bc461192daef8003017075fb5f9049ab243f90f9a34e"
+    "sha256": "a8c8d3c02ec751307572bc461192daef8003017075fb5f9049ab243f90f9a34e",
+    "acceptance_decision": "可归档背景证据",
+    "main_claim_candidate": false
   },
   {
     "code": "E09",
@@ -504,7 +520,9 @@
         ]
       }
     ],
-    "sha256": "25a5b8d2655d4e2838ae9e0bcfcae3a61447d8ad405f6f67d95e054415cff420"
+    "sha256": "25a5b8d2655d4e2838ae9e0bcfcae3a61447d8ad405f6f67d95e054415cff420",
+    "acceptance_decision": "可归档背景证据",
+    "main_claim_candidate": false
   },
   {
     "code": "E10",
@@ -559,7 +577,9 @@
         ]
       }
     ],
-    "sha256": "66a3c81a6bfd24c0eeecc5b0566800a7d51c7a1ec09dd64bfaa967edff0eaa71"
+    "sha256": "66a3c81a6bfd24c0eeecc5b0566800a7d51c7a1ec09dd64bfaa967edff0eaa71",
+    "acceptance_decision": "可归档背景证据",
+    "main_claim_candidate": false
   },
   {
     "code": "E11",
@@ -610,7 +630,9 @@
         ]
       }
     ],
-    "sha256": "21b71041f5b7c43e9ada5ca8a36351fab2911fecfba114cf216876011a0ed3f4"
+    "sha256": "21b71041f5b7c43e9ada5ca8a36351fab2911fecfba114cf216876011a0ed3f4",
+    "acceptance_decision": "可归档方法介绍证据",
+    "main_claim_candidate": false
   },
   {
     "code": "E12",
@@ -664,7 +686,9 @@
         ]
       }
     ],
-    "sha256": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    "sha256": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+    "acceptance_decision": "可归档性能比较证据",
+    "main_claim_candidate": false
   },
   {
     "code": "E13",
@@ -715,7 +739,9 @@
         ]
       }
     ],
-    "sha256": "74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46"
+    "sha256": "74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46",
+    "acceptance_decision": "暂缓，书籍粒度与图注语义冲突",
+    "main_claim_candidate": false
   },
   {
     "code": "E14",
@@ -768,7 +794,9 @@
         ]
       }
     ],
-    "sha256": "3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44"
+    "sha256": "3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44",
+    "acceptance_decision": "修复引用方 ID 后归档背景",
+    "main_claim_candidate": false
   },
   {
     "code": "E15",
@@ -821,7 +849,9 @@
         ]
       }
     ],
-    "sha256": "ab2468148132452b977372f4b55be9c5be2a1afc80a9e30fd6330e413c944e5c"
+    "sha256": "ab2468148132452b977372f4b55be9c5be2a1afc80a9e30fd6330e413c944e5c",
+    "acceptance_decision": "确认引用，删除资源复用判断",
+    "main_claim_candidate": false
   },
   {
     "code": "E16",
@@ -884,7 +914,9 @@
         ]
       }
     ],
-    "sha256": "8ba0937abed86a6bce2f0380cad0393988abea738c0c16793ef3feb0f3c9dfc0"
+    "sha256": "8ba0937abed86a6bce2f0380cad0393988abea738c0c16793ef3feb0f3c9dfc0",
+    "acceptance_decision": "修正为目标文献 48 的方法介绍",
+    "main_claim_candidate": false
   },
   {
     "code": "E17",
@@ -937,7 +969,9 @@
         ]
       }
     ],
-    "sha256": "d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec"
+    "sha256": "d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec",
+    "acceptance_decision": "可归档方法介绍证据",
+    "main_claim_candidate": false
   },
   {
     "code": "E18",
@@ -1013,7 +1047,9 @@
         ]
       }
     ],
-    "sha256": "6d0a839767d75fca55b94450ad40af3caa1da086fc3f8bb1ba0344e40ada92c1"
+    "sha256": "6d0a839767d75fca55b94450ad40af3caa1da086fc3f8bb1ba0344e40ada92c1",
+    "acceptance_decision": "修正为 SST 模型性能比较",
+    "main_claim_candidate": false
   },
   {
     "code": "E19",
@@ -1066,7 +1102,9 @@
         ]
       }
     ],
-    "sha256": "58a895be159da377b8ad99994f110b78790623e2a0da0349f8a4e496c080814b"
+    "sha256": "58a895be159da377b8ad99994f110b78790623e2a0da0349f8a4e496c080814b",
+    "acceptance_decision": "可归档背景证据",
+    "main_claim_candidate": false
   },
   {
     "code": "E20",
@@ -1120,7 +1158,9 @@
         ]
       }
     ],
-    "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e"
+    "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e",
+    "acceptance_decision": "可归档性能比较证据",
+    "main_claim_candidate": false
   },
   {
     "code": "N01",
@@ -1171,7 +1211,9 @@
         ]
       }
     ],
-    "sha256": "e61cfc8adc1654df13a54dc303233f01b690fe80bd3a911f0208e5896ee7cd05"
+    "sha256": "e61cfc8adc1654df13a54dc303233f01b690fe80bd3a911f0208e5896ee7cd05",
+    "acceptance_decision": "可归档背景证据",
+    "main_claim_candidate": false
   },
   {
     "code": "N02",
@@ -1184,7 +1226,7 @@
     "pdf_url": "",
     "version": "未取得可查全文",
     "body_translation": "尚无可核对的正文，无法翻译引用句。",
-    "judgment": "原运行取得 403 或元数据，本次 SSRN 仍返回 403。保留原队列及未知状态；可另加 S01。",
+    "judgment": "Semantic Scholar 的 LGESQL 入向引用接口第 9 条收录此文章，contexts 和 intents 为空。它是数据库收录的引用边；正文与参考文献尚待独立核对，引用用途未知。SSRN 返回 403。",
     "category": "全文待补",
     "original_evidence_id": null,
     "original_status": "full_text_unavailable",
@@ -1198,7 +1240,9 @@
       "S030"
     ],
     "human_confirmed": false,
-    "images": []
+    "images": [],
+    "acceptance_decision": "待补全文，用途未知",
+    "main_claim_candidate": false
   },
   {
     "code": "N03",
@@ -1249,7 +1293,9 @@
         ]
       }
     ],
-    "sha256": "67aba7e8153a1b7243a265bda5df172e780957ff503e5bdaa9ff9a06f12fbfdb"
+    "sha256": "67aba7e8153a1b7243a265bda5df172e780957ff503e5bdaa9ff9a06f12fbfdb",
+    "acceptance_decision": "可归档性能比较证据",
+    "main_claim_candidate": false
   },
   {
     "code": "N04",
@@ -1302,7 +1348,9 @@
         ]
       }
     ],
-    "sha256": "45fbb07a5a019012c78c93ab79f3eec6a9efaf3cd610ca29fa43b6efa3e88dcc"
+    "sha256": "45fbb07a5a019012c78c93ab79f3eec6a9efaf3cd610ca29fa43b6efa3e88dcc",
+    "acceptance_decision": "建议纳入步骤沿用候选",
+    "main_claim_candidate": true
   },
   {
     "code": "N05",
@@ -1354,7 +1402,9 @@
         ]
       }
     ],
-    "sha256": "501d0efeb9f8e25d891f5c7c217c6ec91168574b796caf0ace71012c45bae60a"
+    "sha256": "501d0efeb9f8e25d891f5c7c217c6ec91168574b796caf0ace71012c45bae60a",
+    "acceptance_decision": "可归档背景证据",
+    "main_claim_candidate": false
   },
   {
     "code": "N06",
@@ -1406,7 +1456,9 @@
         ]
       }
     ],
-    "sha256": "205c3dfaf4662280c20bf198e0118b41647b567ddddbabfed8e9d8172752614f"
+    "sha256": "205c3dfaf4662280c20bf198e0118b41647b567ddddbabfed8e9d8172752614f",
+    "acceptance_decision": "可归档背景证据",
+    "main_claim_candidate": false
   },
   {
     "code": "N07",
@@ -1458,7 +1510,9 @@
         ]
       }
     ],
-    "sha256": "526187ff6d7cea6acb3dbc106e28aad2a34724a49bdae1b0c9b3069728d171d9"
+    "sha256": "526187ff6d7cea6acb3dbc106e28aad2a34724a49bdae1b0c9b3069728d171d9",
+    "acceptance_decision": "可归档方法介绍证据",
+    "main_claim_candidate": false
   },
   {
     "code": "N08",
@@ -1498,7 +1552,9 @@
       }
     ],
     "sha256": "3bb42c0d0fb04ad05008e455481a26fcc8fca878f019debcfb405d11aa56b373",
-    "earlier_url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf"
+    "earlier_url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "acceptance_decision": "暂缓，现行版与旧索引冲突",
+    "main_claim_candidate": false
   },
   {
     "code": "N09",
@@ -1546,7 +1602,9 @@
         ]
       }
     ],
-    "sha256": "3bd312673e6a1ff2854824b37d78c8701c7c6ca922431e257e02a447978935d0"
+    "sha256": "3bd312673e6a1ff2854824b37d78c8701c7c6ca922431e257e02a447978935d0",
+    "acceptance_decision": "建议纳入正面评价候选",
+    "main_claim_candidate": true
   },
   {
     "code": "N10",
@@ -1583,7 +1641,9 @@
         ]
       }
     ],
-    "sha256": "f59359dce2e87d82ddb7bd404bcc919bb09b5732a6d448071a2c1d4bc663904c"
+    "sha256": "f59359dce2e87d82ddb7bd404bcc919bb09b5732a6d448071a2c1d4bc663904c",
+    "acceptance_decision": "仅确认书目，用途未知",
+    "main_claim_candidate": false
   },
   {
     "code": "S01",
@@ -1629,6 +1689,8 @@
         ]
       }
     ],
-    "sha256": "17f0d13d9fd0dce5bbd02151b7f4a9be257174877374177bb6e2ec29a5e6c644"
+    "sha256": "17f0d13d9fd0dce5bbd02151b7f4a9be257174877374177bb6e2ec29a5e6c644",
+    "acceptance_decision": "可归档池内追加／背景证据",
+    "main_claim_candidate": false
   }
 ]

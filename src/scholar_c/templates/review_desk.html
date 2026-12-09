@@ -14,7 +14,7 @@
 {% if r.original_quote %}<details><summary>B 最初定位的英文（PDF 第 {{r.original_page}} 页）</summary><blockquote>{{r.original_quote}}</blockquote></details>{% endif %}
 {% for shot in r.images %}<figure><figcaption>{{roles[shot.image.split('-')[-1].split('.')[0]]}} · <a target="_blank" rel="noopener" href="{{r.pdf_url}}#page={{shot.page}}">PDF 第 {{shot.page}} 页</a></figcaption><a href="{{shot.image}}" target="_blank"><img loading="lazy" src="{{shot.image}}" alt="{{r.code}} 第 {{shot.page}} 页原文截取"></a></figure>{% endfor %}
 {% if r.earlier_url %}<p><a href="{{r.earlier_url}}" target="_blank">早期索引 PDF（表 6、文献 36；原地址现可能跳转）</a></p>{% endif %}
-<p><b>关键句译意</b>　{{r.body_translation}}</p><p class="decision"><b>C 复核建议</b>　{{r.judgment}}</p>
+<p><b>逐项验收意见</b>　{{r.acceptance_decision}}</p>{% if r.code=="N02" %}<p><a href="N02数据库依据.json">查看入向引用接口原记录与定位</a></p>{% endif %}<p><b>关键句译意</b>　{{r.body_translation}}</p><p class="decision"><b>C 复核建议</b>　{{r.judgment}}</p>
 <label>我的决定 <select class="decisionSelect"><option value="">待人工核验</option><option>确认并归档</option>{% if r.code in ['E02','E03','N04','N09'] %}<option>验收并纳入主结论</option>{% endif %}<option>需修正</option><option>待补原文</option></select></label>
 <label>核验理由或拟纳入的准确句子<textarea placeholder="写清原文页码、谁做了什么。纳入主结论时，这段话会原样进入导出稿。"></textarea></label>
 <button class="save">保存本条决定</button></article></details>{% endfor %}

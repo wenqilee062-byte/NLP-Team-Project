@@ -4,7 +4,7 @@
 
 | 提交项 | 文件与用途 |
 |---|---|
-| 课程设计报告 | [课程中间报告 PDF](01_课程设计报告/课程设计中间报告.pdf)；详细分工、协作日志、AI 使用和待协作问题合并到[成员 C 交接报告](../../docs/成员C交接报告.md)。 |
+| 课程设计报告 | [课程设计报告初稿 PDF](01_课程设计报告/课程设计报告初稿.pdf)；[TeX 源文件](01_课程设计报告/课程设计报告初稿.tex)。详细分工、协作日志、AI 使用和待协作问题合并到[成员 C 交接报告](../../docs/成员C交接报告.md)。 |
 | 原始系统输出 | [4 份运行报告](02_系统输出与证据/原始调研报告/)、[30 条原始证据](02_系统输出与证据/原始证据表.csv)、[80 条覆盖](02_系统输出与证据/80条候选覆盖.csv)、[运行摘要与过程](02_系统输出与证据/档案/provenance/)。原始 HTML、PDF、证据及日志均保留原始字节，可用保存的哈希核对。 |
 | 核验与修订 | 双击[关系核验入口](02_系统输出与证据/关系核验/index.html)，另有[A 的 24 张冻结卡](02_系统输出与证据/A24/index.html)。关系页的“导出已确认的主结论”只收录本机阅读者明确纳入并填写的句子。 |
 | 代码与复现 | 仓库根目录的 src、scripts、configs、schemas、tests、依赖锁和下面的运行命令。 |
@@ -34,10 +34,12 @@ $env:PYTHONPATH = "src"
 要重跑老师输入 → A → B → C，请先恢复与原档案摘要相同的 PDF。可从原项目恢复缓存，其他电脑使用第二条公开下载命令，两种任选其一。公开来源可能限流或换版，程序会逐条报告恢复情况。截图和原始运行证据已随 Git 分支提供。每次复跑输出到新目录，当前缓存和时限可改变可读数量。统计主运行时仍读 12 月 8 日摘要。
 
 ```powershell
-.\.venv\Scripts\python.exe scripts/restore_reading_cache.py --source-cache "..\NLP-Team-Project\.cache\fulltext"
+.\.venv\Scripts\python.exe scripts/restore_reading_cache.py --source-cache "D:\NLP_team_proj\NLP-Team-Project\.cache\fulltext"
 # 或使用公开来源
 .\.venv\Scripts\python.exe scripts/restore_reading_cache.py --download
 powershell -ExecutionPolicy Bypass -File scripts/replay_member_c_demo.ps1
 ```
 
 课程报告、截图与数据均保留版本边界。关系意见从 JSON 重新渲染可运行 `python scripts/render_member_c_review.py`。截图的来源 URL、文件 SHA-256、原始 PDF 页和裁切坐标均在同目录的 `关系意见.json`。原始 PDF、摘页与 A24 主源原件已随分支归档，可按哈希回查。
+
+[当前剩余工作与接续清单](../../docs/成员C剩余工作规划.md) · [30 条验收意见表](../../docs/成员C-30条逐项验收意见.md) · [调研报告整合初稿](02_系统输出与证据/整合调研报告/原始调研报告初稿.pdf) · [调研报告 TeX](02_系统输出与证据/整合调研报告/原始调研报告初稿.tex)

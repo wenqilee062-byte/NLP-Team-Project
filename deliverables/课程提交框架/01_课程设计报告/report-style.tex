@@ -1,0 +1,29 @@
+\documentclass[UTF8,11pt,a4paper,fontset=windows]{ctexart}
+% 采用用户提供模板的 ctexart、字号、页边距、行距、页眉与数字文献样式。
+% 页数依据本次著名学者引用智能体作业调整，正文建议 6--8 页。
+\usepackage[left=2.35cm,right=2.35cm,top=2.35cm,bottom=2.35cm]{geometry}
+\usepackage{setspace}
+\setstretch{1.12}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx,booktabs,array,tabularx,longtable}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=2em}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\definecolor{teal}{RGB}{16,105,107}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{学术影响力调查助手}
+\rhead{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\smallpath}[1]{\par\noindent{\footnotesize\texttt{\detokenize{#1}}}\par}
+\newcommand{\stage}{\textbf{阶段初稿，2026 年 12 月 9 日}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
