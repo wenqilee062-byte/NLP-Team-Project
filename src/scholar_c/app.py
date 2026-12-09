@@ -12,12 +12,14 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 from .workspace import DEFAULT_WORKSPACE, read
+from .review_labels import LABEL_NAMES
 
 
 def report_html(metadata, rows, cases, advice=None, followups=(), confirmed=()):
     advice = advice or {}
     title = next((t["title"] for t in metadata["targets"] if rows and t["paper_id"] == rows[0]["target"]), "已保存的代表作")
     all_rows = list(rows) + list(followups)
+    confirmed_by_id = {r["archive_id"]:r for r in confirmed}
     all_rows.sort(key=lambda r: -advice.get(r["id"], {}).get("priority", {}).get("score", 0))
     sections = []
     for row in all_rows:
@@ -26,6 +28,8 @@ def report_html(metadata, rows, cases, advice=None, followups=(), confirmed=()):
             continue
         evidence = case["original"]
         review = advice.get(row["id"], {})
+        final = confirmed_by_id.get(row["id"])
+        judgment = final["note"] if final else review.get("judgment") or case["ai_review"] or "尚待逐条核查"
         links = " ".join(f'<a href="/files/{d["path"]}">原文 PDF</a>' for d in case["documents"])
         profiles = review.get("scholar_profiles", [])
         honors = "；".join(p["name"] + "（" + p["honor"] + "）" for p in profiles)
@@ -41,7 +45,7 @@ def report_html(metadata, rows, cases, advice=None, followups=(), confirmed=()):
             f'<p>来源 {html.escape(case.get("origin", "原 B 程序运行"))}，'
             f'PDF 页序 {evidence["position"]["pdf_page"]}</p>'
             f'<blockquote>{html.escape(evidence["quote"] or "本次未取得可定位片段")}</blockquote>'
-            f'<p>核查意见　{html.escape(review.get("judgment") or case["ai_review"] or "尚待逐条核查")}</p>'
+            f'<p>{"最终验收意见" if final else "候选核查意见"}　{html.escape(judgment)}</p>'
             f'<p>高价值证据　{html.escape(high.get("appraisal", ""))} {html.escape(high.get("adoption", ""))}</p>'
             f'<p>引用团队身份　{html.escape(honors or "荣誉尚未独立核实")}</p>'
             f'<p>展示优先级 {review.get("priority", {}).get("score", 0)}。</p>{links}'
@@ -51,7 +55,7 @@ def report_html(metadata, rows, cases, advice=None, followups=(), confirmed=()):
         sections.append(section)
     accepted = [r for r in confirmed if r.get("archive_id") in {row["id"] for row in all_rows}]
     accepted_html = "".join(
-        f'<li>〔{html.escape(r["code"])}〕{html.escape(r["note"])}</li>' for r in accepted
+        f'<li>〔{html.escape(r["code"])}〕最终标签 {html.escape("、".join(LABEL_NAMES[v] for v in r.get("final_labels",[]) if v in LABEL_NAMES))}。{html.escape(r["note"])}<br>证据位置 {html.escape(r.get("evidence_locator",""))}</li>' for r in accepted
     )
     count = len(rows)
     attempted = sum(r["id"] in cases for r in rows)
@@ -183,7 +187,7 @@ def serve(workspace, port):
                 return self.send_error(403)
             try:
                 length=int(self.headers.get("Content-Length","0"))
-                if not 0 < length < 20000:
+                if not 0 < length < (64000 if self.path == "/api/audit/save" else 20000):
                     raise ValueError()
                 data=json.loads(self.rfile.read(length))
                 if self.path == "/api/audit/save":

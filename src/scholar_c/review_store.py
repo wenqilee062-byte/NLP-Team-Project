@@ -7,6 +7,7 @@ import sqlite3
 import tempfile
 import threading
 from datetime import datetime, timezone
+from .review_labels import validate_labels
 
 _LOCK = threading.RLock()
 DECISIONS = {"确认并归档", "验收并纳入主结论", "需修正", "待补原文"}
@@ -45,18 +46,21 @@ class ReviewStore:
             not 0 < len(event) <= 100):
             raise ValueError("需要当前材料版本、有效决定与核验理由")
         case = cases[code]
-        if data["decision"] == "验收并纳入主结论" and not case.get("main_claim_candidate"):
-            raise ValueError("该关系尚需先修订证据与候选结论")
+        labels, adoption = validate_labels(data)
         row = dict(code=code, archive_id=case.get("archive_id") or case["citing"],
                    target=case["target_name"], title=case["title"], sha256=case.get("sha256",""),
                    decision=data["decision"], note=note.strip(), based_on_revision=revision,
                    saved_at=datetime.now(timezone.utc).isoformat(), event_id=event)
+        row.update(final_labels=labels, adoption_status=adoption,
+                   evidence_locator=data.get("evidence_locator", "").strip(),
+                   labels_consistent=data.get("labels_consistent") is True)
         with _LOCK:
             with sqlite3.connect(self.database) as db:
                 previous = db.execute("SELECT payload FROM decisions WHERE event_id=?", (event,)).fetchone()
                 if previous:
                     if any(json.loads(previous[0]).get(k) != row[k] for k in
-                           ("code", "decision", "note", "based_on_revision")):
+                           ("code", "decision", "note", "based_on_revision", "final_labels",
+                            "adoption_status", "evidence_locator", "labels_consistent")):
                         raise ValueError("同一请求编号对应不同内容")
                 else:
                     db.execute("INSERT INTO decisions(event_id,code,revision,payload) VALUES(?,?,?,?)",

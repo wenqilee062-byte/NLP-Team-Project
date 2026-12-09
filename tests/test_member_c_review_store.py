@@ -74,7 +74,8 @@ def test_http_save_writes_project_json_and_returns_current_state(tmp_path):
         with urlopen(address+"/api/audit/state") as response:
             state=json.load(response)
         payload=dict(code="E01",note="TEST human UI input",decision="验收并纳入主结论",
-                     revision=state["revision"],event_id="TEST-http-event")
+                     revision=state["revision"],event_id="TEST-http-event",final_labels=["positive_appraisal"],
+                     adoption_status="not_used",evidence_locator="TEST PDF page 5",labels_consistent=True)
         request=Request(address+"/api/audit/save",json.dumps(payload).encode(),
                         {"Content-Type":"application/json","X-Review-Token":state["token"]},method="POST")
         with urlopen(request) as response:
@@ -85,3 +86,15 @@ def test_http_save_writes_project_json_and_returns_current_state(tmp_path):
     finally:
         process.terminate()
         process.wait(timeout=10)
+
+
+def test_positive_appraisal_and_nonuse_can_coexist(store):
+    data=entry(store,decision="验收并纳入主结论",final_labels=["positive_appraisal"],
+               adoption_status="not_used",evidence_locator="TEST page 5",labels_consistent=True)
+    result=store.save(data)["reviews"][0]
+    assert result["final_labels"]==["positive_appraisal"]
+    assert result["adoption_status"]=="not_used"
+    with pytest.raises(ValueError):
+        store.save(dict(data,event_id="TEST-conflict",final_labels=["method_use"]))
+    with pytest.raises(ValueError):
+        store.save(dict(data,event_id="TEST-unconfirmed",labels_consistent=False))

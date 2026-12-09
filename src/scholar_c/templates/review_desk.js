@@ -1,4 +1,5 @@
 const revision = window.reviewDeskRevision;
+const labelNames = window.reviewLabelNames;
 const stableKey = 'member-c-review-records-v1';
 const cases = Array.from(document.querySelectorAll('.case'));
 const byId = id => document.getElementById(id);
@@ -42,12 +43,30 @@ function restoreCache() {
   } catch { message('部分旧记录无法读取，可导入以前导出的 JSON。'); }
 }
 
+function selectedLabels(card) {
+  const values = Array.from(card.querySelector('.finalLabels').selectedOptions, o => o.value);
+  if (values.includes('unknown') && values.length > 1) throw new Error('用途未知须单独选择');
+  return !values.length || values[0] === 'unknown' ? null : values;
+}
+function setLabels(card, labels) {
+  for (const option of card.querySelector('.finalLabels').options) {
+    option.selected = labels ? labels.includes(option.value) : option.value === 'unknown';
+  }
+}
+function labelText(labels) { return labels ? labels.map(v => labelNames[v]).join('、') : '用途未知'; }
+
 function refreshForms() {
   for (const card of cases) {
     const row = reviews[card.id];
     if (!row) continue;
     card.querySelector('.decisionSelect').value = row.decision;
     card.querySelector('textarea').value = row.note;
+    if (Object.prototype.hasOwnProperty.call(row, 'final_labels')) setLabels(card, row.final_labels);
+    card.querySelector('.adoption').value = row.adoption_status || card.dataset.adoption;
+    if (row.evidence_locator) card.querySelector('.evidenceLocator').value = row.evidence_locator;
+    card.querySelector('.consistent').checked = row.labels_consistent === true && row.based_on_revision === revision;
+    card.querySelector('.labelHeading').textContent = '／' + labelText(row.final_labels === undefined ? JSON.parse(card.dataset.labels) : row.final_labels) +
+      (row.based_on_revision === revision ? '（已保存最终标签）' : '（待复核）');
     card.querySelector('.reviewVersion').textContent = row.based_on_revision === revision
       ? '已保存本版决定。' : '已找回旧版意见，材料已更新，请复看后重新保存。';
   }
@@ -111,12 +130,22 @@ for (const card of cases) {
     const decision = card.querySelector('.decisionSelect').value;
     const note = card.querySelector('textarea').value.trim();
     if (!decision || !note) { message('请选择决定并填写核验理由。'); return; }
-    if (decision === '验收并纳入主结论' && card.dataset.eligible !== '1') {
-      message('请先修订该关系的证据与候选结论。'); return;
+    let labels;
+    try { labels = selectedLabels(card); } catch (error) { message(error.message); return; }
+    const adoption = card.querySelector('.adoption').value;
+    const locator = card.querySelector('.evidenceLocator').value.trim();
+    const consistent = card.querySelector('.consistent').checked;
+    if (adoption === 'not_used' && (labels || []).some(v => ['method_use', 'method_extension'].includes(v))) {
+      message('明确未采用与方法采用或扩展标签冲突，请核对。'); return;
+    }
+    if (decision === '验收并纳入主结论' && (!consistent || !locator ||
+        !(labels || []).some(v => ['positive_appraisal', 'method_use', 'method_extension'].includes(v)))) {
+      message('纳入主结论需选择正评、采用或扩展标签，填写证据位置，并勾选一致性确认。'); return;
     }
     const entry = {code: card.id, archive_id: card.dataset.ident, target: card.dataset.target,
       title: card.dataset.title, sha256: card.dataset.digest, decision, note,
-      based_on_revision: revision, saved_at: new Date().toISOString()};
+      based_on_revision: revision, saved_at: new Date().toISOString(),
+      final_labels: labels, adoption_status: adoption, evidence_locator: locator, labels_consistent: consistent};
     reviews[card.id] = entry;
     cache();
     try {
@@ -183,11 +212,12 @@ byId('download').onclick = () => exportFile(JSON.stringify(packet(), null, 2),
   '成员C-人工验收.json', 'application/json');
 byId('report').onclick = () => {
   const included = Object.values(reviews).filter(r => r.decision === '验收并纳入主结论' &&
-    r.based_on_revision === revision && byId(r.code)?.dataset.eligible === '1')
+    r.based_on_revision === revision && r.labels_consistent && r.evidence_locator &&
+    (r.final_labels || []).some(v => ['positive_appraisal', 'method_use', 'method_extension'].includes(v)))
     .sort((a, b) => Number(byId(b.code).dataset.score) - Number(byId(a.code).dataset.score));
   if (!included.length) { message('尚无本版已验收纳入的关系，请先读原文并保存决定。'); return; }
   const body = included.map(r => '- ' + r.target + '〔' + r.code + '〕 ' + r.note +
-    '（' + r.title + '）\n  来源 ' + byId(r.code).dataset.url).join('\n\n');
+    '（' + r.title + '）\n  最终标签 ' + labelText(r.final_labels) + '；证据 ' + r.evidence_locator + '\n  来源 ' + byId(r.code).dataset.url).join('\n\n');
   exportFile('# 已验收主结论\n\n原队列 30 条，追加关系单列。展示按证据与已核实荣誉排序。\n\n' + body,
     '成员C-已验收主结论.md', 'text/markdown');
 };
@@ -202,6 +232,10 @@ function jump() {
 }
 
 async function initialize() {
+  for (const card of cases) {
+    setLabels(card, JSON.parse(card.dataset.labels));
+    card.querySelector('.adoption').value = card.dataset.adoption;
+  }
   restoreCache();
   refreshForms();
   sortCards();

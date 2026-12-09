@@ -6,6 +6,7 @@ import shutil
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from scholar_c.review_labels import LABEL_NAMES
 
 ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / "deliverables/课程提交框架/02_系统输出与证据"
@@ -26,6 +27,7 @@ def main():
     rendered = env.get_template("review_desk.html").render(
         cases=cases, candidates=candidates, revision=hashlib.sha256(payload).hexdigest(),
         names={r["target"]:r["target_name"] for r in cases},
+        label_names=LABEL_NAMES,
         roles={"passage":"核对片段","reference":"对应书目","appraisal":"另处评价","setup":"实验设置","results":"实验表","original":"B 程序最初命中","appendix":"附录机制"},
     )
     (folder / "index.html").write_text(rendered, encoding="utf-8")

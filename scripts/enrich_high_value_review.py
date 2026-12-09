@@ -131,6 +131,16 @@ def main():
     blocked={"E13","E14","N02","N08","N10"}
     for r in rows:
         code=r["code"]
+        proposed = (["positive_appraisal"] if code in {"E03", "N09"} else
+                    ["method_use"] if code in {"E02", "N04", "X01"} else
+                    ["baseline_comparison"] if code in {"E05", "E12", "E18", "E20", "N03"} else
+                    None if code in {"E13", "N02", "N08", "N10"} else ["background"])
+        r["proposed_labels"] = proposed
+        r["proposed_adoption_status"] = "not_used" if code=="E03" else "used" if code in {"E02","N04","X01"} else "unknown"
+        r["suggested_evidence_locator"] = "正向评价见 PDF 第 5 页，未采用见第 3 页" if code=="E03" else "PDF 页序 " + "、".join(str(s["page"]) for s in r["images"]) if r["images"] else ""
+        if code=="E03":
+            r["category"] = "正向评价（集体）"
+            r["acceptance_decision"] = "建议纳入正向评价候选（集体）"
         r.setdefault("review_scope","candidate_followup" if code=="S01" else "original_queue")
         r["scholar_profiles"]=profile_cases.get(code,[])
         r["high_value"]=dict(

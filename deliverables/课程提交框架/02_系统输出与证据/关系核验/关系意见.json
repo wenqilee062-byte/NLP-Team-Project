@@ -137,7 +137,12 @@
       "scholar_bonus": 1,
       "citing_year": 2025,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 10、20、19"
   },
   {
     "code": "E02",
@@ -231,7 +236,12 @@
       "scholar_bonus": 0,
       "citing_year": 2024,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "method_use"
+    ],
+    "proposed_adoption_status": "used",
+    "suggested_evidence_locator": "PDF 页序 1、7、5、6"
   },
   {
     "code": "E03",
@@ -245,7 +255,7 @@
     "version": "arXiv 2303.13547 PDF",
     "body_translation": "由于本研究只用执行结果评测，作者没有采用仅生成 SQL 骨架的 RatSQL 和 LGESQL 作基线。",
     "judgment": "第 5 页另称包括 LGESQL 的多项经典工作取得优异结果。评价应归于这组方法；删除原程序对本实验采用的推断。",
-    "category": "否定采用／集体评价",
+    "category": "正向评价（集体）",
     "original_evidence_id": "E03",
     "original_status": "partial",
     "original_labels": [
@@ -296,7 +306,7 @@
       }
     ],
     "sha256": "db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d",
-    "acceptance_decision": "修正后保留集体评价",
+    "acceptance_decision": "建议纳入正向评价候选（集体）",
     "main_claim_candidate": true,
     "review_scope": "original_queue",
     "scholar_profiles": [
@@ -353,7 +363,12 @@
       "scholar_bonus": 1,
       "citing_year": 2023,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "positive_appraisal"
+    ],
+    "proposed_adoption_status": "not_used",
+    "suggested_evidence_locator": "正向评价见 PDF 第 5 页，未采用见第 3 页"
   },
   {
     "code": "E04",
@@ -424,7 +439,12 @@
       "scholar_bonus": 0,
       "citing_year": 2022,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 1、17"
   },
   {
     "code": "E05",
@@ -499,7 +519,12 @@
       "scholar_bonus": 0,
       "citing_year": 2021,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "baseline_comparison"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 4、6"
   },
   {
     "code": "E06",
@@ -571,7 +596,12 @@
       "scholar_bonus": 0,
       "citing_year": 2026,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 11、15"
   },
   {
     "code": "E07",
@@ -642,7 +672,12 @@
       "scholar_bonus": 0,
       "citing_year": 2026,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 2、14"
   },
   {
     "code": "E08",
@@ -715,7 +750,12 @@
       "scholar_bonus": 0,
       "citing_year": 2026,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 5、11"
   },
   {
     "code": "E09",
@@ -788,7 +828,12 @@
       "scholar_bonus": 0,
       "citing_year": 2025,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 11、29"
   },
   {
     "code": "E10",
@@ -863,7 +908,12 @@
       "scholar_bonus": 0,
       "citing_year": 2022,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 19、43"
   },
   {
     "code": "E11",
@@ -987,7 +1037,12 @@
       "scholar_bonus": 0,
       "citing_year": 2021,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 3、11"
   },
   {
     "code": "E12",
@@ -1061,7 +1116,12 @@
       "scholar_bonus": 0,
       "citing_year": 2019,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "baseline_comparison"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 4、5"
   },
   {
     "code": "E13",
@@ -1165,7 +1225,10 @@
       "scholar_bonus": 0,
       "citing_year": 2023,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": null,
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 89、145"
   },
   {
     "code": "E14",
@@ -1238,7 +1301,12 @@
       "scholar_bonus": 0,
       "citing_year": 2023,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 1、8"
   },
   {
     "code": "E15",
@@ -1311,7 +1379,12 @@
       "scholar_bonus": 0,
       "citing_year": 2025,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 2、6"
   },
   {
     "code": "E16",
@@ -1394,7 +1467,12 @@
       "scholar_bonus": 0,
       "citing_year": 2024,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 6、8、4"
   },
   {
     "code": "E17",
@@ -1515,7 +1593,12 @@
       "scholar_bonus": 1,
       "citing_year": 2023,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 69、91"
   },
   {
     "code": "E18",
@@ -1611,7 +1694,12 @@
       "scholar_bonus": 0,
       "citing_year": 2022,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "baseline_comparison"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 6、9、5、6"
   },
   {
     "code": "E19",
@@ -1684,7 +1772,12 @@
       "scholar_bonus": 0,
       "citing_year": 2026,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 2、8"
   },
   {
     "code": "E20",
@@ -1758,7 +1851,12 @@
       "scholar_bonus": 0,
       "citing_year": 2022,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "baseline_comparison"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 7、18"
   },
   {
     "code": "N01",
@@ -1829,7 +1927,12 @@
       "scholar_bonus": 0,
       "citing_year": 2026,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 3、29"
   },
   {
     "code": "N02",
@@ -1876,7 +1979,10 @@
       "scholar_bonus": 0,
       "citing_year": 2026,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": null,
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": ""
   },
   {
     "code": "N03",
@@ -1980,7 +2086,12 @@
       "scholar_bonus": 1,
       "citing_year": 2024,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "baseline_comparison"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 16、28"
   },
   {
     "code": "N04",
@@ -2053,7 +2164,12 @@
       "scholar_bonus": 0,
       "citing_year": 2023,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "method_use"
+    ],
+    "proposed_adoption_status": "used",
+    "suggested_evidence_locator": "PDF 页序 5、8"
   },
   {
     "code": "N05",
@@ -2125,7 +2241,12 @@
       "scholar_bonus": 0,
       "citing_year": 2020,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 4、49"
   },
   {
     "code": "N06",
@@ -2197,7 +2318,12 @@
       "scholar_bonus": 0,
       "citing_year": 2023,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 1、23"
   },
   {
     "code": "N07",
@@ -2269,7 +2395,12 @@
       "scholar_bonus": 0,
       "citing_year": 2021,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 11、19"
   },
   {
     "code": "N08",
@@ -2329,7 +2460,10 @@
       "scholar_bonus": 0,
       "citing_year": 2025,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": null,
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 18"
   },
   {
     "code": "N09",
@@ -2397,7 +2531,12 @@
       "scholar_bonus": 0,
       "citing_year": 2024,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "positive_appraisal"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 8、17"
   },
   {
     "code": "N10",
@@ -2454,7 +2593,10 @@
       "scholar_bonus": 0,
       "citing_year": 2023,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": null,
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 59"
   },
   {
     "code": "S01",
@@ -2520,7 +2662,12 @@
       "scholar_bonus": 0,
       "citing_year": 2024,
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
-    }
+    },
+    "proposed_labels": [
+      "background"
+    ],
+    "proposed_adoption_status": "unknown",
+    "suggested_evidence_locator": "PDF 页序 8、10"
   },
   {
     "code": "X01",
@@ -2609,6 +2756,11 @@
         "source_sha256": "ac5f521db6e74fac937546385a990f700319ad3e99b12a244bc7cee0f9e208f8"
       }
     ],
+    "proposed_labels": [
+      "method_use"
+    ],
+    "proposed_adoption_status": "used",
+    "suggested_evidence_locator": "PDF 页序 4、7、10、12",
     "scholar_profiles": [],
     "high_value": {
       "known_scholar_positive": "not_established",
