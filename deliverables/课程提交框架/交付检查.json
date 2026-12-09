@@ -42,5 +42,21 @@
     "javascript_syntax_checked": true,
     "html_asset_links_checked": true,
     "browser_file_picker": "Browser automation policy blocks file://; user authorization still required in Edge"
+  },
+  "final_label_revision": {
+    "date": "2026-12-10",
+    "labels": [
+      "positive_appraisal",
+      "method_use",
+      "method_extension",
+      "resource_reuse",
+      "background",
+      "limitation",
+      "baseline_comparison"
+    ],
+    "tests_passed": 9,
+    "nonuse_with_positive_appraisal": "allowed",
+    "nonuse_with_method_use": "rejected",
+    "original_B_output_preserved": true
   }
 }
