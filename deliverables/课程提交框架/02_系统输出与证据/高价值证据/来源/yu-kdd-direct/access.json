@@ -1,0 +1,15 @@
+{
+  "key": "yu-kdd-direct",
+  "url": "https://www.kdd.org/awards/view/2016-sigkdd-innovation-award-philip-s.-yu",
+  "route": "direct",
+  "requested_at": "2026-12-09T20:28:40+08:00",
+  "status_code": 200,
+  "final_url": "https://www.kdd.org/awards/view/2016-sigkdd-innovation-award-philip-s.-yu",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "..\\01_当前交付\\member-c-delivery\\deliverables\\课程提交框架\\02_系统输出与证据\\高价值证据\\来源\\yu-kdd-direct\\response.html",
+  "bytes": 28122,
+  "sha256": "48bdf46f4f213e41f0964d3bb6ce109364dded461c9dbfc1efe41ea5ca81bc13",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T20:28:42+08:00"
+}

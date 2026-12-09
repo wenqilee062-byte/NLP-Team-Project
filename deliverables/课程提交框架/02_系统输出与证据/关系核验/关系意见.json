@@ -49,11 +49,95 @@
           318.2,
           440.6
         ]
+      },
+      {
+        "page": 19,
+        "anchor": "[73]",
+        "image": "images/E01-expansion-reference.png",
+        "clip_pt": [
+          298.0,
+          434.9146728515625,
+          592.0,
+          525.884765625
+        ],
+        "source_path": "档案\\sources\\5f9f6d02c11493e36ba929c9964c4ddc3238d69884430f5ec0734aaf1717ddf1\\original.pdf",
+        "source_sha256": "5f9f6d02c11493e36ba929c9964c4ddc3238d69884430f5ec0734aaf1717ddf1"
       }
     ],
     "sha256": "5f9f6d02c11493e36ba929c9964c4ddc3238d69884430f5ec0734aaf1717ddf1",
     "acceptance_decision": "仅保留二手转述，暂缓采用归因",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [
+      {
+        "profile_id": "guoliang",
+        "name": "Guoliang Li",
+        "honor": "IEEE Fellow（2022）；2024 ACM Fellow 班，2025 公告",
+        "identity_status": "署名、单位或邮箱与官方记录交叉核对",
+        "year": 2022,
+        "note": "采用 IEEE 2022 的时间依据；ACM 2024 班的公告在 2025，保留时间差。",
+        "source": {
+          "url": "https://dbgroup.cs.tsinghua.edu.cn/ligl/cv/guoliangli_cv.pdf",
+          "accessed_at": "2026-12-09T20:28:46+08:00",
+          "file": "高价值证据/来源/guoliang-cv-direct/response.pdf",
+          "sha256": "9437eaa2189d1345f24098f5367299c381d8d24edfbbc3a7c37cb3a04a4568b1"
+        },
+        "extra_source": {
+          "url": "https://awards.acm.org/binaries/content/assets/press-releases/2025/january/2024-acm-fellows-press-release_final.pdf",
+          "accessed_at": "2026-12-09T20:28:46+08:00",
+          "file": "高价值证据/来源/guoliang-acm-direct/response.pdf",
+          "sha256": "d368072a6d58650ddc45701be216be67d13d427f90662e5818e6d49abfccd510"
+        },
+        "images": [
+          {
+            "page": 1,
+            "anchor": "Guoliang Li",
+            "image": "images/E01-authors.png",
+            "clip_pt": [
+              20.0,
+              115.00688171386719,
+              592.0,
+              188.9657745361328
+            ],
+            "source_path": "档案/sources/5f9f6d02c11493e36ba929c9964c4ddc3238d69884430f5ec0734aaf1717ddf1/original.pdf",
+            "source_sha256": "5f9f6d02c11493e36ba929c9964c4ddc3238d69884430f5ec0734aaf1717ddf1",
+            "role": "引用方原文署名",
+            "url": "https://arxiv.org/pdf/2408.05109"
+          },
+          {
+            "page": 1,
+            "anchor": "IEEE Fellow",
+            "image": "images/guoliang-honor.png",
+            "clip_pt": [
+              20.0,
+              576.347900390625,
+              575.2000122070312,
+              687.6318969726562
+            ],
+            "source_path": "高价值证据/来源/guoliang-cv-direct/response.pdf",
+            "source_sha256": "9437eaa2189d1345f24098f5367299c381d8d24edfbbc3a7c37cb3a04a4568b1",
+            "role": "荣誉官方资料",
+            "url": "https://dbgroup.cs.tsinghua.edu.cn/ligl/cv/guoliangli_cv.pdf"
+          }
+        ]
+      }
+    ],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "这里做出使用动作的是 G3R 团队；需要 G3R 原文才能单独认定采用。",
+      "next_action": "追查到 X01；原 E01 保留二手转述，X01 为独立新增引用边。",
+      "identity_coverage": "已核查所列合作者"
+    },
+    "priority": {
+      "score": 11,
+      "evidence_tier": 1,
+      "scholar_bonus": 1,
+      "citing_year": 2025,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E02",
@@ -129,7 +213,25 @@
     ],
     "sha256": "63cbb99277c75f3838722582eeda3ad10c9ec59eb26b9ddc578c9573d11523ca",
     "acceptance_decision": "建议纳入采用候选",
-    "main_claim_candidate": true
+    "main_claim_candidate": true,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "supported_candidate",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "第 1、5、6 页共同支持实际运行 LGESQL 作阿拉伯语实验基线。",
+      "scope": "Ar-Spider 实际运行了 LGESQL 作为比较基线。第 5 页说明编码器，第 6 页呈报测试；可候选纳入“实验采用”，不足以推出其优于其他方法。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 30,
+      "evidence_tier": 3,
+      "scholar_bonus": 0,
+      "citing_year": 2024,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E03",
@@ -195,7 +297,63 @@
     ],
     "sha256": "db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d",
     "acceptance_decision": "修正后保留集体评价",
-    "main_claim_candidate": true
+    "main_claim_candidate": true,
+    "review_scope": "original_queue",
+    "scholar_profiles": [
+      {
+        "profile_id": "yu",
+        "name": "Philip S. Yu",
+        "honor": "ACM/IEEE Fellow；2016 SIGKDD Innovation Award",
+        "identity_status": "署名、单位或邮箱与官方记录交叉核对",
+        "year": 2016,
+        "note": "SIGKDD 2016 官方获奖文同时说明 ACM 与 IEEE Fellow，早于 2023 引用论文。",
+        "source": {
+          "url": "https://www.kdd.org/awards/view/2016-sigkdd-innovation-award-philip-s.-yu",
+          "accessed_at": "2026-12-09T20:28:42+08:00",
+          "file": "高价值证据/来源/yu-kdd-direct/response.html",
+          "sha256": "48bdf46f4f213e41f0964d3bb6ce109364dded461c9dbfc1efe41ea5ca81bc13"
+        },
+        "extra_source": {
+          "url": "https://cs.uic.edu/profiles/philip-yu/",
+          "accessed_at": "2026-12-09T20:28:44+08:00",
+          "file": "高价值证据/来源/yu-uic-direct/response.html",
+          "sha256": "d9f10ad7475a0805386a983bd3b6a67c4717d182b235ff7ed20bafa0856c84c0"
+        },
+        "images": [
+          {
+            "page": 1,
+            "anchor": "Philip S. Yu",
+            "image": "images/E03-authors.png",
+            "clip_pt": [
+              20.0,
+              104.65215301513672,
+              575.2760009765625,
+              179.60736083984375
+            ],
+            "source_path": "档案/sources/db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d/original.pdf",
+            "source_sha256": "db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d",
+            "role": "引用方原文署名",
+            "url": "https://arxiv.org/pdf/2303.13547"
+          }
+        ]
+      }
+    ],
+    "high_value": {
+      "known_scholar_positive": "supported_candidate",
+      "explicit_appraisal_or_adoption": "supported_candidate",
+      "appraisal": "第 5 页对包含 LGESQL 的多项经典工作作集体正面评价；第 3 页明确未采用作基线。评价归于署名团队。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "署名团队的集体评价，含多个模型，个人背书未确立。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "已核查所列合作者"
+    },
+    "priority": {
+      "score": 31,
+      "evidence_tier": 3,
+      "scholar_bonus": 1,
+      "citing_year": 2023,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E04",
@@ -248,7 +406,25 @@
     ],
     "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e",
     "acceptance_decision": "可归档背景证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "支持技术路线概述，无法证明综述实际运行了模型。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2022,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E05",
@@ -305,7 +481,25 @@
     ],
     "sha256": "500a85a62dd245a2a3ce17e2117e22c35a4a6fb38dc02a4f5e51e7f0ea5cc4d6",
     "acceptance_decision": "可归档性能比较证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "支持同任务性能比较。数据集、正面评价和提升幅度均不可直接归给 LGESQL。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 20,
+      "evidence_tier": 2,
+      "scholar_bonus": 0,
+      "citing_year": 2021,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E06",
@@ -359,7 +553,25 @@
     ],
     "sha256": "51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6",
     "acceptance_decision": "可归档方法介绍证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "这是对目标机制的概括；第 1 页说明文章汇总公开结果。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2026,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E07",
@@ -412,7 +624,25 @@
     ],
     "sha256": "046d8ab87d77052ac4f2eee7acb2f8dda3aeffb0a0c5608394d9b94b3920af49",
     "acceptance_decision": "可归档方法介绍证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "支持现有方法介绍。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2026,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E08",
@@ -467,7 +697,25 @@
     ],
     "sha256": "a8c8d3c02ec751307572bc461192daef8003017075fb5f9049ab243f90f9a34e",
     "acceptance_decision": "可归档背景证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "此处可确认预印本对 LGESQL 的举例引用，版本以本卡链接为准。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2026,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E09",
@@ -522,7 +770,25 @@
     ],
     "sha256": "25a5b8d2655d4e2838ae9e0bcfcae3a61447d8ad405f6f67d95e054415cff420",
     "acceptance_decision": "可归档背景证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "预印本第 11/29 页；正式版对应第 12/31 页。两者合计一条关系。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2025,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E10",
@@ -579,7 +845,25 @@
     ],
     "sha256": "66a3c81a6bfd24c0eeecc5b0566800a7d51c7a1ec09dd64bfaa967edff0eaa71",
     "acceptance_decision": "可归档背景证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "参考条目 DOI 锁定 StateNet，支持背景引用，未说明算法复用。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2022,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E11",
@@ -632,7 +916,78 @@
     ],
     "sha256": "21b71041f5b7c43e9ada5ca8a36351fab2911fecfba114cf216876011a0ed3f4",
     "acceptance_decision": "可归档方法介绍证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [
+      {
+        "profile_id": "hang",
+        "name": "Hang Li",
+        "honor": "2022 ACM Fellow；当前校方页另列 ACL/IEEE Fellow",
+        "identity_status": "署名、单位或邮箱与官方记录交叉核对",
+        "year": null,
+        "note": "引用版本为 ACL 2021；已证 2022 ACM Fellow 晚于该文。其他荣誉任职年份未核实，当前资料不获当时声誉加分。",
+        "source": {
+          "url": "https://awards.acm.org/binaries/content/assets/awards/awards-booklet-2023.pdf",
+          "accessed_at": "2026-12-09T20:28:50+08:00",
+          "file": "高价值证据/来源/hang-acm-direct/response.pdf",
+          "sha256": "3fa7adf7be0e746f0c4f93008df20c998c43da8b125a249c36842c6c4d45a52b"
+        },
+        "extra_source": {
+          "url": "https://air.tsinghua.edu.cn/en/info/1046/1981.htm",
+          "accessed_at": "2026-12-09T20:28:51+08:00",
+          "file": "高价值证据/来源/hang-tsinghua-direct/response.html",
+          "sha256": "11596db6087507297921ee443fede607249f3c289ffdde76f8c044f74283a4e3"
+        },
+        "images": [
+          {
+            "page": 1,
+            "anchor": "Hang Li",
+            "image": "images/E11-authors.png",
+            "clip_pt": [
+              20.0,
+              92.76012420654297,
+              575.2760009765625,
+              167.71532440185547
+            ],
+            "source_path": "档案/sources/21b71041f5b7c43e9ada5ca8a36351fab2911fecfba114cf216876011a0ed3f4/original.pdf",
+            "source_sha256": "21b71041f5b7c43e9ada5ca8a36351fab2911fecfba114cf216876011a0ed3f4",
+            "role": "引用方原文署名",
+            "url": "https://aclanthology.org/2021.acl-long.135.pdf"
+          },
+          {
+            "page": 18,
+            "anchor": "Hang Li",
+            "image": "images/hang-honor.png",
+            "clip_pt": [
+              20.0,
+              215.21083068847656,
+              412.0,
+              324.2088317871094
+            ],
+            "source_path": "高价值证据/来源/hang-acm-direct/response.pdf",
+            "source_sha256": "3fa7adf7be0e746f0c4f93008df20c998c43da8b125a249c36842c6c4d45a52b",
+            "role": "荣誉官方资料",
+            "url": "https://awards.acm.org/binaries/content/assets/awards/awards-booklet-2023.pdf"
+          }
+        ]
+      }
+    ],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "技术特征被后续工作用于梳理已有方法。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "已核查所列合作者"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2021,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E12",
@@ -688,7 +1043,25 @@
     ],
     "sha256": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
     "acceptance_decision": "可归档性能比较证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "可写成结果对照。该行不足以证明本研究重新实现了 StateNet。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 20,
+      "evidence_tier": 2,
+      "scholar_bonus": 0,
+      "citing_year": 2019,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E13",
@@ -741,7 +1114,58 @@
     ],
     "sha256": "74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46",
     "acceptance_decision": "暂缓，书籍粒度与图注语义冲突",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [
+      {
+        "profile_id": "gao",
+        "name": "Jianfeng Gao",
+        "honor": "当前 Microsoft 官方页列 IEEE、ACM、ACL、AAIA Fellow",
+        "identity_status": "署名、单位或邮箱与官方记录交叉核对",
+        "year": null,
+        "note": "当前荣誉与所查书籍版本时间关系待补；书目与图注冲突亦未消除。",
+        "source": {
+          "url": "https://www.microsoft.com/en-us/research/people/jfgao/",
+          "accessed_at": "2026-12-09T20:28:56+08:00",
+          "file": "高价值证据/来源/gao-microsoft-direct/response.html",
+          "sha256": "5fc22c601c42316035999ace1b1753fb855954cc2179fe06f21f4108e4abe722"
+        },
+        "extra_source": null,
+        "images": [
+          {
+            "page": 1,
+            "anchor": "Jianfeng Gao",
+            "image": "images/E13-authors.png",
+            "clip_pt": [
+              20.0,
+              157.5853729248047,
+              592.0,
+              230.5479736328125
+            ],
+            "source_path": "档案/sources/74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46/original.pdf",
+            "source_sha256": "74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46",
+            "role": "引用方原文署名",
+            "url": "https://arxiv.org/pdf/2201.05176"
+          }
+        ]
+      }
+    ],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "书目 2018b 指向 StateNet，但图与前文讲问题重写。记录书籍级引用与冲突，暂缓归因图或方法。",
+      "next_action": "先消除版本、粒度、全文或正文用途问题。",
+      "identity_coverage": "已核查所列合作者"
+    },
+    "priority": {
+      "score": 0,
+      "evidence_tier": 0,
+      "scholar_bonus": 0,
+      "citing_year": 2023,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E14",
@@ -796,7 +1220,25 @@
     ],
     "sha256": "3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44",
     "acceptance_decision": "修复引用方 ID 后归档背景",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "正文可证背景引用；A 的 DOI 标的是整期，实际查到的是 Mosharrof 等人的单篇预印本；先修正引用方 ID 再做单篇统计。",
+      "next_action": "先消除版本、粒度、全文或正文用途问题。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 0,
+      "evidence_tier": 0,
+      "scholar_bonus": 0,
+      "citing_year": 2023,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E15",
@@ -851,7 +1293,25 @@
     ],
     "sha256": "ab2468148132452b977372f4b55be9c5be2a1afc80a9e30fd6330e413c944e5c",
     "acceptance_decision": "确认引用，删除资源复用判断",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "条目 13 作者和题名误写；卷期页与出版商参考 DOI 指向目标作。支持引用并交代歧义，无法支持复用资源。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2025,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E16",
@@ -916,7 +1376,25 @@
     ],
     "sha256": "8ba0937abed86a6bce2f0380cad0393988abea738c0c16793ef3feb0f3c9dfc0",
     "acceptance_decision": "修正为目标文献 48 的方法介绍",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "第 4 页的 SGD 数据集对应 Rastogi 等。实际目标是文献 48，应把该条改为已有方法介绍。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2024,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E17",
@@ -971,7 +1449,73 @@
     ],
     "sha256": "d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec",
     "acceptance_decision": "可归档方法介绍证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [
+      {
+        "profile_id": "pei",
+        "name": "Jian Pei",
+        "honor": "2015 ACM Fellow",
+        "identity_status": "署名、单位或邮箱与官方记录交叉核对",
+        "year": 2015,
+        "note": "ACM 2015 公告列 Simon Fraser University，与引用 PDF 首页单位、邮箱对应。",
+        "source": {
+          "url": "https://www.acm.org/binaries/content/assets/press-room/news-releases/2015/pdfs/fellows-2015b.pdf",
+          "accessed_at": "2026-12-09T20:28:48+08:00",
+          "file": "高价值证据/来源/pei-acm-direct/response.pdf",
+          "sha256": "027d14c69d6cf4bd5735fe6548abcb0e4483da74a443593b7fad6717bf31a7b0"
+        },
+        "extra_source": null,
+        "images": [
+          {
+            "page": 1,
+            "anchor": "Jian Pei",
+            "image": "images/E17-authors.png",
+            "clip_pt": [
+              20.0,
+              313.39520263671875,
+              592.0,
+              387.3043212890625
+            ],
+            "source_path": "档案/sources/d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec/original.pdf",
+            "source_sha256": "d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec",
+            "role": "引用方原文署名",
+            "url": "https://arxiv.org/pdf/2106.06090"
+          },
+          {
+            "page": 3,
+            "anchor": "Jian Pei",
+            "image": "images/pei-honor.png",
+            "clip_pt": [
+              20.0,
+              216.3173065185547,
+              592.0,
+              329.03363037109375
+            ],
+            "source_path": "高价值证据/来源/pei-acm-direct/response.pdf",
+            "source_sha256": "027d14c69d6cf4bd5735fe6548abcb0e4483da74a443593b7fad6717bf31a7b0",
+            "role": "荣誉官方资料",
+            "url": "https://www.acm.org/binaries/content/assets/press-room/news-releases/2015/pdfs/fellows-2015b.pdf"
+          }
+        ]
+      }
+    ],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "沿书目中的 2020a 回到正文。可写进方法综述，无法表明综述作者采用。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "已核查所列合作者"
+    },
+    "priority": {
+      "score": 11,
+      "evidence_tier": 1,
+      "scholar_bonus": 1,
+      "citing_year": 2023,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E18",
@@ -1049,7 +1593,25 @@
     ],
     "sha256": "6d0a839767d75fca55b94450ad40af3caa1da086fc3f8bb1ba0344e40ada92c1",
     "acceptance_decision": "修正为 SST 模型性能比较",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "第 5 页的 SGD-baseline 指向另一篇工作；第 6 页和书目支持目标模型被比较。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 20,
+      "evidence_tier": 2,
+      "scholar_bonus": 0,
+      "citing_year": 2022,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E19",
@@ -1104,7 +1666,25 @@
     ],
     "sha256": "58a895be159da377b8ad99994f110b78790623e2a0da0349f8a4e496c080814b",
     "acceptance_decision": "可归档背景证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "支持图方法分类，未证明该研究实际使用 ShadowGNN。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2026,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "E20",
@@ -1160,7 +1740,25 @@
     ],
     "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e",
     "acceptance_decision": "可归档性能比较证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "支持综述中的性能对照，无法确认重新训练或方法复用。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 20,
+      "evidence_tier": 2,
+      "scholar_bonus": 0,
+      "citing_year": 2022,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "N01",
@@ -1213,7 +1811,25 @@
     ],
     "sha256": "e61cfc8adc1654df13a54dc303233f01b690fe80bd3a911f0208e5896ee7cd05",
     "acceptance_decision": "可归档背景证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "新取得出版商 PDF。正文合引 [17,18]，书目 18 对应目标；支持背景性肯定。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2026,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "N02",
@@ -1242,7 +1858,25 @@
     "human_confirmed": false,
     "images": [],
     "acceptance_decision": "待补全文，用途未知",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "Semantic Scholar 的 LGESQL 入向引用接口第 9 条收录此文章，contexts 和 intents 为空。它是数据库收录的引用边；正文与参考文献尚待独立核对，引用用途未知。SSRN 返回 403。",
+      "next_action": "先消除版本、粒度、全文或正文用途问题。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 0,
+      "evidence_tier": 0,
+      "scholar_bonus": 0,
+      "citing_year": 2026,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "N03",
@@ -1295,7 +1929,58 @@
     ],
     "sha256": "67aba7e8153a1b7243a265bda5df172e780957ff503e5bdaa9ff9a06f12fbfdb",
     "acceptance_decision": "可归档性能比较证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [
+      {
+        "profile_id": "rijke",
+        "name": "Maarten de Rijke",
+        "honor": "2017 荷兰皇家艺术与科学院 KNAW 成员",
+        "identity_status": "署名、单位或邮箱与官方记录交叉核对",
+        "year": 2017,
+        "note": "UvA 2017 官方当选新闻；引用论文 PDF 首页为 University of Amsterdam。表格对照的引用意图保持。",
+        "source": {
+          "url": "https://www.uva.nl/nieuws/2017/twee-uva-hoogleraren-nieuw-lid-knaw",
+          "accessed_at": "2026-12-09T20:28:59+08:00",
+          "file": "高价值证据/来源/rijke-uva-direct/response.html",
+          "sha256": "c9df2a980a07bfdc45edeed583678882e1cc0e561c0e917a59ca3741a58665a7"
+        },
+        "extra_source": null,
+        "images": [
+          {
+            "page": 1,
+            "anchor": "MAARTEN DE RIJKE",
+            "image": "images/N03-authors.png",
+            "clip_pt": [
+              20.0,
+              140.72637939453125,
+              592.0,
+              217.56295776367188
+            ],
+            "source_path": "补查原件/c-delivery-network/cwi-direct/response.pdf",
+            "source_sha256": "67aba7e8153a1b7243a265bda5df172e780957ff503e5bdaa9ff9a06f12fbfdb",
+            "role": "引用方原文署名",
+            "url": "https://ir.cwi.nl/pub/34493/34493.pdf"
+          }
+        ]
+      }
+    ],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "CWI 仓储 PDF 表格与书目 94 对应，乱码文本层需看截图。该行没有证明作者在各语言重跑。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "已核查所列合作者"
+    },
+    "priority": {
+      "score": 21,
+      "evidence_tier": 2,
+      "scholar_bonus": 1,
+      "citing_year": 2024,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "N04",
@@ -1350,7 +2035,25 @@
     ],
     "sha256": "45fbb07a5a019012c78c93ab79f3eec6a9efaf3cd610ca29fa43b6efa3e88dcc",
     "acceptance_decision": "建议纳入步骤沿用候选",
-    "main_claim_candidate": true
+    "main_claim_candidate": true,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "supported_candidate",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "第 5 页共同引用 Ren 等与 Wang 等的 L2 距离做法，支持局部步骤沿用。",
+      "scope": "支持后续工作共同归因的一项距离计算步骤；整套 StateNet 的采用和贡献份额均未确定。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 30,
+      "evidence_tier": 3,
+      "scholar_bonus": 0,
+      "citing_year": 2023,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "N05",
@@ -1404,7 +2107,25 @@
     ],
     "sha256": "501d0efeb9f8e25d891f5c7c217c6ec91168574b796caf0ace71012c45bae60a",
     "acceptance_decision": "可归档背景证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "支持任务举例。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2020,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "N06",
@@ -1458,7 +2179,25 @@
     ],
     "sha256": "205c3dfaf4662280c20bf198e0118b41647b567ddddbabfed8e9d8172752614f",
     "acceptance_decision": "可归档背景证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "作者回顾研究领域的发展，未表示自己实现了 StateNet。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2023,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "N07",
@@ -1512,7 +2251,25 @@
     ],
     "sha256": "526187ff6d7cea6acb3dbc106e28aad2a34724a49bdae1b0c9b3069728d171d9",
     "acceptance_decision": "可归档方法介绍证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "综述具体介绍目标方法；从前次书目命中补到正文。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2021,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "N08",
@@ -1554,7 +2311,25 @@
     "sha256": "3bb42c0d0fb04ad05008e455481a26fcc8fca878f019debcfb405d11aa56b373",
     "earlier_url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
     "acceptance_decision": "暂缓，现行版与旧索引冲突",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "当前 PDF 表格与早期索引有实质差异。留存同 DOI 两个入口，暂缓将旧表的比较归于当前 PDF。",
+      "next_action": "先消除版本、粒度、全文或正文用途问题。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 0,
+      "evidence_tier": 0,
+      "scholar_bonus": 0,
+      "citing_year": 2025,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "N09",
@@ -1604,7 +2379,25 @@
     ],
     "sha256": "3bd312673e6a1ff2854824b37d78c8701c7c6ca922431e257e02a447978935d0",
     "acceptance_decision": "建议纳入正面评价候选",
-    "main_claim_candidate": true
+    "main_claim_candidate": true,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "supported_candidate",
+      "appraisal": "第 8 页明确称 ShadowGNN 的图投影思路有前景。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "可归为该综述作者对方案的明确评价；这句话没有给出作者实测提升的数值。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 30,
+      "evidence_tier": 3,
+      "scholar_bonus": 0,
+      "citing_year": 2024,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "N10",
@@ -1643,7 +2436,25 @@
     ],
     "sha256": "f59359dce2e87d82ddb7bd404bcc919bb09b5732a6d448071a2c1d4bc663904c",
     "acceptance_decision": "仅确认书目，用途未知",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "original_queue",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "当前仅锁定引用条目。尚无明确正文用途，保留未知。",
+      "next_action": "先消除版本、粒度、全文或正文用途问题。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 0,
+      "evidence_tier": 0,
+      "scholar_bonus": 0,
+      "citing_year": 2023,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   },
   {
     "code": "S01",
@@ -1691,6 +2502,129 @@
     ],
     "sha256": "17f0d13d9fd0dce5bbd02151b7f4a9be257174877374177bb6e2ec29a5e6c644",
     "acceptance_decision": "可归档池内追加／背景证据",
-    "main_claim_candidate": false
+    "main_claim_candidate": false,
+    "review_scope": "candidate_followup",
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "not_established",
+      "appraisal": "当前所查片段未确立对目标的明确正面评价。",
+      "adoption": "当前所查片段未确立本研究直接采用或扩展目标方法。",
+      "scope": "Before Generation, Align it! 来自其余 50 条候选，第 8 页正文与第 10 页书目可回查。可作额外背景案例，单列分母。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 10,
+      "evidence_tier": 1,
+      "scholar_bonus": 0,
+      "citing_year": 2024,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
+  },
+  {
+    "code": "X01",
+    "archive_id": "76097017bae2a3189e57",
+    "target": "doi:10.18653/v1/2021.acl-long.198",
+    "target_name": "LGESQL",
+    "citing": "doi:10.18653/v1/2023.findings-acl.23",
+    "title": "G3R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation",
+    "landing": "https://aclanthology.org/2023.findings-acl.23/",
+    "pdf_url": "https://aclanthology.org/2023.findings-acl.23.pdf",
+    "version": "Findings ACL 2023 正式 PDF",
+    "body_translation": "作者使用 LGESQL 编码器对问题和数据库模式做联合表示，并在此输入上设计图引导生成及重排序。",
+    "judgment": "原文第 4 页直接说明使用编码器，第 7 页说明 8 层编码器，第 10 页书目对应目标，第 12 页附录解释所用编码机制。可归因到编码器组件的采用与后续框架构建。G3R 对基线的整体提升不可全部归给 LGESQL。",
+    "category": "组件采用与后续框架构建",
+    "acceptance_decision": "建议纳入直接组件采用候选",
+    "original_evidence_id": null,
+    "original_status": "C_followup",
+    "original_labels": [],
+    "original_quote": null,
+    "original_page": null,
+    "steps": [
+      "F001",
+      "F002",
+      "F003",
+      "F004",
+      "F005",
+      "F006"
+    ],
+    "human_confirmed": false,
+    "sha256": "ac5f521db6e74fac937546385a990f700319ad3e99b12a244bc7cee0f9e208f8",
+    "review_scope": "reference_followup",
+    "parent_code": "E01",
+    "main_claim_candidate": true,
+    "origin": "C 二手线索追查，原 30 条队列外",
+    "images": [
+      {
+        "page": 4,
+        "anchor": "We leverage LGESQL",
+        "image": "images/X01-passage.png",
+        "clip_pt": [
+          289.63800048828125,
+          526.1600952148438,
+          575.2760009765625,
+          647.3062133789062
+        ],
+        "source_path": "高价值证据/来源/g3r-direct/response.pdf",
+        "source_sha256": "ac5f521db6e74fac937546385a990f700319ad3e99b12a244bc7cee0f9e208f8"
+      },
+      {
+        "page": 7,
+        "anchor": "LGESQL encoder layers",
+        "image": "images/X01-setup.png",
+        "clip_pt": [
+          20.0,
+          671.1834106445312,
+          305.63800048828125,
+          757.3295288085938
+        ],
+        "source_path": "高价值证据/来源/g3r-direct/response.pdf",
+        "source_sha256": "ac5f521db6e74fac937546385a990f700319ad3e99b12a244bc7cee0f9e208f8"
+      },
+      {
+        "page": 10,
+        "anchor": "Ruisheng Cao",
+        "image": "images/X01-reference.png",
+        "clip_pt": [
+          20.0,
+          54.599151611328125,
+          305.63800048828125,
+          149.60468292236328
+        ],
+        "source_path": "高价值证据/来源/g3r-direct/response.pdf",
+        "source_sha256": "ac5f521db6e74fac937546385a990f700319ad3e99b12a244bc7cee0f9e208f8"
+      },
+      {
+        "page": 12,
+        "anchor": "A.1",
+        "image": "images/X01-appendix.png",
+        "clip_pt": [
+          20.0,
+          420.038818359375,
+          305.63800048828125,
+          597.2322692871094
+        ],
+        "source_path": "高价值证据/来源/g3r-direct/response.pdf",
+        "source_sha256": "ac5f521db6e74fac937546385a990f700319ad3e99b12a244bc7cee0f9e208f8"
+      }
+    ],
+    "scholar_profiles": [],
+    "high_value": {
+      "known_scholar_positive": "not_established",
+      "explicit_appraisal_or_adoption": "supported_candidate",
+      "appraisal": "第 8 页虽有与基线的比较和赞许描述，本项以明确组件采用作为主要高价值证据。",
+      "adoption": "第 4、7、10、12 页支持 LGESQL 编码器组件采用。",
+      "scope": "原文第 4 页直接说明使用编码器，第 7 页说明 8 层编码器，第 10 页书目对应目标，第 12 页附录解释所用编码机制。可归因到编码器组件的采用与后续框架构建。G3R 对基线的整体提升不可全部归给 LGESQL。",
+      "next_action": "实际阅读者复查原句、对象和身份来源后接受准确措辞。",
+      "identity_coverage": "尚未独立核实全体作者荣誉，保留未知"
+    },
+    "priority": {
+      "score": 30,
+      "evidence_tier": 3,
+      "scholar_bonus": 0,
+      "citing_year": 2023,
+      "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
+    }
   }
 ]

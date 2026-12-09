@@ -1,0 +1,16 @@
+{
+  "key": "pei-acm-proxy",
+  "url": "https://www.acm.org/binaries/content/assets/press-room/news-releases/2015/pdfs/fellows-2015b.pdf",
+  "route": "proxy",
+  "requested_at": "2026-12-09T20:28:46+08:00",
+  "status_code": 200,
+  "final_url": "https://www.acm.org/binaries/content/assets/press-room/news-releases/2015/pdfs/fellows-2015b.pdf",
+  "content_type": "application/pdf;charset=UTF-8",
+  "file": "..\\01_当前交付\\member-c-delivery\\deliverables\\课程提交框架\\02_系统输出与证据\\高价值证据\\来源\\pei-acm-proxy\\response.pdf",
+  "bytes": 89591,
+  "sha256": "027d14c69d6cf4bd5735fe6548abcb0e4483da74a443593b7fad6717bf31a7b0",
+  "redirects": [],
+  "is_pdf": true,
+  "pdf_pages": 4,
+  "accessed_at": "2026-12-09T20:28:47+08:00"
+}

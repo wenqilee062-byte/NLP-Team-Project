@@ -11,7 +11,7 @@
 <p>正式来源池含 177 条关系，其中按规则选择 80 条候选，再选 30 条进入阅读。分页实验保存 682 条关系，可单独查看。各来源池有自己的运行记录。本次阅读只针对正式队列。</p>
 <p>“找到片段”表示方法名或标题在某页出现。正文采用、文末书目和同名方法需要进一步区分。自动报告显示当次结果与不确定项，人工回查用于开发验收及修正。</p>
 <div class="links"><a href="/audit/" target="_blank">30 条验收与原文截图</a><a href="/reference/A" target="_blank">A 的综合交接报告</a><a href="/reference/B" target="_blank">B 的综合交接报告</a><a href="/reference/submission" target="_blank">成员 C 交接报告</a><a href="/files/provenance/evidence.json" target="_blank">B 原始证据</a><a href="/files/provenance/process_log.json" target="_blank">动态决策日志</a></div></details>
-<div class="toolbar"><label>我想调查哪篇代表作<select id="target"></select></label><label>使用哪个已保存来源池<select id="corpus"><option value="formal">正式发现池 · 177 条</option><option value="paged_experiment">分页实验 · 682 条</option></select></label><label>查找论文或句子<input id="search" placeholder="标题、作者或 LGESQL"></label></div>
+<div class="toolbar"><label>我想调查哪篇代表作<select id="target"></select></label><label>使用哪个已保存来源池<select id="corpus"><option value="formal">正式发现池 · 177 条</option><option value="paged_experiment">分页实验 · 682 条</option><option value="c_followup">C 原文追查扩展 · 1 条</option></select></label><label>查找论文或句子<input id="search" placeholder="标题、作者或 LGESQL"></label></div>
 <div class="metrics" id="metrics"></div>
 <div class="workspace"><section class="panel"><h2>后续引用论文</h2><label>当前阅读进度<select id="stage"><option value="">所有发现关系</option><option value="candidate">80 条候选中的记录</option><option value="deep">30 条阅读队列中的记录</option><option value="missing">旧运行未取得片段</option><option value="followup">有补查结果</option></select></label><p class="muted" id="listcount"></p><div class="list" id="list"></div></section><section class="panel" id="detail"><p>正在载入证据档案……</p></section></div></main>
 <script>

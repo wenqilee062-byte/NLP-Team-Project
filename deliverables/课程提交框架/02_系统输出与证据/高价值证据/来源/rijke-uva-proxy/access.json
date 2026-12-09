@@ -1,0 +1,15 @@
+{
+  "key": "rijke-uva-proxy",
+  "url": "https://www.uva.nl/nieuws/2017/twee-uva-hoogleraren-nieuw-lid-knaw",
+  "route": "proxy",
+  "requested_at": "2026-12-09T20:28:56+08:00",
+  "status_code": 200,
+  "final_url": "https://www.uva.nl/nieuws/2017/twee-uva-hoogleraren-nieuw-lid-knaw",
+  "content_type": "text/html;charset=utf-8",
+  "file": "..\\01_当前交付\\member-c-delivery\\deliverables\\课程提交框架\\02_系统输出与证据\\高价值证据\\来源\\rijke-uva-proxy\\response.html",
+  "bytes": 660184,
+  "sha256": "336e84ffc0967a013bc557fa6e8f70aef4e77e2cc00e41c83b50160a8c07c2b9",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T20:29:03+08:00"
+}

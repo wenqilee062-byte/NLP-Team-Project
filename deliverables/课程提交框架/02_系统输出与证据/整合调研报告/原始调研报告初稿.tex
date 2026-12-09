@@ -27,7 +27,7 @@ ShadowGNN，NAACL 2021\citep{chen2021shadow}&20&5&2\\\bottomrule
 \clearpage\section{LGESQL 的引用影响}
 LGESQL 用行图增强文本到 SQL 的关系表示。本次 10 条深读中，E02 的阿拉伯语 Ar-Spider 实验明确运行 LGESQL 作基线\citep{almohaimeed2024}。摘要说明选择模型，第 5 页列设置，第 6 页给结果，第 7 页书目对应目标。四位作者在首页列 University of Central Florida，故可将这一行动归于该研究团队；个人荣誉或个人贡献份额仍需独立证据。
 
-E03 在第 3 页明确未采用 LGESQL 作执行评测基线，第 5 页则对包含它的多项经典工作评价为取得优异结果。可同时记录未采用与集体肯定，不能写成该实验用了 LGESQL。E05 是 PICARD 与 LGESQL 的性能比较。E01 是综述对 G3R 使用编码器的二手转述；E04、E06、E07、E08 和 N01 主要介绍已有技术。N02 仅有数据库入向引用依据，缺全文，意图未知。S01 追加核查可补充背景覆盖，不能填补 N02 的方法使用结论。
+E03 在第 3 页明确未采用 LGESQL 作执行评测基线，第 5 页则对包含它的多项经典工作评价为取得优异结果。可同时记录未采用与集体肯定，不能写成该实验用了 LGESQL。E05 是 PICARD 与 LGESQL 的性能比较。E01 保留综述的二手转述，后查新增 X01 从 G3R 原文第 4、7、10、12 页确立编码器组件采用；E04、E06、E07、E08 和 N01 主要介绍已有技术。N02 仅有数据库入向引用依据，缺全文，意图未知。S01 追加核查可补充背景覆盖，不能填补 N02 的方法使用结论。
 
 \section{StateNet 的引用影响}
 StateNet 指 2018 年的 Towards Universal Dialogue State Tracking。N04 在第 5 页写明同时遵循 Ren 等与 Wang 等，用 L2 范数计算距离，第 8 页书目对应目标。可据此描述一项局部步骤的沿用，整套模型采用和两篇先行工作的贡献份额尚不明确。
@@ -45,7 +45,11 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 以下逐项意见把引用方、被引方、原标签和修订建议放在一起。阅读者应沿链接打开所查版本，再决定准确句子是否可纳入主结论。核验页面可保存并导出实际决定；固定原始结果便于比较程序建议与最终接受的措辞。
 
 \clearpage\section{逐条证据与验收建议}
+本轮把两类高价值状态、团队身份与时间关系加到每条意见。E03 可提出知名学者署名团队的集体正评候选\citep{yu2016award}；E02、N04、N09 和新 X01 分别有实验采用、步骤沿用、明确正评和组件采用依据。排名使用证据层级$\times10$、已证且早于引用版本的荣誉加 1。未知荣誉保留未知。X01 来自 E01 的参考文献，作为额外关系单列\citep{xiang2023g3r}。
+
 \subsection*{E01　LGESQL $\leftarrow$ A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。Guoliang Li（IEEE Fellow（2022）；2024 ACM Fellow 班，2025 公告）。
+
 \noindent\textbf{验收建议}\quad 仅保留二手转述，暂缓采用归因
 
 \noindent\textbf{关键译意}\quad 综述称 G3R 使用了 LGESQL 编码器，并借助图注意力捕捉多源信息。
@@ -58,6 +62,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E01-passage.png}\end{center}
 \smallpath{原始档案 8d037a531f77dba57350}
 \subsection*{E02　LGESQL $\leftarrow$ Ar-Spider: Text-to-SQL in Arabic}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用候选。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 建议纳入采用候选
 
 \noindent\textbf{关键译意}\quad 为了研究阿拉伯语任务中的两项挑战，作者选择 LGESQL 和 S2SQL 作基线，并分别用两种跨语言模型测试。
@@ -70,6 +76,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E02-passage.png}\end{center}
 \smallpath{原始档案 502e6d98206ee9b45760}
 \clearpage\subsection*{E03　LGESQL $\leftarrow$ A comprehensive evaluation of ChatGPT's zero-shot Text-to-SQL capability}
+\noindent\textbf{高价值审查}\quad 知名团队正评候选，明确正评或采用候选。Philip S. Yu（ACM/IEEE Fellow；2016 SIGKDD Innovation Award）。
+
 \noindent\textbf{验收建议}\quad 修正后保留集体评价
 
 \noindent\textbf{关键译意}\quad 由于本研究只用执行结果评测，作者没有采用仅生成 SQL 骨架的 RatSQL 和 LGESQL 作基线。
@@ -82,6 +90,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E03-passage.png}\end{center}
 \smallpath{原始档案 e8673dba07f728abb71e}
 \subsection*{E04　LGESQL $\leftarrow$ A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档背景证据
 
 \noindent\textbf{关键译意}\quad 作者回顾 RATSQL、SADGA 和 LGESQL 使用图神经网络编码数据库模式与问题之间的关系。
@@ -94,6 +104,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E04-passage.png}\end{center}
 \smallpath{原始档案 fbb79b2c6e3b5cf9c58a}
 \clearpage\subsection*{E05　LGESQL $\leftarrow$ PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档性能比较证据
 
 \noindent\textbf{关键译意}\quad PICARD 作者称其结果与最接近的竞争者 LGESQL + ELECTRA 相当或更高，见表 1。
@@ -106,6 +118,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E05-passage.png}\end{center}
 \smallpath{原始档案 01ab1947cd38e4b8ae2d}
 \subsection*{E06　LGESQL $\leftarrow$ A Review of Schema Representation and Compression Techniques in Large Language Models}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档方法介绍证据
 
 \noindent\textbf{关键译意}\quad LGESQL 用行图传播和图剪枝提高编码区分能力。
@@ -118,6 +132,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E06-passage.png}\end{center}
 \smallpath{原始档案 a70ca156716b04975ab9}
 \clearpage\subsection*{E07　LGESQL $\leftarrow$ Evaluating Small and Large Language Models in a Self-Correcting Text-to-SQL Agent for Enterprise ERP Reporting}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档方法介绍证据
 
 \noindent\textbf{关键译意}\quad 作者以 LGESQL 为例，说明图模型把表、列和问题词作为节点，把实体关系作为消息。
@@ -130,6 +146,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E07-passage.png}\end{center}
 \smallpath{原始档案 38c7ae940913be8bf5e8}
 \subsection*{E08　LGESQL $\leftarrow$ Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档背景证据
 
 \noindent\textbf{关键译意}\quad 作者在介绍用图网络表示关系数据库时列举了 Shadow GNN 和 LGESQL。
@@ -142,6 +160,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E08-passage.png}\end{center}
 \smallpath{原始档案 6999fb4ba27a6ab3faa5}
 \clearpage\subsection*{E09　StateNet $\leftarrow$ Prior Lessons of Incremental Dialogue and Robot Action Management for the Age of Language Models}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档背景证据
 
 \noindent\textbf{关键译意}\quad 维持交互过程中当前对话状态的表示称作对话状态跟踪；作者在此引用 Ren 等。
@@ -154,6 +174,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E09-passage.png}\end{center}
 \smallpath{原始档案 6c71472171ed39f2675f}
 \subsection*{E10　StateNet $\leftarrow$ Conversational question answering: a survey}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档背景证据
 
 \noindent\textbf{关键译意}\quad 人们在对话上下文中寻求信息，作者在这句说明后标注了文献 77。
@@ -166,6 +188,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E10-passage.png}\end{center}
 \smallpath{原始档案 12e3d9338df85a19523a}
 \clearpage\subsection*{E11　StateNet $\leftarrow$ A Sequence-to-Sequence Approach to Dialogue State Tracking}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。Hang Li（2022 ACM Fellow；当前校方页另列 ACL/IEEE Fellow）。
+
 \noindent\textbf{验收建议}\quad 可归档方法介绍证据
 
 \noindent\textbf{关键译意}\quad 表中将 StateNet 描述为不依赖值的数量、跨槽位共享参数并使用预训练词向量。
@@ -178,6 +202,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E11-passage.png}\end{center}
 \smallpath{原始档案 8a76729dce7a03c695f5}
 \subsection*{E12　StateNet $\leftarrow$ BERT-DST: Scalable End-to-End Dialogue State Tracking with Bidirectional Encoder Representations from Transformer}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档性能比较证据
 
 \noindent\textbf{关键译意}\quad 表 2 列出 StateNet 在 DSTC2 和 WOZ 2.0 上的联合目标准确率 75.5\% 和 88.9\%。
@@ -190,6 +216,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E12-passage.png}\end{center}
 \smallpath{原始档案 c9170bcaaac913866de1}
 \clearpage\subsection*{E13　StateNet $\leftarrow$ Neural Approaches to Conversational Information Retrieval}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。Jianfeng Gao（当前 Microsoft 官方页列 IEEE、ACM、ACL、AAIA Fellow）。
+
 \noindent\textbf{验收建议}\quad 暂缓，书籍粒度与图注语义冲突
 
 \noindent\textbf{关键译意}\quad 图 6.11 是上下文问题重写模型，图注署来源为 Ren 等（2018b）。
@@ -202,6 +230,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E13-passage.png}\end{center}
 \smallpath{原始档案 50f88fa69f2f131d855e}
 \subsection*{E14　StateNet $\leftarrow$ Zero-Shot Generalizable End-to-End Task-Oriented Dialog System using Context Summarization and Domain Schema}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 修复引用方 ID 后归档背景
 
 \noindent\textbf{关键译意}\quad 作者在列举对话系统的任务时，以 Ren 等人的论文说明对话状态跟踪。
@@ -214,6 +244,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E14-passage.png}\end{center}
 \smallpath{原始档案 8f4c47f5477029b9b4b0}
 \clearpage\subsection*{E15　Schema-Guided $\leftarrow$ Comparison of E2E and Pipeline Conversational Architectures for Production Line Rebalancing}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 确认引用，删除资源复用判断
 
 \noindent\textbf{关键译意}\quad 流水线的各模块分别承担特定任务，相关句子合引文献 13 至 15。
@@ -226,6 +258,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E15-passage.png}\end{center}
 \smallpath{原始档案 7f4918fccf34d51d36e3}
 \subsection*{E16　Schema-Guided $\leftarrow$ Beyond Ontology in Dialogue State Tracking for Goal-Oriented Chatbot}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 修正为目标文献 48 的方法介绍
 
 \noindent\textbf{关键译意}\quad 文献 48 用基于图注意力网络的模式图开发多领域对话状态跟踪器。
@@ -238,6 +272,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E16-passage.png}\end{center}
 \smallpath{原始档案 fc60cdf7c0e69a504700}
 \clearpage\subsection*{E17　Schema-Guided $\leftarrow$ Graph Neural Networks for Natural Language Processing: A Survey}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。Jian Pei（2015 ACM Fellow）。
+
 \noindent\textbf{验收建议}\quad 可归档方法介绍证据
 
 \noindent\textbf{关键译意}\quad Chen 等提出图注意力匹配网络，同时学习本体模式与对话话语的表示。
@@ -250,6 +286,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E17-passage.png}\end{center}
 \smallpath{原始档案 b9049e88964acd89dc21}
 \subsection*{E18　Schema-Guided $\leftarrow$ Dynamic Schema Graph Fusion Network for Multi-Domain Dialogue State Tracking}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 修正为 SST 模型性能比较
 
 \noindent\textbf{关键译意}\quad 后续研究将 SST 描述为融合话语和静态模式图的图模型，表中列 SST 的得分为 55.2\%。
@@ -262,6 +300,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E18-passage.png}\end{center}
 \smallpath{原始档案 1802b8f90b72ac43d3b1}
 \clearpage\subsection*{E19　ShadowGNN $\leftarrow$ AutoLink: Autonomous Schema Exploration and Expansion for Scalable Schema Linking in Text-to-SQL at Scale}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档背景证据
 
 \noindent\textbf{关键译意}\quad 作者在图方法一类中并列列出 RAT-SQL、LGESQL、ShadowGNN 等。
@@ -274,6 +314,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E19-passage.png}\end{center}
 \smallpath{原始档案 d47acc1f0ca9b5f183ee}
 \subsection*{E20　ShadowGNN $\leftarrow$ A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档性能比较证据
 
 \noindent\textbf{关键译意}\quad 表中列出 ShadowGNN 的 72.3 和 66.1，以及多种其他方法的结果。
@@ -286,6 +328,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E20-passage.png}\end{center}
 \smallpath{原始档案 845c1878cfb38061dd70}
 \clearpage\subsection*{N01　LGESQL $\leftarrow$ A Governed NL-to-SQL Architecture for Reliable Clinical Data Querying and Outpatient Schedule Monitoring}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档背景证据
 
 \noindent\textbf{关键译意}\quad SmBoP 和 LGESQL 等进展凸显了组合解析和更丰富的模式编码的重要性。
@@ -298,6 +342,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N01-passage.png}\end{center}
 \smallpath{原始档案 7cdf3b21f4e6827d3b6c}
 \subsection*{N02　LGESQL $\leftarrow$ Agent-orchestrated domain-specific large language model for large-scale database-driven geotechnical site characterizations}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 待补全文，用途未知
 
 \noindent\textbf{关键译意}\quad 尚无可核对的正文，无法翻译引用句。
@@ -309,6 +355,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \noindent\href{https://doi.org/10.1016/j.autcon.2026.107064}{引用方记录}\quad\href{../关系核验/index.html\#N02}{截图、译意与填写入口}
 \smallpath{原始档案 ea1d16880f0709a7bb04}
 \clearpage\subsection*{N03　StateNet $\leftarrow$ Mixture-of-Languages Routing for Multilingual Dialogues}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。Maarten de Rijke（2017 荷兰皇家艺术与科学院 KNAW 成员）。
+
 \noindent\textbf{验收建议}\quad 可归档性能比较证据
 
 \noindent\textbf{关键译意}\quad 表 3 在 StateNet 行列出英语指标 88.90，德语与意大利语栏留空。
@@ -321,6 +369,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N03-passage.png}\end{center}
 \smallpath{原始档案 b94d2568cb27b4b05f38}
 \subsection*{N04　StateNet $\leftarrow$ Dialogue State Distillation Network with Inter-Slot Contrastive Learning for Dialogue State Tracking}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用候选。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 建议纳入步骤沿用候选
 
 \noindent\textbf{关键译意}\quad 作者写明遵循 Ren 等（2018）和 Wang 等（2022b），使用 L2 范数计算与候选槽值的距离。
@@ -333,6 +383,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N04-passage.png}\end{center}
 \smallpath{原始档案 bc3d624d1c35fff3382f}
 \clearpage\subsection*{N05　StateNet $\leftarrow$ Multi-SimLex: A Large-Scale Evaluation of Multilingual and Crosslingual Lexical Semantic Similarity}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档背景证据
 
 \noindent\textbf{关键译意}\quad 作者列举若干自然语言理解任务，对话状态跟踪是其中之一，Ren 等在此被引用。
@@ -345,6 +397,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N05-passage.png}\end{center}
 \smallpath{原始档案 fd0654d92145f9c4c812}
 \subsection*{N06　StateNet $\leftarrow$ Towards a Neural Era in Dialogue Management for Collaboration: A Literature Survey}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档背景证据
 
 \noindent\textbf{关键译意}\quad 作者举出对话管理方面的工作，其中包括 Ren 等（2018）。
@@ -357,6 +411,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N06-passage.png}\end{center}
 \smallpath{原始档案 06de7a2868b9b1cd8237}
 \clearpage\subsection*{N07　Schema-Guided $\leftarrow$ A General Survey on Attention Mechanisms in Deep Learning}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档方法介绍证据
 
 \noindent\textbf{关键译意}\quad 文献 69 把多维注意力用于扩展图注意力网络，开展对话状态跟踪。
@@ -369,6 +425,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N07-passage.png}\end{center}
 \smallpath{原始档案 6de697e5e531c944335b}
 \subsection*{N08　ShadowGNN $\leftarrow$ A Systematic Literature Review of Text-to-SQL: Performance, Challenges, and Limitations}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 暂缓，现行版与旧索引冲突
 
 \noindent\textbf{关键译意}\quad 当前版表 6 中该段列有 NatSQL+GAP、RASAT 等；早期可检索版表 6 曾列 ShadowGNN 的 72.3 和 66.1。
@@ -381,6 +439,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N08-passage.png}\end{center}
 \smallpath{原始档案 95abb3d432a2ead2c0e2}
 \clearpage\subsection*{N09　ShadowGNN $\leftarrow$ Large Language Model Enhanced Text-to-SQL Generation: A Survey}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用候选。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 建议纳入正面评价候选
 
 \noindent\textbf{关键译意}\quad 综述称 ShadowGNN 使用图投影网络的想法很有前景，可改善模式指代和文本到 SQL 的准确性。
@@ -393,6 +453,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N09-passage.png}\end{center}
 \smallpath{原始档案 1abe52e1616cf5a2252f}
 \subsection*{N10　ShadowGNN $\leftarrow$ A taxonomy and review of generalization research in NLP}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 仅确认书目，用途未知
 
 \noindent\textbf{关键译意}\quad 书目列出 Chen 等（2021b）的 ShadowGNN 图投影神经网络论文。
@@ -405,6 +467,8 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N10-passage.png}\end{center}
 \smallpath{原始档案 ef09a9c475a6e3b3e789}
 \clearpage\subsection*{S01　LGESQL $\leftarrow$ Before Generation, Align it! A Novel and Effective Strategy for Mitigating Hallucinations in Text-to-SQL Generation}
+\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+
 \noindent\textbf{验收建议}\quad 可归档池内追加／背景证据
 
 \noindent\textbf{关键译意}\quad 作者把 LGESQL 与一组模型并列，用于说明已有研究推进了结构表示。
@@ -416,6 +480,16 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \noindent\href{https://doi.org/10.18653/v1/2024.findings-acl.324}{引用方记录}\quad\href{https://aclanthology.org/2024.findings-acl.324.pdf}{所查 PDF}\quad\href{../关系核验/index.html\#S01}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/S01-passage.png}\end{center}
 \smallpath{原始档案 候选池追加}
+\subsection*{X01　LGESQL $\leftarrow$ G3R（E01 参考文献追查）}
+\noindent\textbf{高价值审查}\quad 编码器组件采用与后续框架构建候选。作者团队荣誉尚未独立核实。
+
+\noindent\textbf{验收建议}\quad 作者采用 LGESQL 编码器的联合表示，并在后续图引导生成与重排序框架中使用。第 4 页明确说明，第 7 页给实现设置，第 10 页书目精确对应，第 12 页附录解释机制。整体实验提升不能全部归给编码器。
+
+\noindent\textbf{动态决策}\quad E01 二手线索触发追参考文献 [73]，公开检索解析到 ACL 记录，程序核题名、读原件、绑定采用句与目标书目，再提出候选。原队列 30 保留，追加 S01、X01 两项分别计数。
+
+\noindent\href{https://aclanthology.org/2023.findings-acl.23.pdf}{G3R 正式 PDF}\quad\href{../关系核验/index.html\#X01}{原图、译意与填写入口}
+\begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/X01-passage.png}\end{center}
+
 \clearpage\bibliographystyle{plainnat}\bibliography{refs}\clearpage\section*{AI 使用说明与实际协作记录}
 本报告由成员 C 在 Codex 中提出要求，AI 协助读取仓库、复跑数据链路、检索公开资源、截取 PDF、翻译、整理验收建议和生成 TeX 初稿。执行日期为 2026 年 12 月 6 日至 9 日；具体模型版本不作无法复核的补填。A/B 的程序代码、冻结输入及运行日志是原始依据，报告正文的结论仍需小组按原件确认。执行工具的身份和卡片中的内容分开记录，人工完成状态按真实操作保存。
 
@@ -429,4 +503,10 @@ ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明�
 \bottomrule\end{tabularx}\end{table}
 
 对话材料只摘述实际发生的交互。系统调用日志显示 LLM 调用为 0，指本轮 A/B 程序内的调用情况；本报告生成、代码与复查使用了聊天 AI，两者应同时披露。待实际阅读者完成后，可将导出记录与最终贡献说明一并归档。
+
+\paragraph{本轮由成员 C 提出的优化及实际实现}
+成员 C 指出核验应优先关注两类高价值证据，并提出从 E01 的二手转述追查 G3R。AI 读文献 [73] 后通过公开检索定位 ACL 2023，程序再核对题名、读取原件并绑定第 4 页采用句与第 10 页书目，新增 X01。核查六位合作者官方身份及荣誉时保留时间差，例如 Hang Li 的 2022 ACM Fellow 晚于所查 2021 年论文。E03 中 Philip S. Yu 的官方荣誉与第 5 页集体评价相互绑定，未改变第 3 页未采用的结论。
+
+界面实现文件夹授权与本地服务落盘，实际意见仍由阅读者提交。SQLite 修订历史、HTTP 写文件、重试与并发检查使用隔离 TEST 数据。本轮浏览器工具因本地 file 页面访问策略未能自动点击文件夹授权按钮，实际使用者需在 Edge 中授权，或使用本地 HTTP 服务。展示排序的证据层级与荣誉加分规则由 AI 根据 C 建议拟定，尚待对照实验评价。
+
 \end{document}

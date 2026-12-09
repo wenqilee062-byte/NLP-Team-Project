@@ -1,0 +1,15 @@
+{
+  "status": "encoder_reuse_supported",
+  "parent": "E01",
+  "target": "doi:10.18653/v1/2021.acl-long.198",
+  "citing": "doi:10.18653/v1/2023.findings-acl.23",
+  "title": "G3R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation",
+  "pdf_url": "https://aclanthology.org/2023.findings-acl.23.pdf",
+  "sha256": "ac5f521db6e74fac937546385a990f700319ad3e99b12a244bc7cee0f9e208f8",
+  "body_pages": [
+    4
+  ],
+  "reference_pages": [
+    10
+  ]
+}

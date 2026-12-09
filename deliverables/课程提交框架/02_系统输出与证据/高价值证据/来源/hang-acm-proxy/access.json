@@ -1,0 +1,16 @@
+{
+  "key": "hang-acm-proxy",
+  "url": "https://awards.acm.org/binaries/content/assets/awards/awards-booklet-2023.pdf",
+  "route": "proxy",
+  "requested_at": "2026-12-09T20:28:48+08:00",
+  "status_code": 200,
+  "final_url": "https://awards.acm.org/binaries/content/assets/awards/awards-booklet-2023.pdf",
+  "content_type": "application/pdf;charset=UTF-8",
+  "file": "..\\01_当前交付\\member-c-delivery\\deliverables\\课程提交框架\\02_系统输出与证据\\高价值证据\\来源\\hang-acm-proxy\\response.pdf",
+  "bytes": 2348881,
+  "sha256": "3fa7adf7be0e746f0c4f93008df20c998c43da8b125a249c36842c6c4d45a52b",
+  "redirects": [],
+  "is_pdf": true,
+  "pdf_pages": 54,
+  "accessed_at": "2026-12-09T20:28:51+08:00"
+}

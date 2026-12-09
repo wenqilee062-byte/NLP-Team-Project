@@ -1,0 +1,15 @@
+{
+  "key": "yu-uic-proxy",
+  "url": "https://cs.uic.edu/profiles/philip-yu/",
+  "route": "proxy",
+  "requested_at": "2026-12-09T20:28:44+08:00",
+  "status_code": 200,
+  "final_url": "https://cs.uic.edu/profiles/philip-yu/",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "..\\01_当前交付\\member-c-delivery\\deliverables\\课程提交框架\\02_系统输出与证据\\高价值证据\\来源\\yu-uic-proxy\\response.html",
+  "bytes": 308039,
+  "sha256": "d9f10ad7475a0805386a983bd3b6a67c4717d182b235ff7ed20bafa0856c84c0",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T20:28:45+08:00"
+}

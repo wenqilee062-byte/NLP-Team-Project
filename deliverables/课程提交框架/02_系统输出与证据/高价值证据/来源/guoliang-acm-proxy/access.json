@@ -1,0 +1,16 @@
+{
+  "key": "guoliang-acm-proxy",
+  "url": "https://awards.acm.org/binaries/content/assets/press-releases/2025/january/2024-acm-fellows-press-release_final.pdf",
+  "route": "proxy",
+  "requested_at": "2026-12-09T20:28:45+08:00",
+  "status_code": 200,
+  "final_url": "https://awards.acm.org/binaries/content/assets/press-releases/2025/january/2024-acm-fellows-press-release_final.pdf",
+  "content_type": "application/pdf;charset=UTF-8",
+  "file": "..\\01_当前交付\\member-c-delivery\\deliverables\\课程提交框架\\02_系统输出与证据\\高价值证据\\来源\\guoliang-acm-proxy\\response.pdf",
+  "bytes": 193576,
+  "sha256": "d368072a6d58650ddc45701be216be67d13d427f90662e5818e6d49abfccd510",
+  "redirects": [],
+  "is_pdf": true,
+  "pdf_pages": 6,
+  "accessed_at": "2026-12-09T20:28:46+08:00"
+}

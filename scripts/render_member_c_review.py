@@ -2,6 +2,7 @@
 import csv
 import hashlib
 import json
+import shutil
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -17,7 +18,7 @@ def main():
         candidates = list(csv.DictReader(source))
     by_pair = {(r["target"], r["citing"]): r for r in cases}
     assert len(by_pair) == len(cases) and len(candidates) == 80
-    assert len([c for c in cases if c["code"] != "S01"]) == 30
+    assert len([c for c in cases if c.get("review_scope", "original_queue") == "original_queue"]) == 30
     for row in candidates:
         match = by_pair.get((row["target"], row["citing"]))
         row["code"] = match["code"] if match else ""
@@ -25,9 +26,10 @@ def main():
     rendered = env.get_template("review_desk.html").render(
         cases=cases, candidates=candidates, revision=hashlib.sha256(payload).hexdigest(),
         names={r["target"]:r["target_name"] for r in cases},
-        roles={"passage":"核对片段","reference":"对应书目","appraisal":"另处评价","setup":"实验设置","results":"实验表","original":"B 最初命中"},
+        roles={"passage":"核对片段","reference":"对应书目","appraisal":"另处评价","setup":"实验设置","results":"实验表","original":"B 程序最初命中","appendix":"附录机制"},
     )
     (folder / "index.html").write_text(rendered, encoding="utf-8")
+    shutil.copyfile(ROOT / "src/scholar_c/templates/review_desk.js", folder / "review_desk.js")
 
 if __name__ == "__main__":
     main()

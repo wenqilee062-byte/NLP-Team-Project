@@ -20,9 +20,27 @@
     "design_main_pages": 8,
     "design_total_pages": 10,
     "survey_total_pages": 21,
-    "tex_compiled": true,
-    "all_pages_visually_checked": true
+    "all_pages_visually_checked": true,
+    "latest_design_pdf": "01_课程设计报告/课程设计报告初稿-高价值核验版.pdf"
   },
   "n02_database_evidence": "Semantic Scholar incoming citations response /response/data/8; original body pending",
-  "revision_date": "2026-12-09"
+  "revision_date": "2026-12-09",
+  "high_value_review": {
+    "original_relations": 30,
+    "extra_relations": 2,
+    "new_unique_edge": "X01",
+    "joint_pool": 178,
+    "known_scholar_positive_candidates": 1,
+    "appraisal_or_adoption_candidates": 4,
+    "verified_coauthor_profiles": 6,
+    "image_files": 78,
+    "original_B_logs_unchanged": true
+  },
+  "review_save": {
+    "local_server_test": "HTTP writes JSON and SQLite verified in isolated tests",
+    "targeted_tests_passed": 24,
+    "javascript_syntax_checked": true,
+    "html_asset_links_checked": true,
+    "browser_file_picker": "Browser automation policy blocks file://; user authorization still required in Edge"
+  }
 }

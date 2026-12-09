@@ -1,0 +1,15 @@
+{
+  "key": "hang-tsinghua-direct",
+  "url": "https://air.tsinghua.edu.cn/en/info/1046/1981.htm",
+  "route": "direct",
+  "requested_at": "2026-12-09T20:28:50+08:00",
+  "status_code": 200,
+  "final_url": "https://air.tsinghua.edu.cn/en/info/1046/1981.htm",
+  "content_type": "text/html",
+  "file": "..\\01_当前交付\\member-c-delivery\\deliverables\\课程提交框架\\02_系统输出与证据\\高价值证据\\来源\\hang-tsinghua-direct\\response.html",
+  "bytes": 27358,
+  "sha256": "11596db6087507297921ee443fede607249f3c289ffdde76f8c044f74283a4e3",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T20:28:51+08:00"
+}

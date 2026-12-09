@@ -1,0 +1,231 @@
+{
+  "checked_at": "2026-12-09T12:58:12.672745+00:00",
+  "scope": "优先核对能与原文署名关联的六位合作者；其他成员与头衔保持未知。",
+  "profiles": [
+    {
+      "id": "guoliang",
+      "name": "Guoliang Li",
+      "codes": [
+        "E01"
+      ],
+      "honor": "IEEE Fellow（2022）；2024 ACM Fellow 班，2025 公告",
+      "qualifying_year": 2022,
+      "official": "guoliang-cv-direct",
+      "extra": "guoliang-acm-direct",
+      "note": "采用 IEEE 2022 的时间依据；ACM 2024 班的公告在 2025，保留时间差。",
+      "witness": [
+        1,
+        "Guoliang Li"
+      ],
+      "honor_shot": [
+        "guoliang-cv-direct",
+        1,
+        "IEEE Fellow"
+      ],
+      "source": {
+        "url": "https://dbgroup.cs.tsinghua.edu.cn/ligl/cv/guoliangli_cv.pdf",
+        "accessed_at": "2026-12-09T20:28:46+08:00",
+        "file": "高价值证据/来源/guoliang-cv-direct/response.pdf",
+        "sha256": "9437eaa2189d1345f24098f5367299c381d8d24edfbbc3a7c37cb3a04a4568b1"
+      },
+      "extra_source": {
+        "url": "https://awards.acm.org/binaries/content/assets/press-releases/2025/january/2024-acm-fellows-press-release_final.pdf",
+        "accessed_at": "2026-12-09T20:28:46+08:00",
+        "file": "高价值证据/来源/guoliang-acm-direct/response.pdf",
+        "sha256": "d368072a6d58650ddc45701be216be67d13d427f90662e5818e6d49abfccd510"
+      },
+      "images": [
+        {
+          "page": 1,
+          "anchor": "IEEE Fellow",
+          "image": "images/guoliang-honor.png",
+          "clip_pt": [
+            20.0,
+            576.347900390625,
+            575.2000122070312,
+            687.6318969726562
+          ],
+          "source_path": "高价值证据/来源/guoliang-cv-direct/response.pdf",
+          "source_sha256": "9437eaa2189d1345f24098f5367299c381d8d24edfbbc3a7c37cb3a04a4568b1",
+          "role": "荣誉官方资料",
+          "url": "https://dbgroup.cs.tsinghua.edu.cn/ligl/cv/guoliangli_cv.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yu",
+      "name": "Philip S. Yu",
+      "codes": [
+        "E03"
+      ],
+      "honor": "ACM/IEEE Fellow；2016 SIGKDD Innovation Award",
+      "qualifying_year": 2016,
+      "official": "yu-kdd-direct",
+      "extra": "yu-uic-direct",
+      "note": "SIGKDD 2016 官方获奖文同时说明 ACM 与 IEEE Fellow，早于 2023 引用论文。",
+      "witness": [
+        1,
+        "Philip S. Yu"
+      ],
+      "honor_shot": null,
+      "source": {
+        "url": "https://www.kdd.org/awards/view/2016-sigkdd-innovation-award-philip-s.-yu",
+        "accessed_at": "2026-12-09T20:28:42+08:00",
+        "file": "高价值证据/来源/yu-kdd-direct/response.html",
+        "sha256": "48bdf46f4f213e41f0964d3bb6ce109364dded461c9dbfc1efe41ea5ca81bc13"
+      },
+      "extra_source": {
+        "url": "https://cs.uic.edu/profiles/philip-yu/",
+        "accessed_at": "2026-12-09T20:28:44+08:00",
+        "file": "高价值证据/来源/yu-uic-direct/response.html",
+        "sha256": "d9f10ad7475a0805386a983bd3b6a67c4717d182b235ff7ed20bafa0856c84c0"
+      },
+      "images": []
+    },
+    {
+      "id": "hang",
+      "name": "Hang Li",
+      "codes": [
+        "E11"
+      ],
+      "honor": "2022 ACM Fellow；当前校方页另列 ACL/IEEE Fellow",
+      "qualifying_year": null,
+      "official": "hang-acm-direct",
+      "extra": "hang-tsinghua-direct",
+      "note": "引用版本为 ACL 2021；已证 2022 ACM Fellow 晚于该文。其他荣誉任职年份未核实，当前资料不获当时声誉加分。",
+      "witness": [
+        1,
+        "Hang Li"
+      ],
+      "honor_shot": [
+        "hang-acm-direct",
+        18,
+        "Hang Li"
+      ],
+      "source": {
+        "url": "https://awards.acm.org/binaries/content/assets/awards/awards-booklet-2023.pdf",
+        "accessed_at": "2026-12-09T20:28:50+08:00",
+        "file": "高价值证据/来源/hang-acm-direct/response.pdf",
+        "sha256": "3fa7adf7be0e746f0c4f93008df20c998c43da8b125a249c36842c6c4d45a52b"
+      },
+      "extra_source": {
+        "url": "https://air.tsinghua.edu.cn/en/info/1046/1981.htm",
+        "accessed_at": "2026-12-09T20:28:51+08:00",
+        "file": "高价值证据/来源/hang-tsinghua-direct/response.html",
+        "sha256": "11596db6087507297921ee443fede607249f3c289ffdde76f8c044f74283a4e3"
+      },
+      "images": [
+        {
+          "page": 18,
+          "anchor": "Hang Li",
+          "image": "images/hang-honor.png",
+          "clip_pt": [
+            20.0,
+            215.21083068847656,
+            412.0,
+            324.2088317871094
+          ],
+          "source_path": "高价值证据/来源/hang-acm-direct/response.pdf",
+          "source_sha256": "3fa7adf7be0e746f0c4f93008df20c998c43da8b125a249c36842c6c4d45a52b",
+          "role": "荣誉官方资料",
+          "url": "https://awards.acm.org/binaries/content/assets/awards/awards-booklet-2023.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gao",
+      "name": "Jianfeng Gao",
+      "codes": [
+        "E13"
+      ],
+      "honor": "当前 Microsoft 官方页列 IEEE、ACM、ACL、AAIA Fellow",
+      "qualifying_year": null,
+      "official": "gao-microsoft-direct",
+      "extra": null,
+      "note": "当前荣誉与所查书籍版本时间关系待补；书目与图注冲突亦未消除。",
+      "witness": [
+        1,
+        "Jianfeng Gao"
+      ],
+      "honor_shot": null,
+      "source": {
+        "url": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "accessed_at": "2026-12-09T20:28:56+08:00",
+        "file": "高价值证据/来源/gao-microsoft-direct/response.html",
+        "sha256": "5fc22c601c42316035999ace1b1753fb855954cc2179fe06f21f4108e4abe722"
+      },
+      "extra_source": null,
+      "images": []
+    },
+    {
+      "id": "pei",
+      "name": "Jian Pei",
+      "codes": [
+        "E17"
+      ],
+      "honor": "2015 ACM Fellow",
+      "qualifying_year": 2015,
+      "official": "pei-acm-direct",
+      "extra": null,
+      "note": "ACM 2015 公告列 Simon Fraser University，与引用 PDF 首页单位、邮箱对应。",
+      "witness": [
+        1,
+        "Jian Pei"
+      ],
+      "honor_shot": [
+        "pei-acm-direct",
+        3,
+        "Jian Pei"
+      ],
+      "source": {
+        "url": "https://www.acm.org/binaries/content/assets/press-room/news-releases/2015/pdfs/fellows-2015b.pdf",
+        "accessed_at": "2026-12-09T20:28:48+08:00",
+        "file": "高价值证据/来源/pei-acm-direct/response.pdf",
+        "sha256": "027d14c69d6cf4bd5735fe6548abcb0e4483da74a443593b7fad6717bf31a7b0"
+      },
+      "extra_source": null,
+      "images": [
+        {
+          "page": 3,
+          "anchor": "Jian Pei",
+          "image": "images/pei-honor.png",
+          "clip_pt": [
+            20.0,
+            216.3173065185547,
+            592.0,
+            329.03363037109375
+          ],
+          "source_path": "高价值证据/来源/pei-acm-direct/response.pdf",
+          "source_sha256": "027d14c69d6cf4bd5735fe6548abcb0e4483da74a443593b7fad6717bf31a7b0",
+          "role": "荣誉官方资料",
+          "url": "https://www.acm.org/binaries/content/assets/press-room/news-releases/2015/pdfs/fellows-2015b.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rijke",
+      "name": "Maarten de Rijke",
+      "codes": [
+        "N03"
+      ],
+      "honor": "2017 荷兰皇家艺术与科学院 KNAW 成员",
+      "qualifying_year": 2017,
+      "official": "rijke-uva-direct",
+      "extra": null,
+      "note": "UvA 2017 官方当选新闻；引用论文 PDF 首页为 University of Amsterdam。表格对照的引用意图保持。",
+      "witness": [
+        1,
+        "MAARTEN DE RIJKE"
+      ],
+      "honor_shot": null,
+      "source": {
+        "url": "https://www.uva.nl/nieuws/2017/twee-uva-hoogleraren-nieuw-lid-knaw",
+        "accessed_at": "2026-12-09T20:28:59+08:00",
+        "file": "高价值证据/来源/rijke-uva-direct/response.html",
+        "sha256": "c9df2a980a07bfdc45edeed583678882e1cc0e561c0e917a59ca3741a58665a7"
+      },
+      "extra_source": null,
+      "images": []
+    }
+  ]
+}

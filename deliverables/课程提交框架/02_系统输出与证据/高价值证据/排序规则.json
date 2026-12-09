@@ -1,0 +1,15 @@
+{
+  "default_mode": "high_value",
+  "score": "evidence_tier * 10 + verified_preexisting_honor",
+  "evidence_tiers": {
+    "3": "明确正评或采用候选",
+    "2": "性能比较",
+    "1": "方法介绍、背景或二手线索",
+    "0": "冲突、未读或用途未知"
+  },
+  "honor_bonus": 1,
+  "unknown_honor": "未独立核实，不获得声誉排序加成；不表示作者没有荣誉。",
+  "authority_scope": "以署名团队为单位；不推断每位合作者都作出个人背书。",
+  "original_queue": 30,
+  "additional_reviewed_edges": 2
+}

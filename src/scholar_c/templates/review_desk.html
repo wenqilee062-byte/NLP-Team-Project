@@ -3,38 +3,25 @@
 *{box-sizing:border-box}body{margin:auto;max-width:1100px;padding:24px;background:#faf9f4;color:#192e32;font:16px/1.65 system-ui,sans-serif}h1{font:700 clamp(30px,5vw,48px)/1.2 Georgia,serif;margin:.45em 0}h2{font-size:22px}a{color:#006e70}button,select,input,textarea{font:inherit;padding:7px;border:1px solid #8caca8;border-radius:5px;background:white}button{cursor:pointer}button:focus,summary:focus{outline:3px solid #398d90}nav,.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}nav{padding:12px;background:#e4f0eb}summary{cursor:pointer;font-weight:650;padding:12px}details{background:white;border:1px solid #ccd9d4;border-radius:6px;margin:10px 0}article{padding:0 18px 16px}figure{margin:10px 0}img{display:block;max-width:100%;height:auto;border:1px solid #d9e1de}figcaption,small{color:#506765}.decision{padding:10px 14px;background:#eef3f1}textarea{width:100%;min-height:62px}td,th{padding:6px;text-align:left;border-bottom:1px solid #ddd}table{border-collapse:collapse}blockquote{margin:8px 0;padding-left:12px;border-left:3px solid #85a9a5;overflow-wrap:anywhere}#status{min-height:1.5em}code{overflow-wrap:anywhere}.meta{font-size:14px;color:#536560}
 </style><h1>逐条核验</h1><p>陈露的四篇代表作 · 12 月 8 日主运行。打开一条关系，先看引用者写了什么，再决定报告可以写到什么程度。</p>
 <nav><label>代表作 <select id="target"><option value="">全部</option>{% for v in names.values() %}<option>{{v}}</option>{% endfor %}</select></label>
-<label>查找 <input id="search" type="search" placeholder="编号、论文题名或意见"></label><span id="visible"></span></nav>
-<p>30 条正式关系按 10 / 10 / 5 / 5 分配。E 是 B 的原始证据号，N 是 C 对原运行未产出短引的关系补编的号，S01 单列追加。点击截图可以看大图；点击页码打开所查版本。</p>
+<label>查找 <input id="search" type="search" placeholder="编号、论文题名或意见"></label><label>高价值信息 <select id="valueFilter"><option value="">全部</option><option value="known">知名团队正评候选</option><option value="use">明确正评 / 采用候选</option><option value="unknown">待补证据</option></select></label><label>排序 <select id="sort"><option value="priority">按证据与已证荣誉优先</option><option value="code">原编号顺序</option></select></label><span id="visible"></span></nav>
+<p>30 条正式关系按 10 / 10 / 5 / 5 分配。E 是 B 的原始证据号，N 是 C 对原运行未产出短引的关系补编的号，S01 来自候选池，X01 是从 E01 文献 [73] 追查的新增引用边，两项均单列追加。点击截图可以看大图；点击页码打开所查版本。</p>
 <details><summary>查看原有 80 条候选与阅读去向</summary><article><table><tr><th>目标</th><th>候选引用论文</th><th>去向</th></tr>{% for row in candidates %}<tr><td>{{names[row.target]}}</td><td>{{row.title}}</td><td>{% if row.code %}<a href="#{{row.code}}">{{row.code}}{% if row.code=='S01' %}（追加）{% endif %}</a>{% else %}未进原队列{% endif %}</td></tr>{% endfor %}</table></article></details>
-<div class="actions"><button id="download">导出本机验收记录</button><button id="report">导出已确认的主结论</button><span id="saved"></span></div><p id="status" role="status"></p>
-{% for r in cases %}<details class="case" id="{{r.code}}" data-target="{{r.target_name}}" data-title="{{r.title}}" data-kind="{{r.category}}" data-proposed="{{r.judgment}}" data-digest="{{r.sha256|default('')}}" data-ident="{{r.archive_id or r.citing}}" data-eligible="{{1 if r.code in ['E02','E03','N04','N09'] else 0}}">
+<p id="saveMode">直接打开时先存入浏览器，可关联文件夹落盘；通过本地服务打开可自动写入项目的人工验收目录。</p><div class="actions"><button id="connectFolder">关联本地保存文件夹</button><label>导入既有 JSON <input id="importReviews" type="file" accept=".json,application/json"></label><button id="download">导出本机验收记录</button><button id="report">导出已确认的主结论</button><span id="saved"></span></div><p id="status" role="status"></p>
+<div id="caseList">{% for r in cases %}<details class="case" id="{{r.code}}" data-target="{{r.target_name}}" data-title="{{r.title}}" data-kind="{{r.category}}" data-proposed="{{r.judgment}}" data-digest="{{r.sha256|default('')}}" data-ident="{{r.archive_id or r.citing}}" data-eligible="{{1 if r.main_claim_candidate else 0}}" data-score="{{r.priority.score}}" data-known="{{r.high_value.known_scholar_positive}}" data-use="{{r.high_value.explicit_appraisal_or_adoption}}" data-url="{{r.pdf_url or r.landing}}">
 <summary>{{r.code}} · {{r.target_name}} ← {{r.title}} <small>／{{r.category}}</small></summary><article>
 <p><a target="_blank" rel="noopener" href="{{r.landing}}">引用文献记录</a>　{% if r.pdf_url %}<a target="_blank" rel="noopener" href="{{r.pdf_url}}">打开所查原文</a>{% endif %}　{{r.version}}</p>
 <div class="meta">目标 {{r.target}}　·　原始档案 {{r.archive_id or '队列外追加'}}　·　原状态 {{r.original_status}}　·　原标签 {{r.original_labels|join('、') or '无'}}　·　过程 {{r.steps|join('、') or '独立补查'}}</div>
-{% if r.original_quote %}<details><summary>B 最初定位的英文（PDF 第 {{r.original_page}} 页）</summary><blockquote>{{r.original_quote}}</blockquote></details>{% endif %}
+{% if r.original_quote %}<details><summary>B 程序最初定位的英文（PDF 第 {{r.original_page}} 页）</summary><blockquote>{{r.original_quote}}</blockquote></details>{% endif %}
 {% for shot in r.images %}<figure><figcaption>{{roles[shot.image.split('-')[-1].split('.')[0]]}} · <a target="_blank" rel="noopener" href="{{r.pdf_url}}#page={{shot.page}}">PDF 第 {{shot.page}} 页</a></figcaption><a href="{{shot.image}}" target="_blank"><img loading="lazy" src="{{shot.image}}" alt="{{r.code}} 第 {{shot.page}} 页原文截取"></a></figure>{% endfor %}
 {% if r.earlier_url %}<p><a href="{{r.earlier_url}}" target="_blank">早期索引 PDF（表 6、文献 36；原地址现可能跳转）</a></p>{% endif %}
+<section class="decision"><p><b>高价值 1 · 知名学者团队正向引用</b><br>{{"已有证据的候选，待人工接受准确措辞" if r.high_value.known_scholar_positive=="supported_candidate" else "当前未确立；身份、正向语义须同时核查"}}</p>
+<p><b>高价值 2 · 明确正评或直接采用 / 扩展</b><br>{{r.high_value.appraisal}}<br>{{r.high_value.adoption}}</p><p>{{r.high_value.scope}}</p><p><b>继续查什么</b>　{{r.high_value.next_action}}</p>
+<p class="meta">展示优先级 {{r.priority.score}}，证据层级 {{r.priority.evidence_tier}}，已证且早于引用版本的荣誉加分 {{r.priority.scholar_bonus}}。{{r.high_value.identity_coverage}}。</p></section>
+{% if r.code=="E01" %}<p><a href="#X01">打开从文献 [73] 追到的 G³R → LGESQL 扩展关系 X01</a></p>{% endif %}
+{% for p in r.scholar_profiles %}<details><summary>引用团队合作者 {{p.name}} · {{p.honor}}</summary><article><p>{{p.identity_status}}。{{p.note}}</p><p><a href="{{p.source.url}}" target="_blank" rel="noopener">官方身份 / 荣誉来源</a>{% if p.extra_source %} · <a href="{{p.extra_source.url}}" target="_blank" rel="noopener">交叉来源</a>{% endif %}</p><p class="meta">来源获取时间 {{p.source.accessed_at}}；SHA-256 {{p.source.sha256}}</p>{% for shot in p.images %}<figure><figcaption>{{shot.role}} · PDF 第 {{shot.page}} 页</figcaption><a href="{{shot.image}}" target="_blank"><img loading="lazy" src="{{shot.image}}" alt="{{p.name}} {{shot.role}}"></a></figure>{% endfor %}</article></details>{% endfor %}
 <p><b>逐项验收意见</b>　{{r.acceptance_decision}}</p>{% if r.code=="N02" %}<p><a href="N02数据库依据.json">查看入向引用接口原记录与定位</a></p>{% endif %}<p><b>关键句译意</b>　{{r.body_translation}}</p><p class="decision"><b>C 复核建议</b>　{{r.judgment}}</p>
-<label>我的决定 <select class="decisionSelect"><option value="">待人工核验</option><option>确认并归档</option>{% if r.code in ['E02','E03','N04','N09'] %}<option>验收并纳入主结论</option>{% endif %}<option>需修正</option><option>待补原文</option></select></label>
+<label>我的决定 <select class="decisionSelect"><option value="">待人工核验</option><option>确认并归档</option>{% if r.main_claim_candidate %}<option>验收并纳入主结论</option>{% endif %}<option>需修正</option><option>待补原文</option></select></label>
 <label>核验理由或拟纳入的准确句子<textarea placeholder="写清原文页码、谁做了什么。纳入主结论时，这段话会原样进入导出稿。"></textarea></label>
-<button class="save">保存本条决定</button></article></details>{% endfor %}
-<script>
-const revision={{revision|tojson}},storageKey='member-c-review-'+revision;
-const cases=Array.from(document.querySelectorAll('.case'));
-const byId=id=>document.getElementById(id);
-function message(s){byId('status').textContent=s}
-function readReviews(){const raw=localStorage.getItem(storageKey);return raw?JSON.parse(raw):{}}
-let reviews={};try{reviews=readReviews()}catch{message('浏览器存储不可用。请在本次核验后导出记录。')}
-function counts(){byId('saved').textContent='已保存 '+Object.keys(reviews).length+' 条决定'}
-function filter(){let n=0;for(const c of cases){const text=(c.id+' '+c.dataset.title+' '+c.dataset.kind+' '+c.dataset.proposed).toLowerCase();c.hidden=!!((byId('target').value&&c.dataset.target!==byId('target').value)||!text.includes(byId('search').value.toLowerCase()));if(!c.hidden)n++}byId('visible').textContent=n+' 条可见'}
-for(const c of cases){const sel=c.querySelector('.decisionSelect'),note=c.querySelector('textarea');const previous=reviews[c.id];if(previous){sel.value=previous.decision;note.value=previous.note}
-c.querySelector('.save').onclick=()=>{if(!sel.value||!note.value.trim()){message('请选择决定并填写核验依据。');note.focus();return}
-const entry={code:c.id,archive_id:c.dataset.ident,target:c.dataset.target,title:c.dataset.title,sha256:c.dataset.digest,decision:sel.value,note:note.value.trim(),saved_at:new Date().toISOString()};
-try{reviews={...readReviews(),[c.id]:entry};localStorage.setItem(storageKey,JSON.stringify(reviews));message('已保存 '+c.id+'。所有关系验收后，请导出已确认的主结论并并入课程报告。')}
-catch{reviews[c.id]=entry;message('仅保存在本页，请在关闭前导出记录。')}counts()}}
-function exportFile(text,name,type){const url=URL.createObjectURL(new Blob([text],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
-byId('download').onclick=()=>exportFile(JSON.stringify({revision,run:'c-full-real-1208',reviews:Object.values(reviews)},null,2),'成员C-人工验收.json','application/json');
-byId('report').onclick=()=>{const included=Object.values(reviews).filter(r=>r.decision==='验收并纳入主结论');if(!included.length){message('目前尚无已验收纳入的关系。请先打开原文，确认结论并保存。');return}exportFile('# 已验收主结论\n\n主运行 c-full-real-1208。\n\n'+included.map(r=>'- '+r.target+'〔'+r.code+'〕 '+r.note+'（'+r.title+'）').join('\n'),'成员C-已验收主结论.md','text/markdown')};
-function jump(){const c=byId(location.hash.slice(1));if(c&&c.classList.contains('case')){byId('search').value='';byId('target').value='';filter();c.open=true;c.scrollIntoView()}}
-byId('search').oninput=filter;byId('target').onchange=filter;window.addEventListener('hashchange',jump);filter();counts();jump();
-</script></html>
+<button class="save">保存本条决定</button><p class="reviewVersion"></p></article></details>{% endfor %}</div>
+<script>window.reviewDeskRevision={{revision|tojson}};</script>
+<script src="review_desk.js"></script></html>

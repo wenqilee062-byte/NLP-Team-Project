@@ -14,3 +14,4 @@ runs/
 # Local review state; the distributed seed contains no reviews.
 catalogue.sqlite
 catalogue.sqlite-*
+**/人工验收/

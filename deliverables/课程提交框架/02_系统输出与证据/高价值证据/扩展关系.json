@@ -1,0 +1,17 @@
+{
+  "formal_pool": 177,
+  "formal_queue": 30,
+  "additional_unique_edges": 1,
+  "combined_discovered_edges": 178,
+  "edges": [
+    {
+      "code": "X01",
+      "target": "doi:10.18653/v1/2021.acl-long.198",
+      "citing": "doi:10.18653/v1/2023.findings-acl.23",
+      "parent": "E01",
+      "trigger": "secondary_adoption_claim",
+      "reference": 73,
+      "status": "encoder_reuse_supported"
+    }
+  ]
+}

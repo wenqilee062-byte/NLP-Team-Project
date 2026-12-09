@@ -435,7 +435,8 @@
   ],
   "counts": {
     "formal": 177,
-    "paged_experiment": 682
+    "paged_experiment": 682,
+    "c_followup": 1
   },
   "created_at": "2026-12-08T14:01:07.094506+00:00",
   "source_run_id": "20261206-enriched",
@@ -446,5 +447,6 @@
     "budget_stopped": 3
   },
   "recovered_cases": 6,
-  "coverage_note": "正式发现池与分页实验各有来源运行，80/30 为正式队列的选择上限。"
+  "coverage_note": "正式发现池与分页实验各有来源运行，80/30 为正式队列的选择上限。",
+  "extension_note": "C 从 E01 文献 [73] 追查到 X01，原正式池 177 保留，新增唯一边 1。"
 }

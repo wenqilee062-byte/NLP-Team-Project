@@ -14,29 +14,56 @@ from urllib.parse import parse_qs, urlparse
 from .workspace import DEFAULT_WORKSPACE, read
 
 
-def report_html(metadata, rows, cases):
+def report_html(metadata, rows, cases, advice=None, followups=(), confirmed=()):
+    advice = advice or {}
     title = next((t["title"] for t in metadata["targets"] if rows and t["paper_id"] == rows[0]["target"]), "已保存的代表作")
+    all_rows = list(rows) + list(followups)
+    all_rows.sort(key=lambda r: -advice.get(r["id"], {}).get("priority", {}).get("score", 0))
     sections = []
-    for row in rows:
+    for row in all_rows:
         case = cases.get(row["id"])
         if not case:
             continue
         evidence = case["original"]
+        review = advice.get(row["id"], {})
         links = " ".join(f'<a href="/files/{d["path"]}">原文 PDF</a>' for d in case["documents"])
-        section = (f'<section><h2>{html.escape(row["title"])}</h2><p>档案 {row["id"]}，'
-                   f'原程序状态 {evidence["check_status"]}，PDF 页序 {evidence["position"]["pdf_page"]}</p>'
-                   f'<blockquote>{html.escape(evidence["quote"] or "本次未取得可定位片段")}</blockquote>'
-                   f'<p>AI 辅助意见　{html.escape(case["ai_review"] or "尚待逐条核查")}</p>{links}</section>')
+        profiles = review.get("scholar_profiles", [])
+        honors = "；".join(p["name"] + "（" + p["honor"] + "）" for p in profiles)
+        high = review.get("high_value", {})
+        image_html = ""
+        if review.get("images"):
+            shot = next((s for s in review["images"] if s["image"].endswith("-appraisal.png")), review["images"][0])
+            image_html = (f'<figure><img style="max-width:100%" src="/audit/{html.escape(shot["image"],quote=True)}" '
+                          f'alt="补查原文截图"><figcaption>补查版本 {html.escape(review["version"])}，'
+                          f'PDF 第 {shot["page"]} 页。</figcaption></figure>')
+        section = (
+            f'<section><h2>{html.escape(review.get("code", ""))} {html.escape(row["title"])}</h2>'
+            f'<p>来源 {html.escape(case.get("origin", "原 B 程序运行"))}，'
+            f'PDF 页序 {evidence["position"]["pdf_page"]}</p>'
+            f'<blockquote>{html.escape(evidence["quote"] or "本次未取得可定位片段")}</blockquote>'
+            f'<p>核查意见　{html.escape(review.get("judgment") or case["ai_review"] or "尚待逐条核查")}</p>'
+            f'<p>高价值证据　{html.escape(high.get("appraisal", ""))} {html.escape(high.get("adoption", ""))}</p>'
+            f'<p>引用团队身份　{html.escape(honors or "荣誉尚未独立核实")}</p>'
+            f'<p>展示优先级 {review.get("priority", {}).get("score", 0)}。</p>{links}'
+            f'{image_html}'
+            f'<p><a href="/audit/#{html.escape(review.get("code",""))}">截图、官方来源与核验入口</a></p></section>'
+        )
         sections.append(section)
+    accepted = [r for r in confirmed if r.get("archive_id") in {row["id"] for row in all_rows}]
+    accepted_html = "".join(
+        f'<li>〔{html.escape(r["code"])}〕{html.escape(r["note"])}</li>' for r in accepted
+    )
     count = len(rows)
     attempted = sum(r["id"] in cases for r in rows)
     located = sum(bool(cases[r["id"]]["original"]["quote"]) for r in rows if r["id"] in cases)
     body = f"""<!doctype html><meta charset="utf-8"><title>代表作引用调研报告</title>
     <style>body{{font:16px/1.8 sans-serif;max-width:900px;margin:40px auto;padding:20px}}blockquote{{border-left:4px solid #18877c;padding:16px}}section{{break-inside:avoid;border-top:1px solid #ddd;padding:20px 0}}</style>
-    <h1>{html.escape(title)}</h1><p>系统自动生成于 {datetime.now(timezone.utc).isoformat()}。本报告使用已保存来源，逐条给出原始判断与后续辅助意见。</p>
-    <p>此来源池发现 {count} 条关系，正式 B 记录覆盖其中 {attempted} 条，原程序定位 {located} 条短引。正文范围受来源、时间、版本和预算约束。</p>
-    <p>筛选分两步，先对发现池按资料条件选择候选，再选择阅读队列。课程正式配置的全局额度为 80 条候选和 30 条阅读。程序的正式主结论纳入数仍为 0，AI 意见和人工记录可在档案回查。</p>
-    {''.join(sections)}"""
+    <h1>{html.escape(title)}</h1><p>系统自动生成于 {datetime.now(timezone.utc).isoformat()}。</p>
+    <p>本来源池发现 {count} 条关系，原阅读覆盖 {attempted} 条，原程序定位 {located} 条短引；另列追加关系 {len(followups)} 条。</p>
+    <p>展示按明确正评或采用、性能比较、背景及未知分层，每层对有已核实且早于所查版本荣誉的署名团队加 1 排序分。此分值属于界面规则。</p>
+    <p>原 B 主运行正式纳入为 0；本版实际人工验收纳入 {len(accepted)} 条。</p>
+    <h2>本版已验收结论</h2><ul>{accepted_html or "<li>尚待实际阅读者确认。</li>"}</ul>
+    <h2>逐条证据与候选判断</h2>{''.join(sections)}"""
     return body.encode("utf-8")
 
 
@@ -81,14 +108,22 @@ def serve(workspace, port):
 
         def do_GET(self):
             query = urlparse(self.path)
+            if query.path == "/api/audit/state":
+                from .review_store import ReviewStore
+                desk = workspace.parent / "关系核验"
+                if not (desk / "关系意见.json").is_file():
+                    return self.send_error(404)
+                return self.send_bytes(json.dumps(dict(ReviewStore(desk).state(), token=token),
+                                                  ensure_ascii=False).encode())
             if query.path.startswith("/audit/"):
                 from urllib.parse import unquote
                 base = (workspace.parent / "关系核验").resolve()
                 relative = unquote(query.path.removeprefix("/audit/")) or "index.html"
                 target = (base / relative).resolve()
-                if not target.is_relative_to(base) or not target.is_file() or target.suffix not in {".html", ".png"}:
+                if not target.is_relative_to(base) or not target.is_file() or target.suffix not in {".html", ".png", ".json", ".js"}:
                     return self.send_error(404)
-                mime = "image/png" if target.suffix == ".png" else "text/html; charset=utf-8"
+                mime = {".png":"image/png", ".json":"application/json; charset=utf-8",
+                        ".js":"text/javascript; charset=utf-8", ".html":"text/html; charset=utf-8"}[target.suffix]
                 return self.send_bytes(target.read_bytes(), mime)
             if query.path.startswith("/reference/"):
                 references = {
@@ -114,7 +149,21 @@ def serve(workspace, port):
                     return self.send_bytes(json.dumps(reviews,ensure_ascii=False,indent=2).encode())
                 if query.path == "/report":
                     target = parse_qs(query.query).get("target",[""])[0]
-                    return self.send_bytes(report_html(metadata,[r for r in rows if r["target"] == target],cases),"text/html; charset=utf-8")
+                    desk = workspace.parent / "关系核验"
+                    proposed = read(desk / "关系意见.json") if (desk / "关系意见.json").is_file() else []
+                    advice = {r["archive_id"]:r for r in proposed if r.get("archive_id")}
+                    with self.database() as connection:
+                        added = [json.loads(r[0]) for r in connection.execute(
+                            "SELECT payload FROM records WHERE corpus='c_followup'")]
+                    followups = [r for r in added if r["target"] == target and r["id"] not in {v["id"] for v in rows}]
+                    confirmed = []
+                    if (desk / "人工验收/核验记录.sqlite").is_file():
+                        from .review_store import ReviewStore
+                        state = ReviewStore(desk).state()
+                        confirmed = [r for r in state["reviews"] if r["decision"] == "验收并纳入主结论"
+                                     and r["based_on_revision"] == state["revision"]]
+                    return self.send_bytes(report_html(metadata,[r for r in rows if r["target"] == target],
+                                           cases,advice,followups,confirmed),"text/html; charset=utf-8")
                 return self.send_bytes(json.dumps(dict(metadata=metadata,rows=rows,cases=cases,
                                                        reviews=reviews,token=token),ensure_ascii=False).encode())
             if query.path.startswith("/files/"):
@@ -128,7 +177,7 @@ def serve(workspace, port):
             return self.send_error(404)
 
         def do_POST(self):
-            if self.path != "/api/review":
+            if self.path not in {"/api/review", "/api/audit/save"}:
                 return self.send_error(404)
             if self.headers.get("X-Review-Token") != token:
                 return self.send_error(403)
@@ -137,6 +186,10 @@ def serve(workspace, port):
                 if not 0 < length < 20000:
                     raise ValueError()
                 data=json.loads(self.rfile.read(length))
+                if self.path == "/api/audit/save":
+                    from .review_store import ReviewStore
+                    state = ReviewStore(workspace.parent / "关系核验").save(data)
+                    return self.send_bytes(json.dumps(state,ensure_ascii=False).encode())
                 identifier=data["case_id"]
                 reviewer=data["reviewer"].strip()
                 reason=data["reason"].strip()

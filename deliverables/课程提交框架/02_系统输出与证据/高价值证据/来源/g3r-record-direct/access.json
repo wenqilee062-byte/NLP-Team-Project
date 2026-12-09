@@ -1,0 +1,15 @@
+{
+  "key": "g3r-record-direct",
+  "url": "https://aclanthology.org/2023.findings-acl.23/",
+  "route": "direct",
+  "requested_at": "2026-12-09T20:28:37+08:00",
+  "status_code": 200,
+  "final_url": "https://aclanthology.org/2023.findings-acl.23/",
+  "content_type": "text/html; charset=utf-8",
+  "file": "..\\01_当前交付\\member-c-delivery\\deliverables\\课程提交框架\\02_系统输出与证据\\高价值证据\\来源\\g3r-record-direct\\response.html",
+  "bytes": 45693,
+  "sha256": "d6cf45d40a1f632c933809cad3336716f064d34f3c52e1c87aa156bc9da695d0",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T20:28:39+08:00"
+}

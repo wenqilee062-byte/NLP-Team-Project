@@ -66,3 +66,16 @@ def test_generated_report_escapes_source_text():
     assert "<script>" not in result
     assert "&lt;script&gt;" in result
     assert "&lt;img" in result
+
+def test_report_prioritizes_evidence_and_keeps_followup_separate():
+    original=dict(check_status="partial",position=dict(pdf_page=4),quote="TEST primary quote")
+    cases={code:dict(original=original,documents=[],ai_review="TEST opinion") for code in ["a","b"]}
+    row=dict(id="a",title="TEST background",target="target1")
+    added=dict(id="b",title="TEST followup",target="target1")
+    advice={"a":dict(code="E01",priority=dict(score=11)),"b":dict(code="X01",priority=dict(score=30))}
+    accepted=[dict(archive_id="b",code="X01",note="TEST accepted component use")]
+    result=report_html(dict(targets=[]),[row],cases,advice,[added],accepted).decode()
+    assert result.index("X01 TEST followup") < result.index("E01 TEST background")
+    assert "另列追加关系 1 条" in result
+    assert "实际人工验收纳入 1 条" in result
+    assert "TEST accepted component use" in result

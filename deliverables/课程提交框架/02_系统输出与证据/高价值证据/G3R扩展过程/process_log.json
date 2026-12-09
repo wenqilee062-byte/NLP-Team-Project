@@ -1,0 +1,85 @@
+[
+  {
+    "step_id": "F001",
+    "timestamp": "2026-12-09T12:32:27.334585+00:00",
+    "trigger": "secondary_claim_requires_primary_source",
+    "action": "follow_reference",
+    "result": {
+      "parent": "E01",
+      "reference": 73,
+      "reference_text": "Y. Xiang, Q.-W. Zhang, X. Zhang, and et al., “G3r: A graph-guided generate-and-rerank framework for complex and cross-domain text-to- sql generation,” in Findings of ACL, 2023.",
+      "parent_sha256": "5f9f6d02c11493e36ba929c9964c4ddc3238d69884430f5ec0734aaf1717ddf1"
+    }
+  },
+  {
+    "step_id": "F002",
+    "timestamp": "2026-12-09T12:32:27.481240+00:00",
+    "trigger": "public_source_cache_available",
+    "action": "read_cached_source",
+    "result": {
+      "url": "https://aclanthology.org/2023.findings-acl.23/",
+      "sha256": "d6cf45d40a1f632c933809cad3336716f064d34f3c52e1c87aa156bc9da695d0",
+      "access_record": "deliverables\\课程提交框架\\02_系统输出与证据\\高价值证据\\来源\\g3r-record-direct\\access.json",
+      "requests": 0
+    }
+  },
+  {
+    "step_id": "F003",
+    "timestamp": "2026-12-09T12:32:27.485225+00:00",
+    "trigger": "reference_title_matches_primary_record",
+    "action": "verify_work",
+    "result": {
+      "title": "G3R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation",
+      "doi": [
+        "10.18653/v1/2023.findings-acl.23"
+      ],
+      "authors": [
+        "Yanzheng Xiang",
+        "Qian-Wen Zhang",
+        "Xu Zhang",
+        "Zejie Liu",
+        "Yunbo Cao",
+        "Deyu Zhou"
+      ],
+      "candidate_resolution": "Candidate URL resolved by AI-assisted public search, then title-checked"
+    }
+  },
+  {
+    "step_id": "F004",
+    "timestamp": "2026-12-09T12:32:27.487231+00:00",
+    "trigger": "public_source_cache_available",
+    "action": "read_cached_source",
+    "result": {
+      "url": "https://aclanthology.org/2023.findings-acl.23.pdf",
+      "sha256": "ac5f521db6e74fac937546385a990f700319ad3e99b12a244bc7cee0f9e208f8",
+      "access_record": "deliverables\\课程提交框架\\02_系统输出与证据\\高价值证据\\来源\\g3r-direct\\access.json",
+      "requests": 0
+    }
+  },
+  {
+    "step_id": "F005",
+    "timestamp": "2026-12-09T12:32:27.522545+00:00",
+    "trigger": "primary_full_text_read",
+    "action": "bind_body_to_target",
+    "result": {
+      "target": "doi:10.18653/v1/2021.acl-long.198",
+      "bibliography_pages": [
+        10
+      ],
+      "explicit_use_pages": [
+        4
+      ],
+      "sha256": "ac5f521db6e74fac937546385a990f700319ad3e99b12a244bc7cee0f9e208f8"
+    }
+  },
+  {
+    "step_id": "F006",
+    "timestamp": "2026-12-09T12:32:27.522545+00:00",
+    "trigger": "explicit_use_and_target_reference_found",
+    "action": "propose_encoder_reuse",
+    "result": {
+      "requires_reader_acceptance": true,
+      "claim_scope": "LGESQL encoder component"
+    }
+  }
+]

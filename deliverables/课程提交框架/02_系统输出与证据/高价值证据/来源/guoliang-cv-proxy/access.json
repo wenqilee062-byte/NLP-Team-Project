@@ -1,0 +1,16 @@
+{
+  "key": "guoliang-cv-proxy",
+  "url": "https://dbgroup.cs.tsinghua.edu.cn/ligl/cv/guoliangli_cv.pdf",
+  "route": "proxy",
+  "requested_at": "2026-12-09T20:28:46+08:00",
+  "status_code": 200,
+  "final_url": "https://dbgroup.cs.tsinghua.edu.cn/ligl/cv/guoliangli_cv.pdf",
+  "content_type": "application/pdf",
+  "file": "..\\01_当前交付\\member-c-delivery\\deliverables\\课程提交框架\\02_系统输出与证据\\高价值证据\\来源\\guoliang-cv-proxy\\response.pdf",
+  "bytes": 534185,
+  "sha256": "9437eaa2189d1345f24098f5367299c381d8d24edfbbc3a7c37cb3a04a4568b1",
+  "redirects": [],
+  "is_pdf": true,
+  "pdf_pages": 13,
+  "accessed_at": "2026-12-09T20:28:46+08:00"
+}
