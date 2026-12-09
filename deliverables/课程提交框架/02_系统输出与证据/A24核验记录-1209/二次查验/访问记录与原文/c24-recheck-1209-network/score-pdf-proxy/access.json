@@ -1,0 +1,15 @@
+{
+  "key": "score-pdf-proxy",
+  "url": "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476",
+  "route": "proxy",
+  "requested_at": "2026-12-09T13:35:27+08:00",
+  "status_code": 403,
+  "final_url": "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "runs\\c24-recheck-1209-network\\score-pdf-proxy\\response.html",
+  "bytes": 5242,
+  "sha256": "65b3db2f4a481b39a2b21664ad0e255acacc3ea729cd56d7e037579818e38f7c",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T13:35:39+08:00"
+}

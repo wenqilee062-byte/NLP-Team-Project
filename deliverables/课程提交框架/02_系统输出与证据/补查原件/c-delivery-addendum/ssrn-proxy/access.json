@@ -1,0 +1,15 @@
+{
+  "key": "ssrn-proxy",
+  "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5781602",
+  "route": "proxy",
+  "requested_at": "2026-12-09T14:18:01+08:00",
+  "status_code": 403,
+  "final_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5781602",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "runs\\c-delivery-addendum\\ssrn-proxy\\response.html",
+  "bytes": 5289,
+  "sha256": "06111188bb95d9b66ef4f650c34997eff06977252ec3bcf59923d149b6831d7c",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T14:18:02+08:00"
+}

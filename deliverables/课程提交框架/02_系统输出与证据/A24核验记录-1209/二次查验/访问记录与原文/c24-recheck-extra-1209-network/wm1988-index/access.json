@@ -1,0 +1,15 @@
+{
+  "key": "wm1988-index",
+  "url": "https://archivedproceedings.econference.io/wmsym/year.cfm?v=1&y=1988",
+  "route": "proxy",
+  "requested_at": "2026-12-09T13:37:14+08:00",
+  "status_code": 200,
+  "final_url": "https://archivedproceedings.econference.io/wmsym/year.cfm?v=1&y=1988",
+  "content_type": "text/html;charset=UTF-8",
+  "file": "runs\\c24-recheck-extra-1209-network\\wm1988-index\\response.html",
+  "bytes": 100302,
+  "sha256": "38d4e50e2cbf46ce33eb0ee5120bb2132726e158e4f42093ab1b68bc60de7d9a",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T13:37:17+08:00"
+}

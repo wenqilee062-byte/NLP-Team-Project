@@ -1,0 +1,221 @@
+{
+  "id": "12e3d9338df85a19523a",
+  "original": {
+    "evidence_id": "E10",
+    "paper_id": "doi:10.18653/v1/d18-1299",
+    "citing_id": "doi:10.1007/s10115-022-01744-y",
+    "source_paper_id": "doi:10.1007/s10115-022-01744-y",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": [
+      "resource_reuse"
+    ],
+    "unknown_reason": null,
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "Reddy S, Chen D, Manning CD (2019) CoQA: a conversational question answering challenge. Transactions of the Association for Computational Lin- guistics 7:249–266 77. Ren L, Xie K, Chen L, Yu K (2018) Towards universal dialogue state tracking. In: Proceedings of the Conference on Empirical Methods in Natural Language Processing, EMNLP 2019, pp 2780–2786, DOI 10.18653/v1/d18-1299 78. Richardson M, B",
+    "context_summary": "hension of text. In: Proceedings of the Conference on Empirical Methods in Natural Language Processing, EMNLP 2016, pp 2383–2392, DOI 10.18653/v1/d16-1264 75. Rajpurkar P, Jia R, Liang P (2018) Know what you don’t know: Unanswer- able questions for SQuAD. In: Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, ACL 2018, pp 784–789, DOI 10.18653/v1/P18-2124 76. Reddy S, Chen D, Manning CD (2019) CoQA: a conversational question answering challenge. Transactions of the Association for Computational Lin- guistics 7:249–266 77. Ren L, Xie K, Chen L, Yu K (2018)",
+    "position": {
+      "pdf_page": 43,
+      "printed_page": null,
+      "section": "method",
+      "note": null
+    },
+    "version": "arXiv 2106.00874 PDF",
+    "check_scope": "citation_context",
+    "source_url": "https://arxiv.org/pdf/2106.00874",
+    "citer_identity": {
+      "author_names": [
+        "Munazza Zaib",
+        "Wei Emma Zhang",
+        "Quan Z. Sheng",
+        "Adnan Mahmood",
+        "Yang Zhang"
+      ],
+      "institutions": [
+        "Macquarie University",
+        "The University of Adelaide"
+      ],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S053",
+      "timestamp": "2026-12-08T11:02:54.960018Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 39,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S054",
+      "timestamp": "2026-12-08T11:02:55.487879Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://researchers.mq.edu.au/files/214811500/211004463.pdf",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 40,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S055",
+      "timestamp": "2026-12-08T11:02:57.062561Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2106.00874",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\136cca68c7b6f32954f9e7b2d5732f4bb9b73a9ac83a97de4edbd2f9864422ee.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 41,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S056",
+      "timestamp": "2026-12-08T11:02:57.164689Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 43,
+        "excerpt": "Ren L, Xie K, Chen L, Yu K (2018) Towards universal dialogue state tracking.",
+        "hit_count": 1,
+        "candidate_url": "https://arxiv.org/pdf/2106.00874"
+      },
+      "budget": {
+        "requests_used": 41,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S057",
+      "timestamp": "2026-12-08T11:02:57.164689Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "Ren L, Xie K, Chen L, Yu K (2018) Towards universal dialogue state tracking."
+      },
+      "budget": {
+        "requests_used": 41,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S058",
+      "timestamp": "2026-12-08T11:02:57.164689Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": "E10",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "resource_reuse"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=resource_reuse | signals=resource_reuse:dataset",
+        "page": 43
+      },
+      "budget": {
+        "requests_used": 41,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "命中书目 77，DOI 对应目标，正文用途待查。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "66a3c81a6bfd24c0eeecc5b0566800a7d51c7a1ec09dd64bfaa967edff0eaa71",
+      "urls": [
+        "https://arxiv.org/pdf/2106.00874"
+      ],
+      "path": "sources/66a3c81a6bfd24c0eeecc5b0566800a7d51c7a1ec09dd64bfaa967edff0eaa71/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/2106.00874",
+        "retrieved_at": "2026-12-08T11:02:57.061550Z",
+        "byte_length": 2045094,
+        "sha256": "66a3c81a6bfd24c0eeecc5b0566800a7d51c7a1ec09dd64bfaa967edff0eaa71"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/12e3d9338df85a19523a/pages-66a3c81a6bfd.pdf",
+      "original_pages": [
+        43
+      ],
+      "source_sha256": "66a3c81a6bfd24c0eeecc5b0566800a7d51c7a1ec09dd64bfaa967edff0eaa71",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,182 @@
+{
+  "id": "d47acc1f0ca9b5f183ee",
+  "original": {
+    "evidence_id": "E19",
+    "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+    "citing_id": "doi:10.1609/aaai.v40i40.40672",
+    "source_paper_id": "doi:10.1609/aaai.v40i40.40672",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": [
+      "limitation"
+    ],
+    "unknown_reason": null,
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "2024), RSL-SQL (Cao et al. 2024); and (iii) graph-based approaches—RAT-SQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SADGA (Cai et al. 2021), S2SQL (Hui et al. 2022), ISESL-SQL (Liu et al. 2022), ShadowGNN (Chen et al. 2021), SchemaGraph- SQL (Safdarian et al. 2025). Building on the above taxonomy, deploying schema link- ing at industrial scale exposes three recurring bottlenecks. First, conte",
+    "context_summary": "and multi-prompt aggregation—DIN-SQL (Pourreza and Rafiei 2023), MCS-SQL (Lee et al. 2025), C3 (Dong et al. 2023), DAIL-SQL (Gao et al. 2024), E-SQL (Cafero˘glu and ¨Ozg¨ur Ulusoy 2024), Distillery-SQL (Maamari et al. 2024), Solid-SQL (Liu et al. 2025), TA-SQL (Qu et al. 2024), Reasoning-SQL (Pourreza et al. 2025b), SQL-R1 (Ma et al. 2025); (ii) backward schema linking—SQL-to- Schema (Yang et al. 2024), RSL-SQL (Cao et al. 2024); and (iii) graph-based approaches—RAT-SQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SADGA (Cai et al. 2021), S2SQL (Hui et al. 2022), ISESL-SQL (Liu et al. 2022),",
+    "position": {
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "related_work",
+      "note": null
+    },
+    "version": "arXiv 2511.17190 PDF",
+    "check_scope": "citation_context",
+    "source_url": "https://arxiv.org/pdf/2511.17190",
+    "citer_identity": {
+      "author_names": [
+        "Ziyang Wang",
+        "Yuanlei Zheng",
+        "Zhenbiao Cao",
+        "Xiaojin Zhang",
+        "Zhongyu Wei",
+        "Pei Fu",
+        "Zhenbo Luo",
+        "Wei Chen",
+        "Xiang Bai"
+      ],
+      "institutions": [
+        "Huazhong University of Science and Technology",
+        "Fudan University",
+        "Xiaomi (China)"
+      ],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S105",
+      "timestamp": "2026-12-08T11:04:11.177037Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2511.17190",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e85ee5286daf8a6e2c45617eb621234bca8b2645ac42db8d37e7f74f15fe5ba8.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 71,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S106",
+      "timestamp": "2026-12-08T11:04:11.262320Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 2,
+        "excerpt": "2022), ShadowGNN (Chen et al.",
+        "hit_count": 2,
+        "candidate_url": "https://arxiv.org/pdf/2511.17190"
+      },
+      "budget": {
+        "requests_used": 71,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S107",
+      "timestamp": "2026-12-08T11:04:11.262320Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "2022), ShadowGNN (Chen et al."
+      },
+      "budget": {
+        "requests_used": 71,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S108",
+      "timestamp": "2026-12-08T11:04:11.262320Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "evidence_id": "E19",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "limitation"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=related_work | labels=limitation | signals=limitation:limitation",
+        "page": 2
+      },
+      "budget": {
+        "requests_used": 71,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "论文将 ShadowGNN 列作图模型的代表，支持背景分类。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "58a895be159da377b8ad99994f110b78790623e2a0da0349f8a4e496c080814b",
+      "urls": [
+        "https://arxiv.org/pdf/2511.17190"
+      ],
+      "path": "sources/58a895be159da377b8ad99994f110b78790623e2a0da0349f8a4e496c080814b/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/2511.17190",
+        "retrieved_at": "2026-12-08T11:04:11.174033Z",
+        "byte_length": 1590374,
+        "sha256": "58a895be159da377b8ad99994f110b78790623e2a0da0349f8a4e496c080814b"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/d47acc1f0ca9b5f183ee/pages-58a895be159d.pdf",
+      "original_pages": [
+        2
+      ],
+      "source_sha256": "58a895be159da377b8ad99994f110b78790623e2a0da0349f8a4e496c080814b",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

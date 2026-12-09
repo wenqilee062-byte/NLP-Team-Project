@@ -1,0 +1,253 @@
+{
+  "id": "7cdf3b21f4e6827d3b6c",
+  "original": {
+    "evidence_id": null,
+    "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+    "citing_id": "doi:10.3390/bdcc10080258",
+    "source_paper_id": "doi:10.3390/bdcc10080258",
+    "source_run_id": "20261206-enriched",
+    "check_status": "full_text_unavailable",
+    "relation_verified": false,
+    "labels": null,
+    "unknown_reason": "http_429",
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": null,
+    "context_summary": null,
+    "position": {
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "note": null
+    },
+    "version": null,
+    "check_scope": null,
+    "source_url": null,
+    "citer_identity": {
+      "author_names": [
+        "Isaac Daroch",
+        "Matías Rojas Cabrera",
+        "Rodrigo Muñoz Andrade",
+        "A. Fernández",
+        "J. Vásconez"
+      ],
+      "institutions": [],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": null
+  },
+  "steps": [
+    {
+      "step_id": "S001",
+      "timestamp": "2026-12-08T11:01:24.895885Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 1,
+        "cache_hits": 0,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S002",
+      "timestamp": "2026-12-08T11:01:25.395302Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://doi.org/10.3390/bdcc10080258",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 2,
+        "cache_hits": 0,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S003",
+      "timestamp": "2026-12-08T11:01:33.819258Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_429; searching for another open version",
+      "result": {
+        "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+        "error_code": "http_429"
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 0,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S004",
+      "timestamp": "2026-12-08T11:01:33.819258Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "http_429",
+      "result": {
+        "candidate_urls": [
+          "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+          "https://doi.org/10.3390/bdcc10080258",
+          "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+          "https://api.openalex.org/works/W7172271400"
+        ],
+        "fetched_any": false,
+        "last_error": "http_429"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    }
+  ],
+  "ai_review": "旧运行遇到出版社 403 和元数据 API 429。新尝试静态地址 404，原站 PDF 仍 403。已有此前出版商 HTML 摘述（参考文献 18、正文 1.1.2），可确认引用线索；PDF 尚缺。",
+  "followup": {
+    "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+    "citing_id": "doi:10.3390/bdcc10080258",
+    "original_status": "full_text_unavailable",
+    "original_events": [
+      {
+        "step_id": "S001",
+        "timestamp": "2026-12-08T11:01:24.895885Z",
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.3390/bdcc10080258",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "http_403; searching for another open version",
+        "result": {
+          "candidate_url": "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+          "error_code": "http_403"
+        },
+        "budget": {
+          "requests_used": 1,
+          "cache_hits": 0,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S002",
+        "timestamp": "2026-12-08T11:01:25.395302Z",
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.3390/bdcc10080258",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "http_403; searching for another open version",
+        "result": {
+          "candidate_url": "https://doi.org/10.3390/bdcc10080258",
+          "error_code": "http_403"
+        },
+        "budget": {
+          "requests_used": 2,
+          "cache_hits": 0,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S003",
+        "timestamp": "2026-12-08T11:01:33.819258Z",
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.3390/bdcc10080258",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "http_429; searching for another open version",
+        "result": {
+          "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+          "error_code": "http_429"
+        },
+        "budget": {
+          "requests_used": 6,
+          "cache_hits": 0,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S004",
+        "timestamp": "2026-12-08T11:01:33.819258Z",
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.3390/bdcc10080258",
+        "evidence_id": null,
+        "trigger": "citation_unresolved",
+        "action": "stop_unknown",
+        "decision": "refuse_forced_classification",
+        "reason": "http_429",
+        "result": {
+          "candidate_urls": [
+            "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+            "https://doi.org/10.3390/bdcc10080258",
+            "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+            "https://api.openalex.org/works/W7172271400"
+          ],
+          "fetched_any": false,
+          "last_error": "http_429"
+        },
+        "budget": {},
+        "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+        "limitation": null
+      }
+    ],
+    "attempts": [
+      {
+        "url": "https://mdpi-res.com/d_attachment/bdcc/bdcc-10-00258/article_deploy/bdcc-10-00258.pdf",
+        "result": "http_404"
+      },
+      {
+        "url": "https://www.mdpi.com/2504-2289/10/8/258/pdf",
+        "result": "http_403"
+      }
+    ],
+    "hits": [],
+    "review_note": "旧运行遇到出版社 403 和元数据 API 429。新尝试静态地址 404，原站 PDF 仍 403。已有此前出版商 HTML 摘述（参考文献 18、正文 1.1.2），可确认引用线索；PDF 尚缺。"
+  },
+  "documents": [],
+  "extracts": [],
+  "human_reviewed": false
+}

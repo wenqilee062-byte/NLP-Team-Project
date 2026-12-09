@@ -1,0 +1,1486 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-enriched",
+  "created_at": "2026-12-08T11:04:24.753809Z",
+  "data": [
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "source_paper_id": "doi:10.3390/bdcc10080258",
+      "source_run_id": "20261206-enriched",
+      "check_status": "full_text_unavailable",
+      "relation_verified": false,
+      "labels": null,
+      "unknown_reason": "http_429",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": null,
+      "check_scope": null,
+      "source_url": null,
+      "citer_identity": {
+        "author_names": [
+          "Isaac Daroch",
+          "Matías Rojas Cabrera",
+          "Rodrigo Muñoz Andrade",
+          "A. Fernández",
+          "J. Vásconez"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": "E01",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1109/tkde.2025.3592032",
+      "source_paper_id": "doi:10.1109/tkde.2025.3592032",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "resource_reuse",
+        "limitation"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "’s understanding of structural information. S2SQL [79] injects syntactic structure information at the encoding stage using the ELECTRA [106] model, enhancing semantic understanding. G3R [73] uses the LGESQL [107] encoder and Graph Attention Network (GAT) [108] to cap- ture multi-source heterogeneous information. Graphix-T5 [43] adds graph-aware layers, incorporating structural information directly",
+      "context_summary": "quential encoding, this approach preserves the schema’s topology, offering richer context for each element and enhancing the model’s ability to produce accurate SQL queries [43], [72], [74], [76], [79]–[81]. RAT-SQL [80] introduces a relation-aware self-attention mechanism, explicitly using relational information in a graph structure to jointly encode the question and schema, en- hancing the model’s understanding of structural information. S2SQL [79] injects syntactic structure information at the encoding stage using the ELECTRA [106] model, enhancing semantic understanding. G3R [73] uses the",
+      "position": {
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": "approach",
+        "note": null
+      },
+      "version": "arXiv 2408.05109 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2408.05109",
+      "citer_identity": {
+        "author_names": [
+          "Xinyu Liu",
+          "Shuyu Shen",
+          "Boyan Li",
+          "Peixian Ma",
+          "Runzhi Jiang",
+          "Yuxin Zhang",
+          "Ju Fan",
+          "Guoliang Li",
+          "Nan Tang",
+          "Yuyu Luo"
+        ],
+        "institutions": [
+          "The Hong Kong University of Science and Technology (Guangzhou)",
+          "Renmin University of China",
+          "Tsinghua University"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": "E02",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1145/3605098.3636065",
+      "source_paper_id": "doi:10.1145/3605098.3636065",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "method_use"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "nguage, two major challenges have been encoun- tered, namely schema linguistic and SQL structural challenges. In order to handle these issues and conduct the experiments, we adopt two baseline models LGESQL [4] and S2SQL [12], both of which are tested with two cross-lingual models to alleviate the effects of schema linguistic and SQL structure linking challenges. The baselines demonstrate decent s",
+      "context_summary": "al Language Processing (NLP), one of the most important tasks is text-to-SQL semantic parsing, which focuses on enabling users to interact with the database in a more natural manner. In recent years, text-to-SQL has made significant progress, but most were English-centric. In this paper, we introduce Ar-Spider 1, the first Arabic cross-domain text-to-SQL dataset. Due to the unique nature of the language, two major challenges have been encoun- tered, namely schema linguistic and SQL structural challenges. In order to handle these issues and conduct the experiments, we adopt two baseline models",
+      "position": {
+        "pdf_page": 1,
+        "printed_page": null,
+        "section": "experiments",
+        "note": null
+      },
+      "version": "arXiv 2402.15012 PDF",
+      "check_scope": "citation_sentence",
+      "source_url": "https://arxiv.org/pdf/2402.15012",
+      "citer_identity": {
+        "author_names": [
+          "Saleh Almohaimeed",
+          "Saad Almohaimeed",
+          "Mansour Al Ghanim",
+          "Liqiang Wang"
+        ],
+        "institutions": [
+          "University of Central Florida"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": "E03",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "source_paper_id": "arxiv:2303.13547",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "method_use"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "o-shot ChatGPT models to achieve high exact match accuracy. Baselines. Due to our exclusive reliance on execution-based evaluation, we did not employ baselines such as RatSQL (Wang et al., 2019) and LGESQL (Cao et al., 2021), which generate only SQL skeletons without generating values. In- stead, we primarily utilized three baselines: (1) PICARD (Scholak et al., 2021) is a method for constraining",
+      "context_summary": "f data where the execution results match the standard SQL statements. Test-suite accuracy (TS) (Zhong et al., 2020) could achieve high code coverage from a distilled test suite of the database, which is also based on execution. Note that we do not use the main-stream exact match accuracy, as SQL queries that achieve the same goal can often be expressed in different ways, making it difﬁcult for zero-shot ChatGPT models to achieve high exact match accuracy. Baselines. Due to our exclusive reliance on execution-based evaluation, we did not employ baselines such as RatSQL (Wang et al., 2019) and L",
+      "position": {
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": "method",
+        "note": null
+      },
+      "version": "arXiv 2303.13547 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2303.13547",
+      "citer_identity": {
+        "author_names": [
+          "Liu, Aiwei",
+          "Hu, Xuming",
+          "Wen, Lijie",
+          "Yu, Philip S."
+        ],
+        "institutions": [
+          "Tsinghua University",
+          "University of Illinois Chicago"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": "E04",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "source_paper_id": "arxiv:2208.13629",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": null,
+      "unknown_reason": "No clear citation-purpose signal in the located context",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "he advance of pre-trained language models (PLMs), SQLova [10] ﬁrst proposed to leverage the pre-trained language models (PLMs) such as BERT [11] as the base encoder. RATSQL [12], SADGA [13] and LGESQL [14] adopted graph neural network to encode the relational structure between the database schema and a given question. On the decoder side, there are two categories of SQL generation approaches inclu",
+      "context_summary": "er respec- tively. On the encoder side, several general neural networks are widely used to globally reason over natural language query and database schema. IRNet [4] encoded the ques- tion and the table schema separately with bi-directional LSTM [5] and self-attention mechanism [6]. RYANSQL [7] employed convolutional neural network [8] with dense connection [9] for question/schema encoding. With the advance of pre-trained language models (PLMs), SQLova [10] ﬁrst proposed to leverage the pre-trained language models (PLMs) such as BERT [11] as the base encoder. RATSQL [12], SADGA [13] and LGESQL",
+      "position": {
+        "pdf_page": 1,
+        "printed_page": null,
+        "section": "method",
+        "note": null
+      },
+      "version": "arXiv 2208.13629 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2208.13629",
+      "citer_identity": {
+        "author_names": [
+          "Qin, Bowen",
+          "Hui, Binyuan",
+          "Wang, Lihan",
+          "Yang, Min",
+          "Li, Jinyang",
+          "Li, Binhua",
+          "Geng, Ruiying",
+          "Cao, Rongyu",
+          "Sun, Jian",
+          "Si, Luo",
+          "Huang, Fei",
+          "Li, Yongbin"
+        ],
+        "institutions": [
+          "Chinese Academy of Sciences",
+          "Shenzhen Institutes of Advanced Technology",
+          "Alibaba Group (China)"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": "E05",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "source_paper_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "resource_reuse",
+        "positive_appraisal",
+        "baseline_comparison"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "on the devel- opment set and 71.9% on the test set. The execution accuracy results are 79.3% and 75.1%, respectively. These numbers are on par or higher than those of the closest competitor, LGESQL + ELECTRA (Cao et al., 2021) (see Table 1). Furthermore, we achieve a test-suite execution accuracy of 71.9% on Spider’s development set. Our ﬁndings on the CoSQL dialog state tracking dataset (see Tab",
+      "context_summary": "s are augmented with PICARD, we ﬁnd substantial improvements. First, invalid SQL predictions become rare. For T5-3B with PICARD, only 2% of the predictions are un- usable. In these cases, beam search exited without ﬁnding a valid SQL prediction. Second, and most signiﬁcantly, by using PICARD, the T5-3B model is lifted to state-of-the-art performance. We measure an exact-set-match accuracy of 75.5% on the devel- opment set and 71.9% on the test set. The execution accuracy results are 79.3% and 75.1%, respectively. These numbers are on par or higher than those of the closest competitor, LGESQL +",
+      "position": {
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "results",
+        "note": null
+      },
+      "version": "ACL Anthology PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://aclanthology.org/2021.emnlp-main.779.pdf",
+      "citer_identity": {
+        "author_names": [
+          "Torsten Scholak",
+          "Nathan Schucher",
+          "Dzmitry Bahdanau"
+        ],
+        "institutions": [
+          "University of Toronto",
+          "McGill University"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": "E06",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.70267/cai.v3n6.261276",
+      "source_paper_id": "doi:10.70267/cai.v3n6.261276",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "baseline_comparison"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "ext-to-SQL applications. This paper compares the publicly reported results of representative methods, including RESDSQL, CHESS, RSL-SQL, CodeS, DAIL-SQL, and MAC-SQL, as well as RAT-SQL, SDSQL, and LGESQL, and points out that schema compression is not simple text deletion. Instead, it combines retrieval, ranking, pruning, structural constraints, and dynamic sub-database construction to balance",
+      "context_summary": "nking, and SQL generation. Based on benchmarks including WikiSQL, Spider, BIRD, and Spider 2.0, this paper reviews six directions: natural-language representation and prompt construction, semantic representation and embedding, relevance modeling and dynamic selection, schema compression and token optimization, structural relation modeling and auxiliary information enhancement, and LLM-driven Text-to-SQL applications. This paper compares the publicly reported results of representative methods, including RESDSQL, CHESS, RSL-SQL, CodeS, DAIL-SQL, and MAC-SQL, as well as RAT-SQL, SDSQL, and LGESQL",
+      "position": {
+        "pdf_page": 1,
+        "printed_page": null,
+        "section": "method",
+        "note": null
+      },
+      "version": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+      "check_scope": "citation_sentence",
+      "source_url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+      "citer_identity": {
+        "author_names": [
+          "Qi-Bin He"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "source_paper_id": "doi:10.1016/j.autcon.2026.107064",
+      "source_run_id": "20261206-enriched",
+      "check_status": "full_text_unavailable",
+      "relation_verified": false,
+      "labels": null,
+      "unknown_reason": "not_pdf",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": null,
+      "check_scope": null,
+      "source_url": null,
+      "citer_identity": {
+        "author_names": [
+          "Qiujing Pan",
+          "Guang-Can Sun",
+          "Ze-Hang Qian",
+          "Xiao-Song Tang",
+          "Ming Lei",
+          "Chao Shi"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": "E07",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "source_paper_id": "doi:10.65091/icicset.v3i1.104",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": null,
+      "unknown_reason": "No clear citation-purpose signal in the located context",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "ext-to-table data transformation, table aware encoders were developed, which were co-trained with text and tabular data [12]. Other neural network-based approaches, such as graph neural models (e.g., LGESQL) used tables, columns, and question tokens as nodes and the relation of the entities as the messages between them [18]. All of these techniques enabled cross-schema generalization to become mor",
+      "context_summary": "he subsequent wave of work used the schema as a structured context instead of just as unstructured text. In fact, RAT-SQL explicitly learned a question schema alignment, via relation-aware self-attention, and found that much of the improvement on Spider stemmed from the ability to handle schema linking and not from the decoder size. To enable the parsing of column names and cell values to aid in text-to-table data transformation, table aware encoders were developed, which were co-trained with text and tabular data [12]. Other neural network-based approaches, such as graph neural models (e.g.,",
+      "position": {
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "approach",
+        "note": null
+      },
+      "version": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+      "check_scope": "citation_context",
+      "source_url": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+      "citer_identity": {
+        "author_names": [
+          "S. Shah",
+          "Aman Sheikh",
+          "S. Nath",
+          "Nabin Paudel",
+          "Suyog Lamsal"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": "E08",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "source_paper_id": "doi:10.1002/hpm.70106",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "method_use"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "esearch has explored the utilization of graph neural networks to represent relational databases, aiming to enhance the efficiency of utilizing database information. Examples include Shadow GNN [] and LGESQL [25]. With the increase in model parameter size, large language models have demonstrated remarkable capabilities, as seen in models like ChatGLM, ChatGPT, and Llama. These models have achieved",
+      "context_summary": "ments into a computer-understandable and executable formal semantic representation. It is a subtask within the Semantic Parsing domain, and currently, the predominant methods rely on sequence-to-sequence models based on the Transformer architecture. These models are then enhanced using techniques such as syntax trees [22] and schema linking [23] to improve overall performance. Additionally, some research has explored the utilization of graph neural networks to represent relational databases, aiming to enhance the efficiency of utilizing database information. Examples include Shadow GNN [] and",
+      "position": {
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "method",
+        "note": null
+      },
+      "version": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+      "check_scope": "citation_context",
+      "source_url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+      "citer_identity": {
+        "author_names": [
+          "Jia-Xi Li",
+          "Yu Zhang",
+          "Jing Zhao",
+          "Sheng He",
+          "Dan-Ni Li"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": "E09",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.5210/dad.2025.305",
+      "source_paper_id": "doi:10.5210/dad.2025.305",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "lorian A Kunneman, Catharine Oertel, and Koen V Hindriks. A survey on dialogue management in human-robot interaction. J. Hum.-Robot Interact., March 2024. Liliang Ren, Kaige Xie, Lu Chen, and Kai Yu. Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, pages 2780–2786, 2018. Verena Rieser and Oliver Lemon. Reinforceme",
+      "context_summary": "can chapter of the association for computational linguistics, pages 629–637, 2009. Natalia Reich-Stiebert and Friederike Eyssel. (ir)relevance of gender? on the influence of gender stereotypes on learning with a robot. Merle M Reimann, Florian A Kunneman, Catharine Oertel, and Koen V Hindriks. A survey on dialogue management in human-robot interaction. arXiv [cs.RO], July 2023. Merle M Reimann, Florian A Kunneman, Catharine Oertel, and Koen V Hindriks. A survey on dialogue management in human-robot interaction. J. Hum.-Robot Interact., March 2024. Liliang Ren, Kaige Xie, Lu Chen, and Kai Yu. T",
+      "position": {
+        "pdf_page": 29,
+        "printed_page": null,
+        "section": "method",
+        "note": null
+      },
+      "version": "arXiv 2501.00953 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2501.00953",
+      "citer_identity": {
+        "author_names": [
+          "C. Kennington",
+          "P. Lison",
+          "D. Schlangen"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "source_paper_id": "doi:10.1145/3676956",
+      "source_run_id": "20261206-enriched",
+      "check_status": "full_text_unavailable",
+      "relation_verified": false,
+      "labels": null,
+      "unknown_reason": "not_pdf",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": null,
+      "check_scope": null,
+      "source_url": null,
+      "citer_identity": {
+        "author_names": [
+          "Jiahuan Pei",
+          "Guo-Jun Yan",
+          "M. de Rijke",
+          "P. Ren"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "source_paper_id": "arxiv:2302.08220",
+      "source_run_id": "20261206-enriched",
+      "check_status": "citation_not_located",
+      "relation_verified": false,
+      "labels": null,
+      "unknown_reason": "not_pdf",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": null,
+      "check_scope": null,
+      "source_url": null,
+      "citer_identity": {
+        "author_names": [
+          "Jing Xu",
+          "Dandan Song",
+          "Chong Liu",
+          "Siu-Cheung Hui",
+          "Fei Li",
+          "Qi Ju",
+          "Xiaonan He",
+          "Jian Xie"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": "E10",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "source_paper_id": "doi:10.1007/s10115-022-01744-y",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "resource_reuse"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "Reddy S, Chen D, Manning CD (2019) CoQA: a conversational question answering challenge. Transactions of the Association for Computational Lin- guistics 7:249–266 77. Ren L, Xie K, Chen L, Yu K (2018) Towards universal dialogue state tracking. In: Proceedings of the Conference on Empirical Methods in Natural Language Processing, EMNLP 2019, pp 2780–2786, DOI 10.18653/v1/d18-1299 78. Richardson M, B",
+      "context_summary": "hension of text. In: Proceedings of the Conference on Empirical Methods in Natural Language Processing, EMNLP 2016, pp 2383–2392, DOI 10.18653/v1/d16-1264 75. Rajpurkar P, Jia R, Liang P (2018) Know what you don’t know: Unanswer- able questions for SQuAD. In: Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, ACL 2018, pp 784–789, DOI 10.18653/v1/P18-2124 76. Reddy S, Chen D, Manning CD (2019) CoQA: a conversational question answering challenge. Transactions of the Association for Computational Lin- guistics 7:249–266 77. Ren L, Xie K, Chen L, Yu K (2018)",
+      "position": {
+        "pdf_page": 43,
+        "printed_page": null,
+        "section": "method",
+        "note": null
+      },
+      "version": "arXiv 2106.00874 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2106.00874",
+      "citer_identity": {
+        "author_names": [
+          "Munazza Zaib",
+          "Wei Emma Zhang",
+          "Quan Z. Sheng",
+          "Adnan Mahmood",
+          "Yang Zhang"
+        ],
+        "institutions": [
+          "Macquarie University",
+          "The University of Adelaide"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": "E11",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.18653/v1/2021.acl-long.135",
+      "source_paper_id": "doi:10.18653/v1/2021.acl-long.135",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": null,
+      "unknown_reason": "No clear citation-purpose signal in the located context",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "andidate list or ﬁnd values from text spans. MultiWOZ2.2 Yes BERT-DST (Chao and Lane, 2019) Use BERT as dialogue context encoder and makes parameter sharing across slots. DSTC2, WOZ2.0, and M2M Yes StateNet (Ren et al., 2018) Independent of number of values, shares parameters across slots and uses pre-trained word vectors. DSTC2 and WOZ2.0 Yes GLAD (Zhong et al., 2018) Use global modules to share",
+      "context_summary": "sing their descriptions. SGD and MultiWOZ2.2 Yes TripPy (Heck et al., 2020) BERT-based model, make use of various copy mechanisms to ﬁll slots with values. MultiWOZ2.2 Yes TRADE (Wu et al., 2019) Generate dialogue states from utterances using a copy mechanism, facilitating knowledge transfer for new schema elements. MultiWOZ2.2 Yes DS-DST (Zhang et al., 2019) BERT-based model, to classify over a candidate list or ﬁnd values from text spans. MultiWOZ2.2 Yes BERT-DST (Chao and Lane, 2019) Use BERT as dialogue context encoder and makes parameter sharing across slots. DSTC2, WOZ2.0, and M2M Yes St",
+      "position": {
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": "ACL Anthology PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://aclanthology.org/2021.acl-long.135.pdf",
+      "citer_identity": {
+        "author_names": [
+          "Yue Feng",
+          "Yang Wang",
+          "Hang Li"
+        ],
+        "institutions": [
+          "University College London",
+          "ByteDance (China)"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "source_paper_id": "doi:10.1162/coli_a_00391",
+      "source_run_id": "20261206-enriched",
+      "check_status": "citation_not_located",
+      "relation_verified": false,
+      "labels": null,
+      "unknown_reason": "Citation not located within the bounded 3 version attempts",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": null,
+      "check_scope": null,
+      "source_url": null,
+      "citer_identity": {
+        "author_names": [
+          "Ivan Vulić",
+          "Simon Baker",
+          "Edoardo Maria Ponti",
+          "Ulla Petti",
+          "Ira Leviant",
+          "Kelly Wing",
+          "Olga Majewska",
+          "Eden Bar",
+          "Matt Malone",
+          "Thierry Poibeau",
+          "Roi Reichart",
+          "Anna Korhonen"
+        ],
+        "institutions": [
+          "University of Cambridge",
+          "Technion – Israel Institute of Technology",
+          "Centre National de la Recherche Scientifique",
+          "Université Sorbonne Nouvelle",
+          "Université Paris Sciences et Lettres",
+          "École Normale Supérieure - PSL",
+          "Langues, Textes, Traitements Informatiques, Cognition"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": "E12",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "source_paper_id": "doi:10.21437/interspeech.2019-1355",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "resource_reuse",
+        "baseline_comparison"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "cle Candidates [5] 70.3% - Pointer Network [6] 72.1% - Delex.-Based Model [2] 69.1% 70.8% Delex. + Semantic Dict. [2] 72.9% 83.7% Neural Belief Tracker [2] 73.4% 84.2% GLAD [3] 74.5±0.2% 88.1±0.4% StateNet [4] 75.5% 88.9% BERT-DST PS 69.3±0.4% 87.7±1.1% Table 2: Comparison with prior approaches on DSTC2 and WOZ 2.0 datasets (joint goal accuracy). We report the aver- age and standard deviation of t",
+      "context_summary": "he effect of slot value dropout, we compare the performance with different slot value dropout probabilities of BERT-DST PS on Sim-M and Sim-R datasets, as shown in Figure 3. While a proper selection of slot value dropout rate can result in slight improvement on Sim-R, the effect of slot value DST Models DSTC2 WOZ 2.0 DST + LU Candidates [7] 67.0% - DST + n-gram Candidates [8] 68.2±1.8% - DST + Oracle Candidates [5] 70.3% - Pointer Network [6] 72.1% - Delex.-Based Model [2] 69.1% 70.8% Delex. + Semantic Dict. [2] 72.9% 83.7% Neural Belief Tracker [2] 73.4% 84.2% GLAD [3] 74.5±0.2% 88.1±0.4% Sta",
+      "position": {
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "approach",
+        "note": null
+      },
+      "version": "arXiv 1907.03040 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/1907.03040",
+      "citer_identity": {
+        "author_names": [
+          "Guan-Lin Chao",
+          "Ian Lane"
+        ],
+        "institutions": [
+          "Carnegie Mellon University"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": "E13",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "source_paper_id": "doi:10.1007/978-3-031-23080-6",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": null,
+      "unknown_reason": "No clear citation-purpose signal in the located context",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "Ren, L., Xie, K., Chen, L., and Yu, K. (2018b). Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing (EMNLP), pages 2780–2786. Roberts, A., Raﬀel, C., and Shazeer, N. (",
+      "context_summary": "Ren, L., Xie, K., Chen, L., and Yu, K. (2018b). Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing (EMNLP), pages 2780–2786. Roberts, A., Raﬀel, C., and Shazeer, N. (2020). How much knowledge can you pack into the parameters of a language model? arXiv preprint arXiv:2002.08910. Robertson, S. and Zaragoza, H. (2009). The probabilistic relevance framework: BM25 and beyond. Now Publishers Inc. Robertson, S. E. (1977). The probability ranking principle in ir. Journal of documentation. Robertson, S. E. and Jones, K. S",
+      "position": {
+        "pdf_page": 145,
+        "printed_page": null,
+        "section": "experiments",
+        "note": null
+      },
+      "version": "arXiv 2201.05176 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2201.05176",
+      "citer_identity": {
+        "author_names": [
+          "Jianfeng Gao",
+          "Chenyan Xiong",
+          "Paul Bennett",
+          "Nick Craswell"
+        ],
+        "institutions": [
+          "Microsoft (United States)"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "source_paper_id": "arxiv:2307.09021",
+      "source_run_id": "20261206-enriched",
+      "check_status": "citation_not_located",
+      "relation_verified": false,
+      "labels": null,
+      "unknown_reason": "http_429",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": null,
+      "check_scope": null,
+      "source_url": null,
+      "citer_identity": {
+        "author_names": [
+          "Amogh Mannekote"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": "E14",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "source_paper_id": "doi:10.32473/flairs.36",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "method_extension"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "with knowledge sharing. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, volume 2, 432–437. [Ren et al. 2018] Ren, L.; Xie, K.; Chen, L.; and Yu, K. 2018. Towards universal dialogue state tracking. arXiv preprint arXiv:1810.09587. [Siddique et al. 2021] Siddique, A.; Jamour, F.; Xu, L.; and Hristidis, V. 2021. Generalized zero-shot intent detection via co",
+      "context_summary": "upervised multitask learners. [Raffel et al. 2019] Raffel, C.; Shazeer, N. M.; Roberts, A.; Lee, K.; Narang, S.; Matena, M.; Zhou, Y.; Li, W.; and Liu, P. J. 2019. Exploring the limits of transfer learning with a uniﬁed text-to-text transformer. ArXiv abs/1910.10683. [Ramadan, Budzianowski, and Gasic 2018] Ramadan, O.; Budzianowski, P.; and Gasic, M. 2018. Large-scale multi-domain belief tracking with knowledge sharing. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, volume 2, 432–437. [Ren et al. 2018] Ren, L.; Xie, K.; Chen, L.; and Yu, K. 2018. To",
+      "position": {
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": "arXiv 2303.16252 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2303.16252",
+      "citer_identity": {
+        "author_names": [
+          "Adib Mosharrof",
+          "Muhammad Hasan Maqbool",
+          "A.B. Siddique"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": "E15",
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "source_paper_id": "doi:10.1109/ictai66417.2025.00172",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "resource_reuse"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "logue management in conversational systems: a review of approaches, challenges, and opportunities,” IEEE Transactions on Cognitive and Developmental Systems, 2021. [13] Y. Chen, L. Wang, and D. Cai, “Schema-guided dialogue state tracking with graph neural networks,” in Proceedings of the AAAI Conference on Artificial Intelligence, vol. 34, no. 05, 2020, pp. 7521–7528. [14] A. Rastogi, X. Zang, S.",
+      "context_summary": "” International Journal of Computer Integrated Manufacturing, vol. 35, no. 10-11, pp. 1059–1076, 2022. [11] Y. Li and T. O. Boucher, “Assembly line balancing problem with task learning and dynamic task reassignment,” The International Journal of Advanced Manufacturing Technology, vol. 88, pp. 3089–3097, 2017. [12] H. Brabra, M. B´aez, B. Benatallah, W. Gaaloul, S. Bouguelia, and S. Zamanirad, “Dialogue management in conversational systems: a review of approaches, challenges, and opportunities,” IEEE Transactions on Cognitive and Developmental Systems, 2021. [13] Y. Chen, L. Wang, and D. Cai, “",
+      "position": {
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": "method",
+        "note": null
+      },
+      "version": "https://hal.science/hal-05565676v1/document",
+      "check_scope": "citation_context",
+      "source_url": "https://hal.science/hal-05565676v1/document",
+      "citer_identity": {
+        "author_names": [
+          "Mohcine Manssouri",
+          "Sara Bouguelia",
+          "M. Bentaha"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": "E16",
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ickg63256.2024.00030",
+      "source_paper_id": "doi:10.1109/ickg63256.2024.00030",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "resource_reuse"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "most likely candidate dialogue states for the user’s subsequent utterances. IV. EXPERIMENTS SETUP A. Datasets We designed our experiments using three goal-oriented di- alogue benchmark datasets: Schema-Guided Dialogue (SGD) [1], MultiWOZ2.0 [13], and MultiWOZ2.4 [14]. The Multi- WOZ dataset consists of human-to-human conversations and has been revised to correct annotation errors and reduce n",
+      "context_summary": "most likely candidate dialogue states for the user’s subsequent utterances. IV. EXPERIMENTS SETUP A. Datasets We designed our experiments using three goal-oriented di- alogue benchmark datasets: Schema-Guided Dialogue (SGD) [1], MultiWOZ2.0 [13], and MultiWOZ2.4 [14]. The Multi- WOZ dataset consists of human-to-human conversations and has been revised to correct annotation errors and reduce noise. The SGD dataset comprises approximately 16,000 conver- sations between humans and a chat assistant, encompassing previously unseen domains and services. B. Metrics We adopt slot F1 score and slot acc",
+      "position": {
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": "experiments",
+        "note": null
+      },
+      "version": "arXiv 2410.22767 PDF",
+      "check_scope": "citation_sentence",
+      "source_url": "https://arxiv.org/pdf/2410.22767",
+      "citer_identity": {
+        "author_names": [
+          "Sejin Lee",
+          "Dongha Kim",
+          "Min Song"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": "E17",
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "source_paper_id": "doi:10.1561/9781638281436",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "uivalence iden- tiﬁcation. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing. 4946–4951. Lu Chen, Boer Lv, Chi Wang, Su Zhu, Bowen Tan, and Kai Yu. 2020a. Schema-Guided Multi- Domain Dialogue State Tracking with Graph Attention Neural Networks. In The Thirty-Fourth 91",
+      "context_summary": "questions. arXiv preprint arXiv:1704.00051 (2017). Hongshen Chen, Xiaorui Liu, Dawei Yin, and Jiliang Tang. 2017b. A survey on dialogue systems: Recent advances and new frontiers. Acm Sigkdd Explorations Newsletter 19, 2 (2017), 25–35. Jing Chen, Qingcai Chen, Xin Liu, Haijun Yang, Daohe Lu, and Buzhou Tang. 2018a. The bq corpus: A large-scale domain-speciﬁc chinese corpus for sentence semantic equivalence iden- tiﬁcation. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing. 4946–4951. Lu Chen, Boer Lv, Chi Wang, Su Zhu, Bowen Tan, and Kai Yu. 2020a. Schem",
+      "position": {
+        "pdf_page": 91,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": "arXiv 2106.06090 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2106.06090",
+      "citer_identity": {
+        "author_names": [
+          "Lingfei Wu",
+          "Yu Chen",
+          "Kai Shen",
+          "Xiaojie Guo",
+          "Hanning Gao",
+          "Shucheng Li",
+          "Jian Pei",
+          "Bo Long"
+        ],
+        "institutions": [
+          "Rensselaer Polytechnic Institute",
+          "Zhejiang University",
+          "Central China Normal University",
+          "Nanjing University",
+          "Simon Fraser University",
+          "Jingdong (China)"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": "E18",
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "source_paper_id": "doi:10.18653/v1/2022.acl-long.10",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "method_use",
+        "limitation"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "aselines We compare with the following existing models, which are divided into two categories. (1) Mod- els that can predict dialogue state on unseen do- mains: SGD-baseline (Rastogi et al., 2020), a schema-guided paradigm that predicts states for unseen domains; FastSGT (Noroozi et al., 2020), a BERT-based model that uses multi-head atten- tion projections to analyze dialogue; Seq2Seq- DU (Feng e",
+      "context_summary": "of the datasets in experiments. The numbers provided are for the training sets of the corresponding datasets. Characteristics SGD MultiWOZ2.2 MultiWOZ2.1 No. of domains 16 8 7 No. of dialogues 16,142 8,438 8,438 Total no. of turns 329,964 113,556 113,556 Avg. turns per dialogue 20.44 13.46 13.46 Avg. tokens per turn 9.75 13.13 13.38 No. of slots 215 61 37 Unseen domains in test set Yes No No 4.2 Baselines We compare with the following existing models, which are divided into two categories. (1) Mod- els that can predict dialogue state on unseen do- mains: SGD-baseline (Rastogi et al., 2020), a",
+      "position": {
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": "method",
+        "note": null
+      },
+      "version": "ACL Anthology PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://aclanthology.org/2022.acl-long.10.pdf",
+      "citer_identity": {
+        "author_names": [
+          "Yue Feng",
+          "Aldo Lipani",
+          "Fanghua Ye",
+          "Qiang Zhang",
+          "Emine Yilmaz"
+        ],
+        "institutions": [
+          "University College London",
+          "Zhejiang University"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "source_paper_id": "doi:10.1109/tkde.2021.3126456",
+      "source_run_id": "20261206-enriched",
+      "check_status": "citation_not_located",
+      "relation_verified": false,
+      "labels": null,
+      "unknown_reason": "not_pdf",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": null,
+      "check_scope": null,
+      "source_url": null,
+      "citer_identity": {
+        "author_names": [
+          "Gianni Brauwers",
+          "Flavius Frasincar"
+        ],
+        "institutions": [
+          "Erasmus University Rotterdam"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": "E19",
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "source_paper_id": "doi:10.1609/aaai.v40i40.40672",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "limitation"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "2024), RSL-SQL (Cao et al. 2024); and (iii) graph-based approaches—RAT-SQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SADGA (Cai et al. 2021), S2SQL (Hui et al. 2022), ISESL-SQL (Liu et al. 2022), ShadowGNN (Chen et al. 2021), SchemaGraph- SQL (Safdarian et al. 2025). Building on the above taxonomy, deploying schema link- ing at industrial scale exposes three recurring bottlenecks. First, conte",
+      "context_summary": "and multi-prompt aggregation—DIN-SQL (Pourreza and Rafiei 2023), MCS-SQL (Lee et al. 2025), C3 (Dong et al. 2023), DAIL-SQL (Gao et al. 2024), E-SQL (Cafero˘glu and ¨Ozg¨ur Ulusoy 2024), Distillery-SQL (Maamari et al. 2024), Solid-SQL (Liu et al. 2025), TA-SQL (Qu et al. 2024), Reasoning-SQL (Pourreza et al. 2025b), SQL-R1 (Ma et al. 2025); (ii) backward schema linking—SQL-to- Schema (Yang et al. 2024), RSL-SQL (Cao et al. 2024); and (iii) graph-based approaches—RAT-SQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SADGA (Cai et al. 2021), S2SQL (Hui et al. 2022), ISESL-SQL (Liu et al. 2022),",
+      "position": {
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": "related_work",
+        "note": null
+      },
+      "version": "arXiv 2511.17190 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2511.17190",
+      "citer_identity": {
+        "author_names": [
+          "Ziyang Wang",
+          "Yuanlei Zheng",
+          "Zhenbiao Cao",
+          "Xiaojin Zhang",
+          "Zhongyu Wei",
+          "Pei Fu",
+          "Zhenbo Luo",
+          "Wei Chen",
+          "Xiang Bai"
+        ],
+        "institutions": [
+          "Huazhong University of Science and Technology",
+          "Fudan University",
+          "Xiaomi (China)"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    },
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "source_paper_id": "doi:10.62762/tacs.2025.497935",
+      "source_run_id": "20261206-enriched",
+      "check_status": "budget_stopped",
+      "relation_verified": null,
+      "labels": null,
+      "unknown_reason": "Stopped by the retrieval budget before completing the check",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": null,
+      "check_scope": null,
+      "source_url": null,
+      "citer_identity": {
+        "author_names": [
+          "M. Baig",
+          "Tahir Sher",
+          "A. Rehman",
+          "Saim Sheikh"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2410.06011",
+      "source_paper_id": "arxiv:2410.06011",
+      "source_run_id": "20261206-enriched",
+      "check_status": "budget_stopped",
+      "relation_verified": null,
+      "labels": null,
+      "unknown_reason": "Stopped by the retrieval budget before completing the check",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": null,
+      "check_scope": null,
+      "source_url": null,
+      "citer_identity": {
+        "author_names": [
+          "Zhu, Xiaohu",
+          "Li, Qian",
+          "Cui, Lizhen",
+          "Liu, Yongkang"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1038/s42256-023-00729-y",
+      "source_paper_id": "doi:10.1038/s42256-023-00729-y",
+      "source_run_id": "20261206-enriched",
+      "check_status": "budget_stopped",
+      "relation_verified": null,
+      "labels": null,
+      "unknown_reason": "Stopped by the retrieval budget before completing the check",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": null,
+      "check_scope": null,
+      "source_url": null,
+      "citer_identity": {
+        "author_names": [
+          "Dieuwke Hupkes",
+          "Mario Giulianelli",
+          "Verna Dankers",
+          "Mikel Artetxe",
+          "Yanai Elazar",
+          "Tiago Pimentel",
+          "Christos Christodoulopoulos",
+          "Karim Lasri",
+          "Naomi Saphra",
+          "Arabella Sinclair",
+          "Dennis Ulmer",
+          "Florian Schottmann",
+          "Khuyagbaatar Batsuren",
+          "Kaiser Sun",
+          "Koustuv Sinha",
+          "Leila Khalatbari",
+          "Maria Ryskina",
+          "Rita Frieske",
+          "Ryan Cotterell",
+          "Zhijing Jin"
+        ],
+        "institutions": [
+          "University of Amsterdam",
+          "University of Edinburgh",
+          "University of Washington",
+          "Allen Institute for Artificial Intelligence",
+          "University of Cambridge",
+          "Amazon (United Kingdom)",
+          "École Normale Supérieure - PSL",
+          "Harvard University",
+          "University of Aberdeen",
+          "University of Copenhagen",
+          "IT University of Copenhagen",
+          "ETH Zurich",
+          "National University of Mongolia",
+          "Hong Kong University of Science and Technology",
+          "Massachusetts Institute of Technology",
+          "Max Planck Institute for Intelligent Systems"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": "E20",
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "source_paper_id": "arxiv:2208.13629",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": true,
+      "labels": [
+        "resource_reuse",
+        "baseline_comparison"
+      ],
+      "unknown_reason": null,
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": "and-DR[42] \u0013 \u0013 \u0013 \u0013 58.5 - - - IRNet[4] \u0013 \u0013 \u0013 \u0013 61.9 54.7 - - RYANSQL[7] \u0013 66.6 58.2 - - BRIDGE[43] \u0013 \u0013 \u0013 \u0013 70.0 65.0 70.3 68.3 RATSQL[12] \u0013 \u0013 \u0013 \u0013 69.7 65.6 - - SMBOP [44] \u0013 \u0013 \u0013 \u0013 69.5 71.1 75.0 71.1 ShadowGNN [45] \u0013 \u0013 \u0013 \u0013 \u0013 72.3 66.1 - - RaSaP[17] \u0013 \u0013 \u0013 \u0013 74.7 69.0 - 70.0 SADGA[13] \u0013 \u0013 \u0013 \u0013 73.1 70.1 - - DT-Fixup[46] \u0013 \u0013 \u0013 75.0 70.9 - - T5-Picard[47] \u0013 \u0013 \u0013 \u0013 75.5 71.9 79.3 75.1 LGESQL[14] \u0013 \u0013 \u0013 \u0013 7",
+      "context_summary": "st important architecture decisions (SL - Schema Linking, DSL - Domain Speciﬁc Language). Model Encoder Decoder EM Dev EM Test EX Dev EX Test SL LSTM Transformer GNN LSTM Transformer Grammar Sketch DSL Constrained Decoding Re-Ranking Seq2Seq baseline [23] \u0013 \u0013 1.8 4.8 - - TypeSQL[38] \u0013 \u0013 \u0013 8.9 8.2 - - SyntaxSQLNet [39] \u0013 \u0013 \u0013 25.0 - - GNN [40] \u0013 \u0013 \u0013 \u0013 51.3 - - - EditSQL[41] \u0013 \u0013 \u0013 57.6 53.4 - - Bertrand-DR[42] \u0013 \u0013 \u0013 \u0013 58.5 - - - IRNet[4] \u0013 \u0013 \u0013 \u0013 61.9 54.7 - - RYANSQL[7] \u0013 66.6 58.2 - - BRIDGE[43] \u0013 \u0013 \u0013 \u0013 70.0 65.0 70.3 68.3 RATSQL[12] \u0013 \u0013 \u0013 \u0013 69.7 65.6 - - SMBOP [44] \u0013 \u0013 \u0013 \u0013 69.5 71.1 75.0 71.1 S",
+      "position": {
+        "pdf_page": 7,
+        "printed_page": null,
+        "section": "method",
+        "note": null
+      },
+      "version": "arXiv 2208.13629 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2208.13629",
+      "citer_identity": {
+        "author_names": [
+          "Qin, Bowen",
+          "Hui, Binyuan",
+          "Wang, Lihan",
+          "Yang, Min",
+          "Li, Jinyang",
+          "Li, Binhua",
+          "Geng, Ruiying",
+          "Cao, Rongyu",
+          "Sun, Jian",
+          "Si, Luo",
+          "Huang, Fei",
+          "Li, Yongbin"
+        ],
+        "institutions": [
+          "Chinese Academy of Sciences",
+          "Shenzhen Institutes of Advanced Technology",
+          "Alibaba Group (China)"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+    }
+  ]
+}

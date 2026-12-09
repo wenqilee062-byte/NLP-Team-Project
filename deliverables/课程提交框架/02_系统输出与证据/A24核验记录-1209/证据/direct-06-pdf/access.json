@@ -1,0 +1,18 @@
+{
+  "key": "direct-06-pdf",
+  "url": "https://arxiv.org/pdf/1910.03544",
+  "cases": [
+    "direct_relation-06"
+  ],
+  "kind": "pdf",
+  "requested_at": "2026-12-06T22:51:16.475176+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://arxiv.org/pdf/1910.03544",
+  "content_type": "application/pdf",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/direct-06-pdf/response.pdf",
+  "sha256": "0f75905ab5b7e87458354d6380ad877fdf7175b01216c5ad2234de35af017749",
+  "bytes": 2041790,
+  "is_pdf": true,
+  "accessed_at": "2026-12-06T22:51:20.096194+08:00"
+}

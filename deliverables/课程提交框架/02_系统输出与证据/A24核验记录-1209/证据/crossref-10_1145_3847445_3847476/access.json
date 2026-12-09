@@ -1,0 +1,18 @@
+{
+  "key": "crossref-10_1145_3847445_3847476",
+  "url": "https://api.crossref.org/works/10.1145/3847445.3847476",
+  "cases": [
+    "direct_relation-02"
+  ],
+  "kind": "record",
+  "requested_at": "2026-12-06T22:51:10.556828+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://api.crossref.org/works/10.1145/3847445.3847476",
+  "content_type": "application/json",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/crossref-10_1145_3847445_3847476/response.json",
+  "sha256": "26a466a86054051efe41263d564f5a82539d79dfee6df630726f2e7d063d7c50",
+  "bytes": 14731,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:11.435588+08:00"
+}

@@ -1,0 +1,179 @@
+{
+  "id": "1802b8f90b72ac43d3b1",
+  "original": {
+    "evidence_id": "E18",
+    "paper_id": "doi:10.1609/aaai.v34i05.6250",
+    "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+    "source_paper_id": "doi:10.18653/v1/2022.acl-long.10",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": [
+      "method_use",
+      "limitation"
+    ],
+    "unknown_reason": null,
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "aselines We compare with the following existing models, which are divided into two categories. (1) Mod- els that can predict dialogue state on unseen do- mains: SGD-baseline (Rastogi et al., 2020), a schema-guided paradigm that predicts states for unseen domains; FastSGT (Noroozi et al., 2020), a BERT-based model that uses multi-head atten- tion projections to analyze dialogue; Seq2Seq- DU (Feng e",
+    "context_summary": "of the datasets in experiments. The numbers provided are for the training sets of the corresponding datasets. Characteristics SGD MultiWOZ2.2 MultiWOZ2.1 No. of domains 16 8 7 No. of dialogues 16,142 8,438 8,438 Total no. of turns 329,964 113,556 113,556 Avg. turns per dialogue 20.44 13.46 13.46 Avg. tokens per turn 9.75 13.13 13.38 No. of slots 215 61 37 Unseen domains in test set Yes No No 4.2 Baselines We compare with the following existing models, which are divided into two categories. (1) Mod- els that can predict dialogue state on unseen do- mains: SGD-baseline (Rastogi et al., 2020), a",
+    "position": {
+      "pdf_page": 5,
+      "printed_page": null,
+      "section": "method",
+      "note": null
+    },
+    "version": "ACL Anthology PDF",
+    "check_scope": "citation_context",
+    "source_url": "https://aclanthology.org/2022.acl-long.10.pdf",
+    "citer_identity": {
+      "author_names": [
+        "Yue Feng",
+        "Aldo Lipani",
+        "Fanghua Ye",
+        "Qiang Zhang",
+        "Emine Yilmaz"
+      ],
+      "institutions": [
+        "University College London",
+        "Zhejiang University"
+      ],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S096",
+      "timestamp": "2026-12-08T11:04:03.112418Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://aclanthology.org/2022.acl-long.10.pdf",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\9d2a4b0e31f394b728997b522a0146016da86b92695f92fa5feff443def46b3a.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 61,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S097",
+      "timestamp": "2026-12-08T11:04:03.181209Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 5,
+        "excerpt": ", 2020), a schema-guided paradigm that predicts states for unseen domains; FastSGT (Noroozi et al.",
+        "hit_count": 4,
+        "candidate_url": "https://aclanthology.org/2022.acl-long.10.pdf"
+      },
+      "budget": {
+        "requests_used": 61,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S098",
+      "timestamp": "2026-12-08T11:04:03.181209Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": ", 2020), a schema-guided paradigm that predicts states for unseen domains; FastSGT (Noroozi et al."
+      },
+      "budget": {
+        "requests_used": 61,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S099",
+      "timestamp": "2026-12-08T11:04:03.181209Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "evidence_id": "E18",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "method_use",
+          "limitation"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=method_use,limitation | signals=baseline_comparison:baseline,compare,we compare; limitation:cannot; method_use:following ; resource_reuse:dataset,test set",
+        "page": 5
+      },
+      "budget": {
+        "requests_used": 61,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "上下文的 SGD-baseline 指向 Rastogi 等人的工作，不能归给陈露这篇代表作。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "6d0a839767d75fca55b94450ad40af3caa1da086fc3f8bb1ba0344e40ada92c1",
+      "urls": [
+        "https://aclanthology.org/2022.acl-long.10.pdf"
+      ],
+      "path": "sources/6d0a839767d75fca55b94450ad40af3caa1da086fc3f8bb1ba0344e40ada92c1/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://aclanthology.org/2022.acl-long.10.pdf",
+        "retrieved_at": "2026-12-08T11:04:03.110743Z",
+        "byte_length": 583889,
+        "sha256": "6d0a839767d75fca55b94450ad40af3caa1da086fc3f8bb1ba0344e40ada92c1"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/1802b8f90b72ac43d3b1/pages-6d0a839767d7.pdf",
+      "original_pages": [
+        5
+      ],
+      "source_sha256": "6d0a839767d75fca55b94450ad40af3caa1da086fc3f8bb1ba0344e40ada92c1",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

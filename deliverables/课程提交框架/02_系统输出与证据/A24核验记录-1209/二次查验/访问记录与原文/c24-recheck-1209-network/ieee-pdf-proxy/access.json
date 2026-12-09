@@ -1,0 +1,24 @@
+{
+  "key": "ieee-pdf-proxy",
+  "url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+  "route": "proxy",
+  "requested_at": "2026-12-09T13:35:36+08:00",
+  "status_code": 200,
+  "final_url": "https://ieeexplore.ieee.org/document/11272621/;jsessionid=D2DF756028AD355EEF5D38C0FB36F4DA",
+  "content_type": "text/html;charset=UTF-8",
+  "file": "runs\\c24-recheck-1209-network\\ieee-pdf-proxy\\response.html",
+  "bytes": 50239,
+  "sha256": "50ceb5282fc5b8feb4d5117cc8b749439dbf1448e9e5a503029a0192956137e1",
+  "redirects": [
+    {
+      "url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+      "status_code": 302
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/Xplore/login.jsp?url=%2FstampPDF%2FgetPDF.jsp%3Ftp%3D%26arnumber%3D11272621&authDecision=-203",
+      "status_code": 302
+    }
+  ],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T13:35:39+08:00"
+}

@@ -1,0 +1,16 @@
+{
+  "key": "hal-pdf-proxy",
+  "url": "https://hal.science/hal-05565676v1/document",
+  "route": "proxy",
+  "requested_at": "2026-12-09T13:35:39+08:00",
+  "status_code": 200,
+  "final_url": "https://hal.science/hal-05565676v1/document",
+  "content_type": "application/pdf",
+  "file": "runs\\c24-recheck-1209-network\\hal-pdf-proxy\\response.pdf",
+  "bytes": 3196725,
+  "sha256": "70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b",
+  "redirects": [],
+  "is_pdf": true,
+  "pdf_pages": 7,
+  "accessed_at": "2026-12-09T13:36:04+08:00"
+}

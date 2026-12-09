@@ -1,0 +1,18 @@
+{
+  "key": "target-lgesql",
+  "url": "https://aclanthology.org/2021.acl-long.198/",
+  "cases": [
+    "date_order-01"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:51:14.234951+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://aclanthology.org/2021.acl-long.198/",
+  "content_type": "text/html; charset=utf-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/target-lgesql/response.html",
+  "sha256": "9f53fc08ef0cc26d6c26e2bf66780502760e03b38f5dcb835d0634dbf7fdb4ca",
+  "bytes": 44716,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:16.263599+08:00"
+}

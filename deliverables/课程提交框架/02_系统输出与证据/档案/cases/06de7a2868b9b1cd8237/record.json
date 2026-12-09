@@ -1,0 +1,338 @@
+{
+  "id": "06de7a2868b9b1cd8237",
+  "original": {
+    "evidence_id": null,
+    "paper_id": "doi:10.18653/v1/d18-1299",
+    "citing_id": "arxiv:2307.09021",
+    "source_paper_id": "arxiv:2307.09021",
+    "source_run_id": "20261206-enriched",
+    "check_status": "citation_not_located",
+    "relation_verified": false,
+    "labels": null,
+    "unknown_reason": "http_429",
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": null,
+    "context_summary": null,
+    "position": {
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "note": null
+    },
+    "version": null,
+    "check_scope": null,
+    "source_url": null,
+    "citer_identity": {
+      "author_names": [
+        "Amogh Mannekote"
+      ],
+      "institutions": [],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": null
+  },
+  "steps": [
+    {
+      "step_id": "S076",
+      "timestamp": "2026-12-08T11:03:20.632216Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2307.09021",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\0cde7d29db5b3a3a8371c711177c375614cad40a7bc7a8b109296096a226a0cd.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 48,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S077",
+      "timestamp": "2026-12-08T11:03:20.683224Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "evidence_id": null,
+      "trigger": "citation_not_found_in_this_version",
+      "action": "locate_citation",
+      "decision": "try_next_version",
+      "reason": "No target alias surfaced in this version; trying another public version",
+      "result": {
+        "page_count": 25,
+        "candidate_url": "https://arxiv.org/pdf/2307.09021"
+      },
+      "budget": {
+        "requests_used": 48,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S078",
+      "timestamp": "2026-12-08T11:03:22.442284Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "http://arxiv.org/abs/2307.09021",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 52,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S079",
+      "timestamp": "2026-12-08T11:03:31.489832Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_429; searching for another open version",
+      "result": {
+        "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+        "error_code": "http_429"
+      },
+      "budget": {
+        "requests_used": 56,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S080",
+      "timestamp": "2026-12-08T11:03:31.489832Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "http_429",
+      "result": {
+        "candidate_urls": [
+          "https://arxiv.org/pdf/2307.09021",
+          "http://arxiv.org/abs/2307.09021",
+          "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+          "https://api.openalex.org/works/W4384807881"
+        ],
+        "fetched_any": true,
+        "last_error": "http_429"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    }
+  ],
+  "ai_review": "已恢复。第 1 页把 Ren et al. 2018 列作对话管理先前工作的例子，第 23 页书目对应目标。旧规则没有识别换行及作者年份。",
+  "followup": {
+    "paper_id": "doi:10.18653/v1/d18-1299",
+    "citing_id": "arxiv:2307.09021",
+    "original_status": "citation_not_located",
+    "original_events": [
+      {
+        "step_id": "S076",
+        "timestamp": "2026-12-08T11:03:20.632216Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "arxiv:2307.09021",
+        "evidence_id": null,
+        "trigger": "citation_needs_body_text",
+        "action": "fetch",
+        "decision": "fetch https://arxiv.org/pdf/2307.09021",
+        "reason": "Full text required to locate and read the citation passage",
+        "result": {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\0cde7d29db5b3a3a8371c711177c375614cad40a7bc7a8b109296096a226a0cd.pdf",
+          "from_cache": false
+        },
+        "budget": {
+          "requests_used": 48,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S077",
+        "timestamp": "2026-12-08T11:03:20.683224Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "arxiv:2307.09021",
+        "evidence_id": null,
+        "trigger": "citation_not_found_in_this_version",
+        "action": "locate_citation",
+        "decision": "try_next_version",
+        "reason": "No target alias surfaced in this version; trying another public version",
+        "result": {
+          "page_count": 25,
+          "candidate_url": "https://arxiv.org/pdf/2307.09021"
+        },
+        "budget": {
+          "requests_used": 48,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S078",
+        "timestamp": "2026-12-08T11:03:22.442284Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "arxiv:2307.09021",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "not_pdf; searching for another open version",
+        "result": {
+          "candidate_url": "http://arxiv.org/abs/2307.09021",
+          "error_code": "not_pdf"
+        },
+        "budget": {
+          "requests_used": 52,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S079",
+        "timestamp": "2026-12-08T11:03:31.489832Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "arxiv:2307.09021",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "http_429; searching for another open version",
+        "result": {
+          "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+          "error_code": "http_429"
+        },
+        "budget": {
+          "requests_used": 56,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S080",
+        "timestamp": "2026-12-08T11:03:31.489832Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "arxiv:2307.09021",
+        "evidence_id": null,
+        "trigger": "citation_unresolved",
+        "action": "stop_unknown",
+        "decision": "refuse_forced_classification",
+        "reason": "http_429",
+        "result": {
+          "candidate_urls": [
+            "https://arxiv.org/pdf/2307.09021",
+            "http://arxiv.org/abs/2307.09021",
+            "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+            "https://api.openalex.org/works/W4384807881"
+          ],
+          "fetched_any": true,
+          "last_error": "http_429"
+        },
+        "budget": {},
+        "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+        "limitation": null
+      }
+    ],
+    "attempts": [],
+    "hits": [
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\0cde7d29db5b3a3a8371c711177c375614cad40a7bc7a8b109296096a226a0cd.pdf",
+        "url": "https://arxiv.org/pdf/2307.09021",
+        "page": 1,
+        "target_title_found": false,
+        "author_or_alias_found": true,
+        "excerpt": "ng out various tasks within a dialogue system, including natu- ral language understanding (Louvan and Magnini, 2020; Shah et al., 2019), dialogue management (Mrkši´c et al., 2016; Ren et al., 2018), and natural language generation (Wen et al., 2015; Santhanam and Shaikh, 2019). In fact, a long line of work from the mid-2010s has produced success stories in the realms of form-filling agents (e.g., used to carry out tasks such as booking a restaurant table on behalf of the user) and open-domain agents (also called chatbots, which engage in open-ended conversation with the user with no particular end-goal). Never- theless, compared to form-filling and open-domain agents, there has been a paucity in both theoretical advances and practical implementations that use neural-network based approaches to build agents for collaborative dialogue. In this survey, I first explore traditional dialogue management paradigms used for over three decades in developing automated agents for collaborative dia",
+        "page_text": "Towards a Neural Era in Dialogue Management for Collaboration: A Literature Survey Amogh Mannekote University of Florida amogh.mannekote@ufl.edu Abstract Dialogue-based human-AI collaboration can revolutionize collaborative problem-solving, creative exploration, and social support. To realize this goal, the development of automated agents proficient in skills such as negotiating, following instructions, establishing common ground, and progressing shared tasks is es- sential. This survey begins by reviewing the evolution of dialogue management paradigms in collaborative dialogue systems, from tradi- tional handcrafted and information-state based methods to AI planning-inspired approaches. It then shifts focus to contemporary data-driven dialogue management techniques, which seek to transfer deep learning successes from form- filling and open-domain settings to collabora- tive contexts. The paper proceeds to analyze a selected set of recent works that apply neural approaches to collaborative dialogue manage- ment, spotlighting prevailing trends in the field. This survey hopes to provide foundational back- ground for future advancements in collabora- tive dialogue management, particularly as the dialogue systems community continues to em- brace the potential of large language models. 1 Introduction Human collaboration through dialogue is a funda- mental aspect of our everyday lives, as we often engage in conversations to work together, solve problems, and achieve shared goals (Streeck et al., 2011). However, effective collaboration through dialogue is a complex process, as it requires the participants to take turns, negotiate meaning (Clark and Brennan, 1991), coordinate actions (Clark and Wilkes-Gibbs, 1986), and manage conflicts (Traum et al., 2008), all while maintaining a shared under- standing of the task at hand. These factors con- tribute to the complexity of building an automated dialogue system that can act as a collaborative part- ner to one or more humans. It has been a longstanding goal in dialogue sys- tems research to develop domain-specific systems, general-purpose frameworks, and algorithms to build automated agents that can act as collaborative partners to human users (Rich et al., 2001; Bohus and Rudnicky, 2009; Allen et al., 2002; Galescu et al., 2018). However, most approaches that pre- date the use of neural network models require some form of manual labor to extend their functionality to a new domain. Recently, the advent of deep learning based approaches ushered in a new era of data-driven methods for carrying out various tasks within a dialogue system, including natu- ral language understanding (Louvan and Magnini, 2020; Shah et al., 2019), dialogue management (Mrkši´c et al., 2016; Ren et al., 2018), and natural language generation (Wen et al., 2015; Santhanam and Shaikh, 2019). In fact, a long line of work from the mid-2010s has produced success stories in the realms of form-filling agents (e.g., used to carry out tasks such as booking a restaurant table on behalf of the user) and open-domain agents (also called chatbots, which engage in open-ended conversation with the user with no particular end-goal). Never- theless, compared to form-filling and open-domain agents, there has been a paucity in both theoretical advances and practical implementations that use neural-network based approaches to build agents for collaborative dialogue. In this survey, I first explore traditional dialogue management paradigms used for over three decades in developing automated agents for collaborative dialogue. Dialogue management paradigms are abstract computational models offering guidelines for processing inputs, guiding conversations, and maintaining context. Concrete data structures and algorithms translate these paradigms into function- ing systems. I provide a concise description of each paradigm, emphasizing its applications in collabo- rative contexts, in Section 4. The survey then narrows its focus to neural network-based approaches for collaborative dia- logue management. Since the mid-2010s, various arXiv:2307.09021v1 [cs.CL] 18 Jul 2023"
+      },
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\0cde7d29db5b3a3a8371c711177c375614cad40a7bc7a8b109296096a226a0cd.pdf",
+        "url": "https://arxiv.org/pdf/2307.09021",
+        "page": 23,
+        "target_title_found": true,
+        "author_or_alias_found": false,
+        "excerpt": "lifornia. Anjali Narayan-Chen, Colin Graber, Mayukh Das, Md Rakibul Islam, Soham Dan, Sriraam Natarajan, Janardhan Rao Doppa, Julia Hockenmaier, Martha Palmer, and Dan Roth. 2017. Towards Problem Solv- ing Agents that Communicate and Learn. In Proceed- ings of the First Workshop on Language Grounding for Robotics, pages 95–103, Vancouver, Canada. As- sociation for Computational Linguistics. Anjali Narayan-Chen, Prashant Jayannavar, and Ju- lia Hockenmaier. 2019. Collaborative Dialogue in Minecraft. In Proceedings of the 57th Annual Meet- ing of the Association for Computational Linguistics, pages 5405–5415, Florence, Italy. Association for Computational Linguistics. Flo rian Nothdurft, Stefan Ultes, and Wolfgang Minker. 2015a. Finding appropriate interaction strategies for proactive dialogue systems—an open quest. pages 73–80. Florian Nothdurft, Gregor Behnke, Pascal Bercher, Su- sanne Biundo, and Wolfgang Minker. 2015b. The interplay of user-centered dialog systems and AI plan- ning. ",
+        "page_text": "Shikib Mehri and Maxine Eskenazi. 2021. Schema- Guided Paradigm for Zero-Shot Dialog. In Proceed- ings of the 22nd Annual Meeting of the Special In- terest Group on Discourse and Dialogue, pages 499– 508, Singapore and Online. Association for Compu- tational Linguistics. Nikola Mrkši´c, Diarmuid O Séaghdha, Tsung-Hsien Wen, Blaise Thomson, and Steve Young. 2016. Neu- ral belief tracker: Data-driven dialogue state tracking. arXiv preprint arXiv:1606.03777. Karen L Myers, W Mabry Tyson, Michael J Wolverton, Peter A Jarvis, Thomas J Lee, and Marie desJardins. 2002. Passat: A user-centric planning framework. In Proceedings of the 3rd International NASA Workshop on Planning and Scheduling for Space, pages 1–10. AAAI Press Stanford, California. Anjali Narayan-Chen, Colin Graber, Mayukh Das, Md Rakibul Islam, Soham Dan, Sriraam Natarajan, Janardhan Rao Doppa, Julia Hockenmaier, Martha Palmer, and Dan Roth. 2017. Towards Problem Solv- ing Agents that Communicate and Learn. In Proceed- ings of the First Workshop on Language Grounding for Robotics, pages 95–103, Vancouver, Canada. As- sociation for Computational Linguistics. Anjali Narayan-Chen, Prashant Jayannavar, and Ju- lia Hockenmaier. 2019. Collaborative Dialogue in Minecraft. In Proceedings of the 57th Annual Meet- ing of the Association for Computational Linguistics, pages 5405–5415, Florence, Italy. Association for Computational Linguistics. Flo rian Nothdurft, Stefan Ultes, and Wolfgang Minker. 2015a. Finding appropriate interaction strategies for proactive dialogue systems—an open quest. pages 73–80. Florian Nothdurft, Gregor Behnke, Pascal Bercher, Su- sanne Biundo, and Wolfgang Minker. 2015b. The interplay of user-centered dialog systems and AI plan- ning. In Proceedings of the 16th Annual Meeting of the Special Interest Group on Discourse and Dia- logue, pages 344–353, Prague, Czech Republic. As- sociation for Computational Linguistics. Ioannis Papaioannou, Christian Dondrup, and Oliver Lemon. 2018. Human-robot interaction requires more than slot filling-multi-threaded dialogue for collaborative tasks and social conversation. In FAIM/ISCA Workshop on Artificial Intelligence for Multimodal Human Robot Interaction, pages 61–64. Sang-Min Park and Young-Gab Kim. 2023. Visual lan- guage navigation: A survey and open challenges. Artificial Intelligence Review, 56(1):365–427. Pub- lisher: Springer. Martha E Pollack. 1992. The uses of plans. Artificial Intelligence, 57(1):43–68. Publisher: Citeseer. David Premack and Guy Woodruff. 1978. Does the chimpanzee have a theory of mind? Behavioral and brain sciences, 1(4):515–526. Publisher: Cambridge University Press. Liang Qiu, Yizhou Zhao, Jinchao Li, Pan Lu, Baolin Peng, Jianfeng Gao, and Song-Chun Zhu. 2022a. Valuenet: A new dataset for human value driven dialogue system. In Proceedings of the AAAI Con- ference on Artificial Intelligence, volume 36, pages 11183–11191. Liang Qiu, Yizhou Zhao, Yuan Liang, Pan Lu, Weiyan Shi, Zhou Yu, and Song-Chun Zhu. 2022b. Towards Socially Intelligent Agents with Mental State Transi- tion and Human Value. In Proceedings of the 23rd Annual Meeting of the Special Interest Group on Dis- course and Dialogue, pages 146–158, Edinburgh, UK. Association for Computational Linguistics. Anand S. Rao and Michael P. Georgeff. 1991. Mod- eling rational agents within a bdi-architecture. In Proceedings of the Second International Conference on Principles of Knowledge Representation and Rea- soning, KR’91, page 473–484, San Francisco, CA, USA. Morgan Kaufmann Publishers Inc. Abhinav Rastogi, Xiaoxue Zang, Srinivas Sunkara, Raghav Gupta, and Pranav Khaitan. 2020. Towards Scalable Multi-Domain Conversational Agents: The Schema-Guided Dialogue Dataset. Proceedings of the AAAI Conference on Artificial Intelligence, 34(05):8689–8696. Number: 05. Liliang Ren, Kaige Xie, Lu Chen, and Kai Yu. 2018. To- wards universal dialogue state tracking. In Proceed- ings of the 2018 Conference on Empirical Methods in Natural Language Processing, pages 2780–2786, Brussels, Belgium. Association for Computational Linguistics. Charles Rich, Candace L. Sidner, and Neal Lesh. 2001. Collagen: Applying Collaborative Discourse The- ory to Human-Computer Interaction. AI Magazine, 22(4):15–15. Number: 4. Homero Roman Roman, Yonatan Bisk, Jesse Thomason, Asli Celikyilmaz, and Jianfeng Gao. 2020. RMM: A Recursive Mental Model for Dialog Navigation. ArXiv:2005.00728 [cs]. Abraham Sanders, Tomek Strzalkowski, Mei Si, Al- bert Chang, Deepanshu Dey, Jonas Braasch, and Dakuo Wang. 2022. Towards a Progression-Aware Autonomous Dialogue Agent. ArXiv:2205.03692 [cs]. Sashank Santhanam, Zhuo Cheng, Brodie Mather, Bon- nie Dorr, Archna Bhatia, Bryanna Hebenstreit, Alan Zemel, Adam Dalton, Tomek Strzalkowski, and Samira Shaikh. 2020. Learning to Plan and Real- ize Separately for Open-Ended Dialogue Systems. arXiv:2009.12506 [cs]. ArXiv: 2009.12506. Sashank Santhanam and Samira Shaikh. 2019. A sur- vey of natural language generation techniques with a focus on dialogue systems-past, present and future directions. arXiv preprint arXiv:1906.00500."
+      },
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\0cde7d29db5b3a3a8371c711177c375614cad40a7bc7a8b109296096a226a0cd.pdf",
+        "url": "https://arxiv.org/pdf/2307.09021",
+        "page": 24,
+        "target_title_found": false,
+        "author_or_alias_found": true,
+        "excerpt": ", Peter Bloem, Rianne Van Den Berg, Ivan Titov, and Max Welling. 2018. Modeling relational data with graph convolu- tional networks. In The Semantic Web: 15th Inter- national Conference, ESWC 2018, Heraklion, Crete, Greece, June 3–7, 2018, Proceedings 15, pages 593– 607. Springer. Shalom H Schwartz. 1992. Universals in the content and structure of values: Theoretical advances and empirical tests in 20 countries. In Advances in exper- imental social psychology, volume 25, pages 1–65. Elsevier. John R. Searle. 1969. Speech acts: An essay in the philosophy of language. Cambridge University Press, Cambridge. Iulian Serban, Alessandro Sordoni, Yoshua Bengio, Aaron Courville, and Joelle Pineau. 2016a. Building end-to-end dialogue systems using generative hierar- chical neural network models. In Proceedings of the AAAI conference on artificial intelligence, volume 30. Number: 1. Iulian Vlad Serban, Alessandro Sordoni, Ryan Lowe, Laurent Charlin, Joelle Pineau, Aaron C. Courville, and Yoshua B",
+        "page_text": "Michael Schlichtkrull, Thomas N Kipf, Peter Bloem, Rianne Van Den Berg, Ivan Titov, and Max Welling. 2018. Modeling relational data with graph convolu- tional networks. In The Semantic Web: 15th Inter- national Conference, ESWC 2018, Heraklion, Crete, Greece, June 3–7, 2018, Proceedings 15, pages 593– 607. Springer. Shalom H Schwartz. 1992. Universals in the content and structure of values: Theoretical advances and empirical tests in 20 countries. In Advances in exper- imental social psychology, volume 25, pages 1–65. Elsevier. John R. Searle. 1969. Speech acts: An essay in the philosophy of language. Cambridge University Press, Cambridge. Iulian Serban, Alessandro Sordoni, Yoshua Bengio, Aaron Courville, and Joelle Pineau. 2016a. Building end-to-end dialogue systems using generative hierar- chical neural network models. In Proceedings of the AAAI conference on artificial intelligence, volume 30. Number: 1. Iulian Vlad Serban, Alessandro Sordoni, Ryan Lowe, Laurent Charlin, Joelle Pineau, Aaron C. Courville, and Yoshua Bengio. 2016b. A hierarchical latent vari- able encoder-decoder model for generating dialogues. CoRR, abs/1605.06069. Darsh J Shah, Raghav Gupta, Amir A Fayazi, and Dilek Hakkani-Tur. 2019. Robust zero-shot cross-domain slot filling with example values. arXiv preprint arXiv:1906.06870. Zohreh Shams, Marina De Vos, Nir Oren, and Julian Padget. 2016. Normative practical reasoning via ar- gumentation and dialogue. In Proceedings of the Twenty-Fifth International Joint Conference on Artifi- cial Intelligence, IJCAI’16, page 1244–1250. AAAI Press. Zhengxiang Shi, Yue Feng, and Aldo Lipani. 2022. Learning to Execute Actions or Ask Clarification Questions. In Findings of the Association for Compu- tational Linguistics: NAACL 2022, pages 2060–2070, Seattle, United States. Association for Computational Linguistics. Seitaro Shinagawa, Koichiro Yoshino, Seyed Hossein Alavi, Kallirroi Georgila, David Traum, Sakriani Sakti, and Satoshi Nakamura. 2020. An Interac- tive Image Editing System Using an Uncertainty- Based Confirmation Strategy. IEEE Access, 8:98471– 98480. Conference Name: IEEE Access. Heung-Yeung Shum, Xiao-dong He, and Di Li. 2018. From Eliza to XiaoIce: challenges and opportunities with social chatbots. Frontiers of Information Tech- nology & Electronic Engineering, 19:10–26. Pub- lisher: Springer. Jürgen Streeck, Charles Goodwin, and Curtis LeBaron. 2011. Embodied interaction: Language and body in the material world. Cambridge University Press. Jan-Willem Strijbos. 2004. The effect of roles on computer-supported collaborative learning. Ilya Sutskever, Oriol Vinyals, and Quoc V Le. 2014. Sequence to sequence learning with neural networks. Advances in neural information processing systems, 27. David Traum. 2017. Computational Approaches to Dia- logue. In Weigand Edda, editor, The Routledge Hand- book of Language and Dialogue, 1 edition, pages 143–161. Routledge, New York, NY : Routledge, [2017] | Series: Routledge Handbooks in Linguistics. David Traum, Johan Bos, Robin Cooper, Staffan Lars- son, Ian Lewin, Colin Matheson, and Massimo Poe- sio. 1999. A model of dialogue moves and informa- tion state revision. David Traum, Stacy C. Marsella, Jonathan Gratch, Jina Lee, and Arno Hartholt. 2008. Multi-party, Multi- issue, Multi-strategy Negotiation for Multi-modal Virtual Agents. In Intelligent Virtual Agents, Lecture Notes in Computer Science, pages 117–130, Berlin, Heidelberg. Springer. Jack Urbanek, Angela Fan, Siddharth Karamcheti, Saachi Jain, Samuel Humeau, Emily Dinan, Tim Rocktäschel, Douwe Kiela, Arthur Szlam, and Jason Weston. 2019. Learning to speak and act in a fantasy text adventure game. In Proceedings of the 2019 con- ference on empirical methods in natural language processing and the 9th international joint conference on natural language processing (EMNLP-IJCNLP), pages 673–683, Hong Kong, China. Association for Computational Linguistics. Kurt VanLehn, Pamela W. Jordan, Carolyn P. Rosé, Du- misizwe Bhembe, Michael Böttner, Andy Gaydos, Maxim Makatchev, Umarani Pappuswamy, Michael Ringenberg, Antonio Roque, Stephanie Siler, and Ramesh Srivastava. 2002. The Architecture of Why2- Atlas: A Coach for Qualitative Physics Essay Writ- ing. In Intelligent Tutoring Systems, Lecture Notes in Computer Science, pages 158–167, Berlin, Heidel- berg. Springer. Narumol Vannaprathip, Peter Haddawy, Holger Schultheis, and Siriwan Suebnukarn. 2022. Intel- ligent Tutoring for Surgical Decision Making: a Planning-Based Approach. International Journal of Artificial Intelligence in Education, 32(2):350–381. Nicholas Thomas Walker, Stefan Ultes, and Pierre Lison. 2022. GraphWOZ: Dialogue Management with Con- versational Knowledge Graphs. ArXiv:2211.12852 [cs]. Xuewei Wang, Weiyan Shi, Richard Kim, Yoojung Oh, Sijia Yang, Jingwen Zhang, and Zhou Yu. 2019. Per- suasion for good: Towards a personalized persuasive dialogue system for social good. In Proceedings of the 57th annual meeting of the association for com- putational linguistics, pages 5635–5649, Florence, Italy. Association for Computational Linguistics."
+      }
+    ],
+    "review_note": "已恢复。第 1 页把 Ren et al. 2018 列作对话管理先前工作的例子，第 23 页书目对应目标。旧规则没有识别换行及作者年份。"
+  },
+  "documents": [
+    {
+      "sha256": "205c3dfaf4662280c20bf198e0118b41647b567ddddbabfed8e9d8172752614f",
+      "urls": [
+        "https://arxiv.org/pdf/2307.09021"
+      ],
+      "path": "sources/205c3dfaf4662280c20bf198e0118b41647b567ddddbabfed8e9d8172752614f/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/2307.09021",
+        "retrieved_at": "2026-12-08T11:03:20.620780Z",
+        "byte_length": 3244392,
+        "sha256": "205c3dfaf4662280c20bf198e0118b41647b567ddddbabfed8e9d8172752614f"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/06de7a2868b9b1cd8237/pages-205c3dfaf466.pdf",
+      "original_pages": [
+        1,
+        23,
+        24
+      ],
+      "source_sha256": "205c3dfaf4662280c20bf198e0118b41647b567ddddbabfed8e9d8172752614f",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

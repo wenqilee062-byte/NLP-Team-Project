@@ -1,0 +1,15 @@
+{
+  "key": "s2-author",
+  "url": "https://api.semanticscholar.org/graph/v1/author/1390833791?fields=name,paperCount,papers.title,papers.externalIds",
+  "route": "proxy",
+  "requested_at": "2026-12-09T13:35:48+08:00",
+  "status_code": 200,
+  "final_url": "https://api.semanticscholar.org/graph/v1/author/1390833791?fields=name,paperCount,papers.title,papers.externalIds",
+  "content_type": "application/json",
+  "file": "runs\\c24-recheck-1209-network\\s2-author\\response.json",
+  "bytes": 19188,
+  "sha256": "6853b0922d4cfad2370285df411829325ff2d3b37514587a0bbd6f943dc3bfc7",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T13:35:49+08:00"
+}

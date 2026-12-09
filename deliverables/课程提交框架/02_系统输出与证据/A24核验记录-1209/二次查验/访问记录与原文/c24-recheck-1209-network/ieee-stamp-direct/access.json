@@ -1,0 +1,20 @@
+{
+  "key": "ieee-stamp-direct",
+  "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11272621",
+  "route": "direct",
+  "requested_at": "2026-12-09T13:35:30+08:00",
+  "status_code": 200,
+  "final_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11272621&tag=1",
+  "content_type": "text/html;charset=UTF-8",
+  "file": "runs\\c24-recheck-1209-network\\ieee-stamp-direct\\response.html",
+  "bytes": 7511,
+  "sha256": "59bc963eac217d976d3d0745c0b5c10e4386261ed5f91af2d9cff9638c94e9ac",
+  "redirects": [
+    {
+      "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11272621",
+      "status_code": 302
+    }
+  ],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T13:35:32+08:00"
+}

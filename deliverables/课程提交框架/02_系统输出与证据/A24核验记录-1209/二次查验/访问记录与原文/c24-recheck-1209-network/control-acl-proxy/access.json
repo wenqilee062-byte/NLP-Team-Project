@@ -1,0 +1,16 @@
+{
+  "key": "control-acl-proxy",
+  "url": "https://aclanthology.org/D18-1299.pdf",
+  "route": "proxy",
+  "requested_at": "2026-12-09T13:35:27+08:00",
+  "status_code": 200,
+  "final_url": "https://aclanthology.org/D18-1299.pdf",
+  "content_type": "application/pdf",
+  "file": "runs\\c24-recheck-1209-network\\control-acl-proxy\\response.pdf",
+  "bytes": 316057,
+  "sha256": "5a57f7b2182173e5d126328b44da58ff6e03dce51e2c2617905d47b0ea83b9fc",
+  "redirects": [],
+  "is_pdf": true,
+  "pdf_pages": 7,
+  "accessed_at": "2026-12-09T13:35:29+08:00"
+}

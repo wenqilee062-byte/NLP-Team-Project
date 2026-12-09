@@ -1,0 +1,171 @@
+{
+  "id": "50f88fa69f2f131d855e",
+  "original": {
+    "evidence_id": "E13",
+    "paper_id": "doi:10.18653/v1/d18-1299",
+    "citing_id": "doi:10.1007/978-3-031-23080-6",
+    "source_paper_id": "doi:10.1007/978-3-031-23080-6",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": null,
+    "unknown_reason": "No clear citation-purpose signal in the located context",
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "Ren, L., Xie, K., Chen, L., and Yu, K. (2018b). Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing (EMNLP), pages 2780–2786. Roberts, A., Raﬀel, C., and Shazeer, N. (",
+    "context_summary": "Ren, L., Xie, K., Chen, L., and Yu, K. (2018b). Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing (EMNLP), pages 2780–2786. Roberts, A., Raﬀel, C., and Shazeer, N. (2020). How much knowledge can you pack into the parameters of a language model? arXiv preprint arXiv:2002.08910. Robertson, S. and Zaragoza, H. (2009). The probabilistic relevance framework: BM25 and beyond. Now Publishers Inc. Robertson, S. E. (1977). The probability ranking principle in ir. Journal of documentation. Robertson, S. E. and Jones, K. S",
+    "position": {
+      "pdf_page": 145,
+      "printed_page": null,
+      "section": "experiments",
+      "note": null
+    },
+    "version": "arXiv 2201.05176 PDF",
+    "check_scope": "citation_context",
+    "source_url": "https://arxiv.org/pdf/2201.05176",
+    "citer_identity": {
+      "author_names": [
+        "Jianfeng Gao",
+        "Chenyan Xiong",
+        "Paul Bennett",
+        "Nick Craswell"
+      ],
+      "institutions": [
+        "Microsoft (United States)"
+      ],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S072",
+      "timestamp": "2026-12-08T11:03:16.256112Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2201.05176",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\7caddb735ba8de2134b4f42a0948537ffd7c4c1e4fdc579948025076a610ed0a.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 47,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S073",
+      "timestamp": "2026-12-08T11:03:16.621671Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 145,
+        "excerpt": "Towards universal dialogue state tracking.",
+        "hit_count": 1,
+        "candidate_url": "https://arxiv.org/pdf/2201.05176"
+      },
+      "budget": {
+        "requests_used": 47,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S074",
+      "timestamp": "2026-12-08T11:03:16.621671Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "Towards universal dialogue state tracking."
+      },
+      "budget": {
+        "requests_used": 47,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S075",
+      "timestamp": "2026-12-08T11:03:16.621671Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "evidence_id": "E13",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": null,
+        "unknown_reason": "No clear citation-purpose signal in the located context",
+        "rationale": "section=experiments | no supported label",
+        "page": 145
+      },
+      "budget": {
+        "requests_used": 47,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "命中参考文献区，未取得用途证据。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46",
+      "urls": [
+        "https://arxiv.org/pdf/2201.05176"
+      ],
+      "path": "sources/74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/2201.05176",
+        "retrieved_at": "2026-12-08T11:03:16.247111Z",
+        "byte_length": 17596180,
+        "sha256": "74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/50f88fa69f2f131d855e/pages-74a9a9f11ac8.pdf",
+      "original_pages": [
+        145
+      ],
+      "source_sha256": "74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

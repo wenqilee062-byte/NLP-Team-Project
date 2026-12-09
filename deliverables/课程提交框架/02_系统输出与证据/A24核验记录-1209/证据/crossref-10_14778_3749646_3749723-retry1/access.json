@@ -1,0 +1,18 @@
+{
+  "key": "crossref-10_14778_3749646_3749723-retry1",
+  "url": "https://api.crossref.org/works/10.14778/3749646.3749723",
+  "cases": [
+    "date_order-04"
+  ],
+  "kind": "record",
+  "requested_at": "2026-12-06T22:54:06.996411+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://api.crossref.org/works/10.14778/3749646.3749723",
+  "content_type": "application/json",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/crossref-10_14778_3749646_3749723-retry1/response.json",
+  "sha256": "01ae940bd188ba349bc2bb81e89acbb7c0dc97769ba0b2bbc542ec716683c220",
+  "bytes": 26393,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:54:07.899789+08:00"
+}

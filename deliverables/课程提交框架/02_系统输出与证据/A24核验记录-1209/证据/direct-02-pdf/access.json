@@ -1,0 +1,18 @@
+{
+  "key": "direct-02-pdf",
+  "url": "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476?download=true",
+  "cases": [
+    "direct_relation-02"
+  ],
+  "kind": "pdf",
+  "requested_at": "2026-12-06T22:51:16.272574+08:00",
+  "retry_count": 0,
+  "status_code": 403,
+  "final_url": "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476?download=true",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/direct-02-pdf/response.html",
+  "sha256": "6182e1088e6a8cd1c3c781148f495b92b08d281a6e946780bd0a49c6119c39cc",
+  "bytes": 5311,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:16.470314+08:00"
+}

@@ -1,0 +1,18 @@
+{
+  "key": "direct-05-publisher",
+  "url": "https://doi.org/10.1109/ICTAI66417.2025.00172",
+  "cases": [
+    "direct_relation-05"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:51:16.473565+08:00",
+  "retry_count": 0,
+  "status_code": 202,
+  "final_url": "https://ieeexplore.ieee.org/document/11272621/",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/direct-05-publisher/response.html",
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "bytes": 0,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:17.148883+08:00"
+}

@@ -1,0 +1,179 @@
+{
+  "id": "01ab1947cd38e4b8ae2d",
+  "original": {
+    "evidence_id": "E05",
+    "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+    "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+    "source_paper_id": "doi:10.18653/v1/2021.emnlp-main.779",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": [
+      "resource_reuse",
+      "positive_appraisal",
+      "baseline_comparison"
+    ],
+    "unknown_reason": null,
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "on the devel- opment set and 71.9% on the test set. The execution accuracy results are 79.3% and 75.1%, respectively. These numbers are on par or higher than those of the closest competitor, LGESQL + ELECTRA (Cao et al., 2021) (see Table 1). Furthermore, we achieve a test-suite execution accuracy of 71.9% on Spider’s development set. Our ﬁndings on the CoSQL dialog state tracking dataset (see Tab",
+    "context_summary": "s are augmented with PICARD, we ﬁnd substantial improvements. First, invalid SQL predictions become rare. For T5-3B with PICARD, only 2% of the predictions are un- usable. In these cases, beam search exited without ﬁnding a valid SQL prediction. Second, and most signiﬁcantly, by using PICARD, the T5-3B model is lifted to state-of-the-art performance. We measure an exact-set-match accuracy of 75.5% on the devel- opment set and 71.9% on the test set. The execution accuracy results are 79.3% and 75.1%, respectively. These numbers are on par or higher than those of the closest competitor, LGESQL +",
+    "position": {
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": "results",
+      "note": null
+    },
+    "version": "ACL Anthology PDF",
+    "check_scope": "citation_context",
+    "source_url": "https://aclanthology.org/2021.emnlp-main.779.pdf",
+    "citer_identity": {
+      "author_names": [
+        "Torsten Scholak",
+        "Nathan Schucher",
+        "Dzmitry Bahdanau"
+      ],
+      "institutions": [
+        "University of Toronto",
+        "McGill University"
+      ],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S020",
+      "timestamp": "2026-12-08T11:01:36.359917Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://aclanthology.org/2021.emnlp-main.779.pdf",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\850f6082f7d96879385e54283ce1b84efbac5a7a7e67b4f48c5ac888f0ac03b0.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 7,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S021",
+      "timestamp": "2026-12-08T11:01:36.405001Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 4,
+        "excerpt": "These numbers are on par or higher than those of the closest competitor, LGESQL + ELECTRA (Cao et al.",
+        "hit_count": 3,
+        "candidate_url": "https://aclanthology.org/2021.emnlp-main.779.pdf"
+      },
+      "budget": {
+        "requests_used": 7,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S022",
+      "timestamp": "2026-12-08T11:01:36.405001Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "These numbers are on par or higher than those of the closest competitor, LGESQL + ELECTRA (Cao et al."
+      },
+      "budget": {
+        "requests_used": 7,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S023",
+      "timestamp": "2026-12-08T11:01:36.405001Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "evidence_id": "E05",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "resource_reuse",
+          "positive_appraisal",
+          "baseline_comparison"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=results | labels=resource_reuse,positive_appraisal,baseline_comparison | signals=baseline_comparison:achieves; positive_appraisal:state-of-the-art; resource_reuse:dataset,test set",
+        "page": 4
+      },
+      "budget": {
+        "requests_used": 7,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "作为同一任务上的性能比较对象。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "500a85a62dd245a2a3ce17e2117e22c35a4a6fb38dc02a4f5e51e7f0ea5cc4d6",
+      "urls": [
+        "https://aclanthology.org/2021.emnlp-main.779.pdf"
+      ],
+      "path": "sources/500a85a62dd245a2a3ce17e2117e22c35a4a6fb38dc02a4f5e51e7f0ea5cc4d6/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://aclanthology.org/2021.emnlp-main.779.pdf",
+        "retrieved_at": "2026-12-08T11:01:36.358402Z",
+        "byte_length": 251920,
+        "sha256": "500a85a62dd245a2a3ce17e2117e22c35a4a6fb38dc02a4f5e51e7f0ea5cc4d6"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/01ab1947cd38e4b8ae2d/pages-500a85a62dd2.pdf",
+      "original_pages": [
+        4
+      ],
+      "source_sha256": "500a85a62dd245a2a3ce17e2117e22c35a4a6fb38dc02a4f5e51e7f0ea5cc4d6",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

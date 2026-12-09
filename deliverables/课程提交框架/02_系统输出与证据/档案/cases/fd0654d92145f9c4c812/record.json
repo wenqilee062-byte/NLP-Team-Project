@@ -1,0 +1,359 @@
+{
+  "id": "fd0654d92145f9c4c812",
+  "original": {
+    "evidence_id": null,
+    "paper_id": "doi:10.18653/v1/d18-1299",
+    "citing_id": "doi:10.1162/coli_a_00391",
+    "source_paper_id": "doi:10.1162/coli_a_00391",
+    "source_run_id": "20261206-enriched",
+    "check_status": "citation_not_located",
+    "relation_verified": false,
+    "labels": null,
+    "unknown_reason": "Citation not located within the bounded 3 version attempts",
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": null,
+    "context_summary": null,
+    "position": {
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "note": null
+    },
+    "version": null,
+    "check_scope": null,
+    "source_url": null,
+    "citer_identity": {
+      "author_names": [
+        "Ivan Vulić",
+        "Simon Baker",
+        "Edoardo Maria Ponti",
+        "Ulla Petti",
+        "Ira Leviant",
+        "Kelly Wing",
+        "Olga Majewska",
+        "Eden Bar",
+        "Matt Malone",
+        "Thierry Poibeau",
+        "Roi Reichart",
+        "Anna Korhonen"
+      ],
+      "institutions": [
+        "University of Cambridge",
+        "Technion – Israel Institute of Technology",
+        "Centre National de la Recherche Scientifique",
+        "Université Sorbonne Nouvelle",
+        "Université Paris Sciences et Lettres",
+        "École Normale Supérieure - PSL",
+        "Langues, Textes, Traitements Informatiques, Cognition"
+      ],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": null
+  },
+  "steps": [
+    {
+      "step_id": "S063",
+      "timestamp": "2026-12-08T11:03:00.084733Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://direct.mit.edu/coli/article-pdf/46/4/847/1888287/coli_a_00391.pdf",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 43,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S064",
+      "timestamp": "2026-12-08T11:03:00.511892Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://www.research.ed.ac.uk/files/290405656/Multi_SimLex_VULIC_DOA03102020_VOR_CC_BY_NC_ND.pdf",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 44,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S065",
+      "timestamp": "2026-12-08T11:03:04.496574Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e7ac6a7ff957e68dd15b470f3c73fbd1696c2b53cf38dcedbb8498e20fa5443f.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 45,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S066",
+      "timestamp": "2026-12-08T11:03:04.617456Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "citation_not_found_in_this_version",
+      "action": "locate_citation",
+      "decision": "try_next_version",
+      "reason": "No target alias surfaced in this version; trying another public version",
+      "result": {
+        "page_count": 52,
+        "candidate_url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf"
+      },
+      "budget": {
+        "requests_used": 45,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S067",
+      "timestamp": "2026-12-08T11:03:04.617456Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "Citation not located within the bounded 3 version attempts",
+      "result": {
+        "candidate_urls": [
+          "https://direct.mit.edu/coli/article-pdf/46/4/847/1888287/coli_a_00391.pdf",
+          "https://www.research.ed.ac.uk/files/290405656/Multi_SimLex_VULIC_DOA03102020_VOR_CC_BY_NC_ND.pdf",
+          "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+          "https://arxiv.org/pdf/2003.04866",
+          "http://arxiv.org/abs/2003.04866",
+          "https://doi.org/10.1162/coli_a_00391",
+          "https://hal.science/hal-02975786",
+          "https://www.repository.cam.ac.uk/handle/1810/315099",
+          "https://doi.org/10.17863/cam.62206",
+          "https://api.openalex.org/works/W3094540663"
+        ],
+        "fetched_any": true,
+        "last_error": "Citation not located within the bounded 3 version attempts"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    }
+  ],
+  "ai_review": "已恢复。第 4 页将 Ren 等的工作用作对话状态跟踪的例子，书目在第 49 页。用途是背景举例。旧规则受换行影响。",
+  "followup": {
+    "paper_id": "doi:10.18653/v1/d18-1299",
+    "citing_id": "doi:10.1162/coli_a_00391",
+    "original_status": "citation_not_located",
+    "original_events": [
+      {
+        "step_id": "S063",
+        "timestamp": "2026-12-08T11:03:00.084733Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.1162/coli_a_00391",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "http_403; searching for another open version",
+        "result": {
+          "candidate_url": "https://direct.mit.edu/coli/article-pdf/46/4/847/1888287/coli_a_00391.pdf",
+          "error_code": "http_403"
+        },
+        "budget": {
+          "requests_used": 43,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S064",
+        "timestamp": "2026-12-08T11:03:00.511892Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.1162/coli_a_00391",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "http_403; searching for another open version",
+        "result": {
+          "candidate_url": "https://www.research.ed.ac.uk/files/290405656/Multi_SimLex_VULIC_DOA03102020_VOR_CC_BY_NC_ND.pdf",
+          "error_code": "http_403"
+        },
+        "budget": {
+          "requests_used": 44,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S065",
+        "timestamp": "2026-12-08T11:03:04.496574Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.1162/coli_a_00391",
+        "evidence_id": null,
+        "trigger": "citation_needs_body_text",
+        "action": "fetch",
+        "decision": "fetch https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+        "reason": "Full text required to locate and read the citation passage",
+        "result": {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e7ac6a7ff957e68dd15b470f3c73fbd1696c2b53cf38dcedbb8498e20fa5443f.pdf",
+          "from_cache": false
+        },
+        "budget": {
+          "requests_used": 45,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S066",
+        "timestamp": "2026-12-08T11:03:04.617456Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.1162/coli_a_00391",
+        "evidence_id": null,
+        "trigger": "citation_not_found_in_this_version",
+        "action": "locate_citation",
+        "decision": "try_next_version",
+        "reason": "No target alias surfaced in this version; trying another public version",
+        "result": {
+          "page_count": 52,
+          "candidate_url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf"
+        },
+        "budget": {
+          "requests_used": 45,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S067",
+        "timestamp": "2026-12-08T11:03:04.617456Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.1162/coli_a_00391",
+        "evidence_id": null,
+        "trigger": "citation_unresolved",
+        "action": "stop_unknown",
+        "decision": "refuse_forced_classification",
+        "reason": "Citation not located within the bounded 3 version attempts",
+        "result": {
+          "candidate_urls": [
+            "https://direct.mit.edu/coli/article-pdf/46/4/847/1888287/coli_a_00391.pdf",
+            "https://www.research.ed.ac.uk/files/290405656/Multi_SimLex_VULIC_DOA03102020_VOR_CC_BY_NC_ND.pdf",
+            "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+            "https://arxiv.org/pdf/2003.04866",
+            "http://arxiv.org/abs/2003.04866",
+            "https://doi.org/10.1162/coli_a_00391",
+            "https://hal.science/hal-02975786",
+            "https://www.repository.cam.ac.uk/handle/1810/315099",
+            "https://doi.org/10.17863/cam.62206",
+            "https://api.openalex.org/works/W3094540663"
+          ],
+          "fetched_any": true,
+          "last_error": "Citation not located within the bounded 3 version attempts"
+        },
+        "budget": {},
+        "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+        "limitation": null
+      }
+    ],
+    "attempts": [],
+    "hits": [
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e7ac6a7ff957e68dd15b470f3c73fbd1696c2b53cf38dcedbb8498e20fa5443f.pdf",
+        "url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+        "page": 4,
+        "target_title_found": false,
+        "author_or_alias_found": true,
+        "excerpt": "dies on lexical semantics (see §2), but has also been shown to beneﬁt a range of language understanding tasks in NLP. Examples include dialog state tracking (Mrkˇsi´c et al. 2017; Ren et al. 2018), spoken language understanding (Kim et al. 2016; Kim, de Marneffe, and Fosler-Lussier 2016), text simpliﬁcation (Glavaˇs and Vuli´c 2018; Ponti et al. 2018b; Lauscher et al. 2019), and dictionary and thesaurus construction (Cimiano, Hotho, and Staab 2005; Hill et al. 2016). Despite the proven usefulness of semantic similarity data sets, they are available only for a small and typologically narrow sample of resource-rich languages such as German, Italian, and Russian (Leviant and Reichart 2015), whereas some language types and low-resource languages typically lack similar evaluation data. Even if some resources do exist, they are limited in their size (e.g., 500 pairs in Turkish [Ercan and Yıldız 2018], 500 in Farsi [Camacho-Collados et al. 2017], or 300 in Finnish [Venekoski and Vankka 2017])",
+        "page_text": "Vuli´c et al. Multi-SimLex 1. Introduction The lack of annotated training and evaluation data for many tasks and domains hinders the development of computational models for the majority of the world’s languages (Snyder and Barzilay 2010; Adams et al. 2017; Ponti et al. 2019a; Joshi et al. 2020). The necessity to guide and advance multilingual and crosslingual NLP through annotation efforts that follow crosslingually consistent guidelines has been recently recognized by collaborative initiatives such as the Universal Dependency (UD) project (Nivre et al. 2019). The latest version of UD (as of July 2020) covers around 90 languages. Crucially, this resource continues to steadily grow and evolve through the contributions of an- notators from across the world, extending the UD’s reach to a wide array of typologi- cally diverse languages. Besides steering research in multilingual parsing (Zeman et al. 2018; Kondratyuk and Straka 2019; Doitch et al. 2019) and crosslingual parser transfer (Rasooli and Collins 2017; Lin et al. 2019; Rotman and Reichart 2019), the consistent annotations and guidelines have also enabled a range of insightful comparative studies focused on the languages’ syntactic (dis)similarities (Chen and Gerdes 2017; Bjerva and Augenstein 2018; Bjerva et al. 2019; Ponti et al. 2018a; Pires, Schlinger, and Garrette 2019). Inspired by the UD work and its substantial impact on research in (multilingual) syntax, in this article we introduce Multi-SimLex, a suite of manually and consistently annotated semantic data sets for 12 different languages, focused on the fundamental lexical relation of semantic similarity on a continuous scale (i.e., gradience/strength of semantic similarity) (Budanitsky and Hirst 2006; Hill, Reichart, and Korhonen 2015). For any pair of words, this relation measures whether (and to what extent) their referents share the same (functional) features (e.g., lion – cat), as opposed to general cognitive association (e.g., lion – zoo) captured by co-occurrence patterns in texts (i.e., the distribu- tional information).1 Data sets that quantify the strength of semantic similarity between concept pairs such as SimLex-999 (Hill, Reichart, and Korhonen 2015) or SimVerb- 3500 (Gerz et al. 2016) have been instrumental in improving models for distributional semantics and representation learning. Discerning between semantic similarity and relatedness/association is not only crucial for theoretical studies on lexical semantics (see §2), but has also been shown to beneﬁt a range of language understanding tasks in NLP. Examples include dialog state tracking (Mrkˇsi´c et al. 2017; Ren et al. 2018), spoken language understanding (Kim et al. 2016; Kim, de Marneffe, and Fosler-Lussier 2016), text simpliﬁcation (Glavaˇs and Vuli´c 2018; Ponti et al. 2018b; Lauscher et al. 2019), and dictionary and thesaurus construction (Cimiano, Hotho, and Staab 2005; Hill et al. 2016). Despite the proven usefulness of semantic similarity data sets, they are available only for a small and typologically narrow sample of resource-rich languages such as German, Italian, and Russian (Leviant and Reichart 2015), whereas some language types and low-resource languages typically lack similar evaluation data. Even if some resources do exist, they are limited in their size (e.g., 500 pairs in Turkish [Ercan and Yıldız 2018], 500 in Farsi [Camacho-Collados et al. 2017], or 300 in Finnish [Venekoski and Vankka 2017]) and coverage (e.g., all data sets which originated from the original English SimLex-999 contain only high-frequent concepts, and are dominated by nouns). This is why, as our departure point, we introduce a larger and more comprehensive English word similarity data set spanning 1,888 concept pairs (see §4). 1 This lexical relation is, somewhat imprecisely, also termed true or pure semantic similarity (Hill, Reichart, and Korhonen 2015; Kiela, Hill, and Clark 2015); see the ensuing discussion in §2.1. 3"
+      },
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e7ac6a7ff957e68dd15b470f3c73fbd1696c2b53cf38dcedbb8498e20fa5443f.pdf",
+        "url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+        "page": 49,
+        "target_title_found": true,
+        "author_or_alias_found": false,
+        "excerpt": "oceedings of ACL, pages 1531–1542. Melbourne. DOI: https://doi.org/10.18653/v1/P18 -1142 Ponti, Edoardo Maria, Ivan Vuli´c, Ryan Cotterell, Roi Reichart, and Anna Korhonen. 2019b. Towards zero-shot language modeling. In Proceedings of EMNLP-IJCNLP, pages 2893–2903. Hong Kong. DOI: https://doi.org /10.18653/v1/D19-1288 Ponti, Edoardo Maria, Ivan Vuli´c, Goran Glavaˇs, Nikola Mrkˇsi´c, and Anna Korhonen. 2018b. Adversarial propagation and zero-shot cross-lingual transfer of word vector specialization. In Proceedings of EMNLP, pages 282–293. Brussels. DOI: https://doi.org/10.18653/v1/D18-1026 Ponti, Edoardo Maria, Ivan Vuli´c, Goran Glavaˇs, Roi Reichart, and Anna Korhonen. 2019c. Cross-lingual semantic specialization via lexical relation induction. In Proceedings of EMNLP, pages 2206–2217. Hong Kong. DOI: https://doi.org/10.18653/v1/D19-1226 Quinn, Naomi and Dorothy Holland. 1987. Culture and cognition. Cultural Models in Language and Thought, pages 3–40. DOI: https://doi.org/10.1017 /CB",
+        "page_text": "Computational Linguistics Volume 46, Number 4 multilingual BERT? In Proceedings of ACL, pages 4996–5001. Florence. DOI: https://doi.org/10.18653/v1/P19-1493 Ponti, Edoardo Maria, Goran Glavaˇs, Olga Majewska, Qianchu Liu, Ivan Vuli´c, and Anna Korhonen. 2020. XCOPA: A Multilingual Dataset for Causal Commonsense Reasoning. arXiv preprint arXiv:2005.00333. Online. Ponti, Edoardo Maria, Helen O’Horan, Yevgeni Berzak, Ivan Vuli´c, Roi Reichart, Thierry Poibeau, Ekaterina Shutova, and Anna Korhonen. 2019a. Modeling language variation and universals: A survey on typological linguistics for natural language processing. Computational Linguistics, 45(3):559–601. DOI: https://doi.org/10.1162/coli a 00357 Ponti, Edoardo Maria, Roi Reichart, Anna Korhonen, and Ivan Vuli´c. 2018a. Isomorphic transfer of syntactic structures in cross-lingual NLP. In Proceedings of ACL, pages 1531–1542. Melbourne. DOI: https://doi.org/10.18653/v1/P18 -1142 Ponti, Edoardo Maria, Ivan Vuli´c, Ryan Cotterell, Roi Reichart, and Anna Korhonen. 2019b. Towards zero-shot language modeling. In Proceedings of EMNLP-IJCNLP, pages 2893–2903. Hong Kong. DOI: https://doi.org /10.18653/v1/D19-1288 Ponti, Edoardo Maria, Ivan Vuli´c, Goran Glavaˇs, Nikola Mrkˇsi´c, and Anna Korhonen. 2018b. Adversarial propagation and zero-shot cross-lingual transfer of word vector specialization. In Proceedings of EMNLP, pages 282–293. Brussels. DOI: https://doi.org/10.18653/v1/D18-1026 Ponti, Edoardo Maria, Ivan Vuli´c, Goran Glavaˇs, Roi Reichart, and Anna Korhonen. 2019c. Cross-lingual semantic specialization via lexical relation induction. In Proceedings of EMNLP, pages 2206–2217. Hong Kong. DOI: https://doi.org/10.18653/v1/D19-1226 Quinn, Naomi and Dorothy Holland. 1987. Culture and cognition. Cultural Models in Language and Thought, pages 3–40. DOI: https://doi.org/10.1017 /CBO9780511607660.002, PMID: 3552892 Radovanovi´c, Miloˇs, Alexandros Nanopoulos, and Mirjana Ivanovi´c. 2010. Hubs in space: Popular nearest neighbors in high-dimensional data. Journal of Machine Learning Research, 11:2487–2531. Rasooli, Mohammad Sadegh and Michael Collins. 2017. Cross-lingual syntactic transfer with limited resources. Transactions of the ACL, 5:279–293. DOI: https://doi.org/10.1162/tacl a 00061 Ren, Liliang, Kaige Xie, Lu Chen, and Kai Yu. 2018. Towards universal dialogue state tracking. In Proceedings of EMNLP, pages 2780–2786. Brussels. DOI: https://doi.org/10.18653/v1/D18 -1299 Roemmele, Melissa, Cosmin Adrian Bejan, and Andrew S. Gordon. 2011. Choice of plausible alternatives: An evaluation of commonsense causal reasoning. In Proceedings of the 2011 AAAI Spring Symposium Series. Palo Alto, CA. Q12 Rotman, Guy and Roi Reichart. 2019. Deep contextualized self-training for low resource dependency parsing. Transactions of the ACL, 7:695–713. DOI: https://doi .org/10.1162/tacl a 00294 Ruder, Sebastian, Anders Søgaard, and Ivan Vuli´c. 2019. Unsupervised cross-lingual representation learning. In Proceedings of ACL: Tutorial Abstracts, pages 31–38. Florence. DOI: https://doi.org/10 .18653/v1/P19-4007 Ruder, Sebastian, Ivan Vuli´c, and Anders Søgaard. 2019. A survey of cross-lingual embedding models. Journal of Artiﬁcial Intelligence Research, 65:569–631. DOI: https://doi.org/10.1613/jair.1.11640 Rzymski, Christoph, Tiago Tresoldi, Simon J. Greenhill, Mei-Shin Wu, Nathanael E. Schweikhard, Maria Koptjevskaja-Tamm, Volker Gast, Timotheus A. Bodt, Abbie Hantgan, Gereon A. Kaiping, et al. 2020. The database of cross-linguistic colexiﬁcations, reproducible analysis of cross-linguistic polysemies. Scientiﬁc Data, 7(1):1–12. DOI: https://doi.org /10.1038/s41597-019-0341-x, PMID: 31932593, PMCID: PMC6957499 Sahlgren, Magnus. 2006. The Word-Space Model: Using Distributional Analysis to Represent Syntagmatic and Paradigmatic Relations Between Words in High- Dimensional Vector Spaces. Ph.D. thesis, Stockholm University. Sakaizawa, Yuya and Mamoru Komachi. 2018. Construction of a Japanese word similarity dataset. In Proceedings of LREC, pages 948–951. Miyazaki. Schlechtweg, Dominik, Anna H¨atty, Marco Del Tredici, and Sabine Schulte im Walde. 2019. A wind of change: Detecting and evaluating lexical semantic change across times and domains. In Proceedings of ACL, pages 732–746. Florence. DOI: https://doi.org/10.18653/v1/P19 -1072 48"
+      }
+    ],
+    "review_note": "已恢复。第 4 页将 Ren 等的工作用作对话状态跟踪的例子，书目在第 49 页。用途是背景举例。旧规则受换行影响。"
+  },
+  "documents": [
+    {
+      "sha256": "501d0efeb9f8e25d891f5c7c217c6ec91168574b796caf0ace71012c45bae60a",
+      "urls": [
+        "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf"
+      ],
+      "path": "sources/501d0efeb9f8e25d891f5c7c217c6ec91168574b796caf0ace71012c45bae60a/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+        "retrieved_at": "2026-12-08T11:03:04.495574Z",
+        "byte_length": 1237966,
+        "sha256": "501d0efeb9f8e25d891f5c7c217c6ec91168574b796caf0ace71012c45bae60a"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/fd0654d92145f9c4c812/pages-501d0efeb9f8.pdf",
+      "original_pages": [
+        4,
+        49
+      ],
+      "source_sha256": "501d0efeb9f8e25d891f5c7c217c6ec91168574b796caf0ace71012c45bae60a",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

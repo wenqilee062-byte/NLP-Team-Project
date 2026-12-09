@@ -11,13 +11,15 @@ dependencies = ["httpx>=0.28,<0.29", "pydantic>=2.10,<3", "pymupdf>=1.24,<3"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8,<9"]
+c = ["Jinja2>=3.1,<4"]
 
 [project.scripts]
 scholar-a = "scholar_a.cli:main"
 scholar-b = "scholar_b.cli:main"
+scholar-c = "scholar_c.cli:main"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/scholar_a", "src/scholar_b"]
+packages = ["src/scholar_a", "src/scholar_b", "src/scholar_c"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -1,0 +1,1811 @@
+[
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+    "timestamp": "2026-12-08T11:01:24.600349Z",
+    "attempt": 1,
+    "request_count": 1
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+    "timestamp": "2026-12-08T11:01:24.895885Z",
+    "status_code": 403,
+    "attempt": 1,
+    "elapsed_seconds": 0.29599999997299165
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://doi.org/10.3390/bdcc10080258",
+    "timestamp": "2026-12-08T11:01:24.895885Z",
+    "attempt": 1,
+    "request_count": 2
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://doi.org/10.3390/bdcc10080258",
+    "timestamp": "2026-12-08T11:01:25.395302Z",
+    "status_code": 403,
+    "attempt": 1,
+    "elapsed_seconds": 0.5
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+    "timestamp": "2026-12-08T11:01:25.395302Z",
+    "attempt": 1,
+    "request_count": 3
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+    "timestamp": "2026-12-08T11:01:25.849490Z",
+    "status_code": 429,
+    "attempt": 1,
+    "elapsed_seconds": 0.45400000002700835
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+    "timestamp": "2026-12-08T11:01:26.850450Z",
+    "attempt": 2,
+    "request_count": 4
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+    "timestamp": "2026-12-08T11:01:27.168745Z",
+    "status_code": 429,
+    "attempt": 2,
+    "elapsed_seconds": 0.3279999999795109
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+    "timestamp": "2026-12-08T11:01:29.169319Z",
+    "attempt": 3,
+    "request_count": 5
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+    "timestamp": "2026-12-08T11:01:29.506767Z",
+    "status_code": 429,
+    "attempt": 3,
+    "elapsed_seconds": 0.32800000003771856
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+    "timestamp": "2026-12-08T11:01:33.507327Z",
+    "attempt": 4,
+    "request_count": 6
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+    "timestamp": "2026-12-08T11:01:33.819258Z",
+    "status_code": 429,
+    "attempt": 4,
+    "elapsed_seconds": 0.3119999999762513
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2408.05109",
+    "timestamp": "2026-12-08T11:01:33.820902Z",
+    "retrieved_at": "2026-12-08T10:38:17.890934Z",
+    "cache_key": "24de391bafeecf79efe271ef70bde98fb7299c647a446143d03f04cb970d809e"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2402.15012",
+    "timestamp": "2026-12-08T11:01:34.163746Z",
+    "retrieved_at": "2026-12-08T10:38:20.223843Z",
+    "cache_key": "86b86239fd11fcfead06dfc69724e81c022381f976be5a9ff8cf2cbca14f9bb1"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2303.13547",
+    "timestamp": "2026-12-08T11:01:34.190521Z",
+    "retrieved_at": "2026-12-08T10:38:20.880766Z",
+    "cache_key": "ce876da5f2260eef7e78bfd7c93d782a066cd7dc199c89c68d9479e177072db2"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2208.13629",
+    "timestamp": "2026-12-08T11:01:34.216471Z",
+    "retrieved_at": "2026-12-08T10:38:23.014722Z",
+    "cache_key": "4f6cde8df402daa45d5b00dbcaebd9aede90bb50522cee94cf4a900cae02638d"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://aclanthology.org/2021.emnlp-main.779.pdf",
+    "timestamp": "2026-12-08T11:01:34.283398Z",
+    "attempt": 1,
+    "request_count": 7
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://aclanthology.org/2021.emnlp-main.779.pdf",
+    "timestamp": "2026-12-08T11:01:36.357394Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 2.0780000000377186
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://aclanthology.org/2021.emnlp-main.779.pdf",
+    "timestamp": "2026-12-08T11:01:36.359917Z",
+    "cache_key": "850f6082f7d96879385e54283ce1b84efbac5a7a7e67b4f48c5ac888f0ac03b0",
+    "byte_length": 251920
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+    "timestamp": "2026-12-08T11:01:36.405001Z",
+    "attempt": 1,
+    "request_count": 8
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+    "timestamp": "2026-12-08T11:01:38.741649Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 2.3280000000377186
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+    "timestamp": "2026-12-08T11:01:38.743654Z",
+    "cache_key": "2e3ccdd509d517c5c1054b260bd90a451c1aabab3b547dacc59b425ae1e5287f",
+    "byte_length": 918271
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://doi.org/10.2139/ssrn.5781602",
+    "timestamp": "2026-12-08T11:01:38.795884Z",
+    "attempt": 1,
+    "request_count": 9
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://doi.org/10.2139/ssrn.5781602",
+    "timestamp": "2026-12-08T11:01:40.571176Z",
+    "status_code": 403,
+    "attempt": 1,
+    "elapsed_seconds": 1.7650000000139698
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+    "timestamp": "2026-12-08T11:01:40.571789Z",
+    "attempt": 1,
+    "request_count": 10
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+    "timestamp": "2026-12-08T11:01:41.122929Z",
+    "status_code": 429,
+    "attempt": 1,
+    "elapsed_seconds": 0.5630000000237487
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+    "timestamp": "2026-12-08T11:01:42.123283Z",
+    "attempt": 2,
+    "request_count": 11
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+    "timestamp": "2026-12-08T11:01:42.426581Z",
+    "status_code": 429,
+    "attempt": 2,
+    "elapsed_seconds": 0.29699999996228144
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+    "timestamp": "2026-12-08T11:01:44.427053Z",
+    "attempt": 3,
+    "request_count": 12
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+    "timestamp": "2026-12-08T11:01:44.748912Z",
+    "status_code": 429,
+    "attempt": 3,
+    "elapsed_seconds": 0.32800000003771856
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+    "timestamp": "2026-12-08T11:01:48.749540Z",
+    "attempt": 4,
+    "request_count": 13
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+    "timestamp": "2026-12-08T11:01:49.294040Z",
+    "status_code": 429,
+    "attempt": 4,
+    "elapsed_seconds": 0.5469999999622814
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W7163148334",
+    "timestamp": "2026-12-08T11:01:49.294040Z",
+    "attempt": 1,
+    "request_count": 14
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W7163148334",
+    "timestamp": "2026-12-08T11:01:50.145663Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 0.8429999999934807
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W7163148334",
+    "timestamp": "2026-12-08T11:01:50.145663Z",
+    "first_bytes": "7b226964223a2268747470733a2f2f6f70656e616c65782e6f72672f57373136"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W7163148334",
+    "timestamp": "2026-12-08T11:01:50.145663Z",
+    "attempt": 2,
+    "request_count": 15
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W7163148334",
+    "timestamp": "2026-12-08T11:01:50.722841Z",
+    "status_code": 200,
+    "attempt": 2,
+    "elapsed_seconds": 0.5790000000270084
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W7163148334",
+    "timestamp": "2026-12-08T11:01:50.722841Z",
+    "first_bytes": "7b226964223a2268747470733a2f2f6f70656e616c65782e6f72672f57373136"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W7163148334",
+    "timestamp": "2026-12-08T11:01:50.722841Z",
+    "attempt": 3,
+    "request_count": 16
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W7163148334",
+    "timestamp": "2026-12-08T11:01:51.298775Z",
+    "status_code": 200,
+    "attempt": 3,
+    "elapsed_seconds": 0.5779999999795109
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W7163148334",
+    "timestamp": "2026-12-08T11:01:51.298775Z",
+    "first_bytes": "7b226964223a2268747470733a2f2f6f70656e616c65782e6f72672f57373136"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W7163148334",
+    "timestamp": "2026-12-08T11:01:51.298775Z",
+    "attempt": 4,
+    "request_count": 17
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W7163148334",
+    "timestamp": "2026-12-08T11:01:51.868123Z",
+    "status_code": 200,
+    "attempt": 4,
+    "elapsed_seconds": 0.5620000000344589
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W7163148334",
+    "timestamp": "2026-12-08T11:01:51.868123Z",
+    "first_bytes": "7b226964223a2268747470733a2f2f6f70656e616c65782e6f72672f57373136"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+    "timestamp": "2026-12-08T11:01:51.868123Z",
+    "attempt": 1,
+    "request_count": 18
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+    "timestamp": "2026-12-08T11:01:54.691741Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 2.827999999979511
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+    "timestamp": "2026-12-08T11:01:54.696745Z",
+    "cache_key": "ba9dce6131b775e43b2fad5cc9a48a018f7d6a37f3cb5ee6c80ec676d1af1df3",
+    "byte_length": 3184768
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+    "timestamp": "2026-12-08T11:01:54.783288Z",
+    "attempt": 1,
+    "request_count": 19
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+    "timestamp": "2026-12-08T11:01:57.629989Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 2.844000000040978
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+    "timestamp": "2026-12-08T11:01:57.631725Z",
+    "cache_key": "6e59df082d6d4098f6603cb6b14d65b055b5fac6c763ff5805c9a32f92156963",
+    "byte_length": 963725
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2501.00953",
+    "timestamp": "2026-12-08T11:01:57.669261Z",
+    "attempt": 1,
+    "request_count": 20
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2501.00953",
+    "timestamp": "2026-12-08T11:01:58.989571Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 1.312000000034459
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2501.00953",
+    "timestamp": "2026-12-08T11:01:58.991707Z",
+    "cache_key": "68fd92b19375e7dbb637e53e6a871bfc43b1cdd36f02d30a26e67fe74ddef2a1",
+    "byte_length": 685934
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+    "timestamp": "2026-12-08T11:01:59.046210Z",
+    "attempt": 1,
+    "request_count": 21
+  },
+  {
+    "event": "request_failed",
+    "method": "GET",
+    "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+    "timestamp": "2026-12-08T11:02:10.160310Z",
+    "error_type": "ConnectError",
+    "attempt": 1,
+    "elapsed_seconds": 11.10899999999674
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+    "timestamp": "2026-12-08T11:02:11.160918Z",
+    "attempt": 2,
+    "request_count": 22
+  },
+  {
+    "event": "request_failed",
+    "method": "GET",
+    "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+    "timestamp": "2026-12-08T11:02:21.259464Z",
+    "error_type": "ConnectError",
+    "attempt": 2,
+    "elapsed_seconds": 10.094000000040978
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+    "timestamp": "2026-12-08T11:02:23.260087Z",
+    "attempt": 3,
+    "request_count": 23
+  },
+  {
+    "event": "request_failed",
+    "method": "GET",
+    "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+    "timestamp": "2026-12-08T11:02:33.350177Z",
+    "error_type": "ConnectError",
+    "attempt": 3,
+    "elapsed_seconds": 10.09399999998277
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+    "timestamp": "2026-12-08T11:02:37.350552Z",
+    "attempt": 4,
+    "request_count": 24
+  },
+  {
+    "event": "request_failed",
+    "method": "GET",
+    "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+    "timestamp": "2026-12-08T11:02:47.455922Z",
+    "error_type": "ConnectError",
+    "attempt": 4,
+    "elapsed_seconds": 10.10899999999674
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://doi.org/10.1145/3676956",
+    "timestamp": "2026-12-08T11:02:47.455922Z",
+    "attempt": 1,
+    "request_count": 25
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://doi.org/10.1145/3676956",
+    "timestamp": "2026-12-08T11:02:48.207408Z",
+    "status_code": 403,
+    "attempt": 1,
+    "elapsed_seconds": 0.75
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+    "timestamp": "2026-12-08T11:02:48.207408Z",
+    "attempt": 1,
+    "request_count": 26
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+    "timestamp": "2026-12-08T11:02:51.018419Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 2.8119999999762513
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+    "timestamp": "2026-12-08T11:02:51.018419Z",
+    "first_bytes": "0a0a0a0a3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+    "timestamp": "2026-12-08T11:02:51.018419Z",
+    "attempt": 2,
+    "request_count": 27
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+    "timestamp": "2026-12-08T11:02:51.374772Z",
+    "status_code": 200,
+    "attempt": 2,
+    "elapsed_seconds": 0.3600000000442378
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+    "timestamp": "2026-12-08T11:02:51.375434Z",
+    "first_bytes": "0a0a0a0a3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+    "timestamp": "2026-12-08T11:02:51.375434Z",
+    "attempt": 3,
+    "request_count": 28
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+    "timestamp": "2026-12-08T11:02:51.751948Z",
+    "status_code": 200,
+    "attempt": 3,
+    "elapsed_seconds": 0.375
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+    "timestamp": "2026-12-08T11:02:51.751948Z",
+    "first_bytes": "0a0a0a0a3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+    "timestamp": "2026-12-08T11:02:51.751948Z",
+    "attempt": 4,
+    "request_count": 29
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+    "timestamp": "2026-12-08T11:02:52.104687Z",
+    "status_code": 200,
+    "attempt": 4,
+    "elapsed_seconds": 0.35899999999674037
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+    "timestamp": "2026-12-08T11:02:52.104687Z",
+    "first_bytes": "0a0a0a0a3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "http://arxiv.org/pdf/2302.08220",
+    "timestamp": "2026-12-08T11:02:52.104687Z",
+    "attempt": 1,
+    "request_count": 30
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "http://arxiv.org/pdf/2302.08220",
+    "timestamp": "2026-12-08T11:02:52.700582Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 0.5939999999827705
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "http://arxiv.org/pdf/2302.08220",
+    "timestamp": "2026-12-08T11:02:52.703110Z",
+    "cache_key": "fc60cf3dd89e34e7367f83174f952ca92c5d8a84ffcb523ca37824c717161f56",
+    "byte_length": 988977
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2302.08220",
+    "timestamp": "2026-12-08T11:02:52.755636Z",
+    "attempt": 1,
+    "request_count": 31
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2302.08220",
+    "timestamp": "2026-12-08T11:02:53.073238Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 0.3119999999762513
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2302.08220",
+    "timestamp": "2026-12-08T11:02:53.075244Z",
+    "cache_key": "68e1899bf910eaf2b00192a78cab82fed9f7ce87458ae3d6b94e0c94c12701d1",
+    "byte_length": 988977
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2302.08220",
+    "timestamp": "2026-12-08T11:02:53.132146Z",
+    "attempt": 1,
+    "request_count": 32
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2302.08220",
+    "timestamp": "2026-12-08T11:02:53.343592Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 0.21899999998277053
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2302.08220",
+    "timestamp": "2026-12-08T11:02:53.343592Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2302.08220",
+    "timestamp": "2026-12-08T11:02:53.343592Z",
+    "attempt": 2,
+    "request_count": 33
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2302.08220",
+    "timestamp": "2026-12-08T11:02:53.585179Z",
+    "status_code": 200,
+    "attempt": 2,
+    "elapsed_seconds": 0.23399999999674037
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2302.08220",
+    "timestamp": "2026-12-08T11:02:53.585179Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2302.08220",
+    "timestamp": "2026-12-08T11:02:53.585179Z",
+    "attempt": 3,
+    "request_count": 34
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2302.08220",
+    "timestamp": "2026-12-08T11:02:53.814288Z",
+    "status_code": 200,
+    "attempt": 3,
+    "elapsed_seconds": 0.23399999999674037
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2302.08220",
+    "timestamp": "2026-12-08T11:02:53.814288Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2302.08220",
+    "timestamp": "2026-12-08T11:02:53.814288Z",
+    "attempt": 4,
+    "request_count": 35
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2302.08220",
+    "timestamp": "2026-12-08T11:02:54.034278Z",
+    "status_code": 200,
+    "attempt": 4,
+    "elapsed_seconds": 0.21899999998277053
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2302.08220",
+    "timestamp": "2026-12-08T11:02:54.034278Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+    "timestamp": "2026-12-08T11:02:54.034278Z",
+    "attempt": 1,
+    "request_count": 36
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+    "timestamp": "2026-12-08T11:02:54.531060Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 0.5
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+    "timestamp": "2026-12-08T11:02:54.531060Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+    "timestamp": "2026-12-08T11:02:54.531060Z",
+    "attempt": 2,
+    "request_count": 37
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+    "timestamp": "2026-12-08T11:02:54.683570Z",
+    "status_code": 200,
+    "attempt": 2,
+    "elapsed_seconds": 0.15600000001722947
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+    "timestamp": "2026-12-08T11:02:54.683570Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+    "timestamp": "2026-12-08T11:02:54.683570Z",
+    "attempt": 3,
+    "request_count": 38
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+    "timestamp": "2026-12-08T11:02:54.832069Z",
+    "status_code": 200,
+    "attempt": 3,
+    "elapsed_seconds": 0.14100000000325963
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+    "timestamp": "2026-12-08T11:02:54.832069Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+    "timestamp": "2026-12-08T11:02:54.832069Z",
+    "attempt": 4,
+    "request_count": 39
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+    "timestamp": "2026-12-08T11:02:54.959510Z",
+    "status_code": 200,
+    "attempt": 4,
+    "elapsed_seconds": 0.125
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+    "timestamp": "2026-12-08T11:02:54.960018Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://researchers.mq.edu.au/files/214811500/211004463.pdf",
+    "timestamp": "2026-12-08T11:02:54.960018Z",
+    "attempt": 1,
+    "request_count": 40
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://researchers.mq.edu.au/files/214811500/211004463.pdf",
+    "timestamp": "2026-12-08T11:02:55.487879Z",
+    "status_code": 403,
+    "attempt": 1,
+    "elapsed_seconds": 0.5310000000172295
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2106.00874",
+    "timestamp": "2026-12-08T11:02:55.487879Z",
+    "attempt": 1,
+    "request_count": 41
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2106.00874",
+    "timestamp": "2026-12-08T11:02:57.058002Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 1.577999999979511
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2106.00874",
+    "timestamp": "2026-12-08T11:02:57.062561Z",
+    "cache_key": "136cca68c7b6f32954f9e7b2d5732f4bb9b73a9ac83a97de4edbd2f9864422ee",
+    "byte_length": 2045094
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://aclanthology.org/2021.acl-long.135.pdf",
+    "timestamp": "2026-12-08T11:02:57.164689Z",
+    "attempt": 1,
+    "request_count": 42
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://aclanthology.org/2021.acl-long.135.pdf",
+    "timestamp": "2026-12-08T11:02:59.651383Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 2.4839999999967404
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://aclanthology.org/2021.acl-long.135.pdf",
+    "timestamp": "2026-12-08T11:02:59.652922Z",
+    "cache_key": "d817038f10441f96c544488d01be41f0ca49f1afbd3ad2a34708a79af89680c4",
+    "byte_length": 643345
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://direct.mit.edu/coli/article-pdf/46/4/847/1888287/coli_a_00391.pdf",
+    "timestamp": "2026-12-08T11:02:59.722961Z",
+    "attempt": 1,
+    "request_count": 43
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://direct.mit.edu/coli/article-pdf/46/4/847/1888287/coli_a_00391.pdf",
+    "timestamp": "2026-12-08T11:03:00.083972Z",
+    "status_code": 403,
+    "attempt": 1,
+    "elapsed_seconds": 0.35899999999674037
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://www.research.ed.ac.uk/files/290405656/Multi_SimLex_VULIC_DOA03102020_VOR_CC_BY_NC_ND.pdf",
+    "timestamp": "2026-12-08T11:03:00.084733Z",
+    "attempt": 1,
+    "request_count": 44
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://www.research.ed.ac.uk/files/290405656/Multi_SimLex_VULIC_DOA03102020_VOR_CC_BY_NC_ND.pdf",
+    "timestamp": "2026-12-08T11:03:00.511892Z",
+    "status_code": 403,
+    "attempt": 1,
+    "elapsed_seconds": 0.4369999999762513
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+    "timestamp": "2026-12-08T11:03:00.511892Z",
+    "attempt": 1,
+    "request_count": 45
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+    "timestamp": "2026-12-08T11:03:04.493034Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 3.969000000040978
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+    "timestamp": "2026-12-08T11:03:04.496574Z",
+    "cache_key": "e7ac6a7ff957e68dd15b470f3c73fbd1696c2b53cf38dcedbb8498e20fa5443f",
+    "byte_length": 1237966
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/1907.03040",
+    "timestamp": "2026-12-08T11:03:04.618457Z",
+    "attempt": 1,
+    "request_count": 46
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/1907.03040",
+    "timestamp": "2026-12-08T11:03:04.941628Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 0.3279999999795109
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/1907.03040",
+    "timestamp": "2026-12-08T11:03:04.942777Z",
+    "cache_key": "6f639a165ee66e7742a4a24edb9dc1967a3ef3c8281be2e6dda96b8d1a914802",
+    "byte_length": 351935
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2201.05176",
+    "timestamp": "2026-12-08T11:03:04.980636Z",
+    "attempt": 1,
+    "request_count": 47
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2201.05176",
+    "timestamp": "2026-12-08T11:03:16.238120Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 11.25
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2201.05176",
+    "timestamp": "2026-12-08T11:03:16.256112Z",
+    "cache_key": "7caddb735ba8de2134b4f42a0948537ffd7c4c1e4fdc579948025076a610ed0a",
+    "byte_length": 17596180
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2307.09021",
+    "timestamp": "2026-12-08T11:03:16.622671Z",
+    "attempt": 1,
+    "request_count": 48
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2307.09021",
+    "timestamp": "2026-12-08T11:03:20.619335Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 3.9839999999967404
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2307.09021",
+    "timestamp": "2026-12-08T11:03:20.632216Z",
+    "cache_key": "0cde7d29db5b3a3a8371c711177c375614cad40a7bc7a8b109296096a226a0cd",
+    "byte_length": 3244392
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2307.09021",
+    "timestamp": "2026-12-08T11:03:20.684218Z",
+    "attempt": 1,
+    "request_count": 49
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2307.09021",
+    "timestamp": "2026-12-08T11:03:21.357481Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 0.6720000000204891
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2307.09021",
+    "timestamp": "2026-12-08T11:03:21.357481Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2307.09021",
+    "timestamp": "2026-12-08T11:03:21.357481Z",
+    "attempt": 2,
+    "request_count": 50
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2307.09021",
+    "timestamp": "2026-12-08T11:03:21.731728Z",
+    "status_code": 200,
+    "attempt": 2,
+    "elapsed_seconds": 0.375
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2307.09021",
+    "timestamp": "2026-12-08T11:03:21.731728Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2307.09021",
+    "timestamp": "2026-12-08T11:03:21.731728Z",
+    "attempt": 3,
+    "request_count": 51
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2307.09021",
+    "timestamp": "2026-12-08T11:03:22.136017Z",
+    "status_code": 200,
+    "attempt": 3,
+    "elapsed_seconds": 0.4059999999590218
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2307.09021",
+    "timestamp": "2026-12-08T11:03:22.136017Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2307.09021",
+    "timestamp": "2026-12-08T11:03:22.136017Z",
+    "attempt": 4,
+    "request_count": 52
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2307.09021",
+    "timestamp": "2026-12-08T11:03:22.442284Z",
+    "status_code": 200,
+    "attempt": 4,
+    "elapsed_seconds": 0.2970000000204891
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2307.09021",
+    "timestamp": "2026-12-08T11:03:22.442284Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+    "timestamp": "2026-12-08T11:03:22.442284Z",
+    "attempt": 1,
+    "request_count": 53
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+    "timestamp": "2026-12-08T11:03:22.886174Z",
+    "status_code": 429,
+    "attempt": 1,
+    "elapsed_seconds": 0.4529999999795109
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+    "timestamp": "2026-12-08T11:03:23.886750Z",
+    "attempt": 2,
+    "request_count": 54
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+    "timestamp": "2026-12-08T11:03:24.196281Z",
+    "status_code": 429,
+    "attempt": 2,
+    "elapsed_seconds": 0.2970000000204891
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+    "timestamp": "2026-12-08T11:03:26.196813Z",
+    "attempt": 3,
+    "request_count": 55
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+    "timestamp": "2026-12-08T11:03:26.839365Z",
+    "status_code": 429,
+    "attempt": 3,
+    "elapsed_seconds": 0.6570000000065193
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+    "timestamp": "2026-12-08T11:03:30.839629Z",
+    "attempt": 4,
+    "request_count": 56
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+    "timestamp": "2026-12-08T11:03:31.489832Z",
+    "status_code": 429,
+    "attempt": 4,
+    "elapsed_seconds": 0.6400000000139698
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2303.16252",
+    "timestamp": "2026-12-08T11:03:31.489832Z",
+    "attempt": 1,
+    "request_count": 57
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2303.16252",
+    "timestamp": "2026-12-08T11:03:32.540641Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 1.0469999999622814
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2303.16252",
+    "timestamp": "2026-12-08T11:03:32.544148Z",
+    "cache_key": "04a2f4fa110950c7fdd8da72e4e002dc65ca4482f0cfd4a130781864d2ec4387",
+    "byte_length": 445554
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://hal.science/hal-05565676v1/document",
+    "timestamp": "2026-12-08T11:03:32.594147Z",
+    "attempt": 1,
+    "request_count": 58
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://hal.science/hal-05565676v1/document",
+    "timestamp": "2026-12-08T11:03:55.379980Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 22.78100000001723
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://hal.science/hal-05565676v1/document",
+    "timestamp": "2026-12-08T11:03:55.392264Z",
+    "cache_key": "5cd871f81746cb4bab7794c1ef8fed00cb7f5c8652526f7a9b8443f301cc648e",
+    "byte_length": 3196725
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2410.22767",
+    "timestamp": "2026-12-08T11:03:55.433271Z",
+    "attempt": 1,
+    "request_count": 59
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2410.22767",
+    "timestamp": "2026-12-08T11:03:56.744351Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 1.297000000020489
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2410.22767",
+    "timestamp": "2026-12-08T11:03:56.755836Z",
+    "cache_key": "dd2216effbfa2fe168fa70eacb1a223ba7eea54cbdec08974f96a8302c7a10ab",
+    "byte_length": 1741303
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2106.06090",
+    "timestamp": "2026-12-08T11:03:56.794841Z",
+    "attempt": 1,
+    "request_count": 60
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2106.06090",
+    "timestamp": "2026-12-08T11:04:00.615910Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 3.812000000034459
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2106.06090",
+    "timestamp": "2026-12-08T11:04:00.619913Z",
+    "cache_key": "b88996aa2987bb234427e49bbbc5bf9c7787d579f286625f29c6f811c9c5d810",
+    "byte_length": 3831882
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://aclanthology.org/2022.acl-long.10.pdf",
+    "timestamp": "2026-12-08T11:04:00.859294Z",
+    "attempt": 1,
+    "request_count": 61
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://aclanthology.org/2022.acl-long.10.pdf",
+    "timestamp": "2026-12-08T11:04:03.109590Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 2.25
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://aclanthology.org/2022.acl-long.10.pdf",
+    "timestamp": "2026-12-08T11:04:03.112418Z",
+    "cache_key": "9d2a4b0e31f394b728997b522a0146016da86b92695f92fa5feff443def46b3a",
+    "byte_length": 583889
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2203.14263",
+    "timestamp": "2026-12-08T11:04:03.182221Z",
+    "attempt": 1,
+    "request_count": 62
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2203.14263",
+    "timestamp": "2026-12-08T11:04:05.216178Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 2.047000000020489
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2203.14263",
+    "timestamp": "2026-12-08T11:04:05.220171Z",
+    "cache_key": "de859d7a77e8f1cd8e13a9cbc0fae71dc973d0a3a1646afd904d2a7afd0a4777",
+    "byte_length": 3500962
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2203.14263",
+    "timestamp": "2026-12-08T11:04:05.317294Z",
+    "attempt": 1,
+    "request_count": 63
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2203.14263",
+    "timestamp": "2026-12-08T11:04:05.572463Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 0.25
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2203.14263",
+    "timestamp": "2026-12-08T11:04:05.572463Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2203.14263",
+    "timestamp": "2026-12-08T11:04:05.572463Z",
+    "attempt": 2,
+    "request_count": 64
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2203.14263",
+    "timestamp": "2026-12-08T11:04:05.865482Z",
+    "status_code": 200,
+    "attempt": 2,
+    "elapsed_seconds": 0.2970000000204891
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2203.14263",
+    "timestamp": "2026-12-08T11:04:05.865482Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2203.14263",
+    "timestamp": "2026-12-08T11:04:05.865482Z",
+    "attempt": 3,
+    "request_count": 65
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2203.14263",
+    "timestamp": "2026-12-08T11:04:06.155389Z",
+    "status_code": 200,
+    "attempt": 3,
+    "elapsed_seconds": 0.29699999996228144
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2203.14263",
+    "timestamp": "2026-12-08T11:04:06.155389Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2203.14263",
+    "timestamp": "2026-12-08T11:04:06.155389Z",
+    "attempt": 4,
+    "request_count": 66
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2203.14263",
+    "timestamp": "2026-12-08T11:04:06.455980Z",
+    "status_code": 200,
+    "attempt": 4,
+    "elapsed_seconds": 0.2970000000204891
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "http://arxiv.org/abs/2203.14263",
+    "timestamp": "2026-12-08T11:04:06.455980Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+    "timestamp": "2026-12-08T11:04:06.456484Z",
+    "attempt": 1,
+    "request_count": 67
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+    "timestamp": "2026-12-08T11:04:09.432506Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 2.9689999999827705
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+    "timestamp": "2026-12-08T11:04:09.432506Z",
+    "first_bytes": "0a0a0a0a3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+    "timestamp": "2026-12-08T11:04:09.432506Z",
+    "attempt": 2,
+    "request_count": 68
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+    "timestamp": "2026-12-08T11:04:09.749521Z",
+    "status_code": 200,
+    "attempt": 2,
+    "elapsed_seconds": 0.32800000003771856
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+    "timestamp": "2026-12-08T11:04:09.749521Z",
+    "first_bytes": "0a0a0a0a3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+    "timestamp": "2026-12-08T11:04:09.749521Z",
+    "attempt": 3,
+    "request_count": 69
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+    "timestamp": "2026-12-08T11:04:10.057577Z",
+    "status_code": 200,
+    "attempt": 3,
+    "elapsed_seconds": 0.29699999996228144
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+    "timestamp": "2026-12-08T11:04:10.057577Z",
+    "first_bytes": "0a0a0a0a3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+    "timestamp": "2026-12-08T11:04:10.057577Z",
+    "attempt": 4,
+    "request_count": 70
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+    "timestamp": "2026-12-08T11:04:10.362759Z",
+    "status_code": 200,
+    "attempt": 4,
+    "elapsed_seconds": 0.31200000003445894
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+    "timestamp": "2026-12-08T11:04:10.362759Z",
+    "first_bytes": "0a0a0a0a3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2511.17190",
+    "timestamp": "2026-12-08T11:04:10.362759Z",
+    "attempt": 1,
+    "request_count": 71
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2511.17190",
+    "timestamp": "2026-12-08T11:04:11.172344Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 0.8129999999655411
+  },
+  {
+    "event": "cache_write",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2511.17190",
+    "timestamp": "2026-12-08T11:04:11.177037Z",
+    "cache_key": "e85ee5286daf8a6e2c45617eb621234bca8b2645ac42db8d37e7f74f15fe5ba8",
+    "byte_length": 1590374
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "timestamp": "2026-12-08T11:04:11.262320Z",
+    "attempt": 1,
+    "request_count": 72
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "timestamp": "2026-12-08T11:04:13.938880Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 2.672000000020489
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "timestamp": "2026-12-08T11:04:13.938880Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "timestamp": "2026-12-08T11:04:13.938880Z",
+    "attempt": 2,
+    "request_count": 73
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "timestamp": "2026-12-08T11:04:15.954578Z",
+    "status_code": 200,
+    "attempt": 2,
+    "elapsed_seconds": 2.0160000000032596
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "timestamp": "2026-12-08T11:04:15.954578Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "timestamp": "2026-12-08T11:04:15.954578Z",
+    "attempt": 3,
+    "request_count": 74
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "timestamp": "2026-12-08T11:04:17.731548Z",
+    "status_code": 200,
+    "attempt": 3,
+    "elapsed_seconds": 1.7810000000172295
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "timestamp": "2026-12-08T11:04:17.731548Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "timestamp": "2026-12-08T11:04:17.731548Z",
+    "attempt": 4,
+    "request_count": 75
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "timestamp": "2026-12-08T11:04:19.446304Z",
+    "status_code": 200,
+    "attempt": 4,
+    "elapsed_seconds": 1.702999999979511
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "timestamp": "2026-12-08T11:04:19.446304Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://doi.org/10.62762/tacs.2025.497935",
+    "timestamp": "2026-12-08T11:04:19.446861Z",
+    "attempt": 1,
+    "request_count": 76
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://doi.org/10.62762/tacs.2025.497935",
+    "timestamp": "2026-12-08T11:04:21.080020Z",
+    "status_code": 200,
+    "attempt": 1,
+    "elapsed_seconds": 1.6410000000032596
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://doi.org/10.62762/tacs.2025.497935",
+    "timestamp": "2026-12-08T11:04:21.080020Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://doi.org/10.62762/tacs.2025.497935",
+    "timestamp": "2026-12-08T11:04:21.080020Z",
+    "attempt": 2,
+    "request_count": 77
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://doi.org/10.62762/tacs.2025.497935",
+    "timestamp": "2026-12-08T11:04:22.730775Z",
+    "status_code": 200,
+    "attempt": 2,
+    "elapsed_seconds": 1.6560000000172295
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://doi.org/10.62762/tacs.2025.497935",
+    "timestamp": "2026-12-08T11:04:22.730775Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://doi.org/10.62762/tacs.2025.497935",
+    "timestamp": "2026-12-08T11:04:22.730775Z",
+    "attempt": 3,
+    "request_count": 78
+  },
+  {
+    "event": "response",
+    "method": "GET",
+    "url": "https://doi.org/10.62762/tacs.2025.497935",
+    "timestamp": "2026-12-08T11:04:24.255323Z",
+    "status_code": 200,
+    "attempt": 3,
+    "elapsed_seconds": 1.5160000000032596
+  },
+  {
+    "event": "response_not_pdf",
+    "method": "GET",
+    "url": "https://doi.org/10.62762/tacs.2025.497935",
+    "timestamp": "2026-12-08T11:04:24.255323Z",
+    "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+  },
+  {
+    "event": "request",
+    "method": "GET",
+    "url": "https://doi.org/10.62762/tacs.2025.497935",
+    "timestamp": "2026-12-08T11:04:24.255323Z",
+    "attempt": 4,
+    "request_count": 79
+  },
+  {
+    "event": "request_failed",
+    "method": "GET",
+    "url": "https://doi.org/10.62762/tacs.2025.497935",
+    "timestamp": "2026-12-08T11:04:24.693807Z",
+    "error_type": "ReadTimeout",
+    "attempt": 4,
+    "elapsed_seconds": 0.4369999999762513
+  },
+  {
+    "event": "budget_exceeded",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/42269e5802fb97a5e36661a2d16f5b605091c9be",
+    "timestamp": "2026-12-08T11:04:24.694311Z",
+    "reason": "deadline_exceeded"
+  },
+  {
+    "event": "budget_exceeded",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2410.06011",
+    "timestamp": "2026-12-08T11:04:24.694311Z",
+    "reason": "deadline_exceeded"
+  },
+  {
+    "event": "budget_exceeded",
+    "method": "GET",
+    "url": "https://www.nature.com/articles/s42256-023-00729-y.pdf",
+    "timestamp": "2026-12-08T11:04:24.694814Z",
+    "reason": "deadline_exceeded"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2208.13629",
+    "timestamp": "2026-12-08T11:04:24.694814Z",
+    "retrieved_at": "2026-12-08T10:38:23.014722Z",
+    "cache_key": "4f6cde8df402daa45d5b00dbcaebd9aede90bb50522cee94cf4a900cae02638d"
+  }
+]

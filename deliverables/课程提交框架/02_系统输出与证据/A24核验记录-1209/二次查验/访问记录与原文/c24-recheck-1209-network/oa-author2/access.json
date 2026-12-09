@@ -1,0 +1,15 @@
+{
+  "key": "oa-author2",
+  "url": "https://api.openalex.org/authors/A5100605099",
+  "route": "proxy",
+  "requested_at": "2026-12-09T13:35:51+08:00",
+  "status_code": 200,
+  "final_url": "https://api.openalex.org/authors/A5100605099",
+  "content_type": "application/json",
+  "file": "runs\\c24-recheck-1209-network\\oa-author2\\response.json",
+  "bytes": 49358,
+  "sha256": "f33ac502812bb77f6bf54e0b79caff4f89f459d975100c4200a92bf9bd5f99d3",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T13:35:52+08:00"
+}

@@ -1,0 +1,18 @@
+{
+  "key": "crossref-10_32473_flairs_36",
+  "url": "https://api.crossref.org/works/10.32473/flairs.36",
+  "cases": [
+    "publication_scope-02"
+  ],
+  "kind": "record",
+  "requested_at": "2026-12-06T22:51:12.273784+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://api.crossref.org/works/10.32473/flairs.36",
+  "content_type": "application/json",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/crossref-10_32473_flairs_36/response.json",
+  "sha256": "5db615e4c0c266f5de556b942b3ffcc6c796966c083a0cf3789f737c2c0537b1",
+  "bytes": 1224,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:12.557737+08:00"
+}

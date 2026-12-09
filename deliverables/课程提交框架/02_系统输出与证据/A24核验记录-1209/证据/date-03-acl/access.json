@@ -1,0 +1,18 @@
+{
+  "key": "date-03-acl",
+  "url": "https://aclanthology.org/2024.findings-acl.324/",
+  "cases": [
+    "date_order-03"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:51:21.252369+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://aclanthology.org/2024.findings-acl.324/",
+  "content_type": "text/html; charset=utf-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/date-03-acl/response.html",
+  "sha256": "4efc87080b8c5a0a413e7cb09644f60440dcdd2bbfd26cc693b2d305ae540d32",
+  "bytes": 45601,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:22.778253+08:00"
+}

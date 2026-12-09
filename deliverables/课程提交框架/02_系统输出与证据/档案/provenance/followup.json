@@ -1,0 +1,1256 @@
+{
+  "created_at": "2026-12-08T13:52:21.839372+00:00",
+  "records": [
+    {
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "original_status": "full_text_unavailable",
+      "original_events": [
+        {
+          "step_id": "S001",
+          "timestamp": "2026-12-08T11:01:24.895885Z",
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.3390/bdcc10080258",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "http_403; searching for another open version",
+          "result": {
+            "candidate_url": "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+            "error_code": "http_403"
+          },
+          "budget": {
+            "requests_used": 1,
+            "cache_hits": 0,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S002",
+          "timestamp": "2026-12-08T11:01:25.395302Z",
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.3390/bdcc10080258",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "http_403; searching for another open version",
+          "result": {
+            "candidate_url": "https://doi.org/10.3390/bdcc10080258",
+            "error_code": "http_403"
+          },
+          "budget": {
+            "requests_used": 2,
+            "cache_hits": 0,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S003",
+          "timestamp": "2026-12-08T11:01:33.819258Z",
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.3390/bdcc10080258",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "http_429; searching for another open version",
+          "result": {
+            "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+            "error_code": "http_429"
+          },
+          "budget": {
+            "requests_used": 6,
+            "cache_hits": 0,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S004",
+          "timestamp": "2026-12-08T11:01:33.819258Z",
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.3390/bdcc10080258",
+          "evidence_id": null,
+          "trigger": "citation_unresolved",
+          "action": "stop_unknown",
+          "decision": "refuse_forced_classification",
+          "reason": "http_429",
+          "result": {
+            "candidate_urls": [
+              "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+              "https://doi.org/10.3390/bdcc10080258",
+              "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+              "https://api.openalex.org/works/W7172271400"
+            ],
+            "fetched_any": false,
+            "last_error": "http_429"
+          },
+          "budget": {},
+          "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+          "limitation": null
+        }
+      ],
+      "attempts": [
+        {
+          "url": "https://mdpi-res.com/d_attachment/bdcc/bdcc-10-00258/article_deploy/bdcc-10-00258.pdf",
+          "result": "http_404"
+        },
+        {
+          "url": "https://www.mdpi.com/2504-2289/10/8/258/pdf",
+          "result": "http_403"
+        }
+      ],
+      "hits": [],
+      "review_note": "旧运行遇到出版社 403 和元数据 API 429。新尝试静态地址 404，原站 PDF 仍 403。已有此前出版商 HTML 摘述（参考文献 18、正文 1.1.2），可确认引用线索；PDF 尚缺。"
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "original_status": "full_text_unavailable",
+      "original_events": [
+        {
+          "step_id": "S027",
+          "timestamp": "2026-12-08T11:01:40.571176Z",
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1016/j.autcon.2026.107064",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "http_403; searching for another open version",
+          "result": {
+            "candidate_url": "https://doi.org/10.2139/ssrn.5781602",
+            "error_code": "http_403"
+          },
+          "budget": {
+            "requests_used": 9,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S028",
+          "timestamp": "2026-12-08T11:01:49.294040Z",
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1016/j.autcon.2026.107064",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "http_429; searching for another open version",
+          "result": {
+            "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+            "error_code": "http_429"
+          },
+          "budget": {
+            "requests_used": 13,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S029",
+          "timestamp": "2026-12-08T11:01:51.868123Z",
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1016/j.autcon.2026.107064",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "not_pdf; searching for another open version",
+          "result": {
+            "candidate_url": "https://api.openalex.org/works/W7163148334",
+            "error_code": "not_pdf"
+          },
+          "budget": {
+            "requests_used": 17,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S030",
+          "timestamp": "2026-12-08T11:01:51.868123Z",
+          "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+          "citing_id": "doi:10.1016/j.autcon.2026.107064",
+          "evidence_id": null,
+          "trigger": "citation_unresolved",
+          "action": "stop_unknown",
+          "decision": "refuse_forced_classification",
+          "reason": "not_pdf",
+          "result": {
+            "candidate_urls": [
+              "https://doi.org/10.2139/ssrn.5781602",
+              "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+              "https://api.openalex.org/works/W7163148334",
+              "https://doi.org/10.1016/j.autcon.2026.107064"
+            ],
+            "fetched_any": false,
+            "last_error": "not_pdf"
+          },
+          "budget": {},
+          "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+          "limitation": null
+        }
+      ],
+      "attempts": [],
+      "hits": [],
+      "review_note": "原预印本入口 SSRN 403。后续 API 返回 JSON，无法交给 PDF 解析器。应从公开仓储或作者处补原文，不能把 API 地址继续当 PDF。"
+    },
+    {
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "original_status": "full_text_unavailable",
+      "original_events": [
+        {
+          "step_id": "S043",
+          "timestamp": "2026-12-08T11:02:47.455922Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.1145/3676956",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "network_error; searching for another open version",
+          "result": {
+            "candidate_url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+            "error_code": "network_error"
+          },
+          "budget": {
+            "requests_used": 24,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S044",
+          "timestamp": "2026-12-08T11:02:48.207408Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.1145/3676956",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "http_403; searching for another open version",
+          "result": {
+            "candidate_url": "https://doi.org/10.1145/3676956",
+            "error_code": "http_403"
+          },
+          "budget": {
+            "requests_used": 25,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S045",
+          "timestamp": "2026-12-08T11:02:52.104687Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.1145/3676956",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "not_pdf; searching for another open version",
+          "result": {
+            "candidate_url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+            "error_code": "not_pdf"
+          },
+          "budget": {
+            "requests_used": 29,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S046",
+          "timestamp": "2026-12-08T11:02:52.104687Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.1145/3676956",
+          "evidence_id": null,
+          "trigger": "citation_unresolved",
+          "action": "stop_unknown",
+          "decision": "refuse_forced_classification",
+          "reason": "not_pdf",
+          "result": {
+            "candidate_urls": [
+              "https://ir.cwi.nl/pub/34493/34493.pdf",
+              "https://doi.org/10.1145/3676956",
+              "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+              "https://ir.cwi.nl/pub/34493",
+              "https://api.semanticscholar.org/graph/v1/paper/5edc5c9ef281534ce0fed98908a40dcb94595837",
+              "https://api.openalex.org/works/W4401335915"
+            ],
+            "fetched_any": false,
+            "last_error": "not_pdf"
+          },
+          "budget": {},
+          "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+          "limitation": null
+        }
+      ],
+      "attempts": [
+        {
+          "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+          "result": "network_error"
+        }
+      ],
+      "hits": [],
+      "review_note": "机构仓储下载再次发生网络错误，出版商 403，学校出版物页面为 HTML。保留未知，合法的机构 PDF 或作者版本仍可后补。"
+    },
+    {
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "original_status": "citation_not_located",
+      "original_events": [
+        {
+          "step_id": "S047",
+          "timestamp": "2026-12-08T11:02:52.703110Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2302.08220",
+          "evidence_id": null,
+          "trigger": "citation_needs_body_text",
+          "action": "fetch",
+          "decision": "fetch http://arxiv.org/pdf/2302.08220",
+          "reason": "Full text required to locate and read the citation passage",
+          "result": {
+            "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\fc60cf3dd89e34e7367f83174f952ca92c5d8a84ffcb523ca37824c717161f56.pdf",
+            "from_cache": false
+          },
+          "budget": {
+            "requests_used": 30,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S048",
+          "timestamp": "2026-12-08T11:02:52.755636Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2302.08220",
+          "evidence_id": null,
+          "trigger": "citation_not_found_in_this_version",
+          "action": "locate_citation",
+          "decision": "try_next_version",
+          "reason": "No target alias surfaced in this version; trying another public version",
+          "result": {
+            "page_count": 9,
+            "candidate_url": "http://arxiv.org/pdf/2302.08220"
+          },
+          "budget": {
+            "requests_used": 30,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S049",
+          "timestamp": "2026-12-08T11:02:53.075244Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2302.08220",
+          "evidence_id": null,
+          "trigger": "citation_needs_body_text",
+          "action": "fetch",
+          "decision": "fetch https://arxiv.org/pdf/2302.08220",
+          "reason": "Full text required to locate and read the citation passage",
+          "result": {
+            "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\68e1899bf910eaf2b00192a78cab82fed9f7ce87458ae3d6b94e0c94c12701d1.pdf",
+            "from_cache": false
+          },
+          "budget": {
+            "requests_used": 31,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S050",
+          "timestamp": "2026-12-08T11:02:53.132146Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2302.08220",
+          "evidence_id": null,
+          "trigger": "citation_not_found_in_this_version",
+          "action": "locate_citation",
+          "decision": "try_next_version",
+          "reason": "No target alias surfaced in this version; trying another public version",
+          "result": {
+            "page_count": 9,
+            "candidate_url": "https://arxiv.org/pdf/2302.08220"
+          },
+          "budget": {
+            "requests_used": 31,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S051",
+          "timestamp": "2026-12-08T11:02:54.034278Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2302.08220",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "not_pdf; searching for another open version",
+          "result": {
+            "candidate_url": "http://arxiv.org/abs/2302.08220",
+            "error_code": "not_pdf"
+          },
+          "budget": {
+            "requests_used": 35,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S052",
+          "timestamp": "2026-12-08T11:02:54.034278Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2302.08220",
+          "evidence_id": null,
+          "trigger": "citation_unresolved",
+          "action": "stop_unknown",
+          "decision": "refuse_forced_classification",
+          "reason": "not_pdf",
+          "result": {
+            "candidate_urls": [
+              "http://arxiv.org/pdf/2302.08220",
+              "https://arxiv.org/pdf/2302.08220",
+              "http://arxiv.org/abs/2302.08220",
+              "https://ojs.aaai.org/index.php/AAAI/article/download/26620/26392",
+              "https://doi.org/10.1609/aaai.v37i11.26620",
+              "https://api.semanticscholar.org/graph/v1/paper/c4abda222d53e19b381f99e27afce74195d6a6cb",
+              "https://api.openalex.org/works/W4382318248"
+            ],
+            "fetched_any": true,
+            "last_error": "not_pdf"
+          },
+          "budget": {},
+          "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+          "limitation": null
+        }
+      ],
+      "attempts": [],
+      "hits": [
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\fc60cf3dd89e34e7367f83174f952ca92c5d8a84ffcb523ca37824c717161f56.pdf",
+          "url": "http://arxiv.org/pdf/2302.08220",
+          "page": 5,
+          "target_title_found": false,
+          "author_or_alias_found": true,
+          "excerpt": " t is ﬁrst fed into a linear layer with layer normaliza- tion as follows: o Sj t = LayerNorm \u0010 W 5c Sj t \u0011 (26) where W 5 ∈Rdout×dout is a trainable matrix. After that, following (Ren et al. 2018; Wang et al. 2022b), we use L2 norm to obtain the distances between oSj t and candidate values of sj. We obtain the loss Lvalue as follows: pvalue j,t = exp \u0010 −∥o Sj t −hV t j ∥2 \u0011 P v∈V(sj) exp \u0010 −∥o Sj t −hv∥2 \u0011 (27) Lvalue = 1 T · J T X t=1 J X j=1 −log pvalue j,t (28) where hV t j is the representation of golden value for sj and V(sj) denotes the candidate value set of sj. Optimization To push each module to focus on its optimization objective, we employ a two-phase optimization strategy. First, we op- timize the joint objective of Lphase1 as follows: Lphase1 = Lvalue + Ldsd (29) After that, we ﬁx the parameters of the Dialogue State Distillation module based on development datasets and then optimize the joint objective of Lphase2 as follows: Lphase2 = Lvalue + Lcl (30) Performance Evaluat",
+          "page_text": "Ndialogue \u0000st j \u0001 = n st′ j : t′ ̸= t o (20) I \u0000st j \u0001 = P \u0000st j \u0001 ∪Nturn \u0000st j \u0001 ∪Ndialogue \u0000st j \u0001 (21) where Nturn \u0000st j \u0001 and Ndialogue \u0000st j \u0001 denote the turn-level and dialogue-level selected sets respectively. Contrastive learning pushes representations of the given instance st j and the negative samples in Nturn \u0000st j \u0001 away. Thus, the similar- ity of the learned representations between the given instance st j and the negative samples in Nturn \u0000st j \u0001 will be reduced. It helps capture the co-updated relations between slots at the same turn. On the other hand, we reduce the similarity of the learned representations between the same slot at different di- alogue turns. As a result, distinguishing these subtle repre- sentation differences for the same slot can help our model perceive the state changes of each slot better as the dialogue continues. Contrastive Learning Loss We ﬁrst integrate the output of Encoder and Dialogue State Distillation, thus utilizing the previous dialogue state information: c Sj t = f Sj t + rstu j,t (22) Then, we follow (Chen et al. 2020b; Khosla et al. 2020) to map cSj t into a new space, where contrastive learning is used to improve the quality of learning, as follows: z Sj t = W 3ReLU \u0010 W 4c Sj t \u0011 (23) where W 3 ∈Rd1×d2 and W 4 ∈Rd2×dout are train- able matrices. Note that d1 and d2 are the dimensional pa- rameters. After that, we obtain the contrastive learning loss Lcl based on Normalized Temperature-scaled Cross Entropy (NT-Xent) (Chen et al. 2020b) as follows: Lcl j,t = X stp∈P(st j) log exp \u0010 sim \u0010 z Sj t , z Sp t \u0011 /τ \u0011 P st′ n ∈I(st j)\\st j exp \u0010 sim \u0010 z Sj t , zSn t′ \u0011 /τ \u0011 (24) Lcl = 1 T · J T X t=1 J X j=1 − 1 |P \u0000st j \u0001 |Lcl j,t (25) where sim \u0010 zSj t , zSp t \u0011 = zSj t ⊤zSp t /∥zSj t ∥2 ∥zSp t ∥2 and τ is a temperature parameter. Decoder In this module, we aim to predict the value for each slot. Given the slot sj at the t-th turn, the integrated representa- tion cSj t is ﬁrst fed into a linear layer with layer normaliza- tion as follows: o Sj t = LayerNorm \u0010 W 5c Sj t \u0011 (26) where W 5 ∈Rdout×dout is a trainable matrix. After that, following (Ren et al. 2018; Wang et al. 2022b), we use L2 norm to obtain the distances between oSj t and candidate values of sj. We obtain the loss Lvalue as follows: pvalue j,t = exp \u0010 −∥o Sj t −hV t j ∥2 \u0011 P v∈V(sj) exp \u0010 −∥o Sj t −hv∥2 \u0011 (27) Lvalue = 1 T · J T X t=1 J X j=1 −log pvalue j,t (28) where hV t j is the representation of golden value for sj and V(sj) denotes the candidate value set of sj. Optimization To push each module to focus on its optimization objective, we employ a two-phase optimization strategy. First, we op- timize the joint objective of Lphase1 as follows: Lphase1 = Lvalue + Ldsd (29) After that, we ﬁx the parameters of the Dialogue State Distillation module based on development datasets and then optimize the joint objective of Lphase2 as follows: Lphase2 = Lvalue + Lcl (30) Performance Evaluation Experimental Setup Dataset We evaluate our proposed model on the widely used MultiWOZ 2.0 (Budzianowski et al. 2018) and Multi- WOZ 2.1 (Eric et al. 2020) datasets. MultiWOZ 2.0 includes over 10,000 dialogues and 35 slots across 7 domains. Mul- tiWOZ 2.1 is the modiﬁed version of MultiWOZ 2.0 and corrects previous annotation errors of MultiWOZ 2.0. Metrics Following previous works on the two datasets, we use Joint Goal Accuracy (Joint GA) as our evaluation met- rics. It is calculated as the proportion of dialogue turns for which the value of each slot is correctly predicted. Training Details For all modules, we follow (Wang et al. 2022b; Feng et al. 2022) to use the pre-trained BERT-base- uncased model for Base Encoder. The number of heads is set to 4 for the multi-head attention mechanism. In Encoder, the number of stacked layers in the transformer encoder is set to 6. In Dialogue State Distillation, we set the balancing coefﬁ- cient α to 0.8 and 0.6 for MultiWOZ 2.0 and MultiWOZ 2.1 respectively. In Inter-slot Contrastive Learning, we set d1 to 512, d2 to 512 and the temperature parameter τ to 0.01. In the two-phase optimization strategy, the epoch of the ﬁrst phase training is set to 100 and it stops early when the val- idation loss is not decreased for 15 consecutive epochs. As for the second phase training, we set the epoch to 15. More- over, we set the batch size to 8 and 16 on four NVIDIA Tesla V100 GPUs during the ﬁrst phase and second phase training respectively. Adam is used as the optimizer with learning rates of 1 × 10−4 and 1 × 10−5 during the ﬁrst phase and second phase training respectively, and the warmup propor- tion is set to 0.1 during all training processes. Baselines We use the following models as baselines for comparison with our proposed model: TripPy (Heck et al. 2020) combines three copy strategies for slot value predic- tions; DST-Picklist (Zhang et al. 2020a) ﬁrst predicts slot updating information and then extracts the values of all slots via category classiﬁcation; SST (Chen et al. 2020a) integrates schema graph and dialogue context, and con- trols the slot updating information from previous dialogue"
+        },
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\fc60cf3dd89e34e7367f83174f952ca92c5d8a84ffcb523ca37824c717161f56.pdf",
+          "url": "http://arxiv.org/pdf/2302.08220",
+          "page": 8,
+          "target_title_found": true,
+          "author_or_alias_found": false,
+          "excerpt": "ing. In Proceedings of the 56th Annual Meeting of the Asso- ciation for Computational Linguistics (Volume 2: Short Pa- pers), 432–437. Ren, L.; Xie, K.; Chen, L.; and Yu, K. 2018. Towards Universal Dialogue State Tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Lan- guage Processing, 2780–2786. Saha, S.; Yadav, P.; and Bansal, M. 2022. Explanation Graph Generation via Pre-trained Language Models: An Empirical",
+          "page_text": "Acknowledgements This work is supported by National Key Research and Development Program of China (Grant No. 2020YFC0832606), National Natural Science Founda- tion of China (Grant Nos. 61976021, U1811262), and Beijing Academy of Artiﬁcial Intelligence (BAAI). References Budzianowski, P.; Wen, T.-H.; Tseng, B.-H.; Casanueva, I.; Ultes, S.; Ramadan, O.; and Gasic, M. 2018. MultiWOZ-A Large-Scale Multi-Domain Wizard-of-Oz Dataset for Task- Oriented Dialogue Modelling. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, 5016–5026. Chen, L.; Lv, B.; Wang, C.; Zhu, S.; Tan, B.; and Yu, K. 2020a. Schema-guided multi-domain dialogue state track- ing with graph attention neural networks. In Proceedings of the AAAI Conference on Artiﬁcial Intelligence, volume 34, 7521–7528. Chen, T.; Kornblith, S.; Norouzi, M.; and Hinton, G. 2020b. A simple framework for contrastive learning of visual repre- sentations. In International conference on machine learning, 1597–1607. PMLR. Dai, Y.; Li, H.; Li, Y.; Sun, J.; Huang, F.; Si, L.; and Zhu, X. 2021. Preview, Attend and Review: Schema-Aware Cur- riculum Learning for Multi-Domain Dialogue State Track- ing. In Proceedings of the 59th Annual Meeting of the As- sociation for Computational Linguistics and the 11th Inter- national Joint Conference on Natural Language Processing (Volume 2: Short Papers), 879–885. Das, S. S. S.; Katiyar, A.; Passonneau, R. J.; and Zhang, R. 2022. CONTaiNER: Few-Shot Named Entity Recognition via Contrastive Learning. In Proceedings of the 60th An- nual Meeting of the Association for Computational Linguis- tics (Volume 1: Long Papers), 6338–6353. Eric, M.; Goel, R.; Paul, S.; Sethi, A.; Agarwal, S.; Gao, S.; Kumar, A.; Goyal, A.; Ku, P.; and Hakkani-Tur, D. 2020. MultiWOZ 2.1: A Consolidated Multi-Domain Dialogue Dataset with State Corrections and State Tracking Baselines. In Proceedings of the 12th Language Resources and Evalu- ation Conference, 422–428. Feng, Y.; Lipani, A.; Ye, F.; Zhang, Q.; and Yilmaz, E. 2022. Dynamic Schema Graph Fusion Network for Multi-Domain Dialogue State Tracking. In Proceedings of the 60th An- nual Meeting of the Association for Computational Linguis- tics (Volume 1: Long Papers), 115–126. Gao, S.; Sethi, A.; Agarwal, S.; Chung, T.; and Hakkani-Tur, D. 2019. Dialog State Tracking: A Neural Reading Com- prehension Approach. In Proceedings of the 20th Annual SIGdial Meeting on Discourse and Dialogue, 264–273. Guo, J.; Shuang, K.; Li, J.; Wang, Z.; and Liu, Y. 2022. Be- yond the Granularity: Multi-Perspective Dialogue Collabo- rative Selection for Dialogue State Tracking. In Proceedings of the 60th Annual Meeting of the Association for Computa- tional Linguistics (Volume 1: Long Papers), 2320–2332. Heck, M.; van Niekerk, C.; Lubis, N.; Geishauser, C.; Lin, H.-C.; Moresi, M.; and Gasic, M. 2020. TripPy: A Triple Copy Strategy for Value Independent Neural Dialog State Tracking. In Proceedings of the 21th Annual Meeting of the Special Interest Group on Discourse and Dialogue, 35–44. Hinton, G.; Vinyals, O.; and Dean, J. 2015. Distill- ing the Knowledge in a Neural Network. arXiv preprint arXiv:1503.02531. Hosseini-Asl, E.; McCann, B.; Wu, C.-S.; Yavuz, S.; and Socher, R. 2020. A simple language model for task-oriented dialogue. Advances in Neural Information Processing Sys- tems, 33: 20179–20191. Kenton, J. D. M.-W. C.; and Toutanova, L. K. 2019. BERT: Pre-training of Deep Bidirectional Transformers for Lan- guage Understanding. In Proceedings of NAACL-HLT, 4171–4186. Khosla, P.; Teterwak, P.; Wang, C.; Sarna, A.; Tian, Y.; Isola, P.; Maschinot, A.; Liu, C.; and Krishnan, D. 2020. Super- vised contrastive learning. Advances in Neural Information Processing Systems, 33: 18661–18673. Kim, S.; Yang, S.; Kim, G.; and Lee, S.-W. 2020. Efﬁcient Dialogue State Tracking by Selectively Overwriting Mem- ory. In Proceedings of the 58th Annual Meeting of the Asso- ciation for Computational Linguistics, 567–582. Lee, H.; Lee, J.; and Kim, T.-Y. 2019. SUMBT: Slot- Utterance Matching for Universal and Scalable Belief Tracking. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, 5478–5483. Li, S.; Yavuz, S.; Hashimoto, K.; Li, J.; Niu, T.; Rajani, N.; Yan, X.; Zhou, Y.; and Xiong, C. 2021. CoCo: Controllable Counterfactuals for Evaluating Dialogue State Trackers. In International Conference on Learning Representations. Lin, W.; Tseng, B.-H.; and Byrne, B. 2021. Knowledge- Aware Graph-Enhanced GPT-2 for Dialogue State Tracking. In Proceedings of the 2021 Conference on Empirical Meth- ods in Natural Language Processing, 7871–7881. Mi, F.; Wang, Y.; and Li, Y. 2022. Cins: Comprehensive instruction for few-shot learning in task-oriented dialog sys- tems. In Proceedings of the AAAI Conference on Artiﬁcial Intelligence, volume 36, 11076–11084. Ouyang, Y.; Chen, M.; Dai, X.; Zhao, Y.; Huang, S.; and Chen, J. 2020. Dialogue state tracking with explicit slot connection modeling. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, 34–40. Ramadan, O.; Budzianowski, P.; and Gasic, M. 2018. Large- Scale Multi-Domain Belief Tracking with Knowledge Shar- ing. In Proceedings of the 56th Annual Meeting of the Asso- ciation for Computational Linguistics (Volume 2: Short Pa- pers), 432–437. Ren, L.; Xie, K.; Chen, L.; and Yu, K. 2018. Towards Universal Dialogue State Tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Lan- guage Processing, 2780–2786. Saha, S.; Yadav, P.; and Bansal, M. 2022. Explanation Graph Generation via Pre-trained Language Models: An Empirical"
+        },
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\68e1899bf910eaf2b00192a78cab82fed9f7ce87458ae3d6b94e0c94c12701d1.pdf",
+          "url": "https://arxiv.org/pdf/2302.08220",
+          "page": 5,
+          "target_title_found": false,
+          "author_or_alias_found": true,
+          "excerpt": " t is ﬁrst fed into a linear layer with layer normaliza- tion as follows: o Sj t = LayerNorm \u0010 W 5c Sj t \u0011 (26) where W 5 ∈Rdout×dout is a trainable matrix. After that, following (Ren et al. 2018; Wang et al. 2022b), we use L2 norm to obtain the distances between oSj t and candidate values of sj. We obtain the loss Lvalue as follows: pvalue j,t = exp \u0010 −∥o Sj t −hV t j ∥2 \u0011 P v∈V(sj) exp \u0010 −∥o Sj t −hv∥2 \u0011 (27) Lvalue = 1 T · J T X t=1 J X j=1 −log pvalue j,t (28) where hV t j is the representation of golden value for sj and V(sj) denotes the candidate value set of sj. Optimization To push each module to focus on its optimization objective, we employ a two-phase optimization strategy. First, we op- timize the joint objective of Lphase1 as follows: Lphase1 = Lvalue + Ldsd (29) After that, we ﬁx the parameters of the Dialogue State Distillation module based on development datasets and then optimize the joint objective of Lphase2 as follows: Lphase2 = Lvalue + Lcl (30) Performance Evaluat",
+          "page_text": "Ndialogue \u0000st j \u0001 = n st′ j : t′ ̸= t o (20) I \u0000st j \u0001 = P \u0000st j \u0001 ∪Nturn \u0000st j \u0001 ∪Ndialogue \u0000st j \u0001 (21) where Nturn \u0000st j \u0001 and Ndialogue \u0000st j \u0001 denote the turn-level and dialogue-level selected sets respectively. Contrastive learning pushes representations of the given instance st j and the negative samples in Nturn \u0000st j \u0001 away. Thus, the similar- ity of the learned representations between the given instance st j and the negative samples in Nturn \u0000st j \u0001 will be reduced. It helps capture the co-updated relations between slots at the same turn. On the other hand, we reduce the similarity of the learned representations between the same slot at different di- alogue turns. As a result, distinguishing these subtle repre- sentation differences for the same slot can help our model perceive the state changes of each slot better as the dialogue continues. Contrastive Learning Loss We ﬁrst integrate the output of Encoder and Dialogue State Distillation, thus utilizing the previous dialogue state information: c Sj t = f Sj t + rstu j,t (22) Then, we follow (Chen et al. 2020b; Khosla et al. 2020) to map cSj t into a new space, where contrastive learning is used to improve the quality of learning, as follows: z Sj t = W 3ReLU \u0010 W 4c Sj t \u0011 (23) where W 3 ∈Rd1×d2 and W 4 ∈Rd2×dout are train- able matrices. Note that d1 and d2 are the dimensional pa- rameters. After that, we obtain the contrastive learning loss Lcl based on Normalized Temperature-scaled Cross Entropy (NT-Xent) (Chen et al. 2020b) as follows: Lcl j,t = X stp∈P(st j) log exp \u0010 sim \u0010 z Sj t , z Sp t \u0011 /τ \u0011 P st′ n ∈I(st j)\\st j exp \u0010 sim \u0010 z Sj t , zSn t′ \u0011 /τ \u0011 (24) Lcl = 1 T · J T X t=1 J X j=1 − 1 |P \u0000st j \u0001 |Lcl j,t (25) where sim \u0010 zSj t , zSp t \u0011 = zSj t ⊤zSp t /∥zSj t ∥2 ∥zSp t ∥2 and τ is a temperature parameter. Decoder In this module, we aim to predict the value for each slot. Given the slot sj at the t-th turn, the integrated representa- tion cSj t is ﬁrst fed into a linear layer with layer normaliza- tion as follows: o Sj t = LayerNorm \u0010 W 5c Sj t \u0011 (26) where W 5 ∈Rdout×dout is a trainable matrix. After that, following (Ren et al. 2018; Wang et al. 2022b), we use L2 norm to obtain the distances between oSj t and candidate values of sj. We obtain the loss Lvalue as follows: pvalue j,t = exp \u0010 −∥o Sj t −hV t j ∥2 \u0011 P v∈V(sj) exp \u0010 −∥o Sj t −hv∥2 \u0011 (27) Lvalue = 1 T · J T X t=1 J X j=1 −log pvalue j,t (28) where hV t j is the representation of golden value for sj and V(sj) denotes the candidate value set of sj. Optimization To push each module to focus on its optimization objective, we employ a two-phase optimization strategy. First, we op- timize the joint objective of Lphase1 as follows: Lphase1 = Lvalue + Ldsd (29) After that, we ﬁx the parameters of the Dialogue State Distillation module based on development datasets and then optimize the joint objective of Lphase2 as follows: Lphase2 = Lvalue + Lcl (30) Performance Evaluation Experimental Setup Dataset We evaluate our proposed model on the widely used MultiWOZ 2.0 (Budzianowski et al. 2018) and Multi- WOZ 2.1 (Eric et al. 2020) datasets. MultiWOZ 2.0 includes over 10,000 dialogues and 35 slots across 7 domains. Mul- tiWOZ 2.1 is the modiﬁed version of MultiWOZ 2.0 and corrects previous annotation errors of MultiWOZ 2.0. Metrics Following previous works on the two datasets, we use Joint Goal Accuracy (Joint GA) as our evaluation met- rics. It is calculated as the proportion of dialogue turns for which the value of each slot is correctly predicted. Training Details For all modules, we follow (Wang et al. 2022b; Feng et al. 2022) to use the pre-trained BERT-base- uncased model for Base Encoder. The number of heads is set to 4 for the multi-head attention mechanism. In Encoder, the number of stacked layers in the transformer encoder is set to 6. In Dialogue State Distillation, we set the balancing coefﬁ- cient α to 0.8 and 0.6 for MultiWOZ 2.0 and MultiWOZ 2.1 respectively. In Inter-slot Contrastive Learning, we set d1 to 512, d2 to 512 and the temperature parameter τ to 0.01. In the two-phase optimization strategy, the epoch of the ﬁrst phase training is set to 100 and it stops early when the val- idation loss is not decreased for 15 consecutive epochs. As for the second phase training, we set the epoch to 15. More- over, we set the batch size to 8 and 16 on four NVIDIA Tesla V100 GPUs during the ﬁrst phase and second phase training respectively. Adam is used as the optimizer with learning rates of 1 × 10−4 and 1 × 10−5 during the ﬁrst phase and second phase training respectively, and the warmup propor- tion is set to 0.1 during all training processes. Baselines We use the following models as baselines for comparison with our proposed model: TripPy (Heck et al. 2020) combines three copy strategies for slot value predic- tions; DST-Picklist (Zhang et al. 2020a) ﬁrst predicts slot updating information and then extracts the values of all slots via category classiﬁcation; SST (Chen et al. 2020a) integrates schema graph and dialogue context, and con- trols the slot updating information from previous dialogue"
+        },
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\68e1899bf910eaf2b00192a78cab82fed9f7ce87458ae3d6b94e0c94c12701d1.pdf",
+          "url": "https://arxiv.org/pdf/2302.08220",
+          "page": 8,
+          "target_title_found": true,
+          "author_or_alias_found": false,
+          "excerpt": "ing. In Proceedings of the 56th Annual Meeting of the Asso- ciation for Computational Linguistics (Volume 2: Short Pa- pers), 432–437. Ren, L.; Xie, K.; Chen, L.; and Yu, K. 2018. Towards Universal Dialogue State Tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Lan- guage Processing, 2780–2786. Saha, S.; Yadav, P.; and Bansal, M. 2022. Explanation Graph Generation via Pre-trained Language Models: An Empirical",
+          "page_text": "Acknowledgements This work is supported by National Key Research and Development Program of China (Grant No. 2020YFC0832606), National Natural Science Founda- tion of China (Grant Nos. 61976021, U1811262), and Beijing Academy of Artiﬁcial Intelligence (BAAI). References Budzianowski, P.; Wen, T.-H.; Tseng, B.-H.; Casanueva, I.; Ultes, S.; Ramadan, O.; and Gasic, M. 2018. MultiWOZ-A Large-Scale Multi-Domain Wizard-of-Oz Dataset for Task- Oriented Dialogue Modelling. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, 5016–5026. Chen, L.; Lv, B.; Wang, C.; Zhu, S.; Tan, B.; and Yu, K. 2020a. Schema-guided multi-domain dialogue state track- ing with graph attention neural networks. In Proceedings of the AAAI Conference on Artiﬁcial Intelligence, volume 34, 7521–7528. Chen, T.; Kornblith, S.; Norouzi, M.; and Hinton, G. 2020b. A simple framework for contrastive learning of visual repre- sentations. In International conference on machine learning, 1597–1607. PMLR. Dai, Y.; Li, H.; Li, Y.; Sun, J.; Huang, F.; Si, L.; and Zhu, X. 2021. Preview, Attend and Review: Schema-Aware Cur- riculum Learning for Multi-Domain Dialogue State Track- ing. In Proceedings of the 59th Annual Meeting of the As- sociation for Computational Linguistics and the 11th Inter- national Joint Conference on Natural Language Processing (Volume 2: Short Papers), 879–885. Das, S. S. S.; Katiyar, A.; Passonneau, R. J.; and Zhang, R. 2022. CONTaiNER: Few-Shot Named Entity Recognition via Contrastive Learning. In Proceedings of the 60th An- nual Meeting of the Association for Computational Linguis- tics (Volume 1: Long Papers), 6338–6353. Eric, M.; Goel, R.; Paul, S.; Sethi, A.; Agarwal, S.; Gao, S.; Kumar, A.; Goyal, A.; Ku, P.; and Hakkani-Tur, D. 2020. MultiWOZ 2.1: A Consolidated Multi-Domain Dialogue Dataset with State Corrections and State Tracking Baselines. In Proceedings of the 12th Language Resources and Evalu- ation Conference, 422–428. Feng, Y.; Lipani, A.; Ye, F.; Zhang, Q.; and Yilmaz, E. 2022. Dynamic Schema Graph Fusion Network for Multi-Domain Dialogue State Tracking. In Proceedings of the 60th An- nual Meeting of the Association for Computational Linguis- tics (Volume 1: Long Papers), 115–126. Gao, S.; Sethi, A.; Agarwal, S.; Chung, T.; and Hakkani-Tur, D. 2019. Dialog State Tracking: A Neural Reading Com- prehension Approach. In Proceedings of the 20th Annual SIGdial Meeting on Discourse and Dialogue, 264–273. Guo, J.; Shuang, K.; Li, J.; Wang, Z.; and Liu, Y. 2022. Be- yond the Granularity: Multi-Perspective Dialogue Collabo- rative Selection for Dialogue State Tracking. In Proceedings of the 60th Annual Meeting of the Association for Computa- tional Linguistics (Volume 1: Long Papers), 2320–2332. Heck, M.; van Niekerk, C.; Lubis, N.; Geishauser, C.; Lin, H.-C.; Moresi, M.; and Gasic, M. 2020. TripPy: A Triple Copy Strategy for Value Independent Neural Dialog State Tracking. In Proceedings of the 21th Annual Meeting of the Special Interest Group on Discourse and Dialogue, 35–44. Hinton, G.; Vinyals, O.; and Dean, J. 2015. Distill- ing the Knowledge in a Neural Network. arXiv preprint arXiv:1503.02531. Hosseini-Asl, E.; McCann, B.; Wu, C.-S.; Yavuz, S.; and Socher, R. 2020. A simple language model for task-oriented dialogue. Advances in Neural Information Processing Sys- tems, 33: 20179–20191. Kenton, J. D. M.-W. C.; and Toutanova, L. K. 2019. BERT: Pre-training of Deep Bidirectional Transformers for Lan- guage Understanding. In Proceedings of NAACL-HLT, 4171–4186. Khosla, P.; Teterwak, P.; Wang, C.; Sarna, A.; Tian, Y.; Isola, P.; Maschinot, A.; Liu, C.; and Krishnan, D. 2020. Super- vised contrastive learning. Advances in Neural Information Processing Systems, 33: 18661–18673. Kim, S.; Yang, S.; Kim, G.; and Lee, S.-W. 2020. Efﬁcient Dialogue State Tracking by Selectively Overwriting Mem- ory. In Proceedings of the 58th Annual Meeting of the Asso- ciation for Computational Linguistics, 567–582. Lee, H.; Lee, J.; and Kim, T.-Y. 2019. SUMBT: Slot- Utterance Matching for Universal and Scalable Belief Tracking. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, 5478–5483. Li, S.; Yavuz, S.; Hashimoto, K.; Li, J.; Niu, T.; Rajani, N.; Yan, X.; Zhou, Y.; and Xiong, C. 2021. CoCo: Controllable Counterfactuals for Evaluating Dialogue State Trackers. In International Conference on Learning Representations. Lin, W.; Tseng, B.-H.; and Byrne, B. 2021. Knowledge- Aware Graph-Enhanced GPT-2 for Dialogue State Tracking. In Proceedings of the 2021 Conference on Empirical Meth- ods in Natural Language Processing, 7871–7881. Mi, F.; Wang, Y.; and Li, Y. 2022. Cins: Comprehensive instruction for few-shot learning in task-oriented dialog sys- tems. In Proceedings of the AAAI Conference on Artiﬁcial Intelligence, volume 36, 11076–11084. Ouyang, Y.; Chen, M.; Dai, X.; Zhao, Y.; Huang, S.; and Chen, J. 2020. Dialogue state tracking with explicit slot connection modeling. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, 34–40. Ramadan, O.; Budzianowski, P.; and Gasic, M. 2018. Large- Scale Multi-Domain Belief Tracking with Knowledge Shar- ing. In Proceedings of the 56th Annual Meeting of the Asso- ciation for Computational Linguistics (Volume 2: Short Pa- pers), 432–437. Ren, L.; Xie, K.; Chen, L.; and Yu, K. 2018. Towards Universal Dialogue State Tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Lan- guage Processing, 2780–2786. Saha, S.; Yadav, P.; and Bansal, M. 2022. Explanation Graph Generation via Pre-trained Language Models: An Empirical"
+        }
+      ],
+      "review_note": "已恢复。第 5 页作者明确写 following (Ren et al. 2018; Wang et al. 2022b) 后采用 L2 范数计算距离。第 8 页书目对应 StateNet。旧规则逐字找完整标题，因换行而漏检，也未使用作者年份寻找正文。此处支持引用了相应计算做法，推广到采用整套 StateNet 需要更多证据。"
+    },
+    {
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "original_status": "citation_not_located",
+      "original_events": [
+        {
+          "step_id": "S063",
+          "timestamp": "2026-12-08T11:03:00.084733Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.1162/coli_a_00391",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "http_403; searching for another open version",
+          "result": {
+            "candidate_url": "https://direct.mit.edu/coli/article-pdf/46/4/847/1888287/coli_a_00391.pdf",
+            "error_code": "http_403"
+          },
+          "budget": {
+            "requests_used": 43,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S064",
+          "timestamp": "2026-12-08T11:03:00.511892Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.1162/coli_a_00391",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "http_403; searching for another open version",
+          "result": {
+            "candidate_url": "https://www.research.ed.ac.uk/files/290405656/Multi_SimLex_VULIC_DOA03102020_VOR_CC_BY_NC_ND.pdf",
+            "error_code": "http_403"
+          },
+          "budget": {
+            "requests_used": 44,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S065",
+          "timestamp": "2026-12-08T11:03:04.496574Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.1162/coli_a_00391",
+          "evidence_id": null,
+          "trigger": "citation_needs_body_text",
+          "action": "fetch",
+          "decision": "fetch https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+          "reason": "Full text required to locate and read the citation passage",
+          "result": {
+            "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e7ac6a7ff957e68dd15b470f3c73fbd1696c2b53cf38dcedbb8498e20fa5443f.pdf",
+            "from_cache": false
+          },
+          "budget": {
+            "requests_used": 45,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S066",
+          "timestamp": "2026-12-08T11:03:04.617456Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.1162/coli_a_00391",
+          "evidence_id": null,
+          "trigger": "citation_not_found_in_this_version",
+          "action": "locate_citation",
+          "decision": "try_next_version",
+          "reason": "No target alias surfaced in this version; trying another public version",
+          "result": {
+            "page_count": 52,
+            "candidate_url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf"
+          },
+          "budget": {
+            "requests_used": 45,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S067",
+          "timestamp": "2026-12-08T11:03:04.617456Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "doi:10.1162/coli_a_00391",
+          "evidence_id": null,
+          "trigger": "citation_unresolved",
+          "action": "stop_unknown",
+          "decision": "refuse_forced_classification",
+          "reason": "Citation not located within the bounded 3 version attempts",
+          "result": {
+            "candidate_urls": [
+              "https://direct.mit.edu/coli/article-pdf/46/4/847/1888287/coli_a_00391.pdf",
+              "https://www.research.ed.ac.uk/files/290405656/Multi_SimLex_VULIC_DOA03102020_VOR_CC_BY_NC_ND.pdf",
+              "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+              "https://arxiv.org/pdf/2003.04866",
+              "http://arxiv.org/abs/2003.04866",
+              "https://doi.org/10.1162/coli_a_00391",
+              "https://hal.science/hal-02975786",
+              "https://www.repository.cam.ac.uk/handle/1810/315099",
+              "https://doi.org/10.17863/cam.62206",
+              "https://api.openalex.org/works/W3094540663"
+            ],
+            "fetched_any": true,
+            "last_error": "Citation not located within the bounded 3 version attempts"
+          },
+          "budget": {},
+          "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+          "limitation": null
+        }
+      ],
+      "attempts": [],
+      "hits": [
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e7ac6a7ff957e68dd15b470f3c73fbd1696c2b53cf38dcedbb8498e20fa5443f.pdf",
+          "url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+          "page": 4,
+          "target_title_found": false,
+          "author_or_alias_found": true,
+          "excerpt": "dies on lexical semantics (see §2), but has also been shown to beneﬁt a range of language understanding tasks in NLP. Examples include dialog state tracking (Mrkˇsi´c et al. 2017; Ren et al. 2018), spoken language understanding (Kim et al. 2016; Kim, de Marneffe, and Fosler-Lussier 2016), text simpliﬁcation (Glavaˇs and Vuli´c 2018; Ponti et al. 2018b; Lauscher et al. 2019), and dictionary and thesaurus construction (Cimiano, Hotho, and Staab 2005; Hill et al. 2016). Despite the proven usefulness of semantic similarity data sets, they are available only for a small and typologically narrow sample of resource-rich languages such as German, Italian, and Russian (Leviant and Reichart 2015), whereas some language types and low-resource languages typically lack similar evaluation data. Even if some resources do exist, they are limited in their size (e.g., 500 pairs in Turkish [Ercan and Yıldız 2018], 500 in Farsi [Camacho-Collados et al. 2017], or 300 in Finnish [Venekoski and Vankka 2017])",
+          "page_text": "Vuli´c et al. Multi-SimLex 1. Introduction The lack of annotated training and evaluation data for many tasks and domains hinders the development of computational models for the majority of the world’s languages (Snyder and Barzilay 2010; Adams et al. 2017; Ponti et al. 2019a; Joshi et al. 2020). The necessity to guide and advance multilingual and crosslingual NLP through annotation efforts that follow crosslingually consistent guidelines has been recently recognized by collaborative initiatives such as the Universal Dependency (UD) project (Nivre et al. 2019). The latest version of UD (as of July 2020) covers around 90 languages. Crucially, this resource continues to steadily grow and evolve through the contributions of an- notators from across the world, extending the UD’s reach to a wide array of typologi- cally diverse languages. Besides steering research in multilingual parsing (Zeman et al. 2018; Kondratyuk and Straka 2019; Doitch et al. 2019) and crosslingual parser transfer (Rasooli and Collins 2017; Lin et al. 2019; Rotman and Reichart 2019), the consistent annotations and guidelines have also enabled a range of insightful comparative studies focused on the languages’ syntactic (dis)similarities (Chen and Gerdes 2017; Bjerva and Augenstein 2018; Bjerva et al. 2019; Ponti et al. 2018a; Pires, Schlinger, and Garrette 2019). Inspired by the UD work and its substantial impact on research in (multilingual) syntax, in this article we introduce Multi-SimLex, a suite of manually and consistently annotated semantic data sets for 12 different languages, focused on the fundamental lexical relation of semantic similarity on a continuous scale (i.e., gradience/strength of semantic similarity) (Budanitsky and Hirst 2006; Hill, Reichart, and Korhonen 2015). For any pair of words, this relation measures whether (and to what extent) their referents share the same (functional) features (e.g., lion – cat), as opposed to general cognitive association (e.g., lion – zoo) captured by co-occurrence patterns in texts (i.e., the distribu- tional information).1 Data sets that quantify the strength of semantic similarity between concept pairs such as SimLex-999 (Hill, Reichart, and Korhonen 2015) or SimVerb- 3500 (Gerz et al. 2016) have been instrumental in improving models for distributional semantics and representation learning. Discerning between semantic similarity and relatedness/association is not only crucial for theoretical studies on lexical semantics (see §2), but has also been shown to beneﬁt a range of language understanding tasks in NLP. Examples include dialog state tracking (Mrkˇsi´c et al. 2017; Ren et al. 2018), spoken language understanding (Kim et al. 2016; Kim, de Marneffe, and Fosler-Lussier 2016), text simpliﬁcation (Glavaˇs and Vuli´c 2018; Ponti et al. 2018b; Lauscher et al. 2019), and dictionary and thesaurus construction (Cimiano, Hotho, and Staab 2005; Hill et al. 2016). Despite the proven usefulness of semantic similarity data sets, they are available only for a small and typologically narrow sample of resource-rich languages such as German, Italian, and Russian (Leviant and Reichart 2015), whereas some language types and low-resource languages typically lack similar evaluation data. Even if some resources do exist, they are limited in their size (e.g., 500 pairs in Turkish [Ercan and Yıldız 2018], 500 in Farsi [Camacho-Collados et al. 2017], or 300 in Finnish [Venekoski and Vankka 2017]) and coverage (e.g., all data sets which originated from the original English SimLex-999 contain only high-frequent concepts, and are dominated by nouns). This is why, as our departure point, we introduce a larger and more comprehensive English word similarity data set spanning 1,888 concept pairs (see §4). 1 This lexical relation is, somewhat imprecisely, also termed true or pure semantic similarity (Hill, Reichart, and Korhonen 2015; Kiela, Hill, and Clark 2015); see the ensuing discussion in §2.1. 3"
+        },
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e7ac6a7ff957e68dd15b470f3c73fbd1696c2b53cf38dcedbb8498e20fa5443f.pdf",
+          "url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+          "page": 49,
+          "target_title_found": true,
+          "author_or_alias_found": false,
+          "excerpt": "oceedings of ACL, pages 1531–1542. Melbourne. DOI: https://doi.org/10.18653/v1/P18 -1142 Ponti, Edoardo Maria, Ivan Vuli´c, Ryan Cotterell, Roi Reichart, and Anna Korhonen. 2019b. Towards zero-shot language modeling. In Proceedings of EMNLP-IJCNLP, pages 2893–2903. Hong Kong. DOI: https://doi.org /10.18653/v1/D19-1288 Ponti, Edoardo Maria, Ivan Vuli´c, Goran Glavaˇs, Nikola Mrkˇsi´c, and Anna Korhonen. 2018b. Adversarial propagation and zero-shot cross-lingual transfer of word vector specialization. In Proceedings of EMNLP, pages 282–293. Brussels. DOI: https://doi.org/10.18653/v1/D18-1026 Ponti, Edoardo Maria, Ivan Vuli´c, Goran Glavaˇs, Roi Reichart, and Anna Korhonen. 2019c. Cross-lingual semantic specialization via lexical relation induction. In Proceedings of EMNLP, pages 2206–2217. Hong Kong. DOI: https://doi.org/10.18653/v1/D19-1226 Quinn, Naomi and Dorothy Holland. 1987. Culture and cognition. Cultural Models in Language and Thought, pages 3–40. DOI: https://doi.org/10.1017 /CB",
+          "page_text": "Computational Linguistics Volume 46, Number 4 multilingual BERT? In Proceedings of ACL, pages 4996–5001. Florence. DOI: https://doi.org/10.18653/v1/P19-1493 Ponti, Edoardo Maria, Goran Glavaˇs, Olga Majewska, Qianchu Liu, Ivan Vuli´c, and Anna Korhonen. 2020. XCOPA: A Multilingual Dataset for Causal Commonsense Reasoning. arXiv preprint arXiv:2005.00333. Online. Ponti, Edoardo Maria, Helen O’Horan, Yevgeni Berzak, Ivan Vuli´c, Roi Reichart, Thierry Poibeau, Ekaterina Shutova, and Anna Korhonen. 2019a. Modeling language variation and universals: A survey on typological linguistics for natural language processing. Computational Linguistics, 45(3):559–601. DOI: https://doi.org/10.1162/coli a 00357 Ponti, Edoardo Maria, Roi Reichart, Anna Korhonen, and Ivan Vuli´c. 2018a. Isomorphic transfer of syntactic structures in cross-lingual NLP. In Proceedings of ACL, pages 1531–1542. Melbourne. DOI: https://doi.org/10.18653/v1/P18 -1142 Ponti, Edoardo Maria, Ivan Vuli´c, Ryan Cotterell, Roi Reichart, and Anna Korhonen. 2019b. Towards zero-shot language modeling. In Proceedings of EMNLP-IJCNLP, pages 2893–2903. Hong Kong. DOI: https://doi.org /10.18653/v1/D19-1288 Ponti, Edoardo Maria, Ivan Vuli´c, Goran Glavaˇs, Nikola Mrkˇsi´c, and Anna Korhonen. 2018b. Adversarial propagation and zero-shot cross-lingual transfer of word vector specialization. In Proceedings of EMNLP, pages 282–293. Brussels. DOI: https://doi.org/10.18653/v1/D18-1026 Ponti, Edoardo Maria, Ivan Vuli´c, Goran Glavaˇs, Roi Reichart, and Anna Korhonen. 2019c. Cross-lingual semantic specialization via lexical relation induction. In Proceedings of EMNLP, pages 2206–2217. Hong Kong. DOI: https://doi.org/10.18653/v1/D19-1226 Quinn, Naomi and Dorothy Holland. 1987. Culture and cognition. Cultural Models in Language and Thought, pages 3–40. DOI: https://doi.org/10.1017 /CBO9780511607660.002, PMID: 3552892 Radovanovi´c, Miloˇs, Alexandros Nanopoulos, and Mirjana Ivanovi´c. 2010. Hubs in space: Popular nearest neighbors in high-dimensional data. Journal of Machine Learning Research, 11:2487–2531. Rasooli, Mohammad Sadegh and Michael Collins. 2017. Cross-lingual syntactic transfer with limited resources. Transactions of the ACL, 5:279–293. DOI: https://doi.org/10.1162/tacl a 00061 Ren, Liliang, Kaige Xie, Lu Chen, and Kai Yu. 2018. Towards universal dialogue state tracking. In Proceedings of EMNLP, pages 2780–2786. Brussels. DOI: https://doi.org/10.18653/v1/D18 -1299 Roemmele, Melissa, Cosmin Adrian Bejan, and Andrew S. Gordon. 2011. Choice of plausible alternatives: An evaluation of commonsense causal reasoning. In Proceedings of the 2011 AAAI Spring Symposium Series. Palo Alto, CA. Q12 Rotman, Guy and Roi Reichart. 2019. Deep contextualized self-training for low resource dependency parsing. Transactions of the ACL, 7:695–713. DOI: https://doi .org/10.1162/tacl a 00294 Ruder, Sebastian, Anders Søgaard, and Ivan Vuli´c. 2019. Unsupervised cross-lingual representation learning. In Proceedings of ACL: Tutorial Abstracts, pages 31–38. Florence. DOI: https://doi.org/10 .18653/v1/P19-4007 Ruder, Sebastian, Ivan Vuli´c, and Anders Søgaard. 2019. A survey of cross-lingual embedding models. Journal of Artiﬁcial Intelligence Research, 65:569–631. DOI: https://doi.org/10.1613/jair.1.11640 Rzymski, Christoph, Tiago Tresoldi, Simon J. Greenhill, Mei-Shin Wu, Nathanael E. Schweikhard, Maria Koptjevskaja-Tamm, Volker Gast, Timotheus A. Bodt, Abbie Hantgan, Gereon A. Kaiping, et al. 2020. The database of cross-linguistic colexiﬁcations, reproducible analysis of cross-linguistic polysemies. Scientiﬁc Data, 7(1):1–12. DOI: https://doi.org /10.1038/s41597-019-0341-x, PMID: 31932593, PMCID: PMC6957499 Sahlgren, Magnus. 2006. The Word-Space Model: Using Distributional Analysis to Represent Syntagmatic and Paradigmatic Relations Between Words in High- Dimensional Vector Spaces. Ph.D. thesis, Stockholm University. Sakaizawa, Yuya and Mamoru Komachi. 2018. Construction of a Japanese word similarity dataset. In Proceedings of LREC, pages 948–951. Miyazaki. Schlechtweg, Dominik, Anna H¨atty, Marco Del Tredici, and Sabine Schulte im Walde. 2019. A wind of change: Detecting and evaluating lexical semantic change across times and domains. In Proceedings of ACL, pages 732–746. Florence. DOI: https://doi.org/10.18653/v1/P19 -1072 48"
+        }
+      ],
+      "review_note": "已恢复。第 4 页将 Ren 等的工作用作对话状态跟踪的例子，书目在第 49 页。用途是背景举例。旧规则受换行影响。"
+    },
+    {
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "original_status": "citation_not_located",
+      "original_events": [
+        {
+          "step_id": "S076",
+          "timestamp": "2026-12-08T11:03:20.632216Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2307.09021",
+          "evidence_id": null,
+          "trigger": "citation_needs_body_text",
+          "action": "fetch",
+          "decision": "fetch https://arxiv.org/pdf/2307.09021",
+          "reason": "Full text required to locate and read the citation passage",
+          "result": {
+            "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\0cde7d29db5b3a3a8371c711177c375614cad40a7bc7a8b109296096a226a0cd.pdf",
+            "from_cache": false
+          },
+          "budget": {
+            "requests_used": 48,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S077",
+          "timestamp": "2026-12-08T11:03:20.683224Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2307.09021",
+          "evidence_id": null,
+          "trigger": "citation_not_found_in_this_version",
+          "action": "locate_citation",
+          "decision": "try_next_version",
+          "reason": "No target alias surfaced in this version; trying another public version",
+          "result": {
+            "page_count": 25,
+            "candidate_url": "https://arxiv.org/pdf/2307.09021"
+          },
+          "budget": {
+            "requests_used": 48,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S078",
+          "timestamp": "2026-12-08T11:03:22.442284Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2307.09021",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "not_pdf; searching for another open version",
+          "result": {
+            "candidate_url": "http://arxiv.org/abs/2307.09021",
+            "error_code": "not_pdf"
+          },
+          "budget": {
+            "requests_used": 52,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S079",
+          "timestamp": "2026-12-08T11:03:31.489832Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2307.09021",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "http_429; searching for another open version",
+          "result": {
+            "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+            "error_code": "http_429"
+          },
+          "budget": {
+            "requests_used": 56,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S080",
+          "timestamp": "2026-12-08T11:03:31.489832Z",
+          "target_paper_id": "doi:10.18653/v1/d18-1299",
+          "citing_id": "arxiv:2307.09021",
+          "evidence_id": null,
+          "trigger": "citation_unresolved",
+          "action": "stop_unknown",
+          "decision": "refuse_forced_classification",
+          "reason": "http_429",
+          "result": {
+            "candidate_urls": [
+              "https://arxiv.org/pdf/2307.09021",
+              "http://arxiv.org/abs/2307.09021",
+              "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+              "https://api.openalex.org/works/W4384807881"
+            ],
+            "fetched_any": true,
+            "last_error": "http_429"
+          },
+          "budget": {},
+          "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+          "limitation": null
+        }
+      ],
+      "attempts": [],
+      "hits": [
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\0cde7d29db5b3a3a8371c711177c375614cad40a7bc7a8b109296096a226a0cd.pdf",
+          "url": "https://arxiv.org/pdf/2307.09021",
+          "page": 1,
+          "target_title_found": false,
+          "author_or_alias_found": true,
+          "excerpt": "ng out various tasks within a dialogue system, including natu- ral language understanding (Louvan and Magnini, 2020; Shah et al., 2019), dialogue management (Mrkši´c et al., 2016; Ren et al., 2018), and natural language generation (Wen et al., 2015; Santhanam and Shaikh, 2019). In fact, a long line of work from the mid-2010s has produced success stories in the realms of form-filling agents (e.g., used to carry out tasks such as booking a restaurant table on behalf of the user) and open-domain agents (also called chatbots, which engage in open-ended conversation with the user with no particular end-goal). Never- theless, compared to form-filling and open-domain agents, there has been a paucity in both theoretical advances and practical implementations that use neural-network based approaches to build agents for collaborative dialogue. In this survey, I first explore traditional dialogue management paradigms used for over three decades in developing automated agents for collaborative dia",
+          "page_text": "Towards a Neural Era in Dialogue Management for Collaboration: A Literature Survey Amogh Mannekote University of Florida amogh.mannekote@ufl.edu Abstract Dialogue-based human-AI collaboration can revolutionize collaborative problem-solving, creative exploration, and social support. To realize this goal, the development of automated agents proficient in skills such as negotiating, following instructions, establishing common ground, and progressing shared tasks is es- sential. This survey begins by reviewing the evolution of dialogue management paradigms in collaborative dialogue systems, from tradi- tional handcrafted and information-state based methods to AI planning-inspired approaches. It then shifts focus to contemporary data-driven dialogue management techniques, which seek to transfer deep learning successes from form- filling and open-domain settings to collabora- tive contexts. The paper proceeds to analyze a selected set of recent works that apply neural approaches to collaborative dialogue manage- ment, spotlighting prevailing trends in the field. This survey hopes to provide foundational back- ground for future advancements in collabora- tive dialogue management, particularly as the dialogue systems community continues to em- brace the potential of large language models. 1 Introduction Human collaboration through dialogue is a funda- mental aspect of our everyday lives, as we often engage in conversations to work together, solve problems, and achieve shared goals (Streeck et al., 2011). However, effective collaboration through dialogue is a complex process, as it requires the participants to take turns, negotiate meaning (Clark and Brennan, 1991), coordinate actions (Clark and Wilkes-Gibbs, 1986), and manage conflicts (Traum et al., 2008), all while maintaining a shared under- standing of the task at hand. These factors con- tribute to the complexity of building an automated dialogue system that can act as a collaborative part- ner to one or more humans. It has been a longstanding goal in dialogue sys- tems research to develop domain-specific systems, general-purpose frameworks, and algorithms to build automated agents that can act as collaborative partners to human users (Rich et al., 2001; Bohus and Rudnicky, 2009; Allen et al., 2002; Galescu et al., 2018). However, most approaches that pre- date the use of neural network models require some form of manual labor to extend their functionality to a new domain. Recently, the advent of deep learning based approaches ushered in a new era of data-driven methods for carrying out various tasks within a dialogue system, including natu- ral language understanding (Louvan and Magnini, 2020; Shah et al., 2019), dialogue management (Mrkši´c et al., 2016; Ren et al., 2018), and natural language generation (Wen et al., 2015; Santhanam and Shaikh, 2019). In fact, a long line of work from the mid-2010s has produced success stories in the realms of form-filling agents (e.g., used to carry out tasks such as booking a restaurant table on behalf of the user) and open-domain agents (also called chatbots, which engage in open-ended conversation with the user with no particular end-goal). Never- theless, compared to form-filling and open-domain agents, there has been a paucity in both theoretical advances and practical implementations that use neural-network based approaches to build agents for collaborative dialogue. In this survey, I first explore traditional dialogue management paradigms used for over three decades in developing automated agents for collaborative dialogue. Dialogue management paradigms are abstract computational models offering guidelines for processing inputs, guiding conversations, and maintaining context. Concrete data structures and algorithms translate these paradigms into function- ing systems. I provide a concise description of each paradigm, emphasizing its applications in collabo- rative contexts, in Section 4. The survey then narrows its focus to neural network-based approaches for collaborative dia- logue management. Since the mid-2010s, various arXiv:2307.09021v1 [cs.CL] 18 Jul 2023"
+        },
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\0cde7d29db5b3a3a8371c711177c375614cad40a7bc7a8b109296096a226a0cd.pdf",
+          "url": "https://arxiv.org/pdf/2307.09021",
+          "page": 23,
+          "target_title_found": true,
+          "author_or_alias_found": false,
+          "excerpt": "lifornia. Anjali Narayan-Chen, Colin Graber, Mayukh Das, Md Rakibul Islam, Soham Dan, Sriraam Natarajan, Janardhan Rao Doppa, Julia Hockenmaier, Martha Palmer, and Dan Roth. 2017. Towards Problem Solv- ing Agents that Communicate and Learn. In Proceed- ings of the First Workshop on Language Grounding for Robotics, pages 95–103, Vancouver, Canada. As- sociation for Computational Linguistics. Anjali Narayan-Chen, Prashant Jayannavar, and Ju- lia Hockenmaier. 2019. Collaborative Dialogue in Minecraft. In Proceedings of the 57th Annual Meet- ing of the Association for Computational Linguistics, pages 5405–5415, Florence, Italy. Association for Computational Linguistics. Flo rian Nothdurft, Stefan Ultes, and Wolfgang Minker. 2015a. Finding appropriate interaction strategies for proactive dialogue systems—an open quest. pages 73–80. Florian Nothdurft, Gregor Behnke, Pascal Bercher, Su- sanne Biundo, and Wolfgang Minker. 2015b. The interplay of user-centered dialog systems and AI plan- ning. ",
+          "page_text": "Shikib Mehri and Maxine Eskenazi. 2021. Schema- Guided Paradigm for Zero-Shot Dialog. In Proceed- ings of the 22nd Annual Meeting of the Special In- terest Group on Discourse and Dialogue, pages 499– 508, Singapore and Online. Association for Compu- tational Linguistics. Nikola Mrkši´c, Diarmuid O Séaghdha, Tsung-Hsien Wen, Blaise Thomson, and Steve Young. 2016. Neu- ral belief tracker: Data-driven dialogue state tracking. arXiv preprint arXiv:1606.03777. Karen L Myers, W Mabry Tyson, Michael J Wolverton, Peter A Jarvis, Thomas J Lee, and Marie desJardins. 2002. Passat: A user-centric planning framework. In Proceedings of the 3rd International NASA Workshop on Planning and Scheduling for Space, pages 1–10. AAAI Press Stanford, California. Anjali Narayan-Chen, Colin Graber, Mayukh Das, Md Rakibul Islam, Soham Dan, Sriraam Natarajan, Janardhan Rao Doppa, Julia Hockenmaier, Martha Palmer, and Dan Roth. 2017. Towards Problem Solv- ing Agents that Communicate and Learn. In Proceed- ings of the First Workshop on Language Grounding for Robotics, pages 95–103, Vancouver, Canada. As- sociation for Computational Linguistics. Anjali Narayan-Chen, Prashant Jayannavar, and Ju- lia Hockenmaier. 2019. Collaborative Dialogue in Minecraft. In Proceedings of the 57th Annual Meet- ing of the Association for Computational Linguistics, pages 5405–5415, Florence, Italy. Association for Computational Linguistics. Flo rian Nothdurft, Stefan Ultes, and Wolfgang Minker. 2015a. Finding appropriate interaction strategies for proactive dialogue systems—an open quest. pages 73–80. Florian Nothdurft, Gregor Behnke, Pascal Bercher, Su- sanne Biundo, and Wolfgang Minker. 2015b. The interplay of user-centered dialog systems and AI plan- ning. In Proceedings of the 16th Annual Meeting of the Special Interest Group on Discourse and Dia- logue, pages 344–353, Prague, Czech Republic. As- sociation for Computational Linguistics. Ioannis Papaioannou, Christian Dondrup, and Oliver Lemon. 2018. Human-robot interaction requires more than slot filling-multi-threaded dialogue for collaborative tasks and social conversation. In FAIM/ISCA Workshop on Artificial Intelligence for Multimodal Human Robot Interaction, pages 61–64. Sang-Min Park and Young-Gab Kim. 2023. Visual lan- guage navigation: A survey and open challenges. Artificial Intelligence Review, 56(1):365–427. Pub- lisher: Springer. Martha E Pollack. 1992. The uses of plans. Artificial Intelligence, 57(1):43–68. Publisher: Citeseer. David Premack and Guy Woodruff. 1978. Does the chimpanzee have a theory of mind? Behavioral and brain sciences, 1(4):515–526. Publisher: Cambridge University Press. Liang Qiu, Yizhou Zhao, Jinchao Li, Pan Lu, Baolin Peng, Jianfeng Gao, and Song-Chun Zhu. 2022a. Valuenet: A new dataset for human value driven dialogue system. In Proceedings of the AAAI Con- ference on Artificial Intelligence, volume 36, pages 11183–11191. Liang Qiu, Yizhou Zhao, Yuan Liang, Pan Lu, Weiyan Shi, Zhou Yu, and Song-Chun Zhu. 2022b. Towards Socially Intelligent Agents with Mental State Transi- tion and Human Value. In Proceedings of the 23rd Annual Meeting of the Special Interest Group on Dis- course and Dialogue, pages 146–158, Edinburgh, UK. Association for Computational Linguistics. Anand S. Rao and Michael P. Georgeff. 1991. Mod- eling rational agents within a bdi-architecture. In Proceedings of the Second International Conference on Principles of Knowledge Representation and Rea- soning, KR’91, page 473–484, San Francisco, CA, USA. Morgan Kaufmann Publishers Inc. Abhinav Rastogi, Xiaoxue Zang, Srinivas Sunkara, Raghav Gupta, and Pranav Khaitan. 2020. Towards Scalable Multi-Domain Conversational Agents: The Schema-Guided Dialogue Dataset. Proceedings of the AAAI Conference on Artificial Intelligence, 34(05):8689–8696. Number: 05. Liliang Ren, Kaige Xie, Lu Chen, and Kai Yu. 2018. To- wards universal dialogue state tracking. In Proceed- ings of the 2018 Conference on Empirical Methods in Natural Language Processing, pages 2780–2786, Brussels, Belgium. Association for Computational Linguistics. Charles Rich, Candace L. Sidner, and Neal Lesh. 2001. Collagen: Applying Collaborative Discourse The- ory to Human-Computer Interaction. AI Magazine, 22(4):15–15. Number: 4. Homero Roman Roman, Yonatan Bisk, Jesse Thomason, Asli Celikyilmaz, and Jianfeng Gao. 2020. RMM: A Recursive Mental Model for Dialog Navigation. ArXiv:2005.00728 [cs]. Abraham Sanders, Tomek Strzalkowski, Mei Si, Al- bert Chang, Deepanshu Dey, Jonas Braasch, and Dakuo Wang. 2022. Towards a Progression-Aware Autonomous Dialogue Agent. ArXiv:2205.03692 [cs]. Sashank Santhanam, Zhuo Cheng, Brodie Mather, Bon- nie Dorr, Archna Bhatia, Bryanna Hebenstreit, Alan Zemel, Adam Dalton, Tomek Strzalkowski, and Samira Shaikh. 2020. Learning to Plan and Real- ize Separately for Open-Ended Dialogue Systems. arXiv:2009.12506 [cs]. ArXiv: 2009.12506. Sashank Santhanam and Samira Shaikh. 2019. A sur- vey of natural language generation techniques with a focus on dialogue systems-past, present and future directions. arXiv preprint arXiv:1906.00500."
+        },
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\0cde7d29db5b3a3a8371c711177c375614cad40a7bc7a8b109296096a226a0cd.pdf",
+          "url": "https://arxiv.org/pdf/2307.09021",
+          "page": 24,
+          "target_title_found": false,
+          "author_or_alias_found": true,
+          "excerpt": ", Peter Bloem, Rianne Van Den Berg, Ivan Titov, and Max Welling. 2018. Modeling relational data with graph convolu- tional networks. In The Semantic Web: 15th Inter- national Conference, ESWC 2018, Heraklion, Crete, Greece, June 3–7, 2018, Proceedings 15, pages 593– 607. Springer. Shalom H Schwartz. 1992. Universals in the content and structure of values: Theoretical advances and empirical tests in 20 countries. In Advances in exper- imental social psychology, volume 25, pages 1–65. Elsevier. John R. Searle. 1969. Speech acts: An essay in the philosophy of language. Cambridge University Press, Cambridge. Iulian Serban, Alessandro Sordoni, Yoshua Bengio, Aaron Courville, and Joelle Pineau. 2016a. Building end-to-end dialogue systems using generative hierar- chical neural network models. In Proceedings of the AAAI conference on artificial intelligence, volume 30. Number: 1. Iulian Vlad Serban, Alessandro Sordoni, Ryan Lowe, Laurent Charlin, Joelle Pineau, Aaron C. Courville, and Yoshua B",
+          "page_text": "Michael Schlichtkrull, Thomas N Kipf, Peter Bloem, Rianne Van Den Berg, Ivan Titov, and Max Welling. 2018. Modeling relational data with graph convolu- tional networks. In The Semantic Web: 15th Inter- national Conference, ESWC 2018, Heraklion, Crete, Greece, June 3–7, 2018, Proceedings 15, pages 593– 607. Springer. Shalom H Schwartz. 1992. Universals in the content and structure of values: Theoretical advances and empirical tests in 20 countries. In Advances in exper- imental social psychology, volume 25, pages 1–65. Elsevier. John R. Searle. 1969. Speech acts: An essay in the philosophy of language. Cambridge University Press, Cambridge. Iulian Serban, Alessandro Sordoni, Yoshua Bengio, Aaron Courville, and Joelle Pineau. 2016a. Building end-to-end dialogue systems using generative hierar- chical neural network models. In Proceedings of the AAAI conference on artificial intelligence, volume 30. Number: 1. Iulian Vlad Serban, Alessandro Sordoni, Ryan Lowe, Laurent Charlin, Joelle Pineau, Aaron C. Courville, and Yoshua Bengio. 2016b. A hierarchical latent vari- able encoder-decoder model for generating dialogues. CoRR, abs/1605.06069. Darsh J Shah, Raghav Gupta, Amir A Fayazi, and Dilek Hakkani-Tur. 2019. Robust zero-shot cross-domain slot filling with example values. arXiv preprint arXiv:1906.06870. Zohreh Shams, Marina De Vos, Nir Oren, and Julian Padget. 2016. Normative practical reasoning via ar- gumentation and dialogue. In Proceedings of the Twenty-Fifth International Joint Conference on Artifi- cial Intelligence, IJCAI’16, page 1244–1250. AAAI Press. Zhengxiang Shi, Yue Feng, and Aldo Lipani. 2022. Learning to Execute Actions or Ask Clarification Questions. In Findings of the Association for Compu- tational Linguistics: NAACL 2022, pages 2060–2070, Seattle, United States. Association for Computational Linguistics. Seitaro Shinagawa, Koichiro Yoshino, Seyed Hossein Alavi, Kallirroi Georgila, David Traum, Sakriani Sakti, and Satoshi Nakamura. 2020. An Interac- tive Image Editing System Using an Uncertainty- Based Confirmation Strategy. IEEE Access, 8:98471– 98480. Conference Name: IEEE Access. Heung-Yeung Shum, Xiao-dong He, and Di Li. 2018. From Eliza to XiaoIce: challenges and opportunities with social chatbots. Frontiers of Information Tech- nology & Electronic Engineering, 19:10–26. Pub- lisher: Springer. Jürgen Streeck, Charles Goodwin, and Curtis LeBaron. 2011. Embodied interaction: Language and body in the material world. Cambridge University Press. Jan-Willem Strijbos. 2004. The effect of roles on computer-supported collaborative learning. Ilya Sutskever, Oriol Vinyals, and Quoc V Le. 2014. Sequence to sequence learning with neural networks. Advances in neural information processing systems, 27. David Traum. 2017. Computational Approaches to Dia- logue. In Weigand Edda, editor, The Routledge Hand- book of Language and Dialogue, 1 edition, pages 143–161. Routledge, New York, NY : Routledge, [2017] | Series: Routledge Handbooks in Linguistics. David Traum, Johan Bos, Robin Cooper, Staffan Lars- son, Ian Lewin, Colin Matheson, and Massimo Poe- sio. 1999. A model of dialogue moves and informa- tion state revision. David Traum, Stacy C. Marsella, Jonathan Gratch, Jina Lee, and Arno Hartholt. 2008. Multi-party, Multi- issue, Multi-strategy Negotiation for Multi-modal Virtual Agents. In Intelligent Virtual Agents, Lecture Notes in Computer Science, pages 117–130, Berlin, Heidelberg. Springer. Jack Urbanek, Angela Fan, Siddharth Karamcheti, Saachi Jain, Samuel Humeau, Emily Dinan, Tim Rocktäschel, Douwe Kiela, Arthur Szlam, and Jason Weston. 2019. Learning to speak and act in a fantasy text adventure game. In Proceedings of the 2019 con- ference on empirical methods in natural language processing and the 9th international joint conference on natural language processing (EMNLP-IJCNLP), pages 673–683, Hong Kong, China. Association for Computational Linguistics. Kurt VanLehn, Pamela W. Jordan, Carolyn P. Rosé, Du- misizwe Bhembe, Michael Böttner, Andy Gaydos, Maxim Makatchev, Umarani Pappuswamy, Michael Ringenberg, Antonio Roque, Stephanie Siler, and Ramesh Srivastava. 2002. The Architecture of Why2- Atlas: A Coach for Qualitative Physics Essay Writ- ing. In Intelligent Tutoring Systems, Lecture Notes in Computer Science, pages 158–167, Berlin, Heidel- berg. Springer. Narumol Vannaprathip, Peter Haddawy, Holger Schultheis, and Siriwan Suebnukarn. 2022. Intel- ligent Tutoring for Surgical Decision Making: a Planning-Based Approach. International Journal of Artificial Intelligence in Education, 32(2):350–381. Nicholas Thomas Walker, Stefan Ultes, and Pierre Lison. 2022. GraphWOZ: Dialogue Management with Con- versational Knowledge Graphs. ArXiv:2211.12852 [cs]. Xuewei Wang, Weiyan Shi, Richard Kim, Yoojung Oh, Sijia Yang, Jingwen Zhang, and Zhou Yu. 2019. Per- suasion for good: Towards a personalized persuasive dialogue system for social good. In Proceedings of the 57th annual meeting of the association for com- putational linguistics, pages 5635–5649, Florence, Italy. Association for Computational Linguistics."
+        }
+      ],
+      "review_note": "已恢复。第 1 页把 Ren et al. 2018 列作对话管理先前工作的例子，第 23 页书目对应目标。旧规则没有识别换行及作者年份。"
+    },
+    {
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "original_status": "citation_not_located",
+      "original_events": [
+        {
+          "step_id": "S100",
+          "timestamp": "2026-12-08T11:04:05.220171Z",
+          "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+          "citing_id": "doi:10.1109/tkde.2021.3126456",
+          "evidence_id": null,
+          "trigger": "citation_needs_body_text",
+          "action": "fetch",
+          "decision": "fetch https://arxiv.org/pdf/2203.14263",
+          "reason": "Full text required to locate and read the citation passage",
+          "result": {
+            "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\de859d7a77e8f1cd8e13a9cbc0fae71dc973d0a3a1646afd904d2a7afd0a4777.pdf",
+            "from_cache": false
+          },
+          "budget": {
+            "requests_used": 62,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S101",
+          "timestamp": "2026-12-08T11:04:05.317294Z",
+          "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+          "citing_id": "doi:10.1109/tkde.2021.3126456",
+          "evidence_id": null,
+          "trigger": "citation_not_found_in_this_version",
+          "action": "locate_citation",
+          "decision": "try_next_version",
+          "reason": "No target alias surfaced in this version; trying another public version",
+          "result": {
+            "page_count": 20,
+            "candidate_url": "https://arxiv.org/pdf/2203.14263"
+          },
+          "budget": {
+            "requests_used": 62,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S102",
+          "timestamp": "2026-12-08T11:04:06.455980Z",
+          "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+          "citing_id": "doi:10.1109/tkde.2021.3126456",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "not_pdf; searching for another open version",
+          "result": {
+            "candidate_url": "http://arxiv.org/abs/2203.14263",
+            "error_code": "not_pdf"
+          },
+          "budget": {
+            "requests_used": 66,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S103",
+          "timestamp": "2026-12-08T11:04:10.362759Z",
+          "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+          "citing_id": "doi:10.1109/tkde.2021.3126456",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "not_pdf; searching for another open version",
+          "result": {
+            "candidate_url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+            "error_code": "not_pdf"
+          },
+          "budget": {
+            "requests_used": 70,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S104",
+          "timestamp": "2026-12-08T11:04:10.362759Z",
+          "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+          "citing_id": "doi:10.1109/tkde.2021.3126456",
+          "evidence_id": null,
+          "trigger": "citation_unresolved",
+          "action": "stop_unknown",
+          "decision": "refuse_forced_classification",
+          "reason": "not_pdf",
+          "result": {
+            "candidate_urls": [
+              "https://arxiv.org/pdf/2203.14263",
+              "http://arxiv.org/abs/2203.14263",
+              "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+              "https://api.openalex.org/works/W3212604410",
+              "https://doi.org/10.1109/tkde.2021.3126456"
+            ],
+            "fetched_any": true,
+            "last_error": "not_pdf"
+          },
+          "budget": {},
+          "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+          "limitation": null
+        }
+      ],
+      "attempts": [],
+      "hits": [
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\de859d7a77e8f1cd8e13a9cbc0fae71dc973d0a3a1646afd904d2a7afd0a4777.pdf",
+          "url": "https://arxiv.org/pdf/2203.14263",
+          "page": 19,
+          "target_title_found": true,
+          "author_or_alias_found": false,
+          "excerpt": "ACM Conference on Recommender Sys- tems (RecSys 2017). ACM, 2017, pp. 297–305. [62] J. Wang, C. Sun, S. Li, X. Liu, L. Si, M. Zhang, and G. Zhou, “As- pect sentiment classiﬁcation towards question-answering with reinforced bidirectional attention network,” in 57th Annual Meet- ing of the Association for Computational Linguistics (ACL 2019). ACL, 2019, pp. 3548–3557. [63] M. Jiang, C. Li, J. Kong, Z. Teng, and D. Zhuang, “Cross- level reinforced attention network for person re-identiﬁcation,” Journal of Visual Communication and Image Representation, vol. 69, p. 102775, 2020. [64] T. Shen, T. Zhou, G. Long, J. Jiang, S. Pan, and C. Zhang, “DiSAN: Directional self-attention network for RNN/CNN-free language understanding,” in 32nd AAAI Conference on Artiﬁcial Intelligence (AAAI 2018). AAAI Press, 2018, pp. 5446–5455. [65] O. Arshad, I. Gallo, S. Nawaz, and A. Calefati, “Aiding intra-text representations with visual context for multimodal named entity recognition,” in 2019 International Co",
+          "page_text": "19 [57] R. J. Williams, “Simple statistical gradient-following algorithms for connectionist reinforcement learning,” Machine Learning, vol. 8, no. 3, pp. 229–256, 1992. [58] T. Shen, T. Zhou, G. Long, J. Jiang, S. Wang, and C. Zhang, “Rein- forced self-attention network: a hybrid of hard and soft attention for sequence modeling,” in 27th International Joint Conference on Artiﬁcial Intelligence (IJCAI 2018). IJCAI, 2018, pp. 4345–4352. [59] M. Malinowski, C. Doersch, A. Santoro, and P. Battaglia, “Learn- ing visual question answering by bootstrapping hard attention,” in 2018 European Conference on Computer Vision (ECCV 2018), 2018. [60] Y. Liu, W. Wang, Y. Hu, J. Hao, X. Chen, and Y. Gao, “Multi- agent game abstraction via graph attention neural network,” in 34th AAAI Conference on Artiﬁcial Intelligence (AAAI 2020), vol. 34, no. 05. AAAI Press, 2020, pp. 7211–7218. [61] S. Seo, J. Huang, H. Yang, and Y. Liu, “Interpretable convolutional neural networks with dual local and global attention for review rating prediction,” in 11th ACM Conference on Recommender Sys- tems (RecSys 2017). ACM, 2017, pp. 297–305. [62] J. Wang, C. Sun, S. Li, X. Liu, L. Si, M. Zhang, and G. Zhou, “As- pect sentiment classiﬁcation towards question-answering with reinforced bidirectional attention network,” in 57th Annual Meet- ing of the Association for Computational Linguistics (ACL 2019). ACL, 2019, pp. 3548–3557. [63] M. Jiang, C. Li, J. Kong, Z. Teng, and D. Zhuang, “Cross- level reinforced attention network for person re-identiﬁcation,” Journal of Visual Communication and Image Representation, vol. 69, p. 102775, 2020. [64] T. Shen, T. Zhou, G. Long, J. Jiang, S. Pan, and C. Zhang, “DiSAN: Directional self-attention network for RNN/CNN-free language understanding,” in 32nd AAAI Conference on Artiﬁcial Intelligence (AAAI 2018). AAAI Press, 2018, pp. 5446–5455. [65] O. Arshad, I. Gallo, S. Nawaz, and A. Calefati, “Aiding intra-text representations with visual context for multimodal named entity recognition,” in 2019 International Conference on Document Analysis and Recognition (ICDAR 2019). IEEE, 2019, pp. 337–342. [66] W. Wu, X. Sun, and H. Wang, “Question condensing networks for answer selection in community question answering,” in Proceed- ings of the 56th Annual Meeting of the Association for Computational Linguistics (ACL 2018). ACL, 2018, pp. 1746–1755. [67] O. Oktay, J. Schlemper, L. L. Folgoc, M. Lee, M. Heinrich, K. Misawa, K. Mori, S. McDonagh, N. Y. Hammerla, B. Kainz, B. Glocker, and D. Rueckert, “Attention U-Net: Learning where to look for the pancreas,” in 1st Medical Imaging with Deep Learning Conference (MIDL 2018), 2018. [68] R. Tan, J. Sun, B. Su, and G. Liu, “Extending the transformer with context and multi-dimensional mechanism for dialogue response generation,” in 8th International Conference on Natural Language Processing and Chinese Computing (NLPCC 2019), ser. LNCS, J. Tang, M.-Y. Kan, D. Zhao, S. Li, and H. Zan, Eds., vol. 11839. Springer, 2019, pp. 189–199. [69] L. Chen, B. Lv, C. Wang, S. Zhu, B. Tan, and K. Yu, “Schema- guided multi-domain dialogue state tracking with graph at- tention neural networks,” in 34th AAAI Conference on Artiﬁcial Intelligence (AAAI 2020), vol. 34, no. 05. AAAI Press, 2020, pp. 7521–7528. [70] H. Wang, G. Liu, A. Liu, Z. Li, and K. Zheng, “Dmran: A hier- archical ﬁne-grained attention-based network for recommenda- tion,” in 28th International Joint Conference on Artiﬁcial Intelligence (IJCAI 2019). [71] Z. Lin, M. Feng, C. N. d. Santos, M. Yu, B. Xiang, B. Zhou, and Y. Bengio, “A structured self-attentive sentence embedding,” in 5th International Conference on Learning Representations (ICLR 2017), 2017. [72] J. L. Ba, J. R. Kiros, and G. E. Hinton, “Layer normalization,” arXiv:1607.06450, 2016. [73] H. Zhao, J. Jia, and V. Koltun, “Exploring self-attention for image recognition,” in 2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2020), 2020, pp. 10 076–10 085. [74] H. Zhang, I. Goodfellow, D. Metaxas, and A. Odena, “Self- attention generative adversarial networks,” in 36th International Conference on Machine Learning (ICML 2019), ser. Proceedings of Machine Learning Research, K. Chaudhuri and R. Salakhutdinov, Eds., vol. 97. PMLR, 2019, pp. 7354–7363. [75] I. Goodfellow, J. Pouget-Abadie, M. Mirza, B. Xu, D. Warde- Farley, S. Ozair, A. Courville, and Y. Bengio, “Generative ad- versarial nets,” in 27th Annual Conference on Neural Information Processing Systems (NIPS 2014). Curran Associates, Inc., 2014, pp. 2672–2680. [76] A. Sinha and J. Dolz, “Multi-scale self-guided attention for med- ical image segmentation,” IEEE Journal of Biomedical and Health Informatics, vol. 25, no. 1, pp. 121–130, 2021. [77] J. Fajtl, H. S. Sokeh, V. Argyriou, D. Monekosso, and P. Re- magnino, “Summarizing videos with attention,” in 2018 Asian Conference on Computer Vision (ACCV 2018), ser. LNCS, vol. 11367. Springer, 2018, pp. 39–54. [78] J. Salazar, K. Kirchhoff, and Z. Huang, “Self-attention networks for connectionist temporal classiﬁcation in speech recognition,” in 2019 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2019). IEEE, 2019, pp. 7115–7119. [79] T. Afouras, J. S. Chung, A. Senior, O. Vinyals, and A. Zisserman, “Deep audio-visual speech recognition,” IEEE Transactions on Pattern Analysis and Machine Intelligence, pp. 1–1, 2018. [80] S. Zhang, Y. Tay, L. Yao, and A. Sun, “Next item recommendation with self-attention,” arXiv preprint arXiv:1808.06414, 2018. [81] G. Letarte, F. Paradis, P. Gigu`ere, and F. Laviolette, “Impor- tance of self-attention for sentiment analysis,” in 2018 Workshop BlackboxNLP: Analyzing and Interpreting Neural Networks for NLP (BlackboxNLP 2018). ACL, 2018, pp. 267–275. [82] A. Sankar, Y. Wu, L. Gou, W. Zhang, and H. Yang, “Dysat: Deep neural representation learning on dynamic graphs via self- attention networks,” in 13th International Conference on Web Search and Data Mining (WSDM 2020), 2020, pp. 519–527. [83] P. Veliˇckovi´c, G. Cucurull, A. Casanova, A. Romero, P. Li`o, and Y. Bengio, “Graph attention networks,” in 5th International Conference on Learning Representations (ICLR 2017), 2017. [84] S. Iida, R. Kimura, H. Cui, P.-H. Hung, T. Utsuro, and M. Nagata, “Attention over heads: A multi-hop attention for neural machine translation,” in 57th Annual Meeting of the Association for Com- putational Linguistics: Student Research Workshop (ACL-SRW 2019). ACL, 2019, pp. 217–222. [85] N. K. Tran and C. Niedere´ee, “Multihop attention networks for question answer matching,” in 41st ACM SIGIR International Con- ference on Research & Development in Information Retrieval (SIGIR 2018). ACM, 2018, pp. 325–334. [86] Y. Gong and S. R. Bowman, “Ruminating reader: Reasoning with gated multi-hop attention,” in 5th International Conference on Learning Representation (ICLR 2017), 2017. [87] S. Yoon, S. Byun, S. Dey, and K. Jung, “Speech emotion recogni- tion using multi-hop attention mechanism,” in 2019 IEEE Interna- tional Conference on Acoustics, Speech and Signal Processing (ICASSP 2019). IEEE, 2019, pp. 2822–2826. [88] Z. Yang, X. He, J. Gao, L. Deng, and A. Smola, “Stacked attention networks for image question answering,” in 2016 IEEE/CVF Con- ference on Computer Vision and Pattern Recognition (CVPR 2016), 2016, pp. 21–29. [89] Y. Wang, A. Sun, J. Han, Y. Liu, and X. Zhu, “Sentiment analysis by capsules,” in 2018 World Wide Web Conference (WWW 2018). ACM, 2018, p. 1165–1174. [90] S. Sabour, N. Frosst, and G. E. Hinton, “Dynamic routing be- tween capsules,” in 31st Annual Conference on Neural Information Processing Systems (NIPS 2017). Curran Associates, Inc., 2017, p. 3859–3869. [91] M. India, P. Safari, and J. Hernando, “Self multi-head attention for speaker recognition,” in Proceedings of the 20th Annual Conference of the International Speech Communication Association (Interspeech 2019). ISCA, 2019, pp. 2822–2826. [92] C. Wu, F. Wu, S. Ge, T. Qi, Y. Huang, and X. Xie, “Neural news recommendation with multi-head self-attention,” in 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP 2019). ACL, 2019, pp. 6389–6394. [93] Y. Wang, W. Chen, D. Pi, and L. Yue, “Adversarially regularized medication recommendation model with multi-hop memory net- work,” Knowledge and Information Systems, vol. 63, no. 1, pp. 125– 142, 2021. [94] M. Cornia, M. Stefanini, L. Baraldi, and R. Cucchiara, “Meshed- memory transformer for image captioning,” in 2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2020), 2020, pp. 10 578–10 587. [95] J. Chen, Y. Lu, Q. Yu, X. Luo, E. Adeli, Y. Wang, L. Lu, A. L. Yuille, and Y. Zhou, “TransUnet: Transformers make strong encoders for medical image segmentation,” arXiv preprint arXiv:2102.04306, 2021."
+        }
+      ],
+      "review_note": "已恢复书目定位。第 19 页 [69] 对应目标标题，标题中 schema-guided 及 attention 被断行。当前仅有书目位置，正文用途仍需顺着 [69] 核对。"
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "original_status": "budget_stopped",
+      "original_events": [
+        {
+          "step_id": "S109",
+          "timestamp": "2026-12-08T11:04:19.446304Z",
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.62762/tacs.2025.497935",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "not_pdf; searching for another open version",
+          "result": {
+            "candidate_url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+            "error_code": "not_pdf"
+          },
+          "budget": {
+            "requests_used": 75,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S110",
+          "timestamp": "2026-12-08T11:04:24.694311Z",
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.62762/tacs.2025.497935",
+          "evidence_id": null,
+          "trigger": "retrieval_failed",
+          "action": "fetch_alternate_version",
+          "decision": "try_alternate_public_version",
+          "reason": "network_error; searching for another open version",
+          "result": {
+            "candidate_url": "https://doi.org/10.62762/tacs.2025.497935",
+            "error_code": "network_error"
+          },
+          "budget": {
+            "requests_used": 79,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": null,
+          "limitation": null
+        },
+        {
+          "step_id": "S111",
+          "timestamp": "2026-12-08T11:04:24.694311Z",
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.62762/tacs.2025.497935",
+          "evidence_id": null,
+          "trigger": "budget_exhausted",
+          "action": "stop",
+          "decision": "budget_stopped",
+          "reason": "Elapsed-time budget exhausted",
+          "result": {
+            "stop": "budget_stopped",
+            "reason": "Elapsed-time budget exhausted"
+          },
+          "budget": {
+            "requests_used": 79,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": "budget_stopped",
+          "limitation": null
+        }
+      ],
+      "attempts": [
+        {
+          "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+          "result": "not_pdf"
+        }
+      ],
+      "hits": [],
+      "review_note": "旧运行先收到非 PDF 响应、再遇网络错误及总时限。补查同一公开下载地址仍收到非 PDF，不能据此说 ShadowGNN 未被引用。"
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2410.06011",
+      "original_status": "budget_stopped",
+      "original_events": [
+        {
+          "step_id": "S112",
+          "timestamp": "2026-12-08T11:04:24.694814Z",
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "arxiv:2410.06011",
+          "evidence_id": null,
+          "trigger": "budget_exhausted",
+          "action": "stop",
+          "decision": "budget_stopped",
+          "reason": "Elapsed-time budget exhausted",
+          "result": {
+            "stop": "budget_stopped",
+            "reason": "Elapsed-time budget exhausted"
+          },
+          "budget": {
+            "requests_used": 79,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": "budget_stopped",
+          "limitation": null
+        }
+      ],
+      "attempts": [
+        {
+          "url": "https://arxiv.org/pdf/2410.06011",
+          "result": "pdf_acquired"
+        }
+      ],
+      "hits": [
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e8e65dd873dae104cc177cd4bb9e02b4f1086dcbaec2fe560c78bf4f5e1680b9.pdf",
+          "url": "https://arxiv.org/pdf/2410.06011",
+          "page": 2,
+          "target_title_found": false,
+          "author_or_alias_found": true,
+          "excerpt": "2 Text-to-SQL Traditional Methods LSTM-based Methods TypeSQL, Seq2SQL, SQLNet, SyntaxSQLNe, IRNet, RAT-SQL, Bridge, SDSQL, SLSQL, IESQL, SEAD, SmBoP, DT-Fixup, RaSaP, GNN, ShadowGNN, SADGA, LGESQL, UnifiedSKG Transfromer-based Methods MIGA, IRNet, RAT-SQL, GraPPa, StruG, SCoRe, TaBERT, TAPAS, MATE, TableFormer, TAPEX, S²SQL, IST-SQL, IGSQL, GAZP, EditSQL Prompt Engineering Methods Zero-shot Prompting [19], [28]–[31],[32], [33], [34], [35], [29], [36], [37] Few-shot Prompting TRANX, SC-prompt, MCS-SQL, SQL- PaLM, ACT-SQL Chain of Thought [43]–[45], [54], [55] Task Training Mixture of Experts Models SQL-GEN Transformer-based Models CodeS, SQLova, RESDSQL Datasets Single-Domain Datasets ATIS, GeoQuery, Scholar, Advising Cross-Domain Datasets WikiSQL, Spider, KaggleDBQA, DuSQL, BIRD, BEAVER, CoSQL, CHASE Augmented-Datasets ADVETA, Spider-Gen, Spider-DK, Spider- SS&CG, Spider-SYN, Spider-SSP, Spider-Realistic, CSpider, TrustSQL, BigTable- 0.2k, SParC Fine-tuning Methods Parameter-efficient ",
+          "page_text": "2 Text-to-SQL Traditional Methods LSTM-based Methods TypeSQL, Seq2SQL, SQLNet, SyntaxSQLNe, IRNet, RAT-SQL, Bridge, SDSQL, SLSQL, IESQL, SEAD, SmBoP, DT-Fixup, RaSaP, GNN, ShadowGNN, SADGA, LGESQL, UnifiedSKG Transfromer-based Methods MIGA, IRNet, RAT-SQL, GraPPa, StruG, SCoRe, TaBERT, TAPAS, MATE, TableFormer, TAPEX, S²SQL, IST-SQL, IGSQL, GAZP, EditSQL Prompt Engineering Methods Zero-shot Prompting [19], [28]–[31],[32], [33], [34], [35], [29], [36], [37] Few-shot Prompting TRANX, SC-prompt, MCS-SQL, SQL- PaLM, ACT-SQL Chain of Thought [43]–[45], [54], [55] Task Training Mixture of Experts Models SQL-GEN Transformer-based Models CodeS, SQLova, RESDSQL Datasets Single-Domain Datasets ATIS, GeoQuery, Scholar, Advising Cross-Domain Datasets WikiSQL, Spider, KaggleDBQA, DuSQL, BIRD, BEAVER, CoSQL, CHASE Augmented-Datasets ADVETA, Spider-Gen, Spider-DK, Spider- SS&CG, Spider-SYN, Spider-SSP, Spider-Realistic, CSpider, TrustSQL, BigTable- 0.2k, SParC Fine-tuning Methods Parameter-efficient Fine- Tuning [46], [47], [48], [33], [49], [61], [62], [65], [66], [57], [58], [61] Full-Parameters Fine-tuning Knowledge-to-SQL, SGU-SQL, DIN- SQL, MAC-SQL Evaluation Metric Exact Matching Accuracy Execution Accuracy Valid Efficiency Score Test-suite Accuracy LLM Agent Methods MAC-SQL, Tool-SQL, SQLFixAgent, MAG-SQL, MAGIC, Distyl AI's Analytics Insight Engine , SuperSQL Fig. 2. The overview of the text-to-SQL metrics, datasets, and methods. specific text-to-SQL model with training strategies similar to LLMs, such as Transformers [21], [22] and mixture of experts [23]. • LLM Agent: (Training with multiple agents and exter- nal tools) They collaborate with multiple intelligences, dynamically generate and correct SQL queries, handle database matching issues, and improve query accuracy and execution through external tools [24], [25]. Meanwhile, we summarize the datasets and metrics for the large language model enhanced text-to-SQL generations. For datasets, we explore the characteristics of datasets in terms of data source scenarios, number of tables, SQL complexity, and number of conversation rounds by systematically combing single-domain, cross-domain, and augmented datasets, and analyze the challenges and limitations of these datasets in real- world applications. For metrics, we consider exact matching accuracy, execution accuracy, valid efficiency and test-suite accuracy in handling single-turn, multi-turn interactions. In the following, we first give the preliminaries in Section II, then introduce the metrics and datasets in Section III, third propose detailed descriptions of the method in Section IV, and give a conclusion and future work at the final. II. PRELIMINARIES The Text-to-SQL systems enable users to input questions directly in natural language, and the system will automatically generate corresponding SQL query statements. A. The Text-to-SQL problem Given a natural language question Q and a database S, The objective of Text-to-SQL tasks is to generate an accurate SQL query ˆY that retrieves the desired output from databases D. This can be conceptualized as a sequence-to-sequence [26] problem: • Input: – a Natural Language problem:Q = (q1, q2, . . . , qn), where qi represents the i-th token in the question. – A database schema:S = {T1, T2, . . . , Tm}, where Ti represents the i-th table in the database, and each table Ti includes columns Ci1, Ci2, . . . , Cip. • Output: – A SQL query: ˆY = (ˆy1, ˆy2, . . . , ˆyk), where ˆyi repre- sents the i-th token in the generated query. The task can be expressed as finding the most probable SQL query ˆY given a natural language question Q and a database schema S: ˆY = arg max Y P(Y | Q, S) B. Mythology To solve this problem, modern methodologies typically em- ploy deep learning models [27], particularly Encoder-Decoder (ED) architectures. Presented below is a high-level overview of the process: • Encoding: The encoder processes the input question Q and the schema S to create a contextual representation. This can be represented as: h = Encoder(Q, S)"
+        },
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e8e65dd873dae104cc177cd4bb9e02b4f1086dcbaec2fe560c78bf4f5e1680b9.pdf",
+          "url": "https://arxiv.org/pdf/2410.06011",
+          "page": 8,
+          "target_title_found": false,
+          "author_or_alias_found": true,
+          "excerpt": "id relation-aware RasaP [93] models. GNN [94] utilizes graph neural networks being employed for the purpose of schema representation for the pur- pose of improving schema linking. ShadowGNN [95] suggests using a graph projection neural network, which is a promising idea as it can boost schema referencing and text-to-SQL accuracy. SADGA [96] employs a structure-aware dual-graph structure that provides better schema alignment for Text-to- SQL tasks. LGESQL [97] uses graph representation learning for schema linking in Text-to-SQL query generation. Uni- fiedSKG [98] makes it possible to unify multitasking across structured knowledge grounding tasks including Text2SQL. These various frameworks and techniques represent signifi- cant advancements in the Text-to-SQL domain, particularly in addressing the challenges of schema linking, query parsing, and improving overall model efficiency. By incorporating methods such as schema dependency structures, graph neural networks, and semi-autoregressi",
+          "page_text": "8 sequential dependencies between natural language questions and SQL queries. Models such as use Bi-LSTM to learn the semantic representation of question-SQL pairs. While pre-trained models generally outperform these approaches, LSTM-based systems are still employed in some cases. These methods, especially LSTM and its variants, leveraged sequen- tial processing to capture context; however, they faced chal- lenges when dealing with long-range dependencies in complex queries. Traditional techniques work with LSTM [8] and Transformers [9], [65] by learning contextual representation from input natural language questions and database tables. Models like TypeSQL [66], Seq2SQL [67], SQLNet [68], and SyntaxSQLNet [69] use Bi-LSTM to learn the semantic representation of question-SQL pairs. Pretrained models yield better accuracy compared to these methods. LSTM-based systems, however, are still employed in certain case studies. For example, IRNet [70] and RAT-SQL [71] scheme are introduced that takes advantage of LSTM in their grammar decoder to yield abstract syntax trees. Although these LSTM-based methods helped in laying the foundation for text-to-SQL research, the limitations in scal- ability and the ability to generalize across different domains led researchers to explore more advanced architectures, such as Transformer models. b) Transformer-based Methods: A short while ago, works focused on Transformer-based models, complement- ing them with improved Text-to-SQL performance-oriented structures. These models introduced a new paradigm by em- ploying self-attention mechanisms, which allowed them to handle long-range dependencies more effectively than LSTM models. This shift in architecture significantly improved the models’ ability to generate accurate SQL queries, even for complex database schemas. Such settings can be observed. For instance, GraPPa [72] introduces grammar-augmented pretraining, which enriches schema understanding. GAP [73] focuses on contextual representations for tasks of semantic parsing. StruG [61] presented a new approach called structure objective for text-based table encoding, which emphasizes on the structure of tables. SCoRe [74] proposed schema- compound embedding for structured data tasks. TaBERT [75] was trained to jointly understand the semantics of tabular and textual data using internal pretraining, which resulted in a greater grasp of semantic parsing. TAPAS [76] pre- trains table-based fresh data for tabel data question answering task. MATE [77] entertains multi-view attention for table learning tasks. TableFormer [78] suggests a stable transform model for data table comprehension. TAPEX [79] utilizes table pretraining in terms of logic procedures. S2SQL [80] injects syntax into question-schema interactions to improve SQL code generation. IST-SQL [81] project interaction state in multi-turn SQL tasks. At this point, IGSQL [82] aids schema linking in intricate SQL queries. GAZP [83] is a neural approach to a changed zero-shot parsing designed for table question answering. EditSQL [84] assembles an editor- like generation method for SQL query formulation. These Transformer-based models introduced innovative techniques such as attention mechanisms and pretraining, which greatly enhanced their performance, particularly in schema linking and complex query generation tasks. These difficulties illustrate various endeavors to improve text-to-SQL performance, where the major three areas are schema linking, propagation of errors, and pre-trained language models-based query generation. TRANX [85] is an artificial intelligence system designed to decipher the syntax and the semantics of the loaded text data. Within the foundation of TRANX, there is a neural abstract syntax parser that is fundamentally the transfer of the natural language into the internal representation. Such as it is in the case here, this is the deep learning practice, where the model is working first by dividing the text into smaller portions and then figuring out the relationships between the individual components. It exploits in-context learning as well by feeding the model its own examples that are in fact frequent in the context it has been introduced to. Notably, the system of architecture has multiple prompt design strategies for improving its performance, one of these strategies is by selecting the examples, which are the most relevant to the input query, and adding extra information on the schema during the task execution. A number of frameworks and techniques have been outlined in the present day which serve the purpose of improving this sphere. Bridge [86] links and integrates textual and tabular data to provide schema linking with greater efficiency. SDSQL [87]improves schema depen- dency in Text-to-SQL tasks by leveraging schema dependency structures. SLSQL [88] discusses different techniques used for schema linking in Text-to-SQL models. IESQL [89] increases the efficiency of mention extraction and schema grounding in Text-to-SQL tasks. SEAD [90] is an end-to-end Text- to-SQL generation method that employs more sophisticated schema linking and is the end-to-end method. SmBoP [91] proposes a bottom-up, non-autoregressive method that tackles Text-to-SQL parsing through sequence-dependent probabilistic grammars DT-Fixup [92] fine-tunes Transformer small-based models to enhance their capability for small datasets in Text- to-SQL tasks. Relation parsing in SQL is achieved through semi-autoregressive parsing with hybrid relation-aware RasaP [93] models. GNN [94] utilizes graph neural networks being employed for the purpose of schema representation for the pur- pose of improving schema linking. ShadowGNN [95] suggests using a graph projection neural network, which is a promising idea as it can boost schema referencing and text-to-SQL accuracy. SADGA [96] employs a structure-aware dual-graph structure that provides better schema alignment for Text-to- SQL tasks. LGESQL [97] uses graph representation learning for schema linking in Text-to-SQL query generation. Uni- fiedSKG [98] makes it possible to unify multitasking across structured knowledge grounding tasks including Text2SQL. These various frameworks and techniques represent signifi- cant advancements in the Text-to-SQL domain, particularly in addressing the challenges of schema linking, query parsing, and improving overall model efficiency. By incorporating methods such as schema dependency structures, graph neural networks, and semi-autoregressive parsing, modern Text-to- SQL models are better equipped to handle complex databases and intricate SQL queries. As Text-to-SQL models continue to evolve, the combination of robust schema linking mechanisms, powerful pre-trained models, and advanced parsing techniques"
+        },
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e8e65dd873dae104cc177cd4bb9e02b4f1086dcbaec2fe560c78bf4f5e1680b9.pdf",
+          "url": "https://arxiv.org/pdf/2410.06011",
+          "page": 17,
+          "target_title_found": true,
+          "author_or_alias_found": true,
+          "excerpt": "with graph neural networks for text-to-sql parsing,” 2019. [Online]. Available: https://arxiv.org/abs/1905.06241 [95] Z. Chen, L. Chen, Y. Zhao, R. Cao, Z. Xu, S. Zhu, and K. Yu, “Shadowgnn: Graph projection neural network for text-to-sql parser,” 2021. [Online]. Available: https://arxiv.org/abs/2104.04689 [96] R. Cai, J. Yuan, B. Xu, and Z. Hao, “Sadga: Structure-aware dual graph aggregation network for text-to-sql,” 2022. [Online]. Available: https://arxiv.org/abs/2111.00653 [97] R. Cao, L. Chen, Z. Chen, Y. Zhao, S. Zhu, and K. Yu, “LGESQL: Line graph enhanced text-to-SQL model with mixed local and non-local relations,” in Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers), C. Zong, F. Xia, W. Li, and R. Navigli, Eds. Online: Association for Computational Linguistics, Aug. 2021, pp. 2541–2555. [Online]. Available: https://aclanthology.org/2021.acl-l",
+          "page_text": "17 pre-training for table semantic parsing,” 2021. [Online]. Available: https://arxiv.org/abs/2009.13845 [73] P. Shi, P. Ng, Z. Wang, H. Zhu, A. H. Li, J. Wang, C. N. dos Santos, and B. Xiang, “Learning contextual representations for semantic parsing with generation-augmented pre-training,” 2020. [Online]. Available: https://arxiv.org/abs/2012.10309 [74] T. Yu, R. Zhang, A. Polozov, C. Meek, and A. Awadallah, “Score: Pre- training for context representation in conversational semantic parsing,” in ICLR, May 2021. [75] P. Yin, G. Neubig, W. tau Yih, and S. Riedel, “Tabert: Pretraining for joint understanding of textual and tabular data,” 2020. [Online]. Available: https://arxiv.org/abs/2005.08314 [76] J. Herzig, P. K. Nowak, T. M¨uller, F. Piccinno, and J. Eisenschlos, “Tapas: Weakly supervised table parsing via pre-training,” in Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics. Association for Computational Linguistics, 2020. [Online]. Available: http://dx.doi.org/10.18653/v1/ 2020.acl-main.398 [77] J. M. Eisenschlos, M. Gor, T. M¨uller, and W. W. Cohen, “Mate: Multi-view attention for table transformer efficiency,” 2021. [Online]. Available: https://arxiv.org/abs/2109.04312 [78] J. Yang, A. Gupta, S. Upadhyay, L. He, R. Goel, and S. Paul, “Tableformer: Robust transformer modeling for table-text encoding,” 2022. [Online]. Available: https://arxiv.org/abs/2203.00274 [79] Q. Liu, B. Chen, J. Guo, M. Ziyadi, Z. Lin, W. Chen, and J.-G. Lou, “Tapex: Table pre-training via learning a neural sql executor,” 2022. [Online]. Available: https://arxiv.org/abs/2107.07653 [80] B. Hui, R. Geng, L. Wang, B. Qin, B. Li, J. Sun, and Y. Li, “S2sql: Injecting syntax to question-schema interaction graph encoder for text-to-sql parsers,” 2022. [Online]. Available: https://arxiv.org/abs/2203.06958 [81] R.-Z. Wang, Z.-H. Ling, J.-B. Zhou, and Y. Hu, “Tracking interaction states for multi-turn text-to-sql semantic parsing,” 2020. [Online]. Available: https://arxiv.org/abs/2012.04995 [82] Y. Cai and X. Wan, “IGSQL: Database schema interaction graph based neural model for context-dependent text-to-SQL generation,” in Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), B. Webber, T. Cohn, Y. He, and Y. Liu, Eds. Online: Association for Computational Linguistics, Nov. 2020, pp. 6903–6912. [Online]. Available: https: //aclanthology.org/2020.emnlp-main.560 [83] V. Zhong, M. Lewis, S. I. Wang, and L. Zettlemoyer, “Grounded adaptation for zero-shot executable semantic parsing,” in Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), B. Webber, T. Cohn, Y. He, and Y. Liu, Eds. Online: Association for Computational Linguistics, Nov. 2020, pp. 6869–6882. [Online]. Available: https://aclanthology.org/2020. emnlp-main.558 [84] R. Zhang, T. Yu, H. Y. Er, S. Shim, E. Xue, X. V. Lin, T. Shi, C. Xiong, R. Socher, and D. Radev, “Editing-based sql query generation for cross-domain context-dependent questions,” 2019. [Online]. Available: https://arxiv.org/abs/1909.00786 [85] L. Nan, Y. Zhao, W. Zou, N. Ri, J. Tae, E. Zhang, A. Cohan, and D. R. Radev, “Enhancing few-shot text-to-sql capabilities of large language models: A study on prompt design strategies,” vol. abs/2305.12586, 2023. [Online]. Available: https://api.semanticscholar.org/CorpusID: 258833511 [86] X. V. Lin, R. Socher, and C. Xiong, “Bridging textual and tabular data for cross-domain text-to-sql semantic parsing,” 2020. [Online]. Available: https://arxiv.org/abs/2012.12627 [87] B. Hui, X. Shi, R. Geng, B. Li, Y. Li, J. Sun, and X. Zhu, “Improving text-to-sql with schema dependency learning,” 2021. [Online]. Available: https://arxiv.org/abs/2103.04399 [88] W. Lei, W. Wang, Z. Ma, T. Gan, W. Lu, M.-Y. Kan, and T.-S. Chua, “Re-examining the role of schema linking in text- to-SQL,” in Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), B. Webber, T. Cohn, Y. He, and Y. Liu, Eds. Online: Association for Computational Linguistics, Nov. 2020, pp. 6943–6954. [Online]. Available: https://aclanthology.org/2020.emnlp-main.564 [89] J. Ma, Z. Yan, S. Pang, Y. Zhang, and J. Shen, “Mention extraction and linking for SQL query generation,” in Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), B. Webber, T. Cohn, Y. He, and Y. Liu, Eds. Online: Association for Computational Linguistics, Nov. 2020, pp. 6936–6942. [Online]. Available: https://aclanthology.org/2020.emnlp-main.563 [90] K. Xu, Y. Wang, Y. Wang, Z. Wen, and Y. Dong, “Sead: End-to-end text-to-sql generation with schema-aware denoising,” 2023. [Online]. Available: https://arxiv.org/abs/2105.07911 [91] O. Rubin and J. Berant, “SmBoP: Semi-autoregressive bottom-up semantic parsing,” in Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, K. Toutanova, A. Rumshisky, L. Zettlemoyer, D. Hakkani-Tur, I. Beltagy, S. Bethard, R. Cotterell, T. Chakraborty, and Y. Zhou, Eds. Online: Association for Computational Linguistics, Jun. 2021, pp. 311–324. [Online]. Available: https://aclanthology.org/2021.naacl-main.29 [92] P. Xu, D. Kumar, W. Yang, W. Zi, K. Tang, C. Huang, J. C. K. Cheung, S. J. D. Prince, and Y. Cao, “Optimizing deeper transformers on small datasets,” 2021. [Online]. Available: https://arxiv.org/abs/2012.15355 [93] J. Huang, Y. Wang, Y. Wang, Y. Dong, and Y. Xiao, “Relation aware semi-autoregressive semantic parsing for nl2sql,” 2021. [Online]. Available: https://arxiv.org/abs/2108.00804 [94] B. Bogin, M. Gardner, and J. Berant, “Representing schema structure with graph neural networks for text-to-sql parsing,” 2019. [Online]. Available: https://arxiv.org/abs/1905.06241 [95] Z. Chen, L. Chen, Y. Zhao, R. Cao, Z. Xu, S. Zhu, and K. Yu, “Shadowgnn: Graph projection neural network for text-to-sql parser,” 2021. [Online]. Available: https://arxiv.org/abs/2104.04689 [96] R. Cai, J. Yuan, B. Xu, and Z. Hao, “Sadga: Structure-aware dual graph aggregation network for text-to-sql,” 2022. [Online]. Available: https://arxiv.org/abs/2111.00653 [97] R. Cao, L. Chen, Z. Chen, Y. Zhao, S. Zhu, and K. Yu, “LGESQL: Line graph enhanced text-to-SQL model with mixed local and non-local relations,” in Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers), C. Zong, F. Xia, W. Li, and R. Navigli, Eds. Online: Association for Computational Linguistics, Aug. 2021, pp. 2541–2555. [Online]. Available: https://aclanthology.org/2021.acl-long.198 [98] T. Xie, C. H. Wu, P. Shi, R. Zhong, T. Scholak, M. Yasunaga, C.-S. Wu, M. Zhong, P. Yin, S. I. Wang, V. Zhong, B. Wang, C. Li, C. Boyle, A. Ni, Z. Yao, D. Radev, C. Xiong, L. Kong, R. Zhang, N. A. Smith, L. Zettlemoyer, and T. Yu, “Unifiedskg: Unifying and multi-tasking structured knowledge grounding with text-to-text language models,” 2022. [Online]. Available: https://arxiv.org/abs/2201.05966 [99] W. Huang, X. Zheng, X. Ma, H. Qin, C. Lv, H. Chen, J. Luo, X. Qi, X. Liu, and M. Magno, “An empirical study of llama3 quantization: From llms to mllms,” 2024. [Online]. Available: https://arxiv.org/abs/2404.14047 [100] F. Huang, Z. Yang, J. Jiang, Y. Bei, Y. Zhang, and H. Chen, “Large language model interaction simulator for cold-start item recommendation,” 2024. [Online]. Available: https://arxiv.org/abs/ 2402.09176 [101] S. Xue, C. Jiang, W. Shi, F. Cheng, K. Chen, H. Yang, Z. Zhang, J. He, H. Zhang, G. Wei, W. Zhao, F. Zhou, D. Qi, H. Yi, S. Liu, and F. Chen, “Db-gpt: Empowering database interactions with private large language models,” 2024. [Online]. Available: https://arxiv.org/abs/2312.17449 [102] F. Xu, Z. Wu, Q. Sun, S. Ren, F. Yuan, S. Yuan, Q. Lin, Y. Qiao, and J. Liu, “Symbol-llm: Towards foundational symbol- centric interface for large language models,” 2024. [Online]. Available: https://arxiv.org/abs/2311.09278 [103] S. Chang and E. Fosler-Lussier, “How to prompt llms for text-to-sql: A study in zero-shot, single-domain, and cross-domain settings,” 2023. [Online]. Available: https://arxiv.org/abs/2305.11853 [104] H. Zhang, R. Cao, L. Chen, H. Xu, and K. Yu, “Act-sql: In-context learning for text-to-sql with automatically-generated chain-of-thought,” 2023. [Online]. Available: https://arxiv.org/abs/2310.17342 [105] C. Hu, J. Fu, C. Du, S. Luo, J. Zhao, and H. Zhao, “Chatdb: Augmenting llms with databases as their symbolic memory,” 2023. [Online]. Available: https://arxiv.org/abs/2306.03901 [106] X. Liu and Z. Tan, “Divide and prompt: Chain of thought prompting for text-to-sql,” 2023. [Online]. Available: https://arxiv.org/abs/2304.11556 [107] X. Dong, C. Zhang, Y. Ge, Y. Mao, Y. Gao, lu Chen, J. Lin, and D. Lou, “C3: Zero-shot text-to-sql with chatgpt,” 2023. [Online]. Available: https://arxiv.org/abs/2307.07306 [108] Z. Li, S. Fan, Y. Gu, X. Li, Z. Duan, B. Dong, N. Liu, and J. Wang, “Flexkbqa: A flexible llm-powered framework for few-shot knowledge base question answering,” 2024. [Online]. Available: https://arxiv.org/abs/2308.12060 [109] Z. Gu, J. Fan, N. Tang, L. Cao, B. Jia, S. Madden, and X. Du, “Few-shot text-to-sql translation using structure and content prompt"
+        }
+      ],
+      "review_note": "已恢复。第 8 页以 promising idea 描述 ShadowGNN 图投影方案，第 17 页 [95] 为目标。可保留为综述作者的正面描述，不能写成该综述实际采用并提升了性能。"
+    },
+    {
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1038/s42256-023-00729-y",
+      "original_status": "budget_stopped",
+      "original_events": [
+        {
+          "step_id": "S113",
+          "timestamp": "2026-12-08T11:04:24.694814Z",
+          "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+          "citing_id": "doi:10.1038/s42256-023-00729-y",
+          "evidence_id": null,
+          "trigger": "budget_exhausted",
+          "action": "stop",
+          "decision": "budget_stopped",
+          "reason": "Elapsed-time budget exhausted",
+          "result": {
+            "stop": "budget_stopped",
+            "reason": "Elapsed-time budget exhausted"
+          },
+          "budget": {
+            "requests_used": 79,
+            "cache_hits": 4,
+            "max_followup_rounds": 2
+          },
+          "stop_reason": "budget_stopped",
+          "limitation": null
+        }
+      ],
+      "attempts": [
+        {
+          "url": "https://arxiv.org/pdf/2210.03050",
+          "result": "pdf_acquired"
+        }
+      ],
+      "hits": [
+        {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\dda90bbf0e6a00ecc4bec1b8af390841743fcbd51f52eb344f20303b64c9c9bd.pdf",
+          "url": "https://arxiv.org/pdf/2210.03050",
+          "page": 59,
+          "target_title_found": true,
+          "author_or_alias_found": true,
+          "excerpt": ", Y.-C. and Bansal, M. (2018). Fast abstractive summarization with reinforce-selected sentence rewriting. In Proceedings of ACL 2018. Chen, Z., Chen, L., Zhao, Y., et al. (2021b). ShadowGNN: Graph projection neural network for text-to-SQL parser. In Proceedings of NAACL 2021. Cheng, H., Liu, X., Pereira, L., et al. (2021). Posterior diﬀerential regularization with f- divergence for improving model robustness. In Proceedings of NAACL 2021. Cheng, Y., Bapna, A., Firat, O., et al. (2022). Multilingual mix: Example interpolation im- proves multilingual neural machine translation. In Proceedings of ACL 2022. Chiang, D. and Cholak, P. (2022). Overcoming a theoretical limitation of self-attention. In Proceedings of ACL 2022. Choudhary, C. (2021). Improving the performance of UDify with linguistic typology knowledge. In Proceedings of the Third Workshop on Computational Typology and Multilingual NLP. Chowdhery, A., Narang, S., Devlin, J., et al. (2022). Palm: Scaling language modeling with pat",
+          "page_text": "Chaudhary, A., Zhou, C., Levin, L., et al. (2018). Adapting word embeddings to new languages with morphological and phonological subword representations. In Proceedings of EMNLP 2018. Chen, J. and Durrett, G. (2021). Robust question answering through sub-part alignment. In Proceedings of NAACL 2021. Chen, J., Shen, D., Chen, W., and Yang, D. (2021a). HiddenCut: Simple data augmentation for natural language understanding with better generalizability. In Proceedings of ACL-IJCNLP 2021. Chen, J. and Yang, D. (2021). Structure-aware abstractive conversation summarization via discourse and action graphs. In Proceedings of NAACL 2021. Chen, Q., Zhu, X., Ling, Z.-H., et al. (2017). Recurrent neural network-based sentence encoder with gated attention for natural language inference. In Proceedings of the 2nd Workshop on Evaluating Vector Space Representations for NLP. Chen, W., Su, Y., Yan, X., and Wang, W. Y. (2020a). KGPT: Knowledge-grounded pre- training for data-to-text generation. In Proceedings of EMNLP 2020. Chen, X., Ghoshal, A., Mehdad, Y., et al. (2020b). Low-resource domain adaptation for com- positional task-oriented semantic parsing. In Proceedings of EMNLP 2020. Chen, Y., Chen, T., Ebner, S., et al. (2020c). Reading the manual: Event extraction as deﬁnition comprehension. In Proceedings of the Fourth Workshop on Structured Prediction for NLP. Chen, Y., Liu, P., Zhong, M., et al. (2020d). CDEvalSumm: An empirical study of cross-dataset evaluation for neural summarization systems. In Findings of EMNLP 2020. Chen, Y.-C. and Bansal, M. (2018). Fast abstractive summarization with reinforce-selected sentence rewriting. In Proceedings of ACL 2018. Chen, Z., Chen, L., Zhao, Y., et al. (2021b). ShadowGNN: Graph projection neural network for text-to-SQL parser. In Proceedings of NAACL 2021. Cheng, H., Liu, X., Pereira, L., et al. (2021). Posterior diﬀerential regularization with f- divergence for improving model robustness. In Proceedings of NAACL 2021. Cheng, Y., Bapna, A., Firat, O., et al. (2022). Multilingual mix: Example interpolation im- proves multilingual neural machine translation. In Proceedings of ACL 2022. Chiang, D. and Cholak, P. (2022). Overcoming a theoretical limitation of self-attention. In Proceedings of ACL 2022. Choudhary, C. (2021). Improving the performance of UDify with linguistic typology knowledge. In Proceedings of the Third Workshop on Computational Typology and Multilingual NLP. Chowdhery, A., Narang, S., Devlin, J., et al. (2022). Palm: Scaling language modeling with pathways. CoRR. Chowdhury, S. A., Mubarak, H., Abdelali, A., et al. (2020). A multi-platform Arabic news comment dataset for oﬀensive language detection. In Proceedings of LREC 2020. 59"
+        }
+      ],
+      "review_note": "已恢复书目定位。旧运行在尝试下载前已耗尽时长。新取得 arXiv 版本，在第 59 页找到目标论文条目；正文用途暂未判定。"
+    }
+  ],
+  "request_events": [
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://mdpi-res.com/d_attachment/bdcc/bdcc-10-00258/article_deploy/bdcc-10-00258.pdf",
+      "timestamp": "2026-12-08T13:52:00.424070Z",
+      "attempt": 1,
+      "request_count": 1
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://mdpi-res.com/d_attachment/bdcc/bdcc-10-00258/article_deploy/bdcc-10-00258.pdf",
+      "timestamp": "2026-12-08T13:52:01.429067Z",
+      "status_code": 404,
+      "attempt": 1,
+      "elapsed_seconds": 1.0149999999557622
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://www.mdpi.com/2504-2289/10/8/258/pdf",
+      "timestamp": "2026-12-08T13:52:01.429067Z",
+      "attempt": 1,
+      "request_count": 2
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://www.mdpi.com/2504-2289/10/8/258/pdf",
+      "timestamp": "2026-12-08T13:52:02.445581Z",
+      "status_code": 403,
+      "attempt": 1,
+      "elapsed_seconds": 1.0160000000032596
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+      "timestamp": "2026-12-08T13:52:02.445581Z",
+      "attempt": 1,
+      "request_count": 3
+    },
+    {
+      "event": "request_failed",
+      "method": "GET",
+      "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+      "timestamp": "2026-12-08T13:52:15.183658Z",
+      "error_type": "ConnectError",
+      "attempt": 1,
+      "elapsed_seconds": 12.73399999999674
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+      "timestamp": "2026-12-08T13:52:16.941945Z",
+      "attempt": 1,
+      "request_count": 4
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+      "timestamp": "2026-12-08T13:52:19.579281Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 2.6410000000032596
+    },
+    {
+      "event": "response_not_pdf",
+      "method": "GET",
+      "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+      "timestamp": "2026-12-08T13:52:19.579281Z",
+      "first_bytes": "3c21444f43545950452068746d6c3e0a3c68746d6c206c616e673d22656e223e"
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://arxiv.org/pdf/2410.06011",
+      "timestamp": "2026-12-08T13:52:19.580285Z",
+      "attempt": 1,
+      "request_count": 5
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://arxiv.org/pdf/2410.06011",
+      "timestamp": "2026-12-08T13:52:20.415620Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.8440000000409782
+    },
+    {
+      "event": "cache_write",
+      "method": "GET",
+      "url": "https://arxiv.org/pdf/2410.06011",
+      "timestamp": "2026-12-08T13:52:20.431693Z",
+      "cache_key": "e8e65dd873dae104cc177cd4bb9e02b4f1086dcbaec2fe560c78bf4f5e1680b9",
+      "byte_length": 514312
+    },
+    {
+      "event": "request",
+      "method": "GET",
+      "url": "https://arxiv.org/pdf/2210.03050",
+      "timestamp": "2026-12-08T13:52:20.706018Z",
+      "attempt": 1,
+      "request_count": 6
+    },
+    {
+      "event": "response",
+      "method": "GET",
+      "url": "https://arxiv.org/pdf/2210.03050",
+      "timestamp": "2026-12-08T13:52:21.510039Z",
+      "status_code": 200,
+      "attempt": 1,
+      "elapsed_seconds": 0.8130000000237487
+    },
+    {
+      "event": "cache_write",
+      "method": "GET",
+      "url": "https://arxiv.org/pdf/2210.03050",
+      "timestamp": "2026-12-08T13:52:21.514539Z",
+      "cache_key": "dda90bbf0e6a00ecc4bec1b8af390841743fcbd51f52eb344f20303b64c9c9bd",
+      "byte_length": 2586015
+    }
+  ],
+  "purpose": "AI-assisted source recovery; original B judgments retained"
+}

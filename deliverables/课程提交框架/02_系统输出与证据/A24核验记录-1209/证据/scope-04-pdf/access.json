@@ -1,0 +1,18 @@
+{
+  "key": "scope-04-pdf",
+  "url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+  "cases": [
+    "publication_scope-04"
+  ],
+  "kind": "pdf",
+  "requested_at": "2026-12-06T22:51:22.781868+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+  "content_type": "application/pdf",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/scope-04-pdf/response.pdf",
+  "sha256": "51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6",
+  "bytes": 918271,
+  "is_pdf": true,
+  "accessed_at": "2026-12-06T22:51:25.193934+08:00"
+}

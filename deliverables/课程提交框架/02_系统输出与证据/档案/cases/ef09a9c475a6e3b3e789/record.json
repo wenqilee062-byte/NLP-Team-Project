@@ -1,0 +1,179 @@
+{
+  "id": "ef09a9c475a6e3b3e789",
+  "original": {
+    "evidence_id": null,
+    "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+    "citing_id": "doi:10.1038/s42256-023-00729-y",
+    "source_paper_id": "doi:10.1038/s42256-023-00729-y",
+    "source_run_id": "20261206-enriched",
+    "check_status": "budget_stopped",
+    "relation_verified": null,
+    "labels": null,
+    "unknown_reason": "Stopped by the retrieval budget before completing the check",
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": null,
+    "context_summary": null,
+    "position": {
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "note": null
+    },
+    "version": null,
+    "check_scope": null,
+    "source_url": null,
+    "citer_identity": {
+      "author_names": [
+        "Dieuwke Hupkes",
+        "Mario Giulianelli",
+        "Verna Dankers",
+        "Mikel Artetxe",
+        "Yanai Elazar",
+        "Tiago Pimentel",
+        "Christos Christodoulopoulos",
+        "Karim Lasri",
+        "Naomi Saphra",
+        "Arabella Sinclair",
+        "Dennis Ulmer",
+        "Florian Schottmann",
+        "Khuyagbaatar Batsuren",
+        "Kaiser Sun",
+        "Koustuv Sinha",
+        "Leila Khalatbari",
+        "Maria Ryskina",
+        "Rita Frieske",
+        "Ryan Cotterell",
+        "Zhijing Jin"
+      ],
+      "institutions": [
+        "University of Amsterdam",
+        "University of Edinburgh",
+        "University of Washington",
+        "Allen Institute for Artificial Intelligence",
+        "University of Cambridge",
+        "Amazon (United Kingdom)",
+        "École Normale Supérieure - PSL",
+        "Harvard University",
+        "University of Aberdeen",
+        "University of Copenhagen",
+        "IT University of Copenhagen",
+        "ETH Zurich",
+        "National University of Mongolia",
+        "Hong Kong University of Science and Technology",
+        "Massachusetts Institute of Technology",
+        "Max Planck Institute for Intelligent Systems"
+      ],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": null
+  },
+  "steps": [
+    {
+      "step_id": "S113",
+      "timestamp": "2026-12-08T11:04:24.694814Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1038/s42256-023-00729-y",
+      "evidence_id": null,
+      "trigger": "budget_exhausted",
+      "action": "stop",
+      "decision": "budget_stopped",
+      "reason": "Elapsed-time budget exhausted",
+      "result": {
+        "stop": "budget_stopped",
+        "reason": "Elapsed-time budget exhausted"
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": "budget_stopped",
+      "limitation": null
+    }
+  ],
+  "ai_review": "已恢复书目定位。旧运行在尝试下载前已耗尽时长。新取得 arXiv 版本，在第 59 页找到目标论文条目；正文用途暂未判定。",
+  "followup": {
+    "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+    "citing_id": "doi:10.1038/s42256-023-00729-y",
+    "original_status": "budget_stopped",
+    "original_events": [
+      {
+        "step_id": "S113",
+        "timestamp": "2026-12-08T11:04:24.694814Z",
+        "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+        "citing_id": "doi:10.1038/s42256-023-00729-y",
+        "evidence_id": null,
+        "trigger": "budget_exhausted",
+        "action": "stop",
+        "decision": "budget_stopped",
+        "reason": "Elapsed-time budget exhausted",
+        "result": {
+          "stop": "budget_stopped",
+          "reason": "Elapsed-time budget exhausted"
+        },
+        "budget": {
+          "requests_used": 79,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": "budget_stopped",
+        "limitation": null
+      }
+    ],
+    "attempts": [
+      {
+        "url": "https://arxiv.org/pdf/2210.03050",
+        "result": "pdf_acquired"
+      }
+    ],
+    "hits": [
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\dda90bbf0e6a00ecc4bec1b8af390841743fcbd51f52eb344f20303b64c9c9bd.pdf",
+        "url": "https://arxiv.org/pdf/2210.03050",
+        "page": 59,
+        "target_title_found": true,
+        "author_or_alias_found": true,
+        "excerpt": ", Y.-C. and Bansal, M. (2018). Fast abstractive summarization with reinforce-selected sentence rewriting. In Proceedings of ACL 2018. Chen, Z., Chen, L., Zhao, Y., et al. (2021b). ShadowGNN: Graph projection neural network for text-to-SQL parser. In Proceedings of NAACL 2021. Cheng, H., Liu, X., Pereira, L., et al. (2021). Posterior diﬀerential regularization with f- divergence for improving model robustness. In Proceedings of NAACL 2021. Cheng, Y., Bapna, A., Firat, O., et al. (2022). Multilingual mix: Example interpolation im- proves multilingual neural machine translation. In Proceedings of ACL 2022. Chiang, D. and Cholak, P. (2022). Overcoming a theoretical limitation of self-attention. In Proceedings of ACL 2022. Choudhary, C. (2021). Improving the performance of UDify with linguistic typology knowledge. In Proceedings of the Third Workshop on Computational Typology and Multilingual NLP. Chowdhery, A., Narang, S., Devlin, J., et al. (2022). Palm: Scaling language modeling with pat",
+        "page_text": "Chaudhary, A., Zhou, C., Levin, L., et al. (2018). Adapting word embeddings to new languages with morphological and phonological subword representations. In Proceedings of EMNLP 2018. Chen, J. and Durrett, G. (2021). Robust question answering through sub-part alignment. In Proceedings of NAACL 2021. Chen, J., Shen, D., Chen, W., and Yang, D. (2021a). HiddenCut: Simple data augmentation for natural language understanding with better generalizability. In Proceedings of ACL-IJCNLP 2021. Chen, J. and Yang, D. (2021). Structure-aware abstractive conversation summarization via discourse and action graphs. In Proceedings of NAACL 2021. Chen, Q., Zhu, X., Ling, Z.-H., et al. (2017). Recurrent neural network-based sentence encoder with gated attention for natural language inference. In Proceedings of the 2nd Workshop on Evaluating Vector Space Representations for NLP. Chen, W., Su, Y., Yan, X., and Wang, W. Y. (2020a). KGPT: Knowledge-grounded pre- training for data-to-text generation. In Proceedings of EMNLP 2020. Chen, X., Ghoshal, A., Mehdad, Y., et al. (2020b). Low-resource domain adaptation for com- positional task-oriented semantic parsing. In Proceedings of EMNLP 2020. Chen, Y., Chen, T., Ebner, S., et al. (2020c). Reading the manual: Event extraction as deﬁnition comprehension. In Proceedings of the Fourth Workshop on Structured Prediction for NLP. Chen, Y., Liu, P., Zhong, M., et al. (2020d). CDEvalSumm: An empirical study of cross-dataset evaluation for neural summarization systems. In Findings of EMNLP 2020. Chen, Y.-C. and Bansal, M. (2018). Fast abstractive summarization with reinforce-selected sentence rewriting. In Proceedings of ACL 2018. Chen, Z., Chen, L., Zhao, Y., et al. (2021b). ShadowGNN: Graph projection neural network for text-to-SQL parser. In Proceedings of NAACL 2021. Cheng, H., Liu, X., Pereira, L., et al. (2021). Posterior diﬀerential regularization with f- divergence for improving model robustness. In Proceedings of NAACL 2021. Cheng, Y., Bapna, A., Firat, O., et al. (2022). Multilingual mix: Example interpolation im- proves multilingual neural machine translation. In Proceedings of ACL 2022. Chiang, D. and Cholak, P. (2022). Overcoming a theoretical limitation of self-attention. In Proceedings of ACL 2022. Choudhary, C. (2021). Improving the performance of UDify with linguistic typology knowledge. In Proceedings of the Third Workshop on Computational Typology and Multilingual NLP. Chowdhery, A., Narang, S., Devlin, J., et al. (2022). Palm: Scaling language modeling with pathways. CoRR. Chowdhury, S. A., Mubarak, H., Abdelali, A., et al. (2020). A multi-platform Arabic news comment dataset for oﬀensive language detection. In Proceedings of LREC 2020. 59"
+      }
+    ],
+    "review_note": "已恢复书目定位。旧运行在尝试下载前已耗尽时长。新取得 arXiv 版本，在第 59 页找到目标论文条目；正文用途暂未判定。"
+  },
+  "documents": [
+    {
+      "sha256": "f59359dce2e87d82ddb7bd404bcc919bb09b5732a6d448071a2c1d4bc663904c",
+      "urls": [
+        "https://arxiv.org/pdf/2210.03050"
+      ],
+      "path": "sources/f59359dce2e87d82ddb7bd404bcc919bb09b5732a6d448071a2c1d4bc663904c/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/2210.03050",
+        "retrieved_at": "2026-12-08T13:52:21.512035Z",
+        "byte_length": 2586015,
+        "sha256": "f59359dce2e87d82ddb7bd404bcc919bb09b5732a6d448071a2c1d4bc663904c"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/ef09a9c475a6e3b3e789/pages-f59359dce2e8.pdf",
+      "original_pages": [
+        59
+      ],
+      "source_sha256": "f59359dce2e87d82ddb7bd404bcc919bb09b5732a6d448071a2c1d4bc663904c",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

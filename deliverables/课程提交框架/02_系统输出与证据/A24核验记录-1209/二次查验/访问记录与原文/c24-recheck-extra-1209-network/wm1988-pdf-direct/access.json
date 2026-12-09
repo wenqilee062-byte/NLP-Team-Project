@@ -1,0 +1,16 @@
+{
+  "key": "wm1988-pdf-direct",
+  "url": "https://archivedproceedings.econference.io/wmsym/1988/V1/21.pdf",
+  "route": "direct",
+  "requested_at": "2026-12-09T13:37:14+08:00",
+  "status_code": 200,
+  "final_url": "https://archivedproceedings.econference.io/wmsym/1988/V1/21.pdf",
+  "content_type": "application/pdf",
+  "file": "runs\\c24-recheck-extra-1209-network\\wm1988-pdf-direct\\response.pdf",
+  "bytes": 455263,
+  "sha256": "6c7486c174ddf64b5dbb06d7c7d3af171ab0bf5481fdf0d57fbac03d5a39edac",
+  "redirects": [],
+  "is_pdf": true,
+  "pdf_pages": 4,
+  "accessed_at": "2026-12-09T13:37:17+08:00"
+}

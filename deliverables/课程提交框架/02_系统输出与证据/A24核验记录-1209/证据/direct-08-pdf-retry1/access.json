@@ -1,0 +1,18 @@
+{
+  "key": "direct-08-pdf-retry1",
+  "url": "https://aclanthology.org/2021.findings-acl.270.pdf",
+  "cases": [
+    "direct_relation-08"
+  ],
+  "kind": "pdf",
+  "requested_at": "2026-12-06T22:54:07.903903+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://aclanthology.org/2021.findings-acl.270.pdf",
+  "content_type": "application/pdf",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/direct-08-pdf-retry1/response.pdf",
+  "sha256": "2347ac49f1fc9068fee89e37cefbb3949d7d4ed15d07f93fd65578f4883360d7",
+  "bytes": 577976,
+  "is_pdf": true,
+  "accessed_at": "2026-12-06T22:54:16.938865+08:00"
+}

@@ -1,0 +1,18 @@
+{
+  "key": "dedup-05-publisher-pdf",
+  "url": "https://link.springer.com/content/pdf/10.1007/s44336-026-00037-0.pdf",
+  "cases": [
+    "deduplication-05"
+  ],
+  "kind": "pdf",
+  "requested_at": "2026-12-06T22:54:08.139686+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://link.springer.com/content/pdf/10.1007/s44336-026-00037-0.pdf",
+  "content_type": "application/pdf",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/dedup-05-publisher-pdf/response.pdf",
+  "sha256": "cadec8925b9bc777d8e43a00dbb9b803b19d62a311488c34f2467a1ecbc403bc",
+  "bytes": 1135217,
+  "is_pdf": true,
+  "accessed_at": "2026-12-06T22:54:15.974442+08:00"
+}

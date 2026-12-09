@@ -1,0 +1,18 @@
+{
+  "key": "direct-07-pdf",
+  "url": "https://ojs.aaai.org/index.php/AAAI/article/download/40672/44633",
+  "cases": [
+    "direct_relation-07"
+  ],
+  "kind": "pdf",
+  "requested_at": "2026-12-06T22:51:17.150311+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://ojs.aaai.org/index.php/AAAI/article/download/40672/44633",
+  "content_type": "application/pdf",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/direct-07-pdf/response.pdf",
+  "sha256": "73d7c796b6d4bf3464278cc189649b296a870bc98478850951489ef1a51e8d28",
+  "bytes": 603928,
+  "is_pdf": true,
+  "accessed_at": "2026-12-06T22:51:19.377856+08:00"
+}

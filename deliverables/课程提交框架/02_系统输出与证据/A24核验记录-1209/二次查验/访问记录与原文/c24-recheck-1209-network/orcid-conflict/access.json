@@ -1,0 +1,15 @@
+{
+  "key": "orcid-conflict",
+  "url": "https://pub.orcid.org/v3.0/0000-0003-1927-2391/person",
+  "route": "proxy",
+  "requested_at": "2026-12-09T13:35:47+08:00",
+  "status_code": 200,
+  "final_url": "https://pub.orcid.org/v3.0/0000-0003-1927-2391/person",
+  "content_type": "application/vnd.orcid+xml;charset=UTF-8",
+  "file": "runs\\c24-recheck-1209-network\\orcid-conflict\\response.html",
+  "bytes": 5605,
+  "sha256": "1d6e7a9da92d5a1ce410cea678ae98b0391585a577a24a06b919381392740c43",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T13:35:48+08:00"
+}

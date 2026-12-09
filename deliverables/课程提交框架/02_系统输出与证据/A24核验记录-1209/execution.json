@@ -1,0 +1,69 @@
+{
+  "performed_by": "Codex, AI assistant delegated by member C",
+  "recorded_at": "2026-12-09T00:29:22+08:00",
+  "cards_filled": 24,
+  "human_reviewed": false,
+  "human_completed": 0,
+  "schema_status": "in_progress",
+  "human_metrics_computed": false,
+  "cases_with_unknown_fields": [
+    "identity-02",
+    "direct_relation-02"
+  ],
+  "previous_ai_material_used": true,
+  "frozen_predictions_read_this_run": false,
+  "interpretation": "24 项证据及判断已填写。A 的 completed 状态要求真实人工复核；本批记录待成员 C 确认。",
+  "online_checks": [
+    {
+      "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/chenlu.html",
+      "result": "学校教师页可读，邮箱与个人主页链接吻合"
+    },
+    {
+      "url": "https://www.mdpi.com/2504-2289/10/8/258",
+      "result": "出版商 HTML 第18项参考文献及第1.1.2节再次读到 LGESQL"
+    },
+    {
+      "url": "https://dl.acm.org/doi/10.1145/3847445.3847476",
+      "result": "网页工具报告不可访问"
+    },
+    {
+      "url": "https://trid.trb.org/view/287157",
+      "result": "网页工具报告不可访问"
+    },
+    {
+      "url": "https://doi.org/10.1109/ICTAI66417.2025.00172",
+      "result": "网页工具报告不可访问"
+    }
+  ],
+  "online_check_note": "本表是执行记录；卡片仍以归档的主源文件及其原始取证时间为证据。",
+  "second_pass_at": "2026-12-09T13:42:30+08:00",
+  "second_pass_network_attempts": 27,
+  "second_pass_changes": [
+    {
+      "case_id": "direct_relation-04",
+      "before": {
+        "verdict": "insufficient_evidence",
+        "task": "direct_relation"
+      },
+      "after": {
+        "verdict": "no_direct_reference",
+        "task": "direct_relation"
+      },
+      "reason": "从 WM Symposia 官方1988年会议档案找到题名、作者匹配的原始4页扫描PDF，印刷页151–154。已逐页视觉核查，内容为运输网络路径计算，没有引用目标《Towards Universal Dialogue State Tracking》（EMNLP 2018）。本案为同名 StateNET 误召回，标签改为 no_direct_reference。",
+      "updated_at": "2026-12-09T13:42:30+08:00"
+    },
+    {
+      "case_id": "direct_relation-05",
+      "before": {
+        "verdict": "insufficient_evidence",
+        "task": "direct_relation"
+      },
+      "after": {
+        "verdict": "direct_reference",
+        "task": "direct_relation"
+      },
+      "reason": "已通过IEEE专用PDF下载入口直连取得正式出版版，共6页，题名及DOI与本案一致。正文第2页以[13]–[15]介绍管线架构，第6页[13]的AAAI卷34、期05、页7521–7528对应目标正式论文，出版方Crossref同一ref13给出准确DOI 10.1609/aaai.v34i05.6250。综合原文及精确书目定位，支持作品层面直接引用，标签改为 direct_reference。正式版与HAL版都含作者及题名错误，保留这一书目质量问题。",
+      "updated_at": "2026-12-09T13:42:30+08:00"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "key": "crossref-10_1109_ictai66417_2025_00172",
+  "url": "https://api.crossref.org/works/10.1109/ictai66417.2025.00172",
+  "cases": [
+    "direct_relation-05"
+  ],
+  "kind": "record",
+  "requested_at": "2026-12-06T22:51:10.558520+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://api.crossref.org/works/10.1109/ictai66417.2025.00172",
+  "content_type": "application/json",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/crossref-10_1109_ictai66417_2025_00172/response.json",
+  "sha256": "057a0554852a96809cb51438f94e0ad183c344131330fbfebfd1d352b749db03",
+  "bytes": 6164,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:12.552015+08:00"
+}

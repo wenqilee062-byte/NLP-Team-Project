@@ -1,0 +1,166 @@
+{
+  "id": "1abe52e1616cf5a2252f",
+  "original": {
+    "evidence_id": null,
+    "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+    "citing_id": "arxiv:2410.06011",
+    "source_paper_id": "arxiv:2410.06011",
+    "source_run_id": "20261206-enriched",
+    "check_status": "budget_stopped",
+    "relation_verified": null,
+    "labels": null,
+    "unknown_reason": "Stopped by the retrieval budget before completing the check",
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": null,
+    "context_summary": null,
+    "position": {
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "note": null
+    },
+    "version": null,
+    "check_scope": null,
+    "source_url": null,
+    "citer_identity": {
+      "author_names": [
+        "Zhu, Xiaohu",
+        "Li, Qian",
+        "Cui, Lizhen",
+        "Liu, Yongkang"
+      ],
+      "institutions": [],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": null
+  },
+  "steps": [
+    {
+      "step_id": "S112",
+      "timestamp": "2026-12-08T11:04:24.694814Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2410.06011",
+      "evidence_id": null,
+      "trigger": "budget_exhausted",
+      "action": "stop",
+      "decision": "budget_stopped",
+      "reason": "Elapsed-time budget exhausted",
+      "result": {
+        "stop": "budget_stopped",
+        "reason": "Elapsed-time budget exhausted"
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": "budget_stopped",
+      "limitation": null
+    }
+  ],
+  "ai_review": "已恢复。第 8 页以 promising idea 描述 ShadowGNN 图投影方案，第 17 页 [95] 为目标。可保留为综述作者的正面描述，不能写成该综述实际采用并提升了性能。",
+  "followup": {
+    "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+    "citing_id": "arxiv:2410.06011",
+    "original_status": "budget_stopped",
+    "original_events": [
+      {
+        "step_id": "S112",
+        "timestamp": "2026-12-08T11:04:24.694814Z",
+        "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+        "citing_id": "arxiv:2410.06011",
+        "evidence_id": null,
+        "trigger": "budget_exhausted",
+        "action": "stop",
+        "decision": "budget_stopped",
+        "reason": "Elapsed-time budget exhausted",
+        "result": {
+          "stop": "budget_stopped",
+          "reason": "Elapsed-time budget exhausted"
+        },
+        "budget": {
+          "requests_used": 79,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": "budget_stopped",
+        "limitation": null
+      }
+    ],
+    "attempts": [
+      {
+        "url": "https://arxiv.org/pdf/2410.06011",
+        "result": "pdf_acquired"
+      }
+    ],
+    "hits": [
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e8e65dd873dae104cc177cd4bb9e02b4f1086dcbaec2fe560c78bf4f5e1680b9.pdf",
+        "url": "https://arxiv.org/pdf/2410.06011",
+        "page": 2,
+        "target_title_found": false,
+        "author_or_alias_found": true,
+        "excerpt": "2 Text-to-SQL Traditional Methods LSTM-based Methods TypeSQL, Seq2SQL, SQLNet, SyntaxSQLNe, IRNet, RAT-SQL, Bridge, SDSQL, SLSQL, IESQL, SEAD, SmBoP, DT-Fixup, RaSaP, GNN, ShadowGNN, SADGA, LGESQL, UnifiedSKG Transfromer-based Methods MIGA, IRNet, RAT-SQL, GraPPa, StruG, SCoRe, TaBERT, TAPAS, MATE, TableFormer, TAPEX, S²SQL, IST-SQL, IGSQL, GAZP, EditSQL Prompt Engineering Methods Zero-shot Prompting [19], [28]–[31],[32], [33], [34], [35], [29], [36], [37] Few-shot Prompting TRANX, SC-prompt, MCS-SQL, SQL- PaLM, ACT-SQL Chain of Thought [43]–[45], [54], [55] Task Training Mixture of Experts Models SQL-GEN Transformer-based Models CodeS, SQLova, RESDSQL Datasets Single-Domain Datasets ATIS, GeoQuery, Scholar, Advising Cross-Domain Datasets WikiSQL, Spider, KaggleDBQA, DuSQL, BIRD, BEAVER, CoSQL, CHASE Augmented-Datasets ADVETA, Spider-Gen, Spider-DK, Spider- SS&CG, Spider-SYN, Spider-SSP, Spider-Realistic, CSpider, TrustSQL, BigTable- 0.2k, SParC Fine-tuning Methods Parameter-efficient ",
+        "page_text": "2 Text-to-SQL Traditional Methods LSTM-based Methods TypeSQL, Seq2SQL, SQLNet, SyntaxSQLNe, IRNet, RAT-SQL, Bridge, SDSQL, SLSQL, IESQL, SEAD, SmBoP, DT-Fixup, RaSaP, GNN, ShadowGNN, SADGA, LGESQL, UnifiedSKG Transfromer-based Methods MIGA, IRNet, RAT-SQL, GraPPa, StruG, SCoRe, TaBERT, TAPAS, MATE, TableFormer, TAPEX, S²SQL, IST-SQL, IGSQL, GAZP, EditSQL Prompt Engineering Methods Zero-shot Prompting [19], [28]–[31],[32], [33], [34], [35], [29], [36], [37] Few-shot Prompting TRANX, SC-prompt, MCS-SQL, SQL- PaLM, ACT-SQL Chain of Thought [43]–[45], [54], [55] Task Training Mixture of Experts Models SQL-GEN Transformer-based Models CodeS, SQLova, RESDSQL Datasets Single-Domain Datasets ATIS, GeoQuery, Scholar, Advising Cross-Domain Datasets WikiSQL, Spider, KaggleDBQA, DuSQL, BIRD, BEAVER, CoSQL, CHASE Augmented-Datasets ADVETA, Spider-Gen, Spider-DK, Spider- SS&CG, Spider-SYN, Spider-SSP, Spider-Realistic, CSpider, TrustSQL, BigTable- 0.2k, SParC Fine-tuning Methods Parameter-efficient Fine- Tuning [46], [47], [48], [33], [49], [61], [62], [65], [66], [57], [58], [61] Full-Parameters Fine-tuning Knowledge-to-SQL, SGU-SQL, DIN- SQL, MAC-SQL Evaluation Metric Exact Matching Accuracy Execution Accuracy Valid Efficiency Score Test-suite Accuracy LLM Agent Methods MAC-SQL, Tool-SQL, SQLFixAgent, MAG-SQL, MAGIC, Distyl AI's Analytics Insight Engine , SuperSQL Fig. 2. The overview of the text-to-SQL metrics, datasets, and methods. specific text-to-SQL model with training strategies similar to LLMs, such as Transformers [21], [22] and mixture of experts [23]. • LLM Agent: (Training with multiple agents and exter- nal tools) They collaborate with multiple intelligences, dynamically generate and correct SQL queries, handle database matching issues, and improve query accuracy and execution through external tools [24], [25]. Meanwhile, we summarize the datasets and metrics for the large language model enhanced text-to-SQL generations. For datasets, we explore the characteristics of datasets in terms of data source scenarios, number of tables, SQL complexity, and number of conversation rounds by systematically combing single-domain, cross-domain, and augmented datasets, and analyze the challenges and limitations of these datasets in real- world applications. For metrics, we consider exact matching accuracy, execution accuracy, valid efficiency and test-suite accuracy in handling single-turn, multi-turn interactions. In the following, we first give the preliminaries in Section II, then introduce the metrics and datasets in Section III, third propose detailed descriptions of the method in Section IV, and give a conclusion and future work at the final. II. PRELIMINARIES The Text-to-SQL systems enable users to input questions directly in natural language, and the system will automatically generate corresponding SQL query statements. A. The Text-to-SQL problem Given a natural language question Q and a database S, The objective of Text-to-SQL tasks is to generate an accurate SQL query ˆY that retrieves the desired output from databases D. This can be conceptualized as a sequence-to-sequence [26] problem: • Input: – a Natural Language problem:Q = (q1, q2, . . . , qn), where qi represents the i-th token in the question. – A database schema:S = {T1, T2, . . . , Tm}, where Ti represents the i-th table in the database, and each table Ti includes columns Ci1, Ci2, . . . , Cip. • Output: – A SQL query: ˆY = (ˆy1, ˆy2, . . . , ˆyk), where ˆyi repre- sents the i-th token in the generated query. The task can be expressed as finding the most probable SQL query ˆY given a natural language question Q and a database schema S: ˆY = arg max Y P(Y | Q, S) B. Mythology To solve this problem, modern methodologies typically em- ploy deep learning models [27], particularly Encoder-Decoder (ED) architectures. Presented below is a high-level overview of the process: • Encoding: The encoder processes the input question Q and the schema S to create a contextual representation. This can be represented as: h = Encoder(Q, S)"
+      },
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e8e65dd873dae104cc177cd4bb9e02b4f1086dcbaec2fe560c78bf4f5e1680b9.pdf",
+        "url": "https://arxiv.org/pdf/2410.06011",
+        "page": 8,
+        "target_title_found": false,
+        "author_or_alias_found": true,
+        "excerpt": "id relation-aware RasaP [93] models. GNN [94] utilizes graph neural networks being employed for the purpose of schema representation for the pur- pose of improving schema linking. ShadowGNN [95] suggests using a graph projection neural network, which is a promising idea as it can boost schema referencing and text-to-SQL accuracy. SADGA [96] employs a structure-aware dual-graph structure that provides better schema alignment for Text-to- SQL tasks. LGESQL [97] uses graph representation learning for schema linking in Text-to-SQL query generation. Uni- fiedSKG [98] makes it possible to unify multitasking across structured knowledge grounding tasks including Text2SQL. These various frameworks and techniques represent signifi- cant advancements in the Text-to-SQL domain, particularly in addressing the challenges of schema linking, query parsing, and improving overall model efficiency. By incorporating methods such as schema dependency structures, graph neural networks, and semi-autoregressi",
+        "page_text": "8 sequential dependencies between natural language questions and SQL queries. Models such as use Bi-LSTM to learn the semantic representation of question-SQL pairs. While pre-trained models generally outperform these approaches, LSTM-based systems are still employed in some cases. These methods, especially LSTM and its variants, leveraged sequen- tial processing to capture context; however, they faced chal- lenges when dealing with long-range dependencies in complex queries. Traditional techniques work with LSTM [8] and Transformers [9], [65] by learning contextual representation from input natural language questions and database tables. Models like TypeSQL [66], Seq2SQL [67], SQLNet [68], and SyntaxSQLNet [69] use Bi-LSTM to learn the semantic representation of question-SQL pairs. Pretrained models yield better accuracy compared to these methods. LSTM-based systems, however, are still employed in certain case studies. For example, IRNet [70] and RAT-SQL [71] scheme are introduced that takes advantage of LSTM in their grammar decoder to yield abstract syntax trees. Although these LSTM-based methods helped in laying the foundation for text-to-SQL research, the limitations in scal- ability and the ability to generalize across different domains led researchers to explore more advanced architectures, such as Transformer models. b) Transformer-based Methods: A short while ago, works focused on Transformer-based models, complement- ing them with improved Text-to-SQL performance-oriented structures. These models introduced a new paradigm by em- ploying self-attention mechanisms, which allowed them to handle long-range dependencies more effectively than LSTM models. This shift in architecture significantly improved the models’ ability to generate accurate SQL queries, even for complex database schemas. Such settings can be observed. For instance, GraPPa [72] introduces grammar-augmented pretraining, which enriches schema understanding. GAP [73] focuses on contextual representations for tasks of semantic parsing. StruG [61] presented a new approach called structure objective for text-based table encoding, which emphasizes on the structure of tables. SCoRe [74] proposed schema- compound embedding for structured data tasks. TaBERT [75] was trained to jointly understand the semantics of tabular and textual data using internal pretraining, which resulted in a greater grasp of semantic parsing. TAPAS [76] pre- trains table-based fresh data for tabel data question answering task. MATE [77] entertains multi-view attention for table learning tasks. TableFormer [78] suggests a stable transform model for data table comprehension. TAPEX [79] utilizes table pretraining in terms of logic procedures. S2SQL [80] injects syntax into question-schema interactions to improve SQL code generation. IST-SQL [81] project interaction state in multi-turn SQL tasks. At this point, IGSQL [82] aids schema linking in intricate SQL queries. GAZP [83] is a neural approach to a changed zero-shot parsing designed for table question answering. EditSQL [84] assembles an editor- like generation method for SQL query formulation. These Transformer-based models introduced innovative techniques such as attention mechanisms and pretraining, which greatly enhanced their performance, particularly in schema linking and complex query generation tasks. These difficulties illustrate various endeavors to improve text-to-SQL performance, where the major three areas are schema linking, propagation of errors, and pre-trained language models-based query generation. TRANX [85] is an artificial intelligence system designed to decipher the syntax and the semantics of the loaded text data. Within the foundation of TRANX, there is a neural abstract syntax parser that is fundamentally the transfer of the natural language into the internal representation. Such as it is in the case here, this is the deep learning practice, where the model is working first by dividing the text into smaller portions and then figuring out the relationships between the individual components. It exploits in-context learning as well by feeding the model its own examples that are in fact frequent in the context it has been introduced to. Notably, the system of architecture has multiple prompt design strategies for improving its performance, one of these strategies is by selecting the examples, which are the most relevant to the input query, and adding extra information on the schema during the task execution. A number of frameworks and techniques have been outlined in the present day which serve the purpose of improving this sphere. Bridge [86] links and integrates textual and tabular data to provide schema linking with greater efficiency. SDSQL [87]improves schema depen- dency in Text-to-SQL tasks by leveraging schema dependency structures. SLSQL [88] discusses different techniques used for schema linking in Text-to-SQL models. IESQL [89] increases the efficiency of mention extraction and schema grounding in Text-to-SQL tasks. SEAD [90] is an end-to-end Text- to-SQL generation method that employs more sophisticated schema linking and is the end-to-end method. SmBoP [91] proposes a bottom-up, non-autoregressive method that tackles Text-to-SQL parsing through sequence-dependent probabilistic grammars DT-Fixup [92] fine-tunes Transformer small-based models to enhance their capability for small datasets in Text- to-SQL tasks. Relation parsing in SQL is achieved through semi-autoregressive parsing with hybrid relation-aware RasaP [93] models. GNN [94] utilizes graph neural networks being employed for the purpose of schema representation for the pur- pose of improving schema linking. ShadowGNN [95] suggests using a graph projection neural network, which is a promising idea as it can boost schema referencing and text-to-SQL accuracy. SADGA [96] employs a structure-aware dual-graph structure that provides better schema alignment for Text-to- SQL tasks. LGESQL [97] uses graph representation learning for schema linking in Text-to-SQL query generation. Uni- fiedSKG [98] makes it possible to unify multitasking across structured knowledge grounding tasks including Text2SQL. These various frameworks and techniques represent signifi- cant advancements in the Text-to-SQL domain, particularly in addressing the challenges of schema linking, query parsing, and improving overall model efficiency. By incorporating methods such as schema dependency structures, graph neural networks, and semi-autoregressive parsing, modern Text-to- SQL models are better equipped to handle complex databases and intricate SQL queries. As Text-to-SQL models continue to evolve, the combination of robust schema linking mechanisms, powerful pre-trained models, and advanced parsing techniques"
+      },
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e8e65dd873dae104cc177cd4bb9e02b4f1086dcbaec2fe560c78bf4f5e1680b9.pdf",
+        "url": "https://arxiv.org/pdf/2410.06011",
+        "page": 17,
+        "target_title_found": true,
+        "author_or_alias_found": true,
+        "excerpt": "with graph neural networks for text-to-sql parsing,” 2019. [Online]. Available: https://arxiv.org/abs/1905.06241 [95] Z. Chen, L. Chen, Y. Zhao, R. Cao, Z. Xu, S. Zhu, and K. Yu, “Shadowgnn: Graph projection neural network for text-to-sql parser,” 2021. [Online]. Available: https://arxiv.org/abs/2104.04689 [96] R. Cai, J. Yuan, B. Xu, and Z. Hao, “Sadga: Structure-aware dual graph aggregation network for text-to-sql,” 2022. [Online]. Available: https://arxiv.org/abs/2111.00653 [97] R. Cao, L. Chen, Z. Chen, Y. Zhao, S. Zhu, and K. Yu, “LGESQL: Line graph enhanced text-to-SQL model with mixed local and non-local relations,” in Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers), C. Zong, F. Xia, W. Li, and R. Navigli, Eds. Online: Association for Computational Linguistics, Aug. 2021, pp. 2541–2555. [Online]. Available: https://aclanthology.org/2021.acl-l",
+        "page_text": "17 pre-training for table semantic parsing,” 2021. [Online]. Available: https://arxiv.org/abs/2009.13845 [73] P. Shi, P. Ng, Z. Wang, H. Zhu, A. H. Li, J. Wang, C. N. dos Santos, and B. Xiang, “Learning contextual representations for semantic parsing with generation-augmented pre-training,” 2020. [Online]. Available: https://arxiv.org/abs/2012.10309 [74] T. Yu, R. Zhang, A. Polozov, C. Meek, and A. Awadallah, “Score: Pre- training for context representation in conversational semantic parsing,” in ICLR, May 2021. [75] P. Yin, G. Neubig, W. tau Yih, and S. Riedel, “Tabert: Pretraining for joint understanding of textual and tabular data,” 2020. [Online]. Available: https://arxiv.org/abs/2005.08314 [76] J. Herzig, P. K. Nowak, T. M¨uller, F. Piccinno, and J. Eisenschlos, “Tapas: Weakly supervised table parsing via pre-training,” in Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics. Association for Computational Linguistics, 2020. [Online]. Available: http://dx.doi.org/10.18653/v1/ 2020.acl-main.398 [77] J. M. Eisenschlos, M. Gor, T. M¨uller, and W. W. Cohen, “Mate: Multi-view attention for table transformer efficiency,” 2021. [Online]. Available: https://arxiv.org/abs/2109.04312 [78] J. Yang, A. Gupta, S. Upadhyay, L. He, R. Goel, and S. Paul, “Tableformer: Robust transformer modeling for table-text encoding,” 2022. [Online]. Available: https://arxiv.org/abs/2203.00274 [79] Q. Liu, B. Chen, J. Guo, M. Ziyadi, Z. Lin, W. Chen, and J.-G. Lou, “Tapex: Table pre-training via learning a neural sql executor,” 2022. [Online]. Available: https://arxiv.org/abs/2107.07653 [80] B. Hui, R. Geng, L. Wang, B. Qin, B. Li, J. Sun, and Y. Li, “S2sql: Injecting syntax to question-schema interaction graph encoder for text-to-sql parsers,” 2022. [Online]. Available: https://arxiv.org/abs/2203.06958 [81] R.-Z. Wang, Z.-H. Ling, J.-B. Zhou, and Y. Hu, “Tracking interaction states for multi-turn text-to-sql semantic parsing,” 2020. [Online]. Available: https://arxiv.org/abs/2012.04995 [82] Y. Cai and X. Wan, “IGSQL: Database schema interaction graph based neural model for context-dependent text-to-SQL generation,” in Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), B. Webber, T. Cohn, Y. He, and Y. Liu, Eds. Online: Association for Computational Linguistics, Nov. 2020, pp. 6903–6912. [Online]. Available: https: //aclanthology.org/2020.emnlp-main.560 [83] V. Zhong, M. Lewis, S. I. Wang, and L. Zettlemoyer, “Grounded adaptation for zero-shot executable semantic parsing,” in Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), B. Webber, T. Cohn, Y. He, and Y. Liu, Eds. Online: Association for Computational Linguistics, Nov. 2020, pp. 6869–6882. [Online]. Available: https://aclanthology.org/2020. emnlp-main.558 [84] R. Zhang, T. Yu, H. Y. Er, S. Shim, E. Xue, X. V. Lin, T. Shi, C. Xiong, R. Socher, and D. Radev, “Editing-based sql query generation for cross-domain context-dependent questions,” 2019. [Online]. Available: https://arxiv.org/abs/1909.00786 [85] L. Nan, Y. Zhao, W. Zou, N. Ri, J. Tae, E. Zhang, A. Cohan, and D. R. Radev, “Enhancing few-shot text-to-sql capabilities of large language models: A study on prompt design strategies,” vol. abs/2305.12586, 2023. [Online]. Available: https://api.semanticscholar.org/CorpusID: 258833511 [86] X. V. Lin, R. Socher, and C. Xiong, “Bridging textual and tabular data for cross-domain text-to-sql semantic parsing,” 2020. [Online]. Available: https://arxiv.org/abs/2012.12627 [87] B. Hui, X. Shi, R. Geng, B. Li, Y. Li, J. Sun, and X. Zhu, “Improving text-to-sql with schema dependency learning,” 2021. [Online]. Available: https://arxiv.org/abs/2103.04399 [88] W. Lei, W. Wang, Z. Ma, T. Gan, W. Lu, M.-Y. Kan, and T.-S. Chua, “Re-examining the role of schema linking in text- to-SQL,” in Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), B. Webber, T. Cohn, Y. He, and Y. Liu, Eds. Online: Association for Computational Linguistics, Nov. 2020, pp. 6943–6954. [Online]. Available: https://aclanthology.org/2020.emnlp-main.564 [89] J. Ma, Z. Yan, S. Pang, Y. Zhang, and J. Shen, “Mention extraction and linking for SQL query generation,” in Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP), B. Webber, T. Cohn, Y. He, and Y. Liu, Eds. Online: Association for Computational Linguistics, Nov. 2020, pp. 6936–6942. [Online]. Available: https://aclanthology.org/2020.emnlp-main.563 [90] K. Xu, Y. Wang, Y. Wang, Z. Wen, and Y. Dong, “Sead: End-to-end text-to-sql generation with schema-aware denoising,” 2023. [Online]. Available: https://arxiv.org/abs/2105.07911 [91] O. Rubin and J. Berant, “SmBoP: Semi-autoregressive bottom-up semantic parsing,” in Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, K. Toutanova, A. Rumshisky, L. Zettlemoyer, D. Hakkani-Tur, I. Beltagy, S. Bethard, R. Cotterell, T. Chakraborty, and Y. Zhou, Eds. Online: Association for Computational Linguistics, Jun. 2021, pp. 311–324. [Online]. Available: https://aclanthology.org/2021.naacl-main.29 [92] P. Xu, D. Kumar, W. Yang, W. Zi, K. Tang, C. Huang, J. C. K. Cheung, S. J. D. Prince, and Y. Cao, “Optimizing deeper transformers on small datasets,” 2021. [Online]. Available: https://arxiv.org/abs/2012.15355 [93] J. Huang, Y. Wang, Y. Wang, Y. Dong, and Y. Xiao, “Relation aware semi-autoregressive semantic parsing for nl2sql,” 2021. [Online]. Available: https://arxiv.org/abs/2108.00804 [94] B. Bogin, M. Gardner, and J. Berant, “Representing schema structure with graph neural networks for text-to-sql parsing,” 2019. [Online]. Available: https://arxiv.org/abs/1905.06241 [95] Z. Chen, L. Chen, Y. Zhao, R. Cao, Z. Xu, S. Zhu, and K. Yu, “Shadowgnn: Graph projection neural network for text-to-sql parser,” 2021. [Online]. Available: https://arxiv.org/abs/2104.04689 [96] R. Cai, J. Yuan, B. Xu, and Z. Hao, “Sadga: Structure-aware dual graph aggregation network for text-to-sql,” 2022. [Online]. Available: https://arxiv.org/abs/2111.00653 [97] R. Cao, L. Chen, Z. Chen, Y. Zhao, S. Zhu, and K. Yu, “LGESQL: Line graph enhanced text-to-SQL model with mixed local and non-local relations,” in Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers), C. Zong, F. Xia, W. Li, and R. Navigli, Eds. Online: Association for Computational Linguistics, Aug. 2021, pp. 2541–2555. [Online]. Available: https://aclanthology.org/2021.acl-long.198 [98] T. Xie, C. H. Wu, P. Shi, R. Zhong, T. Scholak, M. Yasunaga, C.-S. Wu, M. Zhong, P. Yin, S. I. Wang, V. Zhong, B. Wang, C. Li, C. Boyle, A. Ni, Z. Yao, D. Radev, C. Xiong, L. Kong, R. Zhang, N. A. Smith, L. Zettlemoyer, and T. Yu, “Unifiedskg: Unifying and multi-tasking structured knowledge grounding with text-to-text language models,” 2022. [Online]. Available: https://arxiv.org/abs/2201.05966 [99] W. Huang, X. Zheng, X. Ma, H. Qin, C. Lv, H. Chen, J. Luo, X. Qi, X. Liu, and M. Magno, “An empirical study of llama3 quantization: From llms to mllms,” 2024. [Online]. Available: https://arxiv.org/abs/2404.14047 [100] F. Huang, Z. Yang, J. Jiang, Y. Bei, Y. Zhang, and H. Chen, “Large language model interaction simulator for cold-start item recommendation,” 2024. [Online]. Available: https://arxiv.org/abs/ 2402.09176 [101] S. Xue, C. Jiang, W. Shi, F. Cheng, K. Chen, H. Yang, Z. Zhang, J. He, H. Zhang, G. Wei, W. Zhao, F. Zhou, D. Qi, H. Yi, S. Liu, and F. Chen, “Db-gpt: Empowering database interactions with private large language models,” 2024. [Online]. Available: https://arxiv.org/abs/2312.17449 [102] F. Xu, Z. Wu, Q. Sun, S. Ren, F. Yuan, S. Yuan, Q. Lin, Y. Qiao, and J. Liu, “Symbol-llm: Towards foundational symbol- centric interface for large language models,” 2024. [Online]. Available: https://arxiv.org/abs/2311.09278 [103] S. Chang and E. Fosler-Lussier, “How to prompt llms for text-to-sql: A study in zero-shot, single-domain, and cross-domain settings,” 2023. [Online]. Available: https://arxiv.org/abs/2305.11853 [104] H. Zhang, R. Cao, L. Chen, H. Xu, and K. Yu, “Act-sql: In-context learning for text-to-sql with automatically-generated chain-of-thought,” 2023. [Online]. Available: https://arxiv.org/abs/2310.17342 [105] C. Hu, J. Fu, C. Du, S. Luo, J. Zhao, and H. Zhao, “Chatdb: Augmenting llms with databases as their symbolic memory,” 2023. [Online]. Available: https://arxiv.org/abs/2306.03901 [106] X. Liu and Z. Tan, “Divide and prompt: Chain of thought prompting for text-to-sql,” 2023. [Online]. Available: https://arxiv.org/abs/2304.11556 [107] X. Dong, C. Zhang, Y. Ge, Y. Mao, Y. Gao, lu Chen, J. Lin, and D. Lou, “C3: Zero-shot text-to-sql with chatgpt,” 2023. [Online]. Available: https://arxiv.org/abs/2307.07306 [108] Z. Li, S. Fan, Y. Gu, X. Li, Z. Duan, B. Dong, N. Liu, and J. Wang, “Flexkbqa: A flexible llm-powered framework for few-shot knowledge base question answering,” 2024. [Online]. Available: https://arxiv.org/abs/2308.12060 [109] Z. Gu, J. Fan, N. Tang, L. Cao, B. Jia, S. Madden, and X. Du, “Few-shot text-to-sql translation using structure and content prompt"
+      }
+    ],
+    "review_note": "已恢复。第 8 页以 promising idea 描述 ShadowGNN 图投影方案，第 17 页 [95] 为目标。可保留为综述作者的正面描述，不能写成该综述实际采用并提升了性能。"
+  },
+  "documents": [
+    {
+      "sha256": "3bd312673e6a1ff2854824b37d78c8701c7c6ca922431e257e02a447978935d0",
+      "urls": [
+        "https://arxiv.org/pdf/2410.06011"
+      ],
+      "path": "sources/3bd312673e6a1ff2854824b37d78c8701c7c6ca922431e257e02a447978935d0/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/2410.06011",
+        "retrieved_at": "2026-12-08T13:52:20.419630Z",
+        "byte_length": 514312,
+        "sha256": "3bd312673e6a1ff2854824b37d78c8701c7c6ca922431e257e02a447978935d0"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/1abe52e1616cf5a2252f/pages-3bd312673e6a.pdf",
+      "original_pages": [
+        2,
+        8,
+        17
+      ],
+      "source_sha256": "3bd312673e6a1ff2854824b37d78c8701c7c6ca922431e257e02a447978935d0",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

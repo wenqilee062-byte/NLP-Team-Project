@@ -1,0 +1,20 @@
+{
+  "key": "icck-direct",
+  "route": "direct",
+  "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+  "requested_at": "2026-12-09T14:16:01+08:00",
+  "status_code": 200,
+  "final_url": "https://www.icck.org/article/abs/tacs.2025.497935",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "runs\\c-delivery-network\\icck-direct\\response.html",
+  "bytes": 275450,
+  "sha256": "b347ed27ad916c54131de0a1bbd22d0d04a789816f56531ad804dae0b010f93c",
+  "redirects": [
+    {
+      "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+      "status_code": 301
+    }
+  ],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T14:16:05+08:00"
+}

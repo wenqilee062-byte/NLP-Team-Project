@@ -1,0 +1,149 @@
+{
+  "id": "a70ca156716b04975ab9",
+  "original": {
+    "evidence_id": "E06",
+    "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+    "citing_id": "doi:10.70267/cai.v3n6.261276",
+    "source_paper_id": "doi:10.70267/cai.v3n6.261276",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": [
+      "baseline_comparison"
+    ],
+    "unknown_reason": null,
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "ext-to-SQL applications. This paper compares the publicly reported results of representative methods, including RESDSQL, CHESS, RSL-SQL, CodeS, DAIL-SQL, and MAC-SQL, as well as RAT-SQL, SDSQL, and LGESQL, and points out that schema compression is not simple text deletion. Instead, it combines retrieval, ranking, pruning, structural constraints, and dynamic sub-database construction to balance",
+    "context_summary": "nking, and SQL generation. Based on benchmarks including WikiSQL, Spider, BIRD, and Spider 2.0, this paper reviews six directions: natural-language representation and prompt construction, semantic representation and embedding, relevance modeling and dynamic selection, schema compression and token optimization, structural relation modeling and auxiliary information enhancement, and LLM-driven Text-to-SQL applications. This paper compares the publicly reported results of representative methods, including RESDSQL, CHESS, RSL-SQL, CodeS, DAIL-SQL, and MAC-SQL, as well as RAT-SQL, SDSQL, and LGESQL",
+    "position": {
+      "pdf_page": 1,
+      "printed_page": null,
+      "section": "method",
+      "note": null
+    },
+    "version": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+    "check_scope": "citation_sentence",
+    "source_url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+    "citer_identity": {
+      "author_names": [
+        "Qi-Bin He"
+      ],
+      "institutions": [],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S024",
+      "timestamp": "2026-12-08T11:01:38.743654Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.70267/cai.v3n6.261276",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\2e3ccdd509d517c5c1054b260bd90a451c1aabab3b547dacc59b425ae1e5287f.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 8,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S025",
+      "timestamp": "2026-12-08T11:01:38.794884Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.70267/cai.v3n6.261276",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 1,
+        "excerpt": "This paper compares the publicly reported results of representative methods, including RESDSQL, CHESS, RSL-SQL, CodeS, DAIL-SQL, and MAC-SQL, as well as RAT-SQL, SDSQL, and LGESQL, and points out that",
+        "hit_count": 6,
+        "candidate_url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712"
+      },
+      "budget": {
+        "requests_used": 8,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S026",
+      "timestamp": "2026-12-08T11:01:38.794884Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.70267/cai.v3n6.261276",
+      "evidence_id": "E06",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "baseline_comparison"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=baseline_comparison | signals=baseline_comparison:compare",
+        "page": 1
+      },
+      "budget": {
+        "requests_used": 8,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "作者汇总公开结果，属于比较性综述。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6",
+      "urls": [
+        "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712"
+      ],
+      "path": "sources/51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+        "retrieved_at": "2026-12-08T11:01:38.742653Z",
+        "byte_length": 918271,
+        "sha256": "51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/a70ca156716b04975ab9/pages-51936d0c0e85.pdf",
+      "original_pages": [
+        1
+      ],
+      "source_sha256": "51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

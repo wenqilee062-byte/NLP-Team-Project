@@ -1,0 +1,151 @@
+{
+  "id": "fc60cdf7c0e69a504700",
+  "original": {
+    "evidence_id": "E16",
+    "paper_id": "doi:10.1609/aaai.v34i05.6250",
+    "citing_id": "doi:10.1109/ickg63256.2024.00030",
+    "source_paper_id": "doi:10.1109/ickg63256.2024.00030",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": [
+      "resource_reuse"
+    ],
+    "unknown_reason": null,
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "most likely candidate dialogue states for the user’s subsequent utterances. IV. EXPERIMENTS SETUP A. Datasets We designed our experiments using three goal-oriented di- alogue benchmark datasets: Schema-Guided Dialogue (SGD) [1], MultiWOZ2.0 [13], and MultiWOZ2.4 [14]. The Multi- WOZ dataset consists of human-to-human conversations and has been revised to correct annotation errors and reduce n",
+    "context_summary": "most likely candidate dialogue states for the user’s subsequent utterances. IV. EXPERIMENTS SETUP A. Datasets We designed our experiments using three goal-oriented di- alogue benchmark datasets: Schema-Guided Dialogue (SGD) [1], MultiWOZ2.0 [13], and MultiWOZ2.4 [14]. The Multi- WOZ dataset consists of human-to-human conversations and has been revised to correct annotation errors and reduce noise. The SGD dataset comprises approximately 16,000 conver- sations between humans and a chat assistant, encompassing previously unseen domains and services. B. Metrics We adopt slot F1 score and slot acc",
+    "position": {
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": "experiments",
+      "note": null
+    },
+    "version": "arXiv 2410.22767 PDF",
+    "check_scope": "citation_sentence",
+    "source_url": "https://arxiv.org/pdf/2410.22767",
+    "citer_identity": {
+      "author_names": [
+        "Sejin Lee",
+        "Dongha Kim",
+        "Min Song"
+      ],
+      "institutions": [],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S089",
+      "timestamp": "2026-12-08T11:03:56.755836Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ickg63256.2024.00030",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2410.22767",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\dd2216effbfa2fe168fa70eacb1a223ba7eea54cbdec08974f96a8302c7a10ab.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 59,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S090",
+      "timestamp": "2026-12-08T11:03:56.793841Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ickg63256.2024.00030",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 4,
+        "excerpt": "Datasets We designed our experiments using three goal-oriented di- alogue benchmark datasets: Schema-Guided Dialogue (SGD) [1], MultiWOZ2.",
+        "hit_count": 4,
+        "candidate_url": "https://arxiv.org/pdf/2410.22767"
+      },
+      "budget": {
+        "requests_used": 59,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S091",
+      "timestamp": "2026-12-08T11:03:56.793841Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ickg63256.2024.00030",
+      "evidence_id": "E16",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "resource_reuse"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=experiments | labels=resource_reuse | signals=resource_reuse:benchmark,dataset",
+        "page": 4
+      },
+      "budget": {
+        "requests_used": 59,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "命中 SGD 数据集，尚不能据此说采用目标论文的方法。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "8ba0937abed86a6bce2f0380cad0393988abea738c0c16793ef3feb0f3c9dfc0",
+      "urls": [
+        "https://arxiv.org/pdf/2410.22767"
+      ],
+      "path": "sources/8ba0937abed86a6bce2f0380cad0393988abea738c0c16793ef3feb0f3c9dfc0/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/2410.22767",
+        "retrieved_at": "2026-12-08T11:03:56.745363Z",
+        "byte_length": 1741303,
+        "sha256": "8ba0937abed86a6bce2f0380cad0393988abea738c0c16793ef3feb0f3c9dfc0"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/fc60cdf7c0e69a504700/pages-8ba0937abed8.pdf",
+      "original_pages": [
+        4
+      ],
+      "source_sha256": "8ba0937abed86a6bce2f0380cad0393988abea738c0c16793ef3feb0f3c9dfc0",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,43 @@
+# 作业提交与复现入口
+
+主运行固定为 2026-12-08 的 `c-full-real-1208`，使用 A 的 `20261206-enriched`、[四篇代表作与阅读队列](../../handoff/20261206-member-b/)。文献检索截止为 12 月 5 日。按作业第 14 周周日 24:00 与交大秋季校历，预计截止为 **12 月 20 日周日 24:00（北京时间）**；课程平台若有调整，以教师通知为准。[上海交大教学校历](https://www.jwc.sjtu.edu.cn/jxxl/bnxlst.htm)
+
+| 提交项 | 文件与用途 |
+|---|---|
+| 课程设计报告 | [课程中间报告 PDF](01_课程设计报告/课程设计中间报告.pdf)；详细分工、协作日志、AI 使用和待协作问题合并到[成员 C 交接报告](../../docs/成员C交接报告.md)。 |
+| 原始系统输出 | [4 份运行报告](02_系统输出与证据/原始调研报告/)、[30 条原始证据](02_系统输出与证据/原始证据表.csv)、[80 条覆盖](02_系统输出与证据/80条候选覆盖.csv)、[运行摘要与过程](02_系统输出与证据/档案/provenance/)。原始 HTML、PDF、证据及日志均保留原始字节，可用保存的哈希核对。 |
+| 核验与修订 | 双击[关系核验入口](02_系统输出与证据/关系核验/index.html)，另有[A 的 24 张冻结卡](02_系统输出与证据/A24/index.html)。关系页的“导出已确认的主结论”只收录本机阅读者明确纳入并填写的句子。 |
+| 代码与复现 | 仓库根目录的 src、scripts、configs、schemas、tests、依赖锁和下面的运行命令。 |
+| 课堂 PPT | [课堂案例](04_课堂汇报/课堂案例.pptx)展示原始 E03 的扩读与误判；E02 正向案例可直接从核验页打开。 |
+
+## 从分支打开
+
+下载或克隆分支后，本地双击 HTML 即可看截图、选代表作、展开全部候选、保存决定并导出。GitHub 网页上的 HTML 源码视图不能执行交互。浏览器记录与浏览器、打开方式和材料版本有关；换机前先导出 JSON。请在同一个入口完成整轮人工核验。档案服务里的既有批注表和本轮导出的验收决定分别保存。
+
+在 Windows PowerShell 的仓库根目录执行以下命令可打开档案服务。如果机器上已有项目环境，可复用同一个 Python 3.12 解释器。
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-c.lock
+$env:PYTHONPATH = "src"
+.\.venv\Scripts\python.exe -m scholar_c.app --port 8765
+```
+
+[档案服务](http://127.0.0.1:8765)可浏览正式发现池与分页实验。[本轮验收工作台](http://127.0.0.1:8765/audit/)可看逐条截图和译意。也可以直接从 B 的原生输出重建一份离线报告：
+
+```powershell
+$env:PYTHONPATH = "src"
+.\.venv\Scripts\python.exe scripts/member_c_dashboard.py "deliverables/课程提交框架/02_系统输出与证据/档案/provenance" "runs/inspect-dec08"
+.\.venv\Scripts\python.exe scripts/validate_c_delivery.py
+```
+
+要重跑老师输入 → A → B → C，请先恢复与原档案摘要相同的 PDF。可从原项目恢复缓存，其他电脑使用第二条公开下载命令，两种任选其一。公开来源可能限流或换版，程序会逐条报告恢复情况。截图和原始运行证据已随 Git 分支提供。每次复跑输出到新目录，当前缓存和时限可改变可读数量。统计主运行时仍读 12 月 8 日摘要。
+
+```powershell
+.\.venv\Scripts\python.exe scripts/restore_reading_cache.py --source-cache "..\NLP-Team-Project\.cache\fulltext"
+# 或使用公开来源
+.\.venv\Scripts\python.exe scripts/restore_reading_cache.py --download
+powershell -ExecutionPolicy Bypass -File scripts/replay_member_c_demo.ps1
+```
+
+课程报告、截图与数据均保留版本边界。关系意见从 JSON 重新渲染可运行 `python scripts/render_member_c_review.py`。截图的来源 URL、文件 SHA-256、原始 PDF 页和裁切坐标均在同目录的 `关系意见.json`。原始 PDF、摘页与 A24 主源原件已随分支归档，可按哈希回查。

@@ -1,0 +1,19 @@
+{
+  "base_commit": "d2f058c",
+  "main_run": "c-full-real-1208",
+  "cards": 24,
+  "primary_evidence_records": 79,
+  "relationships": 30,
+  "extra_relationships": 1,
+  "images": 64,
+  "original_run_short_quotes": 20,
+  "source_hashes_checked": true,
+  "generated_html_links_checked": true,
+  "test_result": "471 passed in full sandbox run, 2 local HTTP tests blocked by sandbox. All 3 GUI tests passed on rerun outside sandbox with project-local basetemp.",
+  "pending": [
+    "实际阅读者逐项确认",
+    "A 修正 E13/E14 的粒度映射",
+    "B 按语义反例修订分类输出",
+    "最终课程报告与 PPT 审定"
+  ]
+}

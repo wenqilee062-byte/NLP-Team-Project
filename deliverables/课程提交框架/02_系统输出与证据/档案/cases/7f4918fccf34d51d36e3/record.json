@@ -1,0 +1,172 @@
+{
+  "id": "7f4918fccf34d51d36e3",
+  "original": {
+    "evidence_id": "E15",
+    "paper_id": "doi:10.1609/aaai.v34i05.6250",
+    "citing_id": "doi:10.1109/ictai66417.2025.00172",
+    "source_paper_id": "doi:10.1109/ictai66417.2025.00172",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": [
+      "resource_reuse"
+    ],
+    "unknown_reason": null,
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "logue management in conversational systems: a review of approaches, challenges, and opportunities,” IEEE Transactions on Cognitive and Developmental Systems, 2021. [13] Y. Chen, L. Wang, and D. Cai, “Schema-guided dialogue state tracking with graph neural networks,” in Proceedings of the AAAI Conference on Artificial Intelligence, vol. 34, no. 05, 2020, pp. 7521–7528. [14] A. Rastogi, X. Zang, S.",
+    "context_summary": "” International Journal of Computer Integrated Manufacturing, vol. 35, no. 10-11, pp. 1059–1076, 2022. [11] Y. Li and T. O. Boucher, “Assembly line balancing problem with task learning and dynamic task reassignment,” The International Journal of Advanced Manufacturing Technology, vol. 88, pp. 3089–3097, 2017. [12] H. Brabra, M. B´aez, B. Benatallah, W. Gaaloul, S. Bouguelia, and S. Zamanirad, “Dialogue management in conversational systems: a review of approaches, challenges, and opportunities,” IEEE Transactions on Cognitive and Developmental Systems, 2021. [13] Y. Chen, L. Wang, and D. Cai, “",
+    "position": {
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "method",
+      "note": null
+    },
+    "version": "https://hal.science/hal-05565676v1/document",
+    "check_scope": "citation_context",
+    "source_url": "https://hal.science/hal-05565676v1/document",
+    "citer_identity": {
+      "author_names": [
+        "Mohcine Manssouri",
+        "Sara Bouguelia",
+        "M. Bentaha"
+      ],
+      "institutions": [],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S085",
+      "timestamp": "2026-12-08T11:03:55.392264Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://hal.science/hal-05565676v1/document",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\5cd871f81746cb4bab7794c1ef8fed00cb7f5c8652526f7a9b8443f301cc648e.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 58,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S086",
+      "timestamp": "2026-12-08T11:03:55.432263Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 7,
+        "excerpt": "Cai, “Schema-guided dialogue state tracking with graph neural networks,” in Proceedings of the AAAI Conference on Artificial Intelligence, vol.",
+        "hit_count": 2,
+        "candidate_url": "https://hal.science/hal-05565676v1/document"
+      },
+      "budget": {
+        "requests_used": 58,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S087",
+      "timestamp": "2026-12-08T11:03:55.432263Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "Cai, “Schema-guided dialogue state tracking with graph neural networks,” in Proceedings of the AAAI Conference on Artificial Intelligence, vol."
+      },
+      "budget": {
+        "requests_used": 58,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S088",
+      "timestamp": "2026-12-08T11:03:55.432263Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "evidence_id": "E15",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "resource_reuse"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=resource_reuse | signals=resource_reuse:dataset",
+        "page": 7
+      },
+      "budget": {
+        "requests_used": 58,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "条目标题和作者与目标不一致，首次命中不足以支持目标归属。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b",
+      "urls": [
+        "https://hal.science/hal-05565676v1/document"
+      ],
+      "path": "sources/70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://hal.science/hal-05565676v1/document",
+        "retrieved_at": "2026-12-08T11:03:55.390261Z",
+        "byte_length": 3196725,
+        "sha256": "70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/7f4918fccf34d51d36e3/pages-70d812cc0dea.pdf",
+      "original_pages": [
+        7
+      ],
+      "source_sha256": "70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,245 @@
+{
+  "id": "ea1d16880f0709a7bb04",
+  "original": {
+    "evidence_id": null,
+    "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+    "citing_id": "doi:10.1016/j.autcon.2026.107064",
+    "source_paper_id": "doi:10.1016/j.autcon.2026.107064",
+    "source_run_id": "20261206-enriched",
+    "check_status": "full_text_unavailable",
+    "relation_verified": false,
+    "labels": null,
+    "unknown_reason": "not_pdf",
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": null,
+    "context_summary": null,
+    "position": {
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "note": null
+    },
+    "version": null,
+    "check_scope": null,
+    "source_url": null,
+    "citer_identity": {
+      "author_names": [
+        "Qiujing Pan",
+        "Guang-Can Sun",
+        "Ze-Hang Qian",
+        "Xiao-Song Tang",
+        "Ming Lei",
+        "Chao Shi"
+      ],
+      "institutions": [],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": null
+  },
+  "steps": [
+    {
+      "step_id": "S027",
+      "timestamp": "2026-12-08T11:01:40.571176Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://doi.org/10.2139/ssrn.5781602",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 9,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S028",
+      "timestamp": "2026-12-08T11:01:49.294040Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_429; searching for another open version",
+      "result": {
+        "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+        "error_code": "http_429"
+      },
+      "budget": {
+        "requests_used": 13,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S029",
+      "timestamp": "2026-12-08T11:01:51.868123Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "https://api.openalex.org/works/W7163148334",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 17,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S030",
+      "timestamp": "2026-12-08T11:01:51.868123Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "not_pdf",
+      "result": {
+        "candidate_urls": [
+          "https://doi.org/10.2139/ssrn.5781602",
+          "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+          "https://api.openalex.org/works/W7163148334",
+          "https://doi.org/10.1016/j.autcon.2026.107064"
+        ],
+        "fetched_any": false,
+        "last_error": "not_pdf"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    }
+  ],
+  "ai_review": "原预印本入口 SSRN 403。后续 API 返回 JSON，无法交给 PDF 解析器。应从公开仓储或作者处补原文，不能把 API 地址继续当 PDF。",
+  "followup": {
+    "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+    "citing_id": "doi:10.1016/j.autcon.2026.107064",
+    "original_status": "full_text_unavailable",
+    "original_events": [
+      {
+        "step_id": "S027",
+        "timestamp": "2026-12-08T11:01:40.571176Z",
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.1016/j.autcon.2026.107064",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "http_403; searching for another open version",
+        "result": {
+          "candidate_url": "https://doi.org/10.2139/ssrn.5781602",
+          "error_code": "http_403"
+        },
+        "budget": {
+          "requests_used": 9,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S028",
+        "timestamp": "2026-12-08T11:01:49.294040Z",
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.1016/j.autcon.2026.107064",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "http_429; searching for another open version",
+        "result": {
+          "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+          "error_code": "http_429"
+        },
+        "budget": {
+          "requests_used": 13,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S029",
+        "timestamp": "2026-12-08T11:01:51.868123Z",
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.1016/j.autcon.2026.107064",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "not_pdf; searching for another open version",
+        "result": {
+          "candidate_url": "https://api.openalex.org/works/W7163148334",
+          "error_code": "not_pdf"
+        },
+        "budget": {
+          "requests_used": 17,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S030",
+        "timestamp": "2026-12-08T11:01:51.868123Z",
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.1016/j.autcon.2026.107064",
+        "evidence_id": null,
+        "trigger": "citation_unresolved",
+        "action": "stop_unknown",
+        "decision": "refuse_forced_classification",
+        "reason": "not_pdf",
+        "result": {
+          "candidate_urls": [
+            "https://doi.org/10.2139/ssrn.5781602",
+            "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+            "https://api.openalex.org/works/W7163148334",
+            "https://doi.org/10.1016/j.autcon.2026.107064"
+          ],
+          "fetched_any": false,
+          "last_error": "not_pdf"
+        },
+        "budget": {},
+        "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+        "limitation": null
+      }
+    ],
+    "attempts": [],
+    "hits": [],
+    "review_note": "原预印本入口 SSRN 403。后续 API 返回 JSON，无法交给 PDF 解析器。应从公开仓储或作者处补原文，不能把 API 地址继续当 PDF。"
+  },
+  "documents": [],
+  "extracts": [],
+  "human_reviewed": false
+}

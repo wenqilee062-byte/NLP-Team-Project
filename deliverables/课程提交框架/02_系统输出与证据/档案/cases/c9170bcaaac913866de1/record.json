@@ -1,0 +1,175 @@
+{
+  "id": "c9170bcaaac913866de1",
+  "original": {
+    "evidence_id": "E12",
+    "paper_id": "doi:10.18653/v1/d18-1299",
+    "citing_id": "doi:10.21437/interspeech.2019-1355",
+    "source_paper_id": "doi:10.21437/interspeech.2019-1355",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": [
+      "resource_reuse",
+      "baseline_comparison"
+    ],
+    "unknown_reason": null,
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "cle Candidates [5] 70.3% - Pointer Network [6] 72.1% - Delex.-Based Model [2] 69.1% 70.8% Delex. + Semantic Dict. [2] 72.9% 83.7% Neural Belief Tracker [2] 73.4% 84.2% GLAD [3] 74.5±0.2% 88.1±0.4% StateNet [4] 75.5% 88.9% BERT-DST PS 69.3±0.4% 87.7±1.1% Table 2: Comparison with prior approaches on DSTC2 and WOZ 2.0 datasets (joint goal accuracy). We report the aver- age and standard deviation of t",
+    "context_summary": "he effect of slot value dropout, we compare the performance with different slot value dropout probabilities of BERT-DST PS on Sim-M and Sim-R datasets, as shown in Figure 3. While a proper selection of slot value dropout rate can result in slight improvement on Sim-R, the effect of slot value DST Models DSTC2 WOZ 2.0 DST + LU Candidates [7] 67.0% - DST + n-gram Candidates [8] 68.2±1.8% - DST + Oracle Candidates [5] 70.3% - Pointer Network [6] 72.1% - Delex.-Based Model [2] 69.1% 70.8% Delex. + Semantic Dict. [2] 72.9% 83.7% Neural Belief Tracker [2] 73.4% 84.2% GLAD [3] 74.5±0.2% 88.1±0.4% Sta",
+    "position": {
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": "approach",
+      "note": null
+    },
+    "version": "arXiv 1907.03040 PDF",
+    "check_scope": "citation_context",
+    "source_url": "https://arxiv.org/pdf/1907.03040",
+    "citer_identity": {
+      "author_names": [
+        "Guan-Lin Chao",
+        "Ian Lane"
+      ],
+      "institutions": [
+        "Carnegie Mellon University"
+      ],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S068",
+      "timestamp": "2026-12-08T11:03:04.943570Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/1907.03040",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\6f639a165ee66e7742a4a24edb9dc1967a3ef3c8281be2e6dda96b8d1a914802.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 46,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S069",
+      "timestamp": "2026-12-08T11:03:04.980636Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 4,
+        "excerpt": "4% StateNet [4] 75.",
+        "hit_count": 1,
+        "candidate_url": "https://arxiv.org/pdf/1907.03040"
+      },
+      "budget": {
+        "requests_used": 46,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S070",
+      "timestamp": "2026-12-08T11:03:04.980636Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "4% StateNet [4] 75."
+      },
+      "budget": {
+        "requests_used": 46,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S071",
+      "timestamp": "2026-12-08T11:03:04.980636Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "evidence_id": "E12",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "resource_reuse",
+          "baseline_comparison"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=approach | labels=resource_reuse,baseline_comparison | signals=baseline_comparison:compare,comparison,we compare; resource_reuse:dataset,test set",
+        "page": 4
+      },
+      "budget": {
+        "requests_used": 46,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "表 2 把 StateNet 放入既有方法性能对比，可记录为基线比较。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "urls": [
+        "https://arxiv.org/pdf/1907.03040"
+      ],
+      "path": "sources/e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/1907.03040",
+        "retrieved_at": "2026-12-08T11:03:04.942183Z",
+        "byte_length": 351935,
+        "sha256": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/c9170bcaaac913866de1/pages-e0809b15a132.pdf",
+      "original_pages": [
+        4
+      ],
+      "source_sha256": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

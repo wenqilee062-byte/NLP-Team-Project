@@ -1,0 +1,15 @@
+{
+  "key": "score-fullhtml",
+  "url": "https://dl.acm.org/doi/fullHtml/10.1145/3847445.3847476",
+  "route": "direct",
+  "requested_at": "2026-12-09T13:37:17+08:00",
+  "status_code": 403,
+  "final_url": "https://dl.acm.org/doi/fullHtml/10.1145/3847445.3847476",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "runs\\c24-recheck-extra-1209-network\\score-fullhtml\\response.html",
+  "bytes": 5277,
+  "sha256": "ff7696838b7c9494f3e566ee63c558eaf5ab1dc4c3b9c1c2742e81794033d0d7",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T13:37:17+08:00"
+}

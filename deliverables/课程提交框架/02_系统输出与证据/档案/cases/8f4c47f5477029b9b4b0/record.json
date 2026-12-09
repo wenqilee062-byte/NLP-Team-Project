@@ -1,0 +1,172 @@
+{
+  "id": "8f4c47f5477029b9b4b0",
+  "original": {
+    "evidence_id": "E14",
+    "paper_id": "doi:10.18653/v1/d18-1299",
+    "citing_id": "doi:10.32473/flairs.36",
+    "source_paper_id": "doi:10.32473/flairs.36",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": [
+      "method_extension"
+    ],
+    "unknown_reason": null,
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "with knowledge sharing. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, volume 2, 432–437. [Ren et al. 2018] Ren, L.; Xie, K.; Chen, L.; and Yu, K. 2018. Towards universal dialogue state tracking. arXiv preprint arXiv:1810.09587. [Siddique et al. 2021] Siddique, A.; Jamour, F.; Xu, L.; and Hristidis, V. 2021. Generalized zero-shot intent detection via co",
+    "context_summary": "upervised multitask learners. [Raffel et al. 2019] Raffel, C.; Shazeer, N. M.; Roberts, A.; Lee, K.; Narang, S.; Matena, M.; Zhou, Y.; Li, W.; and Liu, P. J. 2019. Exploring the limits of transfer learning with a uniﬁed text-to-text transformer. ArXiv abs/1910.10683. [Ramadan, Budzianowski, and Gasic 2018] Ramadan, O.; Budzianowski, P.; and Gasic, M. 2018. Large-scale multi-domain belief tracking with knowledge sharing. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, volume 2, 432–437. [Ren et al. 2018] Ren, L.; Xie, K.; Chen, L.; and Yu, K. 2018. To",
+    "position": {
+      "pdf_page": 8,
+      "printed_page": null,
+      "section": null,
+      "note": null
+    },
+    "version": "arXiv 2303.16252 PDF",
+    "check_scope": "citation_context",
+    "source_url": "https://arxiv.org/pdf/2303.16252",
+    "citer_identity": {
+      "author_names": [
+        "Adib Mosharrof",
+        "Muhammad Hasan Maqbool",
+        "A.B. Siddique"
+      ],
+      "institutions": [],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S081",
+      "timestamp": "2026-12-08T11:03:32.544148Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2303.16252",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\04a2f4fa110950c7fdd8da72e4e002dc65ca4482f0cfd4a130781864d2ec4387.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 57,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S082",
+      "timestamp": "2026-12-08T11:03:32.593147Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 8,
+        "excerpt": "Towards universal dialogue state tracking. arXiv preprint arXiv:1810.",
+        "hit_count": 1,
+        "candidate_url": "https://arxiv.org/pdf/2303.16252"
+      },
+      "budget": {
+        "requests_used": 57,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S083",
+      "timestamp": "2026-12-08T11:03:32.593147Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "Towards universal dialogue state tracking. arXiv preprint arXiv:1810."
+      },
+      "budget": {
+        "requests_used": 57,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S084",
+      "timestamp": "2026-12-08T11:03:32.593147Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "evidence_id": "E14",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "method_extension"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=unknown | labels=method_extension | signals=method_extension:generalize,generalized",
+        "page": 8
+      },
+      "budget": {
+        "requests_used": 57,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "命中参考文献区，需用 Ren 等作者年份回查正文。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44",
+      "urls": [
+        "https://arxiv.org/pdf/2303.16252"
+      ],
+      "path": "sources/3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/2303.16252",
+        "retrieved_at": "2026-12-08T11:03:32.541144Z",
+        "byte_length": 445554,
+        "sha256": "3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/8f4c47f5477029b9b4b0/pages-3a610bd370d7.pdf",
+      "original_pages": [
+        8
+      ],
+      "source_sha256": "3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

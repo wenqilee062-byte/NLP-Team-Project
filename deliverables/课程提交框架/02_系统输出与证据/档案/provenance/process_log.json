@@ -1,0 +1,2708 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-enriched",
+  "created_at": "2026-12-08T11:04:24.753809Z",
+  "data": [
+    {
+      "step_id": "S001",
+      "timestamp": "2026-12-08T11:01:24.895885Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 1,
+        "cache_hits": 0,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S002",
+      "timestamp": "2026-12-08T11:01:25.395302Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://doi.org/10.3390/bdcc10080258",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 2,
+        "cache_hits": 0,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S003",
+      "timestamp": "2026-12-08T11:01:33.819258Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_429; searching for another open version",
+      "result": {
+        "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+        "error_code": "http_429"
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 0,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S004",
+      "timestamp": "2026-12-08T11:01:33.819258Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "http_429",
+      "result": {
+        "candidate_urls": [
+          "https://www.mdpi.com/2504-2289/10/8/258/pdf?version=1785766462",
+          "https://doi.org/10.3390/bdcc10080258",
+          "https://api.semanticscholar.org/graph/v1/paper/39b759d118782336cda8519c9a182b873627c7d8",
+          "https://api.openalex.org/works/W7172271400"
+        ],
+        "fetched_any": false,
+        "last_error": "http_429"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    },
+    {
+      "step_id": "S005",
+      "timestamp": "2026-12-08T11:01:33.820902Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1109/tkde.2025.3592032",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2408.05109",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\24de391bafeecf79efe271ef70bde98fb7299c647a446143d03f04cb970d809e.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 1,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S006",
+      "timestamp": "2026-12-08T11:01:34.162747Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1109/tkde.2025.3592032",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 10,
+        "excerpt": "G3R [73] uses the LGESQL [107] encoder and Graph Attention Network (GAT) [108] to cap- ture multi-source heterogeneous information.",
+        "hit_count": 3,
+        "candidate_url": "https://arxiv.org/pdf/2408.05109"
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 1,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S007",
+      "timestamp": "2026-12-08T11:01:34.162747Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1109/tkde.2025.3592032",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "G3R [73] uses the LGESQL [107] encoder and Graph Attention Network (GAT) [108] to cap- ture multi-source heterogeneous information."
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 1,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S008",
+      "timestamp": "2026-12-08T11:01:34.162747Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1109/tkde.2025.3592032",
+      "evidence_id": "E01",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "resource_reuse",
+          "limitation"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=approach | labels=resource_reuse,limitation | signals=limitation:however; resource_reuse:benchmark",
+        "page": 10
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 1,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S009",
+      "timestamp": "2026-12-08T11:01:34.163746Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1145/3605098.3636065",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2402.15012",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\86b86239fd11fcfead06dfc69724e81c022381f976be5a9ff8cf2cbca14f9bb1.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 2,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S010",
+      "timestamp": "2026-12-08T11:01:34.190521Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1145/3605098.3636065",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 1,
+        "excerpt": "In order to handle these issues and conduct the experiments, we adopt two baseline models LGESQL [4] and S2SQL [12], both of which are tested with two cross-lingual models to alleviate the effects of ",
+        "hit_count": 40,
+        "candidate_url": "https://arxiv.org/pdf/2402.15012"
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 2,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S011",
+      "timestamp": "2026-12-08T11:01:34.190521Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1145/3605098.3636065",
+      "evidence_id": "E02",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "method_use"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=experiments | labels=method_use | signals=baseline_comparison:baseline; method_use:we adopt",
+        "page": 1
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 2,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S012",
+      "timestamp": "2026-12-08T11:01:34.190521Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2303.13547",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\ce876da5f2260eef7e78bfd7c93d782a066cd7dc199c89c68d9479e177072db2.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 3,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S013",
+      "timestamp": "2026-12-08T11:01:34.215470Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 3,
+        "excerpt": ", 2019) and LGESQL (Cao et al.",
+        "hit_count": 3,
+        "candidate_url": "https://arxiv.org/pdf/2303.13547"
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 3,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S014",
+      "timestamp": "2026-12-08T11:01:34.215470Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": ", 2019) and LGESQL (Cao et al."
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 3,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S015",
+      "timestamp": "2026-12-08T11:01:34.215470Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "evidence_id": "E03",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "method_use"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=method_use | signals=baseline_comparison:baseline; method_use:based on",
+        "page": 3
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 3,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S016",
+      "timestamp": "2026-12-08T11:01:34.216471Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2208.13629",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\4f6cde8df402daa45d5b00dbcaebd9aede90bb50522cee94cf4a900cae02638d.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S017",
+      "timestamp": "2026-12-08T11:01:34.282403Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 1,
+        "excerpt": "RATSQL [12], SADGA [13] and LGESQL [14] adopted graph neural network to encode the relational structure between the database schema and a given question.",
+        "hit_count": 7,
+        "candidate_url": "https://arxiv.org/pdf/2208.13629"
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S018",
+      "timestamp": "2026-12-08T11:01:34.282403Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "RATSQL [12], SADGA [13] and LGESQL [14] adopted graph neural network to encode the relational structure between the database schema and a given question."
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S019",
+      "timestamp": "2026-12-08T11:01:34.282403Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": "E04",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": null,
+        "unknown_reason": "No clear citation-purpose signal in the located context",
+        "rationale": "section=method | no supported label",
+        "page": 1
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S020",
+      "timestamp": "2026-12-08T11:01:36.359917Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://aclanthology.org/2021.emnlp-main.779.pdf",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\850f6082f7d96879385e54283ce1b84efbac5a7a7e67b4f48c5ac888f0ac03b0.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 7,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S021",
+      "timestamp": "2026-12-08T11:01:36.405001Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 4,
+        "excerpt": "These numbers are on par or higher than those of the closest competitor, LGESQL + ELECTRA (Cao et al.",
+        "hit_count": 3,
+        "candidate_url": "https://aclanthology.org/2021.emnlp-main.779.pdf"
+      },
+      "budget": {
+        "requests_used": 7,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S022",
+      "timestamp": "2026-12-08T11:01:36.405001Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "These numbers are on par or higher than those of the closest competitor, LGESQL + ELECTRA (Cao et al."
+      },
+      "budget": {
+        "requests_used": 7,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S023",
+      "timestamp": "2026-12-08T11:01:36.405001Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "evidence_id": "E05",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "resource_reuse",
+          "positive_appraisal",
+          "baseline_comparison"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=results | labels=resource_reuse,positive_appraisal,baseline_comparison | signals=baseline_comparison:achieves; positive_appraisal:state-of-the-art; resource_reuse:dataset,test set",
+        "page": 4
+      },
+      "budget": {
+        "requests_used": 7,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S024",
+      "timestamp": "2026-12-08T11:01:38.743654Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.70267/cai.v3n6.261276",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\2e3ccdd509d517c5c1054b260bd90a451c1aabab3b547dacc59b425ae1e5287f.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 8,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S025",
+      "timestamp": "2026-12-08T11:01:38.794884Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.70267/cai.v3n6.261276",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 1,
+        "excerpt": "This paper compares the publicly reported results of representative methods, including RESDSQL, CHESS, RSL-SQL, CodeS, DAIL-SQL, and MAC-SQL, as well as RAT-SQL, SDSQL, and LGESQL, and points out that",
+        "hit_count": 6,
+        "candidate_url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712"
+      },
+      "budget": {
+        "requests_used": 8,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S026",
+      "timestamp": "2026-12-08T11:01:38.794884Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.70267/cai.v3n6.261276",
+      "evidence_id": "E06",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "baseline_comparison"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=baseline_comparison | signals=baseline_comparison:compare",
+        "page": 1
+      },
+      "budget": {
+        "requests_used": 8,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S027",
+      "timestamp": "2026-12-08T11:01:40.571176Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://doi.org/10.2139/ssrn.5781602",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 9,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S028",
+      "timestamp": "2026-12-08T11:01:49.294040Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_429; searching for another open version",
+      "result": {
+        "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+        "error_code": "http_429"
+      },
+      "budget": {
+        "requests_used": 13,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S029",
+      "timestamp": "2026-12-08T11:01:51.868123Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "https://api.openalex.org/works/W7163148334",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 17,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S030",
+      "timestamp": "2026-12-08T11:01:51.868123Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "not_pdf",
+      "result": {
+        "candidate_urls": [
+          "https://doi.org/10.2139/ssrn.5781602",
+          "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+          "https://api.openalex.org/works/W7163148334",
+          "https://doi.org/10.1016/j.autcon.2026.107064"
+        ],
+        "fetched_any": false,
+        "last_error": "not_pdf"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    },
+    {
+      "step_id": "S031",
+      "timestamp": "2026-12-08T11:01:54.696745Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\ba9dce6131b775e43b2fad5cc9a48a018f7d6a37f3cb5ee6c80ec676d1af1df3.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 18,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S032",
+      "timestamp": "2026-12-08T11:01:54.782292Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 2,
+        "excerpt": ", LGESQL) used tables, columns, and question tokens as nodes and the relation of the entities as the messages between them [18].",
+        "hit_count": 2,
+        "candidate_url": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94"
+      },
+      "budget": {
+        "requests_used": 18,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S033",
+      "timestamp": "2026-12-08T11:01:54.782292Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": ", LGESQL) used tables, columns, and question tokens as nodes and the relation of the entities as the messages between them [18]."
+      },
+      "budget": {
+        "requests_used": 18,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S034",
+      "timestamp": "2026-12-08T11:01:54.782292Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "evidence_id": "E07",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": null,
+        "unknown_reason": "No clear citation-purpose signal in the located context",
+        "rationale": "section=approach | no supported label",
+        "page": 2
+      },
+      "budget": {
+        "requests_used": 18,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S035",
+      "timestamp": "2026-12-08T11:01:57.631725Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\6e59df082d6d4098f6603cb6b14d65b055b5fac6c763ff5805c9a32f92156963.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 19,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S036",
+      "timestamp": "2026-12-08T11:01:57.668262Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 5,
+        "excerpt": "Examples include Shadow GNN [] and LGESQL [25].",
+        "hit_count": 3,
+        "candidate_url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf"
+      },
+      "budget": {
+        "requests_used": 19,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S037",
+      "timestamp": "2026-12-08T11:01:57.668262Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "Examples include Shadow GNN [] and LGESQL [25]."
+      },
+      "budget": {
+        "requests_used": 19,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S038",
+      "timestamp": "2026-12-08T11:01:57.668262Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "evidence_id": "E08",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "method_use"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=method_use | signals=method_use:based on,integrate ",
+        "page": 5
+      },
+      "budget": {
+        "requests_used": 19,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S039",
+      "timestamp": "2026-12-08T11:01:58.991707Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.5210/dad.2025.305",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2501.00953",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\68fd92b19375e7dbb637e53e6a871bfc43b1cdd36f02d30a26e67fe74ddef2a1.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 20,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S040",
+      "timestamp": "2026-12-08T11:01:59.045209Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.5210/dad.2025.305",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 29,
+        "excerpt": "Towards universal dialogue state tracking.",
+        "hit_count": 1,
+        "candidate_url": "https://arxiv.org/pdf/2501.00953"
+      },
+      "budget": {
+        "requests_used": 20,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S041",
+      "timestamp": "2026-12-08T11:01:59.045209Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.5210/dad.2025.305",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "Towards universal dialogue state tracking."
+      },
+      "budget": {
+        "requests_used": 20,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S042",
+      "timestamp": "2026-12-08T11:01:59.046210Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.5210/dad.2025.305",
+      "evidence_id": "E09",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "background"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=background | signals=background:survey",
+        "page": 29
+      },
+      "budget": {
+        "requests_used": 20,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S043",
+      "timestamp": "2026-12-08T11:02:47.455922Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "network_error; searching for another open version",
+      "result": {
+        "candidate_url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+        "error_code": "network_error"
+      },
+      "budget": {
+        "requests_used": 24,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S044",
+      "timestamp": "2026-12-08T11:02:48.207408Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://doi.org/10.1145/3676956",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 25,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S045",
+      "timestamp": "2026-12-08T11:02:52.104687Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 29,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S046",
+      "timestamp": "2026-12-08T11:02:52.104687Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "not_pdf",
+      "result": {
+        "candidate_urls": [
+          "https://ir.cwi.nl/pub/34493/34493.pdf",
+          "https://doi.org/10.1145/3676956",
+          "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+          "https://ir.cwi.nl/pub/34493",
+          "https://api.semanticscholar.org/graph/v1/paper/5edc5c9ef281534ce0fed98908a40dcb94595837",
+          "https://api.openalex.org/works/W4401335915"
+        ],
+        "fetched_any": false,
+        "last_error": "not_pdf"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    },
+    {
+      "step_id": "S047",
+      "timestamp": "2026-12-08T11:02:52.703110Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch http://arxiv.org/pdf/2302.08220",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\fc60cf3dd89e34e7367f83174f952ca92c5d8a84ffcb523ca37824c717161f56.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 30,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S048",
+      "timestamp": "2026-12-08T11:02:52.755636Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "citation_not_found_in_this_version",
+      "action": "locate_citation",
+      "decision": "try_next_version",
+      "reason": "No target alias surfaced in this version; trying another public version",
+      "result": {
+        "page_count": 9,
+        "candidate_url": "http://arxiv.org/pdf/2302.08220"
+      },
+      "budget": {
+        "requests_used": 30,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S049",
+      "timestamp": "2026-12-08T11:02:53.075244Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2302.08220",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\68e1899bf910eaf2b00192a78cab82fed9f7ce87458ae3d6b94e0c94c12701d1.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 31,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S050",
+      "timestamp": "2026-12-08T11:02:53.132146Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "citation_not_found_in_this_version",
+      "action": "locate_citation",
+      "decision": "try_next_version",
+      "reason": "No target alias surfaced in this version; trying another public version",
+      "result": {
+        "page_count": 9,
+        "candidate_url": "https://arxiv.org/pdf/2302.08220"
+      },
+      "budget": {
+        "requests_used": 31,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S051",
+      "timestamp": "2026-12-08T11:02:54.034278Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "http://arxiv.org/abs/2302.08220",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 35,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S052",
+      "timestamp": "2026-12-08T11:02:54.034278Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "not_pdf",
+      "result": {
+        "candidate_urls": [
+          "http://arxiv.org/pdf/2302.08220",
+          "https://arxiv.org/pdf/2302.08220",
+          "http://arxiv.org/abs/2302.08220",
+          "https://ojs.aaai.org/index.php/AAAI/article/download/26620/26392",
+          "https://doi.org/10.1609/aaai.v37i11.26620",
+          "https://api.semanticscholar.org/graph/v1/paper/c4abda222d53e19b381f99e27afce74195d6a6cb",
+          "https://api.openalex.org/works/W4382318248"
+        ],
+        "fetched_any": true,
+        "last_error": "not_pdf"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    },
+    {
+      "step_id": "S053",
+      "timestamp": "2026-12-08T11:02:54.960018Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 39,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S054",
+      "timestamp": "2026-12-08T11:02:55.487879Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://researchers.mq.edu.au/files/214811500/211004463.pdf",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 40,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S055",
+      "timestamp": "2026-12-08T11:02:57.062561Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2106.00874",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\136cca68c7b6f32954f9e7b2d5732f4bb9b73a9ac83a97de4edbd2f9864422ee.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 41,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S056",
+      "timestamp": "2026-12-08T11:02:57.164689Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 43,
+        "excerpt": "Ren L, Xie K, Chen L, Yu K (2018) Towards universal dialogue state tracking.",
+        "hit_count": 1,
+        "candidate_url": "https://arxiv.org/pdf/2106.00874"
+      },
+      "budget": {
+        "requests_used": 41,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S057",
+      "timestamp": "2026-12-08T11:02:57.164689Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "Ren L, Xie K, Chen L, Yu K (2018) Towards universal dialogue state tracking."
+      },
+      "budget": {
+        "requests_used": 41,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S058",
+      "timestamp": "2026-12-08T11:02:57.164689Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": "E10",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "resource_reuse"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=resource_reuse | signals=resource_reuse:dataset",
+        "page": 43
+      },
+      "budget": {
+        "requests_used": 41,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S059",
+      "timestamp": "2026-12-08T11:02:59.652922Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.18653/v1/2021.acl-long.135",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://aclanthology.org/2021.acl-long.135.pdf",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\d817038f10441f96c544488d01be41f0ca49f1afbd3ad2a34708a79af89680c4.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 42,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S060",
+      "timestamp": "2026-12-08T11:02:59.721970Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.18653/v1/2021.acl-long.135",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 3,
+        "excerpt": "0, and M2M Yes StateNet (Ren et al.",
+        "hit_count": 4,
+        "candidate_url": "https://aclanthology.org/2021.acl-long.135.pdf"
+      },
+      "budget": {
+        "requests_used": 42,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S061",
+      "timestamp": "2026-12-08T11:02:59.722961Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.18653/v1/2021.acl-long.135",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "0, and M2M Yes StateNet (Ren et al."
+      },
+      "budget": {
+        "requests_used": 42,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S062",
+      "timestamp": "2026-12-08T11:02:59.722961Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.18653/v1/2021.acl-long.135",
+      "evidence_id": "E11",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": null,
+        "unknown_reason": "No clear citation-purpose signal in the located context",
+        "rationale": "section=unknown | no supported label",
+        "page": 3
+      },
+      "budget": {
+        "requests_used": 42,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S063",
+      "timestamp": "2026-12-08T11:03:00.084733Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://direct.mit.edu/coli/article-pdf/46/4/847/1888287/coli_a_00391.pdf",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 43,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S064",
+      "timestamp": "2026-12-08T11:03:00.511892Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://www.research.ed.ac.uk/files/290405656/Multi_SimLex_VULIC_DOA03102020_VOR_CC_BY_NC_ND.pdf",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 44,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S065",
+      "timestamp": "2026-12-08T11:03:04.496574Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e7ac6a7ff957e68dd15b470f3c73fbd1696c2b53cf38dcedbb8498e20fa5443f.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 45,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S066",
+      "timestamp": "2026-12-08T11:03:04.617456Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "citation_not_found_in_this_version",
+      "action": "locate_citation",
+      "decision": "try_next_version",
+      "reason": "No target alias surfaced in this version; trying another public version",
+      "result": {
+        "page_count": 52,
+        "candidate_url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf"
+      },
+      "budget": {
+        "requests_used": 45,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S067",
+      "timestamp": "2026-12-08T11:03:04.617456Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "Citation not located within the bounded 3 version attempts",
+      "result": {
+        "candidate_urls": [
+          "https://direct.mit.edu/coli/article-pdf/46/4/847/1888287/coli_a_00391.pdf",
+          "https://www.research.ed.ac.uk/files/290405656/Multi_SimLex_VULIC_DOA03102020_VOR_CC_BY_NC_ND.pdf",
+          "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+          "https://arxiv.org/pdf/2003.04866",
+          "http://arxiv.org/abs/2003.04866",
+          "https://doi.org/10.1162/coli_a_00391",
+          "https://hal.science/hal-02975786",
+          "https://www.repository.cam.ac.uk/handle/1810/315099",
+          "https://doi.org/10.17863/cam.62206",
+          "https://api.openalex.org/works/W3094540663"
+        ],
+        "fetched_any": true,
+        "last_error": "Citation not located within the bounded 3 version attempts"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    },
+    {
+      "step_id": "S068",
+      "timestamp": "2026-12-08T11:03:04.943570Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/1907.03040",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\6f639a165ee66e7742a4a24edb9dc1967a3ef3c8281be2e6dda96b8d1a914802.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 46,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S069",
+      "timestamp": "2026-12-08T11:03:04.980636Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 4,
+        "excerpt": "4% StateNet [4] 75.",
+        "hit_count": 1,
+        "candidate_url": "https://arxiv.org/pdf/1907.03040"
+      },
+      "budget": {
+        "requests_used": 46,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S070",
+      "timestamp": "2026-12-08T11:03:04.980636Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "4% StateNet [4] 75."
+      },
+      "budget": {
+        "requests_used": 46,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S071",
+      "timestamp": "2026-12-08T11:03:04.980636Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "evidence_id": "E12",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "resource_reuse",
+          "baseline_comparison"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=approach | labels=resource_reuse,baseline_comparison | signals=baseline_comparison:compare,comparison,we compare; resource_reuse:dataset,test set",
+        "page": 4
+      },
+      "budget": {
+        "requests_used": 46,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S072",
+      "timestamp": "2026-12-08T11:03:16.256112Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2201.05176",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\7caddb735ba8de2134b4f42a0948537ffd7c4c1e4fdc579948025076a610ed0a.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 47,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S073",
+      "timestamp": "2026-12-08T11:03:16.621671Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 145,
+        "excerpt": "Towards universal dialogue state tracking.",
+        "hit_count": 1,
+        "candidate_url": "https://arxiv.org/pdf/2201.05176"
+      },
+      "budget": {
+        "requests_used": 47,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S074",
+      "timestamp": "2026-12-08T11:03:16.621671Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "Towards universal dialogue state tracking."
+      },
+      "budget": {
+        "requests_used": 47,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S075",
+      "timestamp": "2026-12-08T11:03:16.621671Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "evidence_id": "E13",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": null,
+        "unknown_reason": "No clear citation-purpose signal in the located context",
+        "rationale": "section=experiments | no supported label",
+        "page": 145
+      },
+      "budget": {
+        "requests_used": 47,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S076",
+      "timestamp": "2026-12-08T11:03:20.632216Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2307.09021",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\0cde7d29db5b3a3a8371c711177c375614cad40a7bc7a8b109296096a226a0cd.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 48,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S077",
+      "timestamp": "2026-12-08T11:03:20.683224Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "evidence_id": null,
+      "trigger": "citation_not_found_in_this_version",
+      "action": "locate_citation",
+      "decision": "try_next_version",
+      "reason": "No target alias surfaced in this version; trying another public version",
+      "result": {
+        "page_count": 25,
+        "candidate_url": "https://arxiv.org/pdf/2307.09021"
+      },
+      "budget": {
+        "requests_used": 48,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S078",
+      "timestamp": "2026-12-08T11:03:22.442284Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "http://arxiv.org/abs/2307.09021",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 52,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S079",
+      "timestamp": "2026-12-08T11:03:31.489832Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_429; searching for another open version",
+      "result": {
+        "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+        "error_code": "http_429"
+      },
+      "budget": {
+        "requests_used": 56,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S080",
+      "timestamp": "2026-12-08T11:03:31.489832Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "http_429",
+      "result": {
+        "candidate_urls": [
+          "https://arxiv.org/pdf/2307.09021",
+          "http://arxiv.org/abs/2307.09021",
+          "https://api.semanticscholar.org/graph/v1/paper/80b4a44ab0303ace08afc1110381866461048b23",
+          "https://api.openalex.org/works/W4384807881"
+        ],
+        "fetched_any": true,
+        "last_error": "http_429"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    },
+    {
+      "step_id": "S081",
+      "timestamp": "2026-12-08T11:03:32.544148Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2303.16252",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\04a2f4fa110950c7fdd8da72e4e002dc65ca4482f0cfd4a130781864d2ec4387.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 57,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S082",
+      "timestamp": "2026-12-08T11:03:32.593147Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 8,
+        "excerpt": "Towards universal dialogue state tracking. arXiv preprint arXiv:1810.",
+        "hit_count": 1,
+        "candidate_url": "https://arxiv.org/pdf/2303.16252"
+      },
+      "budget": {
+        "requests_used": 57,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S083",
+      "timestamp": "2026-12-08T11:03:32.593147Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "Towards universal dialogue state tracking. arXiv preprint arXiv:1810."
+      },
+      "budget": {
+        "requests_used": 57,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S084",
+      "timestamp": "2026-12-08T11:03:32.593147Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "evidence_id": "E14",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "method_extension"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=unknown | labels=method_extension | signals=method_extension:generalize,generalized",
+        "page": 8
+      },
+      "budget": {
+        "requests_used": 57,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S085",
+      "timestamp": "2026-12-08T11:03:55.392264Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://hal.science/hal-05565676v1/document",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\5cd871f81746cb4bab7794c1ef8fed00cb7f5c8652526f7a9b8443f301cc648e.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 58,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S086",
+      "timestamp": "2026-12-08T11:03:55.432263Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 7,
+        "excerpt": "Cai, “Schema-guided dialogue state tracking with graph neural networks,” in Proceedings of the AAAI Conference on Artificial Intelligence, vol.",
+        "hit_count": 2,
+        "candidate_url": "https://hal.science/hal-05565676v1/document"
+      },
+      "budget": {
+        "requests_used": 58,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S087",
+      "timestamp": "2026-12-08T11:03:55.432263Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "Cai, “Schema-guided dialogue state tracking with graph neural networks,” in Proceedings of the AAAI Conference on Artificial Intelligence, vol."
+      },
+      "budget": {
+        "requests_used": 58,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S088",
+      "timestamp": "2026-12-08T11:03:55.432263Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "evidence_id": "E15",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "resource_reuse"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=resource_reuse | signals=resource_reuse:dataset",
+        "page": 7
+      },
+      "budget": {
+        "requests_used": 58,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S089",
+      "timestamp": "2026-12-08T11:03:56.755836Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ickg63256.2024.00030",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2410.22767",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\dd2216effbfa2fe168fa70eacb1a223ba7eea54cbdec08974f96a8302c7a10ab.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 59,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S090",
+      "timestamp": "2026-12-08T11:03:56.793841Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ickg63256.2024.00030",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 4,
+        "excerpt": "Datasets We designed our experiments using three goal-oriented di- alogue benchmark datasets: Schema-Guided Dialogue (SGD) [1], MultiWOZ2.",
+        "hit_count": 4,
+        "candidate_url": "https://arxiv.org/pdf/2410.22767"
+      },
+      "budget": {
+        "requests_used": 59,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S091",
+      "timestamp": "2026-12-08T11:03:56.793841Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ickg63256.2024.00030",
+      "evidence_id": "E16",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "resource_reuse"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=experiments | labels=resource_reuse | signals=resource_reuse:benchmark,dataset",
+        "page": 4
+      },
+      "budget": {
+        "requests_used": 59,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S092",
+      "timestamp": "2026-12-08T11:04:00.619913Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2106.06090",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\b88996aa2987bb234427e49bbbc5bf9c7787d579f286625f29c6f811c9c5d810.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 60,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S093",
+      "timestamp": "2026-12-08T11:04:00.857291Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 91,
+        "excerpt": "Schema-Guided Multi- Domain Dialogue State Tracking with Graph Attention Neural Networks.",
+        "hit_count": 1,
+        "candidate_url": "https://arxiv.org/pdf/2106.06090"
+      },
+      "budget": {
+        "requests_used": 60,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S094",
+      "timestamp": "2026-12-08T11:04:00.858294Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "Schema-Guided Multi- Domain Dialogue State Tracking with Graph Attention Neural Networks."
+      },
+      "budget": {
+        "requests_used": 60,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S095",
+      "timestamp": "2026-12-08T11:04:00.858294Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "evidence_id": "E17",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "background"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=unknown | labels=background | signals=background:survey; resource_reuse:corpus",
+        "page": 91
+      },
+      "budget": {
+        "requests_used": 60,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S096",
+      "timestamp": "2026-12-08T11:04:03.112418Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://aclanthology.org/2022.acl-long.10.pdf",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\9d2a4b0e31f394b728997b522a0146016da86b92695f92fa5feff443def46b3a.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 61,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S097",
+      "timestamp": "2026-12-08T11:04:03.181209Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 5,
+        "excerpt": ", 2020), a schema-guided paradigm that predicts states for unseen domains; FastSGT (Noroozi et al.",
+        "hit_count": 4,
+        "candidate_url": "https://aclanthology.org/2022.acl-long.10.pdf"
+      },
+      "budget": {
+        "requests_used": 61,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S098",
+      "timestamp": "2026-12-08T11:04:03.181209Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": ", 2020), a schema-guided paradigm that predicts states for unseen domains; FastSGT (Noroozi et al."
+      },
+      "budget": {
+        "requests_used": 61,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S099",
+      "timestamp": "2026-12-08T11:04:03.181209Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "evidence_id": "E18",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "method_use",
+          "limitation"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=method_use,limitation | signals=baseline_comparison:baseline,compare,we compare; limitation:cannot; method_use:following ; resource_reuse:dataset,test set",
+        "page": 5
+      },
+      "budget": {
+        "requests_used": 61,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S100",
+      "timestamp": "2026-12-08T11:04:05.220171Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2203.14263",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\de859d7a77e8f1cd8e13a9cbc0fae71dc973d0a3a1646afd904d2a7afd0a4777.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 62,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S101",
+      "timestamp": "2026-12-08T11:04:05.317294Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "evidence_id": null,
+      "trigger": "citation_not_found_in_this_version",
+      "action": "locate_citation",
+      "decision": "try_next_version",
+      "reason": "No target alias surfaced in this version; trying another public version",
+      "result": {
+        "page_count": 20,
+        "candidate_url": "https://arxiv.org/pdf/2203.14263"
+      },
+      "budget": {
+        "requests_used": 62,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S102",
+      "timestamp": "2026-12-08T11:04:06.455980Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "http://arxiv.org/abs/2203.14263",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 66,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S103",
+      "timestamp": "2026-12-08T11:04:10.362759Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 70,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S104",
+      "timestamp": "2026-12-08T11:04:10.362759Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "not_pdf",
+      "result": {
+        "candidate_urls": [
+          "https://arxiv.org/pdf/2203.14263",
+          "http://arxiv.org/abs/2203.14263",
+          "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+          "https://api.openalex.org/works/W3212604410",
+          "https://doi.org/10.1109/tkde.2021.3126456"
+        ],
+        "fetched_any": true,
+        "last_error": "not_pdf"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    },
+    {
+      "step_id": "S105",
+      "timestamp": "2026-12-08T11:04:11.177037Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2511.17190",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\e85ee5286daf8a6e2c45617eb621234bca8b2645ac42db8d37e7f74f15fe5ba8.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 71,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S106",
+      "timestamp": "2026-12-08T11:04:11.262320Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 2,
+        "excerpt": "2022), ShadowGNN (Chen et al.",
+        "hit_count": 2,
+        "candidate_url": "https://arxiv.org/pdf/2511.17190"
+      },
+      "budget": {
+        "requests_used": 71,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S107",
+      "timestamp": "2026-12-08T11:04:11.262320Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "2022), ShadowGNN (Chen et al."
+      },
+      "budget": {
+        "requests_used": 71,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S108",
+      "timestamp": "2026-12-08T11:04:11.262320Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "evidence_id": "E19",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "limitation"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=related_work | labels=limitation | signals=limitation:limitation",
+        "page": 2
+      },
+      "budget": {
+        "requests_used": 71,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S109",
+      "timestamp": "2026-12-08T11:04:19.446304Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 75,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S110",
+      "timestamp": "2026-12-08T11:04:24.694311Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "network_error; searching for another open version",
+      "result": {
+        "candidate_url": "https://doi.org/10.62762/tacs.2025.497935",
+        "error_code": "network_error"
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S111",
+      "timestamp": "2026-12-08T11:04:24.694311Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "evidence_id": null,
+      "trigger": "budget_exhausted",
+      "action": "stop",
+      "decision": "budget_stopped",
+      "reason": "Elapsed-time budget exhausted",
+      "result": {
+        "stop": "budget_stopped",
+        "reason": "Elapsed-time budget exhausted"
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": "budget_stopped",
+      "limitation": null
+    },
+    {
+      "step_id": "S112",
+      "timestamp": "2026-12-08T11:04:24.694814Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2410.06011",
+      "evidence_id": null,
+      "trigger": "budget_exhausted",
+      "action": "stop",
+      "decision": "budget_stopped",
+      "reason": "Elapsed-time budget exhausted",
+      "result": {
+        "stop": "budget_stopped",
+        "reason": "Elapsed-time budget exhausted"
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": "budget_stopped",
+      "limitation": null
+    },
+    {
+      "step_id": "S113",
+      "timestamp": "2026-12-08T11:04:24.694814Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1038/s42256-023-00729-y",
+      "evidence_id": null,
+      "trigger": "budget_exhausted",
+      "action": "stop",
+      "decision": "budget_stopped",
+      "reason": "Elapsed-time budget exhausted",
+      "result": {
+        "stop": "budget_stopped",
+        "reason": "Elapsed-time budget exhausted"
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": "budget_stopped",
+      "limitation": null
+    },
+    {
+      "step_id": "S114",
+      "timestamp": "2026-12-08T11:04:24.694814Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2208.13629",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\4f6cde8df402daa45d5b00dbcaebd9aede90bb50522cee94cf4a900cae02638d.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 5,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S115",
+      "timestamp": "2026-12-08T11:04:24.753809Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 7,
+        "excerpt": "1 ShadowGNN [45] \u0013 \u0013 \u0013 \u0013 \u0013 72.",
+        "hit_count": 3,
+        "candidate_url": "https://arxiv.org/pdf/2208.13629"
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 5,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S116",
+      "timestamp": "2026-12-08T11:04:24.753809Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "1 ShadowGNN [45] \u0013 \u0013 \u0013 \u0013 \u0013 72."
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 5,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S117",
+      "timestamp": "2026-12-08T11:04:24.753809Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": "E20",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "resource_reuse",
+          "baseline_comparison"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=resource_reuse,baseline_comparison | signals=baseline_comparison:baseline; resource_reuse:dataset",
+        "page": 7
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 5,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ]
+}

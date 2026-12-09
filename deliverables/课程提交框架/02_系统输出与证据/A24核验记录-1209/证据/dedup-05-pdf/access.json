@@ -1,0 +1,18 @@
+{
+  "key": "dedup-05-pdf",
+  "url": "https://arxiv.org/pdf/2603.10367",
+  "cases": [
+    "deduplication-05"
+  ],
+  "kind": "pdf",
+  "requested_at": "2026-12-06T22:51:20.099199+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://arxiv.org/pdf/2603.10367",
+  "content_type": "application/pdf",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/dedup-05-pdf/response.pdf",
+  "sha256": "3a964dd25b292ba9843f66aa0efdaf8cb559e3d356e37bd44902e6f93a56dfd3",
+  "bytes": 402049,
+  "is_pdf": true,
+  "accessed_at": "2026-12-06T22:51:20.982779+08:00"
+}

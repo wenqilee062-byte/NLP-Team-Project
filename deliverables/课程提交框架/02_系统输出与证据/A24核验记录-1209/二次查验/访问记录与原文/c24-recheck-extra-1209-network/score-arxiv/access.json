@@ -1,0 +1,15 @@
+{
+  "key": "score-arxiv",
+  "url": "https://export.arxiv.org/api/query?search_query=ti:%22SCORE-SQL%22&max_results=5",
+  "route": "proxy",
+  "requested_at": "2026-12-09T13:37:18+08:00",
+  "status_code": 200,
+  "final_url": "https://export.arxiv.org/api/query?search_query=ti:%22SCORE-SQL%22&max_results=5",
+  "content_type": "application/atom+xml; charset=utf-8",
+  "file": "runs\\c24-recheck-extra-1209-network\\score-arxiv\\response.html",
+  "bytes": 703,
+  "sha256": "215bb524be6d7615126fd833029986d5a8ce2bb3fc814adeace1335fd9a63fe5",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T13:37:19+08:00"
+}

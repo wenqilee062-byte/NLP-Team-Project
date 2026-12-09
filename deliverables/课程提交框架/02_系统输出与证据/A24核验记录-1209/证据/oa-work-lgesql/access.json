@@ -1,0 +1,18 @@
+{
+  "key": "oa-work-lgesql",
+  "url": "https://api.openalex.org/works/W3175488485",
+  "cases": [
+    "identity-02"
+  ],
+  "kind": "record",
+  "requested_at": "2026-12-06T22:55:47.261770+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://api.openalex.org/works/W3175488485",
+  "content_type": "application/json",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/oa-work-lgesql/response.json",
+  "sha256": "bfac155b96402b7349ec45ecd6fe85aeb9f8420867b068705d75acce7f2e3cef",
+  "bytes": 22674,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:55:48.363672+08:00"
+}

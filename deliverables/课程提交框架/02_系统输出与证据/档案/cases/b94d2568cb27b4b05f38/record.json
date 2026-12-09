@@ -1,0 +1,252 @@
+{
+  "id": "b94d2568cb27b4b05f38",
+  "original": {
+    "evidence_id": null,
+    "paper_id": "doi:10.18653/v1/d18-1299",
+    "citing_id": "doi:10.1145/3676956",
+    "source_paper_id": "doi:10.1145/3676956",
+    "source_run_id": "20261206-enriched",
+    "check_status": "full_text_unavailable",
+    "relation_verified": false,
+    "labels": null,
+    "unknown_reason": "not_pdf",
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": null,
+    "context_summary": null,
+    "position": {
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "note": null
+    },
+    "version": null,
+    "check_scope": null,
+    "source_url": null,
+    "citer_identity": {
+      "author_names": [
+        "Jiahuan Pei",
+        "Guo-Jun Yan",
+        "M. de Rijke",
+        "P. Ren"
+      ],
+      "institutions": [],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": null
+  },
+  "steps": [
+    {
+      "step_id": "S043",
+      "timestamp": "2026-12-08T11:02:47.455922Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "network_error; searching for another open version",
+      "result": {
+        "candidate_url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+        "error_code": "network_error"
+      },
+      "budget": {
+        "requests_used": 24,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S044",
+      "timestamp": "2026-12-08T11:02:48.207408Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "http_403; searching for another open version",
+      "result": {
+        "candidate_url": "https://doi.org/10.1145/3676956",
+        "error_code": "http_403"
+      },
+      "budget": {
+        "requests_used": 25,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S045",
+      "timestamp": "2026-12-08T11:02:52.104687Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 29,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S046",
+      "timestamp": "2026-12-08T11:02:52.104687Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "not_pdf",
+      "result": {
+        "candidate_urls": [
+          "https://ir.cwi.nl/pub/34493/34493.pdf",
+          "https://doi.org/10.1145/3676956",
+          "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+          "https://ir.cwi.nl/pub/34493",
+          "https://api.semanticscholar.org/graph/v1/paper/5edc5c9ef281534ce0fed98908a40dcb94595837",
+          "https://api.openalex.org/works/W4401335915"
+        ],
+        "fetched_any": false,
+        "last_error": "not_pdf"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    }
+  ],
+  "ai_review": "机构仓储下载再次发生网络错误，出版商 403，学校出版物页面为 HTML。保留未知，合法的机构 PDF 或作者版本仍可后补。",
+  "followup": {
+    "paper_id": "doi:10.18653/v1/d18-1299",
+    "citing_id": "doi:10.1145/3676956",
+    "original_status": "full_text_unavailable",
+    "original_events": [
+      {
+        "step_id": "S043",
+        "timestamp": "2026-12-08T11:02:47.455922Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.1145/3676956",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "network_error; searching for another open version",
+        "result": {
+          "candidate_url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+          "error_code": "network_error"
+        },
+        "budget": {
+          "requests_used": 24,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S044",
+        "timestamp": "2026-12-08T11:02:48.207408Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.1145/3676956",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "http_403; searching for another open version",
+        "result": {
+          "candidate_url": "https://doi.org/10.1145/3676956",
+          "error_code": "http_403"
+        },
+        "budget": {
+          "requests_used": 25,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S045",
+        "timestamp": "2026-12-08T11:02:52.104687Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.1145/3676956",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "not_pdf; searching for another open version",
+        "result": {
+          "candidate_url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+          "error_code": "not_pdf"
+        },
+        "budget": {
+          "requests_used": 29,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S046",
+        "timestamp": "2026-12-08T11:02:52.104687Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.1145/3676956",
+        "evidence_id": null,
+        "trigger": "citation_unresolved",
+        "action": "stop_unknown",
+        "decision": "refuse_forced_classification",
+        "reason": "not_pdf",
+        "result": {
+          "candidate_urls": [
+            "https://ir.cwi.nl/pub/34493/34493.pdf",
+            "https://doi.org/10.1145/3676956",
+            "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+            "https://ir.cwi.nl/pub/34493",
+            "https://api.semanticscholar.org/graph/v1/paper/5edc5c9ef281534ce0fed98908a40dcb94595837",
+            "https://api.openalex.org/works/W4401335915"
+          ],
+          "fetched_any": false,
+          "last_error": "not_pdf"
+        },
+        "budget": {},
+        "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+        "limitation": null
+      }
+    ],
+    "attempts": [
+      {
+        "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+        "result": "network_error"
+      }
+    ],
+    "hits": [],
+    "review_note": "机构仓储下载再次发生网络错误，出版商 403，学校出版物页面为 HTML。保留未知，合法的机构 PDF 或作者版本仍可后补。"
+  },
+  "documents": [],
+  "extracts": [],
+  "human_reviewed": false
+}

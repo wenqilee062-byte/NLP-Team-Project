@@ -1,0 +1,15 @@
+{
+  "key": "score-s2",
+  "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1145/3847445.3847476?fields=title,externalIds,openAccessPdf",
+  "route": "proxy",
+  "requested_at": "2026-12-09T13:37:17+08:00",
+  "status_code": 200,
+  "final_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1145/3847445.3847476?fields=title,externalIds,openAccessPdf",
+  "content_type": "application/json",
+  "file": "runs\\c24-recheck-extra-1209-network\\score-s2\\response.json",
+  "bytes": 357,
+  "sha256": "4d429f0da6bd318374ee6a559b0ad47897b5cbde704bacaaa00561001c35e943",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T13:37:21+08:00"
+}

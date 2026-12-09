@@ -1,0 +1,18 @@
+{
+  "key": "scope-01-publisher",
+  "url": "https://link.springer.com/book/10.1007/978-3-031-23080-6",
+  "cases": [
+    "publication_scope-01"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:51:21.351991+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://link.springer.com/book/10.1007/978-3-031-23080-6",
+  "content_type": "text/html; charset=utf-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/scope-01-publisher/response.html",
+  "sha256": "69668ae8f1317b86001f1fb903835d18c8077e24ff73107d1b189992b1913742",
+  "bytes": 296977,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:24.319616+08:00"
+}

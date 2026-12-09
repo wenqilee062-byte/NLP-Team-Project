@@ -1,0 +1,18 @@
+{
+  "key": "target-statenet",
+  "url": "https://aclanthology.org/D18-1299/",
+  "cases": [
+    "identity-03"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:51:13.573025+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://aclanthology.org/D18-1299/",
+  "content_type": "text/html; charset=utf-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/target-statenet/response.html",
+  "sha256": "2157aef0efdbd2d0c906ff820b6e44d89b18fba82a5901e8afc9e765c9de839e",
+  "bytes": 41190,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:15.017997+08:00"
+}

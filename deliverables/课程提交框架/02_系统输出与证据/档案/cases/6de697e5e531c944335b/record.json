@@ -1,0 +1,323 @@
+{
+  "id": "6de697e5e531c944335b",
+  "original": {
+    "evidence_id": null,
+    "paper_id": "doi:10.1609/aaai.v34i05.6250",
+    "citing_id": "doi:10.1109/tkde.2021.3126456",
+    "source_paper_id": "doi:10.1109/tkde.2021.3126456",
+    "source_run_id": "20261206-enriched",
+    "check_status": "citation_not_located",
+    "relation_verified": false,
+    "labels": null,
+    "unknown_reason": "not_pdf",
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": null,
+    "context_summary": null,
+    "position": {
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "note": null
+    },
+    "version": null,
+    "check_scope": null,
+    "source_url": null,
+    "citer_identity": {
+      "author_names": [
+        "Gianni Brauwers",
+        "Flavius Frasincar"
+      ],
+      "institutions": [
+        "Erasmus University Rotterdam"
+      ],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": null
+  },
+  "steps": [
+    {
+      "step_id": "S100",
+      "timestamp": "2026-12-08T11:04:05.220171Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2203.14263",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\de859d7a77e8f1cd8e13a9cbc0fae71dc973d0a3a1646afd904d2a7afd0a4777.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 62,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S101",
+      "timestamp": "2026-12-08T11:04:05.317294Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "evidence_id": null,
+      "trigger": "citation_not_found_in_this_version",
+      "action": "locate_citation",
+      "decision": "try_next_version",
+      "reason": "No target alias surfaced in this version; trying another public version",
+      "result": {
+        "page_count": 20,
+        "candidate_url": "https://arxiv.org/pdf/2203.14263"
+      },
+      "budget": {
+        "requests_used": 62,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S102",
+      "timestamp": "2026-12-08T11:04:06.455980Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "http://arxiv.org/abs/2203.14263",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 66,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S103",
+      "timestamp": "2026-12-08T11:04:10.362759Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 70,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S104",
+      "timestamp": "2026-12-08T11:04:10.362759Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "not_pdf",
+      "result": {
+        "candidate_urls": [
+          "https://arxiv.org/pdf/2203.14263",
+          "http://arxiv.org/abs/2203.14263",
+          "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+          "https://api.openalex.org/works/W3212604410",
+          "https://doi.org/10.1109/tkde.2021.3126456"
+        ],
+        "fetched_any": true,
+        "last_error": "not_pdf"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    }
+  ],
+  "ai_review": "已恢复书目定位。第 19 页 [69] 对应目标标题，标题中 schema-guided 及 attention 被断行。当前仅有书目位置，正文用途仍需顺着 [69] 核对。",
+  "followup": {
+    "paper_id": "doi:10.1609/aaai.v34i05.6250",
+    "citing_id": "doi:10.1109/tkde.2021.3126456",
+    "original_status": "citation_not_located",
+    "original_events": [
+      {
+        "step_id": "S100",
+        "timestamp": "2026-12-08T11:04:05.220171Z",
+        "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+        "citing_id": "doi:10.1109/tkde.2021.3126456",
+        "evidence_id": null,
+        "trigger": "citation_needs_body_text",
+        "action": "fetch",
+        "decision": "fetch https://arxiv.org/pdf/2203.14263",
+        "reason": "Full text required to locate and read the citation passage",
+        "result": {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\de859d7a77e8f1cd8e13a9cbc0fae71dc973d0a3a1646afd904d2a7afd0a4777.pdf",
+          "from_cache": false
+        },
+        "budget": {
+          "requests_used": 62,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S101",
+        "timestamp": "2026-12-08T11:04:05.317294Z",
+        "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+        "citing_id": "doi:10.1109/tkde.2021.3126456",
+        "evidence_id": null,
+        "trigger": "citation_not_found_in_this_version",
+        "action": "locate_citation",
+        "decision": "try_next_version",
+        "reason": "No target alias surfaced in this version; trying another public version",
+        "result": {
+          "page_count": 20,
+          "candidate_url": "https://arxiv.org/pdf/2203.14263"
+        },
+        "budget": {
+          "requests_used": 62,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S102",
+        "timestamp": "2026-12-08T11:04:06.455980Z",
+        "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+        "citing_id": "doi:10.1109/tkde.2021.3126456",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "not_pdf; searching for another open version",
+        "result": {
+          "candidate_url": "http://arxiv.org/abs/2203.14263",
+          "error_code": "not_pdf"
+        },
+        "budget": {
+          "requests_used": 66,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S103",
+        "timestamp": "2026-12-08T11:04:10.362759Z",
+        "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+        "citing_id": "doi:10.1109/tkde.2021.3126456",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "not_pdf; searching for another open version",
+        "result": {
+          "candidate_url": "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+          "error_code": "not_pdf"
+        },
+        "budget": {
+          "requests_used": 70,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S104",
+        "timestamp": "2026-12-08T11:04:10.362759Z",
+        "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+        "citing_id": "doi:10.1109/tkde.2021.3126456",
+        "evidence_id": null,
+        "trigger": "citation_unresolved",
+        "action": "stop_unknown",
+        "decision": "refuse_forced_classification",
+        "reason": "not_pdf",
+        "result": {
+          "candidate_urls": [
+            "https://arxiv.org/pdf/2203.14263",
+            "http://arxiv.org/abs/2203.14263",
+            "https://pure.eur.nl/en/publications/0bd2c718-88ec-42b7-a5ac-81256a768854",
+            "https://api.openalex.org/works/W3212604410",
+            "https://doi.org/10.1109/tkde.2021.3126456"
+          ],
+          "fetched_any": true,
+          "last_error": "not_pdf"
+        },
+        "budget": {},
+        "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+        "limitation": null
+      }
+    ],
+    "attempts": [],
+    "hits": [
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\de859d7a77e8f1cd8e13a9cbc0fae71dc973d0a3a1646afd904d2a7afd0a4777.pdf",
+        "url": "https://arxiv.org/pdf/2203.14263",
+        "page": 19,
+        "target_title_found": true,
+        "author_or_alias_found": false,
+        "excerpt": "ACM Conference on Recommender Sys- tems (RecSys 2017). ACM, 2017, pp. 297–305. [62] J. Wang, C. Sun, S. Li, X. Liu, L. Si, M. Zhang, and G. Zhou, “As- pect sentiment classiﬁcation towards question-answering with reinforced bidirectional attention network,” in 57th Annual Meet- ing of the Association for Computational Linguistics (ACL 2019). ACL, 2019, pp. 3548–3557. [63] M. Jiang, C. Li, J. Kong, Z. Teng, and D. Zhuang, “Cross- level reinforced attention network for person re-identiﬁcation,” Journal of Visual Communication and Image Representation, vol. 69, p. 102775, 2020. [64] T. Shen, T. Zhou, G. Long, J. Jiang, S. Pan, and C. Zhang, “DiSAN: Directional self-attention network for RNN/CNN-free language understanding,” in 32nd AAAI Conference on Artiﬁcial Intelligence (AAAI 2018). AAAI Press, 2018, pp. 5446–5455. [65] O. Arshad, I. Gallo, S. Nawaz, and A. Calefati, “Aiding intra-text representations with visual context for multimodal named entity recognition,” in 2019 International Co",
+        "page_text": "19 [57] R. J. Williams, “Simple statistical gradient-following algorithms for connectionist reinforcement learning,” Machine Learning, vol. 8, no. 3, pp. 229–256, 1992. [58] T. Shen, T. Zhou, G. Long, J. Jiang, S. Wang, and C. Zhang, “Rein- forced self-attention network: a hybrid of hard and soft attention for sequence modeling,” in 27th International Joint Conference on Artiﬁcial Intelligence (IJCAI 2018). IJCAI, 2018, pp. 4345–4352. [59] M. Malinowski, C. Doersch, A. Santoro, and P. Battaglia, “Learn- ing visual question answering by bootstrapping hard attention,” in 2018 European Conference on Computer Vision (ECCV 2018), 2018. [60] Y. Liu, W. Wang, Y. Hu, J. Hao, X. Chen, and Y. Gao, “Multi- agent game abstraction via graph attention neural network,” in 34th AAAI Conference on Artiﬁcial Intelligence (AAAI 2020), vol. 34, no. 05. AAAI Press, 2020, pp. 7211–7218. [61] S. Seo, J. Huang, H. Yang, and Y. Liu, “Interpretable convolutional neural networks with dual local and global attention for review rating prediction,” in 11th ACM Conference on Recommender Sys- tems (RecSys 2017). ACM, 2017, pp. 297–305. [62] J. Wang, C. Sun, S. Li, X. Liu, L. Si, M. Zhang, and G. Zhou, “As- pect sentiment classiﬁcation towards question-answering with reinforced bidirectional attention network,” in 57th Annual Meet- ing of the Association for Computational Linguistics (ACL 2019). ACL, 2019, pp. 3548–3557. [63] M. Jiang, C. Li, J. Kong, Z. Teng, and D. Zhuang, “Cross- level reinforced attention network for person re-identiﬁcation,” Journal of Visual Communication and Image Representation, vol. 69, p. 102775, 2020. [64] T. Shen, T. Zhou, G. Long, J. Jiang, S. Pan, and C. Zhang, “DiSAN: Directional self-attention network for RNN/CNN-free language understanding,” in 32nd AAAI Conference on Artiﬁcial Intelligence (AAAI 2018). AAAI Press, 2018, pp. 5446–5455. [65] O. Arshad, I. Gallo, S. Nawaz, and A. Calefati, “Aiding intra-text representations with visual context for multimodal named entity recognition,” in 2019 International Conference on Document Analysis and Recognition (ICDAR 2019). IEEE, 2019, pp. 337–342. [66] W. Wu, X. Sun, and H. Wang, “Question condensing networks for answer selection in community question answering,” in Proceed- ings of the 56th Annual Meeting of the Association for Computational Linguistics (ACL 2018). ACL, 2018, pp. 1746–1755. [67] O. Oktay, J. Schlemper, L. L. Folgoc, M. Lee, M. Heinrich, K. Misawa, K. Mori, S. McDonagh, N. Y. Hammerla, B. Kainz, B. Glocker, and D. Rueckert, “Attention U-Net: Learning where to look for the pancreas,” in 1st Medical Imaging with Deep Learning Conference (MIDL 2018), 2018. [68] R. Tan, J. Sun, B. Su, and G. Liu, “Extending the transformer with context and multi-dimensional mechanism for dialogue response generation,” in 8th International Conference on Natural Language Processing and Chinese Computing (NLPCC 2019), ser. LNCS, J. Tang, M.-Y. Kan, D. Zhao, S. Li, and H. Zan, Eds., vol. 11839. Springer, 2019, pp. 189–199. [69] L. Chen, B. Lv, C. Wang, S. Zhu, B. Tan, and K. Yu, “Schema- guided multi-domain dialogue state tracking with graph at- tention neural networks,” in 34th AAAI Conference on Artiﬁcial Intelligence (AAAI 2020), vol. 34, no. 05. AAAI Press, 2020, pp. 7521–7528. [70] H. Wang, G. Liu, A. Liu, Z. Li, and K. Zheng, “Dmran: A hier- archical ﬁne-grained attention-based network for recommenda- tion,” in 28th International Joint Conference on Artiﬁcial Intelligence (IJCAI 2019). [71] Z. Lin, M. Feng, C. N. d. Santos, M. Yu, B. Xiang, B. Zhou, and Y. Bengio, “A structured self-attentive sentence embedding,” in 5th International Conference on Learning Representations (ICLR 2017), 2017. [72] J. L. Ba, J. R. Kiros, and G. E. Hinton, “Layer normalization,” arXiv:1607.06450, 2016. [73] H. Zhao, J. Jia, and V. Koltun, “Exploring self-attention for image recognition,” in 2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2020), 2020, pp. 10 076–10 085. [74] H. Zhang, I. Goodfellow, D. Metaxas, and A. Odena, “Self- attention generative adversarial networks,” in 36th International Conference on Machine Learning (ICML 2019), ser. Proceedings of Machine Learning Research, K. Chaudhuri and R. Salakhutdinov, Eds., vol. 97. PMLR, 2019, pp. 7354–7363. [75] I. Goodfellow, J. Pouget-Abadie, M. Mirza, B. Xu, D. Warde- Farley, S. Ozair, A. Courville, and Y. Bengio, “Generative ad- versarial nets,” in 27th Annual Conference on Neural Information Processing Systems (NIPS 2014). Curran Associates, Inc., 2014, pp. 2672–2680. [76] A. Sinha and J. Dolz, “Multi-scale self-guided attention for med- ical image segmentation,” IEEE Journal of Biomedical and Health Informatics, vol. 25, no. 1, pp. 121–130, 2021. [77] J. Fajtl, H. S. Sokeh, V. Argyriou, D. Monekosso, and P. Re- magnino, “Summarizing videos with attention,” in 2018 Asian Conference on Computer Vision (ACCV 2018), ser. LNCS, vol. 11367. Springer, 2018, pp. 39–54. [78] J. Salazar, K. Kirchhoff, and Z. Huang, “Self-attention networks for connectionist temporal classiﬁcation in speech recognition,” in 2019 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2019). IEEE, 2019, pp. 7115–7119. [79] T. Afouras, J. S. Chung, A. Senior, O. Vinyals, and A. Zisserman, “Deep audio-visual speech recognition,” IEEE Transactions on Pattern Analysis and Machine Intelligence, pp. 1–1, 2018. [80] S. Zhang, Y. Tay, L. Yao, and A. Sun, “Next item recommendation with self-attention,” arXiv preprint arXiv:1808.06414, 2018. [81] G. Letarte, F. Paradis, P. Gigu`ere, and F. Laviolette, “Impor- tance of self-attention for sentiment analysis,” in 2018 Workshop BlackboxNLP: Analyzing and Interpreting Neural Networks for NLP (BlackboxNLP 2018). ACL, 2018, pp. 267–275. [82] A. Sankar, Y. Wu, L. Gou, W. Zhang, and H. Yang, “Dysat: Deep neural representation learning on dynamic graphs via self- attention networks,” in 13th International Conference on Web Search and Data Mining (WSDM 2020), 2020, pp. 519–527. [83] P. Veliˇckovi´c, G. Cucurull, A. Casanova, A. Romero, P. Li`o, and Y. Bengio, “Graph attention networks,” in 5th International Conference on Learning Representations (ICLR 2017), 2017. [84] S. Iida, R. Kimura, H. Cui, P.-H. Hung, T. Utsuro, and M. Nagata, “Attention over heads: A multi-hop attention for neural machine translation,” in 57th Annual Meeting of the Association for Com- putational Linguistics: Student Research Workshop (ACL-SRW 2019). ACL, 2019, pp. 217–222. [85] N. K. Tran and C. Niedere´ee, “Multihop attention networks for question answer matching,” in 41st ACM SIGIR International Con- ference on Research & Development in Information Retrieval (SIGIR 2018). ACM, 2018, pp. 325–334. [86] Y. Gong and S. R. Bowman, “Ruminating reader: Reasoning with gated multi-hop attention,” in 5th International Conference on Learning Representation (ICLR 2017), 2017. [87] S. Yoon, S. Byun, S. Dey, and K. Jung, “Speech emotion recogni- tion using multi-hop attention mechanism,” in 2019 IEEE Interna- tional Conference on Acoustics, Speech and Signal Processing (ICASSP 2019). IEEE, 2019, pp. 2822–2826. [88] Z. Yang, X. He, J. Gao, L. Deng, and A. Smola, “Stacked attention networks for image question answering,” in 2016 IEEE/CVF Con- ference on Computer Vision and Pattern Recognition (CVPR 2016), 2016, pp. 21–29. [89] Y. Wang, A. Sun, J. Han, Y. Liu, and X. Zhu, “Sentiment analysis by capsules,” in 2018 World Wide Web Conference (WWW 2018). ACM, 2018, p. 1165–1174. [90] S. Sabour, N. Frosst, and G. E. Hinton, “Dynamic routing be- tween capsules,” in 31st Annual Conference on Neural Information Processing Systems (NIPS 2017). Curran Associates, Inc., 2017, p. 3859–3869. [91] M. India, P. Safari, and J. Hernando, “Self multi-head attention for speaker recognition,” in Proceedings of the 20th Annual Conference of the International Speech Communication Association (Interspeech 2019). ISCA, 2019, pp. 2822–2826. [92] C. Wu, F. Wu, S. Ge, T. Qi, Y. Huang, and X. Xie, “Neural news recommendation with multi-head self-attention,” in 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP 2019). ACL, 2019, pp. 6389–6394. [93] Y. Wang, W. Chen, D. Pi, and L. Yue, “Adversarially regularized medication recommendation model with multi-hop memory net- work,” Knowledge and Information Systems, vol. 63, no. 1, pp. 125– 142, 2021. [94] M. Cornia, M. Stefanini, L. Baraldi, and R. Cucchiara, “Meshed- memory transformer for image captioning,” in 2020 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2020), 2020, pp. 10 578–10 587. [95] J. Chen, Y. Lu, Q. Yu, X. Luo, E. Adeli, Y. Wang, L. Lu, A. L. Yuille, and Y. Zhou, “TransUnet: Transformers make strong encoders for medical image segmentation,” arXiv preprint arXiv:2102.04306, 2021."
+      }
+    ],
+    "review_note": "已恢复书目定位。第 19 页 [69] 对应目标标题，标题中 schema-guided 及 attention 被断行。当前仅有书目位置，正文用途仍需顺着 [69] 核对。"
+  },
+  "documents": [
+    {
+      "sha256": "526187ff6d7cea6acb3dbc106e28aad2a34724a49bdae1b0c9b3069728d171d9",
+      "urls": [
+        "https://arxiv.org/pdf/2203.14263"
+      ],
+      "path": "sources/526187ff6d7cea6acb3dbc106e28aad2a34724a49bdae1b0c9b3069728d171d9/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/2203.14263",
+        "retrieved_at": "2026-12-08T11:04:05.218172Z",
+        "byte_length": 3500962,
+        "sha256": "526187ff6d7cea6acb3dbc106e28aad2a34724a49bdae1b0c9b3069728d171d9"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/6de697e5e531c944335b/pages-526187ff6d7c.pdf",
+      "original_pages": [
+        19
+      ],
+      "source_sha256": "526187ff6d7cea6acb3dbc106e28aad2a34724a49bdae1b0c9b3069728d171d9",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

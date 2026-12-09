@@ -1,0 +1,18 @@
+{
+  "key": "date-02-arxiv",
+  "url": "https://arxiv.org/abs/2410.01943v1",
+  "cases": [
+    "date_order-02"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:51:20.983780+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://arxiv.org/abs/2410.01943v1",
+  "content_type": "text/html; charset=utf-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/date-02-arxiv/response.html",
+  "sha256": "9e0d6a5198efd2ff3b9e4cb13d4cfe0ca24eb5456ab1a25658096c7e7dab36f9",
+  "bytes": 43961,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:21.238296+08:00"
+}

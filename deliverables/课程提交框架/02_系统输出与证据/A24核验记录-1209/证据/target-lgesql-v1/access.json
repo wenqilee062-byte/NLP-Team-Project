@@ -1,0 +1,18 @@
+{
+  "key": "target-lgesql-v1",
+  "url": "https://arxiv.org/abs/2106.01093v1",
+  "cases": [
+    "date_order-02"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:51:21.247908+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://arxiv.org/abs/2106.01093v1",
+  "content_type": "text/html; charset=utf-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/target-lgesql-v1/response.html",
+  "sha256": "66a2388d4f2ee4afa69032795f523faadff3f7a73f42ecce01970a6dd3b7963c",
+  "bytes": 41845,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:21.631705+08:00"
+}

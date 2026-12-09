@@ -1,0 +1,321 @@
+[
+  {
+    "key": "control-acl-direct",
+    "url": "https://aclanthology.org/D18-1299.pdf",
+    "route": "direct",
+    "requested_at": "2026-12-09T13:35:27+08:00",
+    "status_code": 200,
+    "final_url": "https://aclanthology.org/D18-1299.pdf",
+    "content_type": "application/pdf",
+    "file": "runs\\c24-recheck-1209-network\\control-acl-direct\\response.pdf",
+    "bytes": 316057,
+    "sha256": "5a57f7b2182173e5d126328b44da58ff6e03dce51e2c2617905d47b0ea83b9fc",
+    "redirects": [],
+    "is_pdf": true,
+    "pdf_pages": 7,
+    "accessed_at": "2026-12-09T13:35:29+08:00"
+  },
+  {
+    "key": "control-acl-proxy",
+    "url": "https://aclanthology.org/D18-1299.pdf",
+    "route": "proxy",
+    "requested_at": "2026-12-09T13:35:27+08:00",
+    "status_code": 200,
+    "final_url": "https://aclanthology.org/D18-1299.pdf",
+    "content_type": "application/pdf",
+    "file": "runs\\c24-recheck-1209-network\\control-acl-proxy\\response.pdf",
+    "bytes": 316057,
+    "sha256": "5a57f7b2182173e5d126328b44da58ff6e03dce51e2c2617905d47b0ea83b9fc",
+    "redirects": [],
+    "is_pdf": true,
+    "pdf_pages": 7,
+    "accessed_at": "2026-12-09T13:35:29+08:00"
+  },
+  {
+    "key": "score-pdf-direct",
+    "url": "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476",
+    "route": "direct",
+    "requested_at": "2026-12-09T13:35:27+08:00",
+    "status_code": 403,
+    "final_url": "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476",
+    "content_type": "text/html; charset=UTF-8",
+    "file": "runs\\c24-recheck-1209-network\\score-pdf-direct\\response.html",
+    "bytes": 5257,
+    "sha256": "a94488c4a91c175d9f42ddecaa6de96653e1b79a3898360a5967fa4cf19f9077",
+    "redirects": [],
+    "is_pdf": false,
+    "accessed_at": "2026-12-09T13:35:27+08:00"
+  },
+  {
+    "key": "score-pdf-proxy",
+    "url": "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476",
+    "route": "proxy",
+    "requested_at": "2026-12-09T13:35:27+08:00",
+    "status_code": 403,
+    "final_url": "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476",
+    "content_type": "text/html; charset=UTF-8",
+    "file": "runs\\c24-recheck-1209-network\\score-pdf-proxy\\response.html",
+    "bytes": 5242,
+    "sha256": "65b3db2f4a481b39a2b21664ad0e255acacc3ea729cd56d7e037579818e38f7c",
+    "redirects": [],
+    "is_pdf": false,
+    "accessed_at": "2026-12-09T13:35:39+08:00"
+  },
+  {
+    "key": "score-epdf-direct",
+    "url": "https://dl.acm.org/doi/epdf/10.1145/3847445.3847476",
+    "route": "direct",
+    "requested_at": "2026-12-09T13:35:29+08:00",
+    "status_code": 403,
+    "final_url": "https://dl.acm.org/doi/epdf/10.1145/3847445.3847476",
+    "content_type": "text/html; charset=UTF-8",
+    "file": "runs\\c24-recheck-1209-network\\score-epdf-direct\\response.html",
+    "bytes": 5259,
+    "sha256": "88206300a0cfd2c07aa79783f152609be3ad5f26bc55f039e0f144dd262cb9fa",
+    "redirects": [],
+    "is_pdf": false,
+    "accessed_at": "2026-12-09T13:35:29+08:00"
+  },
+  {
+    "key": "score-epdf-proxy",
+    "url": "https://dl.acm.org/doi/epdf/10.1145/3847445.3847476",
+    "route": "proxy",
+    "requested_at": "2026-12-09T13:35:29+08:00",
+    "status_code": 403,
+    "final_url": "https://dl.acm.org/doi/epdf/10.1145/3847445.3847476",
+    "content_type": "text/html; charset=UTF-8",
+    "file": "runs\\c24-recheck-1209-network\\score-epdf-proxy\\response.html",
+    "bytes": 5258,
+    "sha256": "a169e8dc4f71647b1565d99f7a42c6c606dc9033a5f5baf3723df20668143566",
+    "redirects": [],
+    "is_pdf": false,
+    "accessed_at": "2026-12-09T13:35:30+08:00"
+  },
+  {
+    "key": "trid-record-direct",
+    "url": "https://trid.trb.org/view/287157",
+    "route": "direct",
+    "requested_at": "2026-12-09T13:35:29+08:00",
+    "error": "ConnectError: All connection attempts failed",
+    "accessed_at": "2026-12-09T13:35:33+08:00"
+  },
+  {
+    "key": "trid-record-proxy",
+    "url": "https://trid.trb.org/view/287157",
+    "route": "proxy",
+    "requested_at": "2026-12-09T13:35:30+08:00",
+    "error": "ConnectError: ",
+    "accessed_at": "2026-12-09T13:35:30+08:00"
+  },
+  {
+    "key": "ieee-stamp-direct",
+    "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11272621",
+    "route": "direct",
+    "requested_at": "2026-12-09T13:35:30+08:00",
+    "status_code": 200,
+    "final_url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11272621&tag=1",
+    "content_type": "text/html;charset=UTF-8",
+    "file": "runs\\c24-recheck-1209-network\\ieee-stamp-direct\\response.html",
+    "bytes": 7511,
+    "sha256": "59bc963eac217d976d3d0745c0b5c10e4386261ed5f91af2d9cff9638c94e9ac",
+    "redirects": [
+      {
+        "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11272621",
+        "status_code": 302
+      }
+    ],
+    "is_pdf": false,
+    "accessed_at": "2026-12-09T13:35:32+08:00"
+  },
+  {
+    "key": "ieee-stamp-proxy",
+    "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11272621",
+    "route": "proxy",
+    "requested_at": "2026-12-09T13:35:32+08:00",
+    "status_code": 200,
+    "final_url": "https://ieeexplore.ieee.org/document/11272621/;jsessionid=E3E8868A9CCF37159D02F15489EDCCE4",
+    "content_type": "text/html;charset=UTF-8",
+    "file": "runs\\c24-recheck-1209-network\\ieee-stamp-proxy\\response.html",
+    "bytes": 51146,
+    "sha256": "2cea0019ed86242ce2ff945d91fcf5fe51995dbe5b2f28dff7c708888bfdcaaa",
+    "redirects": [
+      {
+        "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11272621",
+        "status_code": 302
+      },
+      {
+        "url": "https://ieeexplore.ieee.org/Xplore/login.jsp?url=%2Fstamp%2Fstamp.jsp%3Ftp%3D%26arnumber%3D11272621&authDecision=-203",
+        "status_code": 302
+      }
+    ],
+    "is_pdf": false,
+    "accessed_at": "2026-12-09T13:35:36+08:00"
+  },
+  {
+    "key": "ieee-pdf-direct",
+    "url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+    "route": "direct",
+    "requested_at": "2026-12-09T13:35:33+08:00",
+    "status_code": 200,
+    "final_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621&tag=1",
+    "content_type": "application/pdf",
+    "file": "runs\\c24-recheck-1209-network\\ieee-pdf-direct\\response.pdf",
+    "bytes": 3033514,
+    "sha256": "ab2468148132452b977372f4b55be9c5be2a1afc80a9e30fd6330e413c944e5c",
+    "redirects": [
+      {
+        "url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+        "status_code": 302
+      }
+    ],
+    "is_pdf": true,
+    "pdf_pages": 6,
+    "accessed_at": "2026-12-09T13:35:43+08:00"
+  },
+  {
+    "key": "ieee-pdf-proxy",
+    "url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+    "route": "proxy",
+    "requested_at": "2026-12-09T13:35:36+08:00",
+    "status_code": 200,
+    "final_url": "https://ieeexplore.ieee.org/document/11272621/;jsessionid=D2DF756028AD355EEF5D38C0FB36F4DA",
+    "content_type": "text/html;charset=UTF-8",
+    "file": "runs\\c24-recheck-1209-network\\ieee-pdf-proxy\\response.html",
+    "bytes": 50239,
+    "sha256": "50ceb5282fc5b8feb4d5117cc8b749439dbf1448e9e5a503029a0192956137e1",
+    "redirects": [
+      {
+        "url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+        "status_code": 302
+      },
+      {
+        "url": "https://ieeexplore.ieee.org/Xplore/login.jsp?url=%2FstampPDF%2FgetPDF.jsp%3Ftp%3D%26arnumber%3D11272621&authDecision=-203",
+        "status_code": 302
+      }
+    ],
+    "is_pdf": false,
+    "accessed_at": "2026-12-09T13:35:39+08:00"
+  },
+  {
+    "key": "hal-pdf-direct",
+    "url": "https://hal.science/hal-05565676v1/document",
+    "route": "direct",
+    "requested_at": "2026-12-09T13:35:39+08:00",
+    "status_code": 200,
+    "final_url": "https://hal.science/hal-05565676v1/document",
+    "content_type": "application/pdf",
+    "file": "runs\\c24-recheck-1209-network\\hal-pdf-direct\\response.pdf",
+    "bytes": 3196725,
+    "sha256": "70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b",
+    "redirects": [],
+    "is_pdf": true,
+    "pdf_pages": 7,
+    "accessed_at": "2026-12-09T13:37:11+08:00"
+  },
+  {
+    "key": "hal-pdf-proxy",
+    "url": "https://hal.science/hal-05565676v1/document",
+    "route": "proxy",
+    "requested_at": "2026-12-09T13:35:39+08:00",
+    "status_code": 200,
+    "final_url": "https://hal.science/hal-05565676v1/document",
+    "content_type": "application/pdf",
+    "file": "runs\\c24-recheck-1209-network\\hal-pdf-proxy\\response.pdf",
+    "bytes": 3196725,
+    "sha256": "70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b",
+    "redirects": [],
+    "is_pdf": true,
+    "pdf_pages": 7,
+    "accessed_at": "2026-12-09T13:36:04+08:00"
+  },
+  {
+    "key": "oa-score",
+    "url": "https://api.openalex.org/works/https://doi.org/10.1145/3847445.3847476",
+    "route": "proxy",
+    "requested_at": "2026-12-09T13:35:43+08:00",
+    "status_code": 200,
+    "final_url": "https://api.openalex.org/works/https://doi.org/10.1145/3847445.3847476",
+    "content_type": "application/json",
+    "file": "runs\\c24-recheck-1209-network\\oa-score\\response.json",
+    "bytes": 19795,
+    "sha256": "dcecac99335ff6fc98370e56860416dfccf962a23d9c48543f1432cbf4b66f78",
+    "redirects": [],
+    "is_pdf": false,
+    "accessed_at": "2026-12-09T13:35:46+08:00"
+  },
+  {
+    "key": "orcid-works",
+    "url": "https://pub.orcid.org/v3.0/0000-0001-8687-4806/works",
+    "route": "proxy",
+    "requested_at": "2026-12-09T13:35:46+08:00",
+    "status_code": 200,
+    "final_url": "https://pub.orcid.org/v3.0/0000-0001-8687-4806/works",
+    "content_type": "application/vnd.orcid+xml;charset=UTF-8",
+    "file": "runs\\c24-recheck-1209-network\\orcid-works\\response.html",
+    "bytes": 18001,
+    "sha256": "914be91c417b8c39febdd522a5fb38f3f14232614599107dc12d6ef4913dd599",
+    "redirects": [],
+    "is_pdf": false,
+    "accessed_at": "2026-12-09T13:35:47+08:00"
+  },
+  {
+    "key": "orcid-conflict",
+    "url": "https://pub.orcid.org/v3.0/0000-0003-1927-2391/person",
+    "route": "proxy",
+    "requested_at": "2026-12-09T13:35:47+08:00",
+    "status_code": 200,
+    "final_url": "https://pub.orcid.org/v3.0/0000-0003-1927-2391/person",
+    "content_type": "application/vnd.orcid+xml;charset=UTF-8",
+    "file": "runs\\c24-recheck-1209-network\\orcid-conflict\\response.html",
+    "bytes": 5605,
+    "sha256": "1d6e7a9da92d5a1ce410cea678ae98b0391585a577a24a06b919381392740c43",
+    "redirects": [],
+    "is_pdf": false,
+    "accessed_at": "2026-12-09T13:35:48+08:00"
+  },
+  {
+    "key": "s2-author",
+    "url": "https://api.semanticscholar.org/graph/v1/author/1390833791?fields=name,paperCount,papers.title,papers.externalIds",
+    "route": "proxy",
+    "requested_at": "2026-12-09T13:35:48+08:00",
+    "status_code": 200,
+    "final_url": "https://api.semanticscholar.org/graph/v1/author/1390833791?fields=name,paperCount,papers.title,papers.externalIds",
+    "content_type": "application/json",
+    "file": "runs\\c24-recheck-1209-network\\s2-author\\response.json",
+    "bytes": 19188,
+    "sha256": "6853b0922d4cfad2370285df411829325ff2d3b37514587a0bbd6f943dc3bfc7",
+    "redirects": [],
+    "is_pdf": false,
+    "accessed_at": "2026-12-09T13:35:49+08:00"
+  },
+  {
+    "key": "oa-author1",
+    "url": "https://api.openalex.org/authors/A5101471992",
+    "route": "proxy",
+    "requested_at": "2026-12-09T13:35:49+08:00",
+    "status_code": 200,
+    "final_url": "https://api.openalex.org/authors/A5101471992",
+    "content_type": "application/json",
+    "file": "runs\\c24-recheck-1209-network\\oa-author1\\response.json",
+    "bytes": 18973,
+    "sha256": "452873946e8adcdb279188d7cf769f47dfe39094510d973b769712280eb391a6",
+    "redirects": [],
+    "is_pdf": false,
+    "accessed_at": "2026-12-09T13:35:51+08:00"
+  },
+  {
+    "key": "oa-author2",
+    "url": "https://api.openalex.org/authors/A5100605099",
+    "route": "proxy",
+    "requested_at": "2026-12-09T13:35:51+08:00",
+    "status_code": 200,
+    "final_url": "https://api.openalex.org/authors/A5100605099",
+    "content_type": "application/json",
+    "file": "runs\\c24-recheck-1209-network\\oa-author2\\response.json",
+    "bytes": 49358,
+    "sha256": "f33ac502812bb77f6bf54e0b79caff4f89f459d975100c4200a92bf9bd5f99d3",
+    "redirects": [],
+    "is_pdf": false,
+    "accessed_at": "2026-12-09T13:35:52+08:00"
+  }
+]

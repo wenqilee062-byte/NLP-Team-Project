@@ -1,0 +1,12 @@
+{
+  "key": "direct-04-trid",
+  "url": "https://trid.trb.org/view/287157",
+  "cases": [
+    "direct_relation-04"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:51:16.406989+08:00",
+  "retry_count": 0,
+  "error": "ConnectError: ",
+  "accessed_at": "2026-12-06T22:51:19.657541+08:00"
+}

@@ -1,0 +1,174 @@
+{
+  "id": "6999fb4ba27a6ab3faa5",
+  "original": {
+    "evidence_id": "E08",
+    "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+    "citing_id": "doi:10.1002/hpm.70106",
+    "source_paper_id": "doi:10.1002/hpm.70106",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": [
+      "method_use"
+    ],
+    "unknown_reason": null,
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "esearch has explored the utilization of graph neural networks to represent relational databases, aiming to enhance the efficiency of utilizing database information. Examples include Shadow GNN [] and LGESQL [25]. With the increase in model parameter size, large language models have demonstrated remarkable capabilities, as seen in models like ChatGLM, ChatGPT, and Llama. These models have achieved",
+    "context_summary": "ments into a computer-understandable and executable formal semantic representation. It is a subtask within the Semantic Parsing domain, and currently, the predominant methods rely on sequence-to-sequence models based on the Transformer architecture. These models are then enhanced using techniques such as syntax trees [22] and schema linking [23] to improve overall performance. Additionally, some research has explored the utilization of graph neural networks to represent relational databases, aiming to enhance the efficiency of utilizing database information. Examples include Shadow GNN [] and",
+    "position": {
+      "pdf_page": 5,
+      "printed_page": null,
+      "section": "method",
+      "note": null
+    },
+    "version": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+    "check_scope": "citation_context",
+    "source_url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+    "citer_identity": {
+      "author_names": [
+        "Jia-Xi Li",
+        "Yu Zhang",
+        "Jing Zhao",
+        "Sheng He",
+        "Dan-Ni Li"
+      ],
+      "institutions": [],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S035",
+      "timestamp": "2026-12-08T11:01:57.631725Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\6e59df082d6d4098f6603cb6b14d65b055b5fac6c763ff5805c9a32f92156963.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 19,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S036",
+      "timestamp": "2026-12-08T11:01:57.668262Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 5,
+        "excerpt": "Examples include Shadow GNN [] and LGESQL [25].",
+        "hit_count": 3,
+        "candidate_url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf"
+      },
+      "budget": {
+        "requests_used": 19,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S037",
+      "timestamp": "2026-12-08T11:01:57.668262Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "Examples include Shadow GNN [] and LGESQL [25]."
+      },
+      "budget": {
+        "requests_used": 19,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S038",
+      "timestamp": "2026-12-08T11:01:57.668262Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "evidence_id": "E08",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "method_use"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=method_use | signals=method_use:based on,integrate ",
+        "page": 5
+      },
+      "budget": {
+        "requests_used": 19,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "列举图神经网络研究的例子。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "a8c8d3c02ec751307572bc461192daef8003017075fb5f9049ab243f90f9a34e",
+      "urls": [
+        "https://www.researchsquare.com/article/rs-3990012/latest.pdf"
+      ],
+      "path": "sources/a8c8d3c02ec751307572bc461192daef8003017075fb5f9049ab243f90f9a34e/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+        "retrieved_at": "2026-12-08T11:01:57.630721Z",
+        "byte_length": 963725,
+        "sha256": "a8c8d3c02ec751307572bc461192daef8003017075fb5f9049ab243f90f9a34e"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/6999fb4ba27a6ab3faa5/pages-a8c8d3c02ec7.pdf",
+      "original_pages": [
+        5
+      ],
+      "source_sha256": "a8c8d3c02ec751307572bc461192daef8003017075fb5f9049ab243f90f9a34e",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

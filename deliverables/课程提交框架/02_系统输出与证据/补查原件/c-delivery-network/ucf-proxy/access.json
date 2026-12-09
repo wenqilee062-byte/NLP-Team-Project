@@ -1,0 +1,15 @@
+{
+  "key": "ucf-proxy",
+  "route": "proxy",
+  "url": "https://www.cecs.ucf.edu/faculty/liqiang-wang/",
+  "requested_at": "2026-12-09T14:16:10+08:00",
+  "status_code": 200,
+  "final_url": "https://www.cecs.ucf.edu/faculty/liqiang-wang/",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "runs\\c-delivery-network\\ucf-proxy\\response.html",
+  "bytes": 50502,
+  "sha256": "29fbc9405d96deca24448027376021109040c3ea1d3ad1d23f150535507f1a81",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T14:16:14+08:00"
+}

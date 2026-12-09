@@ -1,10 +1,4 @@
-# Preserve frozen JSON bytes so published artifact hashes survive checkout.
-data/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
-schemas/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
-handoff/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
-evaluation/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
-evaluation/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
-*.py text eol=lf
-*.md text eol=lf
-*.toml text eol=lf
-*.lock text eol=lf
+# Evidence hashes refer to original bytes, including downloaded HTML line endings.
+deliverables/** -text
+deliverables/**/response.html -whitespace
+deliverables/**/证据/** -whitespace

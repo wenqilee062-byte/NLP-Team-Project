@@ -1,0 +1,179 @@
+{
+  "id": "e8673dba07f728abb71e",
+  "original": {
+    "evidence_id": "E03",
+    "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+    "citing_id": "arxiv:2303.13547",
+    "source_paper_id": "arxiv:2303.13547",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": [
+      "method_use"
+    ],
+    "unknown_reason": null,
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "o-shot ChatGPT models to achieve high exact match accuracy. Baselines. Due to our exclusive reliance on execution-based evaluation, we did not employ baselines such as RatSQL (Wang et al., 2019) and LGESQL (Cao et al., 2021), which generate only SQL skeletons without generating values. In- stead, we primarily utilized three baselines: (1) PICARD (Scholak et al., 2021) is a method for constraining",
+    "context_summary": "f data where the execution results match the standard SQL statements. Test-suite accuracy (TS) (Zhong et al., 2020) could achieve high code coverage from a distilled test suite of the database, which is also based on execution. Note that we do not use the main-stream exact match accuracy, as SQL queries that achieve the same goal can often be expressed in different ways, making it difﬁcult for zero-shot ChatGPT models to achieve high exact match accuracy. Baselines. Due to our exclusive reliance on execution-based evaluation, we did not employ baselines such as RatSQL (Wang et al., 2019) and L",
+    "position": {
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "method",
+      "note": null
+    },
+    "version": "arXiv 2303.13547 PDF",
+    "check_scope": "citation_context",
+    "source_url": "https://arxiv.org/pdf/2303.13547",
+    "citer_identity": {
+      "author_names": [
+        "Liu, Aiwei",
+        "Hu, Xuming",
+        "Wen, Lijie",
+        "Yu, Philip S."
+      ],
+      "institutions": [
+        "Tsinghua University",
+        "University of Illinois Chicago"
+      ],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S012",
+      "timestamp": "2026-12-08T11:01:34.190521Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2303.13547",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\ce876da5f2260eef7e78bfd7c93d782a066cd7dc199c89c68d9479e177072db2.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 3,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S013",
+      "timestamp": "2026-12-08T11:01:34.215470Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 3,
+        "excerpt": ", 2019) and LGESQL (Cao et al.",
+        "hit_count": 3,
+        "candidate_url": "https://arxiv.org/pdf/2303.13547"
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 3,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S014",
+      "timestamp": "2026-12-08T11:01:34.215470Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": ", 2019) and LGESQL (Cao et al."
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 3,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S015",
+      "timestamp": "2026-12-08T11:01:34.215470Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "evidence_id": "E03",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "method_use"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=method_use | signals=baseline_comparison:baseline; method_use:based on",
+        "page": 3
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 3,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "第 3 页明确未运行 LGESQL。第 5 页另有对包括 LGESQL 在内的经典工作的集体正面评价。第 6 页列出 Cao、Lu Chen 等目标论文作者。可记录团队评价；删除方法采用建议。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d",
+      "urls": [
+        "https://arxiv.org/pdf/2303.13547"
+      ],
+      "path": "sources/db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/2303.13547",
+        "retrieved_at": "2026-12-08T10:38:20.880766Z",
+        "byte_length": 327567,
+        "sha256": "db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/e8673dba07f728abb71e/pages-db79ddf44119.pdf",
+      "original_pages": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "source_sha256": "db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

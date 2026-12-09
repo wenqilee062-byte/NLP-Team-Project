@@ -1,0 +1,1969 @@
+[
+  {
+    "case_id": "identity-01",
+    "task": "identity",
+    "candidate_labels": {
+      "verdict": "same_person",
+      "profile_completeness": "partial",
+      "task": "identity"
+    },
+    "reasoning": "学校教师页→一致邮箱的英文个人页→锚点论文出版记录的Lu Chen/SJTU/ORCID关联→ORCID同DOI作品，交叉支持身份对应。公开ORCID六项作品未覆盖个人页至少一项明确发表论文，公开发表列表为partial。",
+    "evidence": [
+      {
+        "evidence_id": "identity-01-E01",
+        "source_type": "primary_record",
+        "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/chenlu.html",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/identity-01-prior/school-homepage.jpg",
+        "file_sha256": "1c06ba8eb004f8753d81c082a121429057315faf44d68f9b511c30735f0d9c05",
+        "locator": "教师名录／邮箱／个人主页／个人简介",
+        "observation": "学校教师页标示陈露，邮箱chenlusz@sjtu.edu.cn，简介关联上海交通大学及X-LANCE，并链接coai-sjtu.github.io；本次页面未见ORCID。",
+        "rationale": "建立中文姓名、单位、邮箱及个人主页之间的官方关联；学校页本身不直接证明ORCID归属。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T14:32:38.680Z"
+      },
+      {
+        "evidence_id": "identity-01-E02",
+        "source_type": "primary_record",
+        "url": "https://coai-sjtu.github.io/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/identity-01-prior/linked-personal-homepage.jpg",
+        "file_sha256": "6581cb29cd59543b6181b18385cfcb6d8c677bdbeefe587e0dc8ec91e0aceda2",
+        "locator": "页首姓名、机构、邮箱；Selected Publication",
+        "observation": "学校所链页面显示Lu Chen、SJTU X-LANCE和相同邮箱；列出Evolving Subnetwork Training for Large Language Models（ICML 2024，arXiv 2406.06962），作者包含Lu Chen。",
+        "rationale": "用学校外链与一致邮箱连接中文/英文身份；该具体作品可与ORCID公开作品列表比较。",
+        "supports_fields": [
+          "verdict",
+          "profile_completeness"
+        ],
+        "accessed_at": "2026-12-06T14:33:45.723Z"
+      },
+      {
+        "evidence_id": "identity-01-E03",
+        "source_type": "primary_record",
+        "url": "https://pub.orcid.org/v3.0/0000-0001-8687-4806/works",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/identity-01-prior/orcid-works.json",
+        "file_sha256": "b3237ad92a2f75dd9999114ce4deaf881f1a45a2ff0593858a791cc752dac32f",
+        "locator": "/group；锚点论文的work-summary/title和external-ids",
+        "observation": "公开API返回6个作品组，含锚点论文及DOI 10.1145/3616855.3635753；六组题名中未含个人主页列出的Evolving Subnetwork Training for Large Language Models。",
+        "rationale": "与出版元数据对照连接具体论文及ORCID；与个人主页比较得到公开作品列表至少存在一处缺项。",
+        "supports_fields": [
+          "verdict",
+          "profile_completeness"
+        ],
+        "accessed_at": "2026-12-06T22:34:34.916041+08:00",
+        "json_pointer": "/group"
+      },
+      {
+        "evidence_id": "identity-01-E04",
+        "source_type": "primary_record",
+        "url": "https://api.crossref.org/works/10.1145/3616855.3635753",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/identity-01-prior/crossref-anchor.json",
+        "file_sha256": "e8334df0c369aa83d21fd404061a631dae1fa341ec8a0fc0318fbfc51d7a8786",
+        "locator": "/message/title/0；/message/author/1",
+        "observation": "锚点论文第2位作者为Lu Chen，ORCID为0000-0001-8687-4806，affiliation包含X-LANCE lab, Shanghai Jiao Tong University；authenticated-orcid=false。",
+        "rationale": "同一出版记录作者条目同时给出姓名、目标ORCID和SJTU实验室，与学校及个人页交叉支持身份对应；不是账号认证或完整任职认证。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:34:33.968918+08:00",
+        "json_pointer": "/message/author/1"
+      },
+      {
+        "evidence_id": "identity-01-E05",
+        "source_type": "primary_record",
+        "url": "https://pub.orcid.org/v3.0/0000-0001-8687-4806/person",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/identity-01-prior/orcid-person.json",
+        "file_sha256": "ad062291257e7e317e1121320c4f93c1a8c61e0072fb519182438ea7e764dbc0",
+        "locator": "/name；/researcher-urls；/emails",
+        "observation": "公开姓名为Lu Chen；biography为null，个人链接和公开邮箱列表为空。",
+        "rationale": "姓名提供辅助匹配；缺少公开邮箱不代表不是本人，不能仅凭姓名作出身份结论。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:34:35.177427+08:00",
+        "json_pointer": "/name"
+      },
+      {
+        "evidence_id": "identity-01-E06",
+        "source_type": "access_attempt",
+        "url": "https://dl.acm.org/doi/10.1145/3616855.3635753",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/identity-01-prior/acm-access-challenge.jpg",
+        "file_sha256": "085b161020564869ced58c1f9432190965fd054ff0fb470e5cefad30b6463ead",
+        "locator": "安全验证页面",
+        "observation": "本次访问显示Cloudflare安全验证，未取得论文落地页正文。",
+        "rationale": "仅记录访问限制，不支持身份否定；改用公开Crossref出版元数据交叉核对。",
+        "supports_fields": [],
+        "accessed_at": "2026-12-06T14:33:26.574Z"
+      },
+      {
+        "evidence_id": "identity-01-R07",
+        "source_type": "primary_record",
+        "url": "https://pub.orcid.org/v3.0/0000-0001-8687-4806/works",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-1209-network/orcid-works/response.html",
+        "file_sha256": "914be91c417b8c39febdd522a5fb38f3f14232614599107dc12d6ef4913dd599",
+        "locator": "公开API XML works/group 及 work-summary/title",
+        "observation": "本次仍为6个作品组，清单中没有个人主页列出的 Evolving Subnetwork Training。",
+        "rationale": "公开作品清单中存在已知遗漏，维持partial。",
+        "supports_fields": [
+          "profile_completeness"
+        ],
+        "accessed_at": "2026-12-09T13:35:47+08:00"
+      }
+    ],
+    "limitations": "复用此前实际取得的主源；保留原访问时间。Crossref authenticated-orcid=false，不是账号认证。",
+    "split": "development",
+    "question_en": "Does independently checked evidence connect this ORCID to the intended scholar?",
+    "question_zh": "独立证据能否将ORCID 0000-0001-8687-4806与目标学者陈露联系起来？另需判断该公开档案是否完整。",
+    "objects": [
+      {
+        "author_id": "local:chen-lu-sjtu",
+        "name": "Lu Chen",
+        "institution": "Shanghai Jiao Tong University",
+        "identifier_family": "orcid"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/identity-01.json"
+  },
+  {
+    "case_id": "identity-02",
+    "task": "identity",
+    "candidate_labels": {
+      "verdict": "mixed_or_different",
+      "profile_completeness": "unknown",
+      "task": "identity"
+    },
+    "reasoning": "LGESQL 中的 SJTU Lu Chen 被 OpenAlex 连接至 A5101471992 和 ORCID 0000-0002-5284-5393；StateNet 中的同一署名被连接至 A5100605099、显示名 Chen Lü 和 ORCID 0000-0003-1927-2391。后一 ORCID 的自述是北航可靠性工程教授，与 StateNet 原文的 SJTU 机构及 chenlusz 邮箱冲突。结合学校主页和 identity-01 的 ORCID 线索，这两个候选档案存在混并或不同身份关联，不能直接合成目标学者的完整作品表。profile_completeness 保留 unknown。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://api.openalex.org/works/W3175488485",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/oa-work-lgesql/response.json",
+        "file_sha256": "bfac155b96402b7349ec45ecd6fe85aeb9f8420867b068705d75acce7f2e3cef",
+        "locator": "/authorships/1",
+        "observation": "LGESQL的raw_author_name为Lu Chen且署名机构为SJTU，但平台作者ID A5101471992关联ORCID 0000-0002-5284-5393。",
+        "rationale": "LGESQL的raw_author_name为Lu Chen且署名机构为SJTU，但平台作者ID A5101471992关联ORCID 0000-0002-5284-5393。",
+        "supports_fields": [
+          "verdict",
+          "profile_completeness"
+        ],
+        "accessed_at": "2026-12-06T22:55:48.363672+08:00",
+        "json_pointer": "/authorships/1",
+        "evidence_id": "identity-02-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://api.openalex.org/works/W2963641152",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/oa-work-statenet/response.json",
+        "file_sha256": "03bce5761eadb032c083298a552d2179a0dfb528930beea4e609baeaa548c039",
+        "locator": "/authorships/2",
+        "observation": "StateNet的raw_author_name为Lu Chen、署名SJTU；平台作者名却为Chen Lü，关联A5100605099及另一ORCID。",
+        "rationale": "StateNet的raw_author_name为Lu Chen、署名SJTU；平台作者名却为Chen Lü，关联A5100605099及另一ORCID。",
+        "supports_fields": [
+          "verdict",
+          "profile_completeness"
+        ],
+        "accessed_at": "2026-12-06T22:55:48.135688+08:00",
+        "json_pointer": "/authorships/2",
+        "evidence_id": "identity-02-E02"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://api.openalex.org/authors/A5101471992",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/oa-author-1/response.json",
+        "file_sha256": "54c2a012ad5f2ed31da25d441b1c1b2bb687279e37da7940da99e9429633c33e",
+        "locator": "/orcid；/last_known_institutions",
+        "observation": "第一个档案的ORCID与identity-01交叉支持的目标ORCID不同，机构列表含河海等机构；机构不同本身不单独证明身份不同。",
+        "rationale": "第一个档案的ORCID与identity-01交叉支持的目标ORCID不同，机构列表含河海等机构；机构不同本身不单独证明身份不同。",
+        "supports_fields": [
+          "verdict",
+          "profile_completeness"
+        ],
+        "accessed_at": "2026-12-06T22:51:13.133578+08:00",
+        "json_pointer": "/orcid",
+        "evidence_id": "identity-02-E03"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://pub.orcid.org/v3.0/0000-0003-1927-2391/person",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/orcid-conflict-2/response.json",
+        "file_sha256": "3b97bb84d11901134ecc5cf2ecc1e5fe0e2d5a58cf07d4d63d1c6e89271c718a",
+        "locator": "/biography/content",
+        "observation": "第二个候选ORCID公开自述为Beihang University可靠性工程教授，姓名字段为Chen Lu。",
+        "rationale": "第二个候选ORCID公开自述为Beihang University可靠性工程教授，姓名字段为Chen Lu。",
+        "supports_fields": [
+          "verdict",
+          "profile_completeness"
+        ],
+        "accessed_at": "2026-12-06T22:51:13.572331+08:00",
+        "json_pointer": "/biography/content",
+        "evidence_id": "identity-02-E04"
+      },
+      {
+        "source_type": "primary_text",
+        "url": "https://aclanthology.org/D18-1299.pdf",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-statenet-pdf/response.pdf",
+        "file_sha256": "5a57f7b2182173e5d126328b44da58ff6e03dce51e2c2617905d47b0ea83b9fc",
+        "locator": "PDF页序1（从1计）；参考文献或标题作者位置",
+        "observation": "目标StateNet原文署名为Liliang Ren、Kaige Xie、Lu Chen、Kai Yu，机构为Shanghai Jiao Tong University，邮箱包含chenlusz。",
+        "rationale": "目标StateNet原文署名为Liliang Ren、Kaige Xie、Lu Chen、Kai Yu，机构为Shanghai Jiao Tong University，邮箱包含chenlusz。",
+        "supports_fields": [
+          "verdict",
+          "profile_completeness"
+        ],
+        "accessed_at": "2026-12-06T22:51:15.837375+08:00",
+        "evidence_id": "identity-02-E05"
+      },
+      {
+        "evidence_id": "identity-02-E06",
+        "source_type": "primary_record",
+        "url": "https://www.cs.sjtu.edu.cn/jiaoshiml/chenlu.html",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/identity-01-prior/school-homepage.jpg",
+        "file_sha256": "1c06ba8eb004f8753d81c082a121429057315faf44d68f9b511c30735f0d9c05",
+        "locator": "教师名录／邮箱／个人主页／个人简介",
+        "observation": "学校教师页标示陈露，邮箱chenlusz@sjtu.edu.cn，简介关联上海交通大学及X-LANCE，并链接coai-sjtu.github.io；本次页面未见ORCID。",
+        "rationale": "建立中文姓名、单位、邮箱及个人主页之间的官方关联；学校页本身不直接证明ORCID归属。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T14:32:38.680Z"
+      },
+      {
+        "evidence_id": "identity-02-R07",
+        "source_type": "primary_record",
+        "url": "https://pub.orcid.org/v3.0/0000-0003-1927-2391/person",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-1209-network/orcid-conflict/response.html",
+        "file_sha256": "1d6e7a9da92d5a1ce410cea678ae98b0391585a577a24a06b919381392740c43",
+        "locator": "公开API XML biography/content",
+        "observation": "ORCID 0000-0003-1927-2391仍公开自述为北航可靠性工程教授。",
+        "rationale": "与目标SJTU署名及邮箱冲突，支持作者档案错误关联风险。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-09T13:35:48+08:00"
+      },
+      {
+        "evidence_id": "identity-02-R08",
+        "source_type": "primary_record",
+        "url": "https://api.openalex.org/authors/A5101471992",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-1209-network/oa-author1/response.json",
+        "file_sha256": "452873946e8adcdb279188d7cf769f47dfe39094510d973b769712280eb391a6",
+        "locator": "/id；/orcid",
+        "observation": "本次作者A5101471992仍关联ORCID 0000-0002-5284-5393。",
+        "rationale": "与前次主源和锚点论文署名一起核对，维持候选档案混并或不同身份结论。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-09T13:35:51+08:00"
+      },
+      {
+        "evidence_id": "identity-02-R09",
+        "source_type": "primary_record",
+        "url": "https://api.openalex.org/authors/A5100605099",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-1209-network/oa-author2/response.json",
+        "file_sha256": "f33ac502812bb77f6bf54e0b79caff4f89f459d975100c4200a92bf9bd5f99d3",
+        "locator": "/id；/orcid",
+        "observation": "本次作者A5100605099仍关联ORCID 0000-0003-1927-2391。",
+        "rationale": "与前次主源和锚点论文署名一起核对，维持候选档案混并或不同身份结论。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-09T13:35:52+08:00"
+      }
+    ],
+    "limitations": "mixed_or_different针对候选档案关联，不表示两篇锚点论文不属于目标；目标完整发表列表仍未知。",
+    "split": "development",
+    "question_en": "Do the two candidate OpenAlex author IDs contain mixed identities or one verified author?",
+    "question_zh": "两个候选OpenAlex作者ID是否混入不同人的身份，还是能核实为同一目标学者？档案完整性需另判。",
+    "objects": [
+      {
+        "author_id": "local:chen-lu-sjtu",
+        "name": "Lu Chen",
+        "institution": "Shanghai Jiao Tong University",
+        "identifier_family": "openalex"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/identity-02.json"
+  },
+  {
+    "case_id": "identity-03",
+    "task": "identity",
+    "candidate_labels": {
+      "verdict": "same_person",
+      "profile_completeness": "partial",
+      "task": "identity"
+    },
+    "reasoning": "Semantic Scholar将StateNet准确DOI的第三位作者连接至1390833791；原文确认Lu Chen、SJTU和邮箱。这个锚点对应得到支持，但返回的68项列表没有个人主页明确列出的Evolving Subnetwork Training，因此不能称完整发表列表。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653/v1/D18-1299?fields=title,authors,externalIds",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/s2-statenet/response.json",
+        "file_sha256": "41497013e2a47e4f46f905410abe87060f3bd9953841a24d2a49524b589f6112",
+        "locator": "/externalIds/DOI；/authors/2",
+        "observation": "准确DOI D18-1299的第三位作者为Lu Chen，authorId=1390833791。",
+        "rationale": "准确DOI D18-1299的第三位作者为Lu Chen，authorId=1390833791。",
+        "supports_fields": [
+          "verdict",
+          "profile_completeness"
+        ],
+        "accessed_at": "2026-12-06T22:51:14.464758+08:00",
+        "json_pointer": "/authors/2",
+        "evidence_id": "identity-03-E01"
+      },
+      {
+        "source_type": "primary_text",
+        "url": "https://aclanthology.org/D18-1299.pdf",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-statenet-pdf/response.pdf",
+        "file_sha256": "5a57f7b2182173e5d126328b44da58ff6e03dce51e2c2617905d47b0ea83b9fc",
+        "locator": "PDF页序1（从1计）；参考文献或标题作者位置",
+        "observation": "核对题名、作者顺序、SJTU机构及chenlusz邮箱。",
+        "rationale": "核对题名、作者顺序、SJTU机构及chenlusz邮箱。",
+        "supports_fields": [
+          "verdict",
+          "profile_completeness"
+        ],
+        "accessed_at": "2026-12-06T22:51:15.837375+08:00",
+        "evidence_id": "identity-03-E02"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://api.semanticscholar.org/graph/v1/author/1390833791?fields=name,affiliations,paperCount,papers.title,papers.externalIds",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/s2-author/response.json",
+        "file_sha256": "d32a4d9ce8ba713326c8c7fec006df077ce7c84c60f99440f789996259662a0d",
+        "locator": "/papers；/paperCount",
+        "observation": "本次返回68项paper，paperCount也为68；完整响应中未见个人页列出的Evolving Subnetwork Training。",
+        "rationale": "本次返回68项paper，paperCount也为68；完整响应中未见个人页列出的Evolving Subnetwork Training。",
+        "supports_fields": [
+          "verdict",
+          "profile_completeness"
+        ],
+        "accessed_at": "2026-12-06T22:51:14.234951+08:00",
+        "json_pointer": "/papers",
+        "evidence_id": "identity-03-E03"
+      },
+      {
+        "evidence_id": "identity-03-E04",
+        "source_type": "primary_record",
+        "url": "https://coai-sjtu.github.io/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/identity-01-prior/linked-personal-homepage.jpg",
+        "file_sha256": "6581cb29cd59543b6181b18385cfcb6d8c677bdbeefe587e0dc8ec91e0aceda2",
+        "locator": "页首姓名、机构、邮箱；Selected Publication",
+        "observation": "学校所链页面显示Lu Chen、SJTU X-LANCE和相同邮箱；列出Evolving Subnetwork Training for Large Language Models（ICML 2024，arXiv 2406.06962），作者包含Lu Chen。",
+        "rationale": "用学校外链与一致邮箱连接中文/英文身份；该具体作品可与ORCID公开作品列表比较。",
+        "supports_fields": [
+          "verdict",
+          "profile_completeness"
+        ],
+        "accessed_at": "2026-12-06T14:33:45.723Z"
+      },
+      {
+        "evidence_id": "identity-03-R05",
+        "source_type": "primary_record",
+        "url": "https://api.semanticscholar.org/graph/v1/author/1390833791?fields=name,paperCount,papers.title,papers.externalIds",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-1209-network/s2-author/response.json",
+        "file_sha256": "6853b0922d4cfad2370285df411829325ff2d3b37514587a0bbd6f943dc3bfc7",
+        "locator": "/paperCount；/papers",
+        "observation": "本次paperCount与实际papers条数均为68，仍未见Evolving Subnetwork Training。",
+        "rationale": "维持特定署名锚点对应、公开清单存在遗漏的判断。",
+        "supports_fields": [
+          "profile_completeness"
+        ],
+        "accessed_at": "2026-12-09T13:35:49+08:00"
+      }
+    ],
+    "limitations": "只在已核对锚点范围支持same_person，不认证整份平台档案均无误。",
+    "split": "development",
+    "question_en": "Does this author profile match the target's exact DOI authorship; is completeness independently established?",
+    "question_zh": "Semantic Scholar作者档案是否对应目标论文准确DOI上的陈露署名？能否独立确认发表列表完整？",
+    "objects": [
+      {
+        "author_id": "local:chen-lu-sjtu",
+        "name": "Lu Chen",
+        "institution": "Shanghai Jiao Tong University",
+        "identifier_family": "semantic_scholar"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/identity-03.json"
+  },
+  {
+    "case_id": "direct_relation-01",
+    "task": "direct_relation",
+    "candidate_labels": {
+      "verdict": "direct_reference",
+      "task": "direct_relation"
+    },
+    "reasoning": "出版商HTML正文及参考文献第18项直接列出LGESQL，支持作品层面的直接引用。",
+    "evidence": [
+      {
+        "source_type": "primary_text",
+        "url": "https://www.mdpi.com/2504-2289/10/8/258",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-01-web-primary/primary-excerpt.json",
+        "file_sha256": "37bab9b67b86a3ce1253ae081196a1f7c3575c64a33142e4ff3f3116939b8c1d",
+        "locator": "References item 18 (web extractor line 711), section 1.1.2 (line 221)",
+        "observation": "出版商HTML的参考文献第18项列Cao、Chen等作者及ACL 2021的LGESQL，卷1，2541–2555；正文1.1.2用[17,18]引用。与目标ACL记录题名、作者和页码一致。",
+        "rationale": "出版商HTML参考文献题名、作者、卷页与LGESQL正式记录一致。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:56:56.353986+08:00",
+        "evidence_id": "direct_relation-01-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.acl-long.198/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-lgesql/response.html",
+        "file_sha256": "9f53fc08ef0cc26d6c26e2bf66780502760e03b38f5dcb835d0634dbf7fdb4ca",
+        "locator": "题名、作者、卷页2541–2555",
+        "observation": "目标正式LGESQL记录供参考文献逐项比对。",
+        "rationale": "目标正式LGESQL记录供参考文献逐项比对。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.263599+08:00",
+        "evidence_id": "direct_relation-01-E02"
+      }
+    ],
+    "limitations": "本地下载403，实际读到的是web工具提取的出版商HTML；未取得带精确修订号的PDF，不能声明PDF版本级一致。",
+    "split": "holdout",
+    "question_en": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+    "question_zh": "《A Governed NL-to-SQL Architecture for Reliable Clinical Data Querying and Outpatient Schedule Monitoring》在实际查阅版本中是否直接引用了LGESQL对应的准确目标作品/版本？请查原始参考文献或正文，数据库状态不能当标准答案。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.3390/bdcc10080258",
+        "paper_id": "doi:10.3390/bdcc10080258",
+        "title": "A Governed NL-to-SQL Architecture for Reliable Clinical Data Querying and Outpatient Schedule Monitoring"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/direct_relation-01.json"
+  },
+  {
+    "case_id": "direct_relation-02",
+    "task": "direct_relation",
+    "candidate_labels": {
+      "verdict": "insufficient_evidence",
+      "task": "direct_relation"
+    },
+    "reasoning": "已分别使用直连与现有代理访问 ACM PDF、epdf、fullHtml 及 download=true 入口，均返回 403。OpenAlex 和 Semantic Scholar 的公开全文入口都指向同一 ACM 地址，arXiv 题名检索本次返回 0 项。出版方 Crossref 的参考文献有 LGESQL 线索，当前仍缺少可核读的 SCORE-SQL 原始全文，保留 insufficient_evidence。",
+    "evidence": [
+      {
+        "source_type": "access_attempt",
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476?download=true",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-02-pdf/response.html",
+        "file_sha256": "6182e1088e6a8cd1c3c781148f495b92b08d281a6e946780bd0a49c6119c39cc",
+        "locator": "本次HTTP访问记录及响应内容",
+        "observation": "ACM PDF返回403，未取得PDF。",
+        "rationale": "ACM PDF返回403，未取得PDF。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.470314+08:00",
+        "evidence_id": "direct_relation-02-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://api.crossref.org/works/10.1145/3847445.3847476",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_1145_3847445_3847476/response.json",
+        "file_sha256": "26a466a86054051efe41263d564f5a82539d79dfee6df630726f2e7d063d7c50",
+        "locator": "/message/reference",
+        "observation": "出版元数据的reference字段有LGESQL线索，只作为后续定位线索，不当作已读正文。",
+        "rationale": "出版元数据的reference字段有LGESQL线索，只作为后续定位线索，不当作已读正文。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:11.435588+08:00",
+        "json_pointer": "/message/reference",
+        "evidence_id": "direct_relation-02-E02"
+      },
+      {
+        "evidence_id": "direct_relation-02-R03",
+        "source_type": "access_attempt",
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476?download=true",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-extra-1209-network/score-download/response.html",
+        "file_sha256": "f30eddda556d86d9c9086f80f952e7e5f7d94c8a4745e5e5561a7fcf77498186",
+        "locator": "本次公开 PDF 请求的响应",
+        "observation": "ACM PDF 下载入口再次返回 HTTP 403，未得到 PDF。",
+        "rationale": "记录获取限制，准确目标直接引用判断保留未知。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-09T13:37:18+08:00"
+      },
+      {
+        "evidence_id": "direct_relation-02-R04",
+        "source_type": "primary_record",
+        "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1145/3847445.3847476?fields=title,externalIds,openAccessPdf",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-extra-1209-network/score-s2/response.json",
+        "file_sha256": "4d429f0da6bd318374ee6a559b0ad47897b5cbde704bacaaa00561001c35e943",
+        "locator": "openAccessPdf/url",
+        "observation": "Semantic Scholar 提供的公开全文 URL 仍指向相同的 ACM 下载入口。",
+        "rationale": "未发现可独立访问的其他全文来源。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-09T13:37:21+08:00"
+      },
+      {
+        "evidence_id": "direct_relation-02-R05",
+        "source_type": "primary_record",
+        "url": "https://export.arxiv.org/api/query?search_query=ti:%22SCORE-SQL%22&max_results=5",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-extra-1209-network/score-arxiv/response.html",
+        "file_sha256": "215bb524be6d7615126fd833029986d5a8ce2bb3fc814adeace1335fd9a63fe5",
+        "locator": "Atom XML 的 totalResults 字段",
+        "observation": "按题名 SCORE-SQL 检索 arXiv，本次 totalResults 为 0。",
+        "rationale": "本次检索没有找到可供核查的 arXiv 版本；不能由此断言其他来源不存在全文。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-09T13:37:19+08:00"
+      }
+    ],
+    "limitations": "ACM 返回 403 属来源访问限制。ACL 对照 PDF 在直连和代理两条路由均成功。可在正常浏览器或学校图书馆授权入口尝试获取；若取得合法 PDF，再核对题名、作者、版本及参考文献。",
+    "split": "development",
+    "question_en": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+    "question_zh": "《SCORE-SQL: Semantic Alignment and Continuous Relational Reasoning for Text-to-SQL》在实际查阅版本中是否直接引用了LGESQL对应的准确目标作品/版本？请查原始参考文献或正文，数据库状态不能当标准答案。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.1145/3847445.3847476",
+        "paper_id": "doi:10.1145/3847445.3847476",
+        "title": "SCORE-SQL: Semantic Alignment and Continuous Relational Reasoning for Text-to-SQL"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/direct_relation-02.json"
+  },
+  {
+    "case_id": "direct_relation-03",
+    "task": "direct_relation",
+    "candidate_labels": {
+      "verdict": "direct_reference",
+      "task": "direct_relation"
+    },
+    "reasoning": "被引用的目标固定为2018年EMNLP论文《Towards Universal Dialogue State Tracking》，作者为Liliang Ren、Kaige Xie、Lu Chen和Kai Yu。目标原文第1页摘要明确命名模型为StateNet。引用方所读PDF第12页在对话状态追踪介绍中引用Ren等（2018）；第31页列出四名作者、准确题名和EMNLP 2018页码2780–2786。正文标记与完整文末条目对应，支持direct_reference。",
+    "evidence": [
+      {
+        "source_type": "primary_text",
+        "url": "https://journals.uic.edu/ojs/index.php/dad/article/download/13353/12124",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-03-pdf/response.pdf",
+        "file_sha256": "92f0c0e78a61d5f1fdc74fd208393b9d9e5c7b625ed6b2c6c9fa0a57080dee39",
+        "locator": "PDF页序31（从1计）；参考文献或标题作者位置",
+        "observation": "参考文献列Ren、Xie、Chen、Yu，Towards Universal Dialogue State Tracking，EMNLP 2018，2780–2786。",
+        "rationale": "参考文献列Ren、Xie、Chen、Yu，Towards Universal Dialogue State Tracking，EMNLP 2018，2780–2786。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:21.351991+08:00",
+        "evidence_id": "direct_relation-03-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/D18-1299/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-statenet/response.html",
+        "file_sha256": "2157aef0efdbd2d0c906ff820b6e44d89b18fba82a5901e8afc9e765c9de839e",
+        "locator": "题名、作者与页码",
+        "observation": "目标ACL记录供逐项对照。",
+        "rationale": "目标ACL记录供逐项对照。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:15.017997+08:00",
+        "evidence_id": "direct_relation-03-E02"
+      },
+      {
+        "source_type": "primary_text",
+        "url": "https://journals.uic.edu/ojs/index.php/dad/article/download/13353/12124",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-03-pdf/response.pdf",
+        "file_sha256": "92f0c0e78a61d5f1fdc74fd208393b9d9e5c7b625ed6b2c6c9fa0a57080dee39",
+        "locator": "PDF页序12；印刷页107；第3.1.1节DIALOGUE STATE TRACKING",
+        "observation": "第3.1.1节介绍对话状态追踪任务，在句末引用Williams等（2016）、Ren等（2018）、Heck等（2020）。文末第31页的Ren等（2018）对应目标StateNet作品。",
+        "rationale": "正文的作者年份标记与文末准确目标条目连通，确认是2018年对话StateNet。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:21.351991+08:00",
+        "evidence_id": "direct_relation-03-R03"
+      }
+    ],
+    "limitations": "该段介绍对话状态追踪概念，属于背景引用；目前不能据此断言后续论文采用或扩展了StateNet的方法。本卡核查的引用方是Prior Lessons论文。",
+    "split": "development",
+    "question_en": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+    "question_zh": "被引代表作是陈露等人的《Towards Universal Dialogue State Tracking》（EMNLP 2018，模型名StateNet）。待核查的引用方《Prior Lessons of Incremental Dialogue and Robot Action Management for the Age of Language Models》是否在所读版本中直接引用了这篇代表作？",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.5210/dad.2025.305",
+        "paper_id": "doi:10.5210/dad.2025.305",
+        "title": "Prior Lessons of Incremental Dialogue and Robot Action Management for the Age of Language Models"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:52:50+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/direct_relation-03.json"
+  },
+  {
+    "case_id": "direct_relation-04",
+    "task": "direct_relation",
+    "candidate_labels": {
+      "verdict": "no_direct_reference",
+      "task": "direct_relation"
+    },
+    "reasoning": "从 WM Symposia 官方1988年会议档案找到题名、作者匹配的原始4页扫描PDF，印刷页151–154。已逐页视觉核查，内容为运输网络路径计算，没有引用目标《Towards Universal Dialogue State Tracking》（EMNLP 2018）。本案为同名 StateNET 误召回，标签改为 no_direct_reference。 原始发现记录来自title_alias_search，关系状态为needs_verification、时间顺序为earlier。candidate_selected与selected_for_deep_read均为false，未进入正式80条候选或30条阅读队列。旧selection_reason仅写预算限制，本次复核另行记录明确的领域和年代排除依据。",
+    "evidence": [
+      {
+        "source_type": "access_attempt",
+        "url": "https://trid.trb.org/view/287157",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-04-trid/access.json",
+        "file_sha256": "881e9e625cdeff06cbfad6ae9c558ec71ef160d78c52ee3690b76451611fe848",
+        "locator": "本次HTTP访问记录及响应内容",
+        "observation": "TRID原始落地页连接失败，没有正文。",
+        "rationale": "TRID原始落地页连接失败，没有正文。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:19.657541+08:00",
+        "evidence_id": "direct_relation-04-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://api.openalex.org/works/W1581565558",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-04-oa/response.json",
+        "file_sha256": "7b6acff491d4c2de3d1ae1eecae058953ad06f52a35650f42cca888c7bf6e0b2",
+        "locator": "/title；/publication_year；/primary_location",
+        "observation": "平台记录题名为STATEGEN/STATENET交通路线方法，年份1988，primary_location只有TRID落地链接、没有PDF。",
+        "rationale": "平台记录题名为STATEGEN/STATENET交通路线方法，年份1988，primary_location只有TRID落地链接、没有PDF。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:54:08.836593+08:00",
+        "json_pointer": "/publication_year",
+        "evidence_id": "direct_relation-04-E02"
+      },
+      {
+        "evidence_id": "direct_relation-04-R03",
+        "source_type": "primary_text",
+        "url": "https://archivedproceedings.econference.io/wmsym/1988/V1/21.pdf",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-extra-1209-network/wm1988-pdf-direct/response.pdf",
+        "file_sha256": "6c7486c174ddf64b5dbb06d7c7d3af171ab0bf5481fdf0d57fbac03d5a39edac",
+        "locator": "扫描 PDF 全部4页；印刷页151–154",
+        "observation": "第1页题名为 StateGEN/StateNET-A METHODOLOGY TO ASSESS LOCAL-AREA ROUTING ALTERNATIVES，作者为 J. W. Cashwell、C. M. Erickson。四页均为运输网络与路径算法内容，第4页结论写系统计划于1988年春发布。逐页未见2018年对话论文的题名或作者引用。",
+        "rationale": "题名、作者和年代匹配本案交通路线作品，阅读全文支持它没有引用2018年对话 StateNet。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-09T13:37:17+08:00"
+      },
+      {
+        "evidence_id": "direct_relation-04-R04",
+        "source_type": "primary_record",
+        "url": "https://archivedproceedings.econference.io/wmsym/year.cfm?v=1&y=1988",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-extra-1209-network/wm1988-index/response.html",
+        "file_sha256": "38d4e50e2cbf46ce33eb0ee5120bb2132726e158e4f42093ab1b68bc60de7d9a",
+        "locator": "1988年度目录；起始页151对应的 View Paper",
+        "observation": "官方会议目录将该题名列于1988年度，并链接本次下载的21.pdf。",
+        "rationale": "用会议原始目录将该PDF绑定到本案题名及年份。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-09T13:37:17+08:00"
+      }
+    ],
+    "limitations": "结论限定于官方1988年会议原版。PDF为扫描件，没有可提取文字层，已保存四页渲染图供逐页核查。此次没有使用1989年近似题名论文替代本案。 本案可保留在核验材料中展示同名误召回的排除，不能计为陈露代表作的引用影响。",
+    "split": "development",
+    "question_en": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+    "question_zh": "被引代表作同样固定为陈露等人的《Towards Universal Dialogue State Tracking》（EMNLP 2018，模型名StateNet）。本卡检查1988年交通运输论文《STATEGEN/STATENET: A METHODOLOGY TO ASSESS LOCAL-AREA ROUTING ALTERNATIVES》这一同名检索命中是否真的引用了该代表作。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "openalex:W1581565558",
+        "paper_id": "openalex:W1581565558",
+        "title": "STATEGEN/STATENET: A METHODOLOGY TO ASSESS LOCAL-AREA ROUTING ALTERNATIVES"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:52:50+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/direct_relation-04.json"
+  },
+  {
+    "case_id": "direct_relation-05",
+    "task": "direct_relation",
+    "candidate_labels": {
+      "verdict": "direct_reference",
+      "task": "direct_relation"
+    },
+    "reasoning": "已通过IEEE专用PDF下载入口直连取得正式出版版，共6页，题名及DOI与本案一致。正文第2页以[13]–[15]介绍管线架构，第6页[13]的AAAI卷34、期05、页7521–7528对应目标正式论文，出版方Crossref同一ref13给出准确DOI 10.1609/aaai.v34i05.6250。综合原文及精确书目定位，支持作品层面直接引用，标签改为 direct_reference。正式版与HAL版都含作者及题名错误，保留这一书目质量问题。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://api.crossref.org/works/10.1109/ictai66417.2025.00172",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_1109_ictai66417_2025_00172/response.json",
+        "file_sha256": "057a0554852a96809cb51438f94e0ad183c344131330fbfebfd1d352b749db03",
+        "locator": "/message/reference",
+        "observation": "ref13含10.1609/aaai.v34i05.6250，属出版元数据线索。",
+        "rationale": "ref13含10.1609/aaai.v34i05.6250，属出版元数据线索。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:12.552015+08:00",
+        "json_pointer": "/message/reference",
+        "evidence_id": "direct_relation-05-E01"
+      },
+      {
+        "source_type": "access_attempt",
+        "url": "https://doi.org/10.1109/ICTAI66417.2025.00172",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-05-publisher/response.html",
+        "file_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "locator": "本次HTTP访问记录及响应内容",
+        "observation": "DOI落地访问HTTP 202，响应体为空。",
+        "rationale": "DOI落地访问HTTP 202，响应体为空。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:17.148883+08:00",
+        "evidence_id": "direct_relation-05-E02"
+      },
+      {
+        "source_type": "access_attempt",
+        "url": "https://xplorestaging.ieee.org/ielx8/11272175/11272453/11272621.pdf?arnumber=11272621",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-05-ieee-pdf/response.html",
+        "file_sha256": "138e9c20cf5d61784ddf7a463cb7cde82cd821285c3ba447608674cb8667356b",
+        "locator": "本次HTTP访问记录及响应内容",
+        "observation": "出版元数据提供的TDM链接最终返回HTML而非PDF，可见文本未呈现参考文献。",
+        "rationale": "出版元数据提供的TDM链接最终返回HTML而非PDF，可见文本未呈现参考文献。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:54:23.259066+08:00",
+        "evidence_id": "direct_relation-05-E03"
+      },
+      {
+        "evidence_id": "direct_relation-05-E04",
+        "source_type": "primary_text",
+        "url": "https://hal.science/hal-05565676v1/document",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b/original.pdf",
+        "file_sha256": "70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b",
+        "locator": "PDF页序2（从1计）；HAL v1",
+        "observation": "正文第二页题名和三位作者对应 Comparison of E2E and Pipeline Conversational Architectures for Production Line Rebalancing；第一页列 HAL 版本及正式发表线索。",
+        "rationale": "已取得的原文可确认后续论文对象，并暴露第13项的书目冲突；保留未知等待消歧。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-08T11:03:55.390261Z"
+      },
+      {
+        "evidence_id": "direct_relation-05-E05",
+        "source_type": "primary_text",
+        "url": "https://hal.science/hal-05565676v1/document",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b/original.pdf",
+        "file_sha256": "70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b",
+        "locator": "PDF页序7（从1计）；HAL v1",
+        "observation": "参考文献第13项列 Y. Chen、L. Wang、D. Cai，题名缺 multi-domain 和 attention 等词，卷页为 AAAI 34(05), 7521–7528。与目标正式作者列表存在冲突。",
+        "rationale": "已取得的原文可确认后续论文对象，并暴露第13项的书目冲突；保留未知等待消歧。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-08T11:03:55.390261Z"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/6250",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-schema/response.html",
+        "file_sha256": "4edb2661b67158856005cb886d8449d7febae53fb083cf8e7bca7d563a7e5d92",
+        "locator": "题名、作者及DOI",
+        "observation": "AAAI正式目标记录用于消除同名schema-guided数据集混淆。",
+        "rationale": "AAAI正式目标记录用于消除同名schema-guided数据集混淆。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.345523+08:00",
+        "evidence_id": "direct_relation-05-E06"
+      },
+      {
+        "evidence_id": "direct_relation-05-R07",
+        "source_type": "primary_text",
+        "url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-1209-network/ieee-pdf-direct/response.pdf",
+        "file_sha256": "ab2468148132452b977372f4b55be9c5be2a1afc80a9e30fd6330e413c944e5c",
+        "locator": "正式 IEEE PDF 第6页；参考文献[13]；正文引文在第2页",
+        "observation": "正式PDF第6页第13项仍写Y. Chen、L. Wang、D. Cai及较短题名，卷期页为AAAI 34(05), 7521–7528。该卷页唯一定位到目标正式论文，出版方Crossref同一ref13登记的DOI为10.1609/aaai.v34i05.6250。",
+        "rationale": "原文引用编号、唯一卷期页码和出版方登记DOI共同确定被引作品；书目作者与题名错误另行记录。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-09T13:35:43+08:00"
+      }
+    ],
+    "limitations": "直接引用成立的依据是编号、卷期页码及出版方DOI的交叉对应。参考文献作者和题名存在错误，不能转述为所有字段完全匹配。此处正文属于管线架构介绍，没有取得本文采用或复用目标方法的证据。HAL版PDF第7页对应正式IEEE版第6页，两个页序分别保留。",
+    "split": "holdout",
+    "question_en": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+    "question_zh": "《Comparison of E2E and Pipeline Conversational Architectures for Production Line Rebalancing》在实际查阅版本中是否直接引用了Schema-Guided对应的准确目标作品/版本？请查原始参考文献或正文，数据库状态不能当标准答案。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+        "citing_id": "doi:10.1109/ictai66417.2025.00172",
+        "paper_id": "doi:10.1109/ictai66417.2025.00172",
+        "title": "Comparison of E2E and Pipeline Conversational Architectures for Production Line Rebalancing"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/direct_relation-05.json"
+  },
+  {
+    "case_id": "direct_relation-06",
+    "task": "direct_relation",
+    "candidate_labels": {
+      "verdict": "direct_reference",
+      "task": "direct_relation"
+    },
+    "reasoning": "实际读取arXiv 1910.03544v4，参考文献列Lu Chen等2020年Schema-Guided论文，题名、作者及AAAI页码7521–7528与目标一致。",
+    "evidence": [
+      {
+        "source_type": "primary_text",
+        "url": "https://arxiv.org/pdf/1910.03544",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-06-pdf/response.pdf",
+        "file_sha256": "0f75905ab5b7e87458354d6380ad877fdf7175b01216c5ad2234de35af017749",
+        "locator": "PDF页序10（从1计）；参考文献或标题作者位置",
+        "observation": "参考文献列Chen、Lv、Wang、Zhu、Tan、Yu的Schema-guided multi-domain dialogue state tracking with graph attention neural networks，AAAI 2020，7521–7528。",
+        "rationale": "参考文献列Chen、Lv、Wang、Zhu、Tan、Yu的Schema-guided multi-domain dialogue state tracking with graph attention neural networks，AAAI 2020，7521–7528。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:20.096194+08:00",
+        "evidence_id": "direct_relation-06-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/6250",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-schema/response.html",
+        "file_sha256": "4edb2661b67158856005cb886d8449d7febae53fb083cf8e7bca7d563a7e5d92",
+        "locator": "题名、作者及DOI",
+        "observation": "AAAI正式目标记录用于消除同名schema-guided数据集混淆。",
+        "rationale": "AAAI正式目标记录用于消除同名schema-guided数据集混淆。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.345523+08:00",
+        "evidence_id": "direct_relation-06-E02"
+      }
+    ],
+    "limitations": "读取版本为v4（PDF页首标2020-10-28），未把2019年v1假定为包含同一参考文献。",
+    "split": "holdout",
+    "question_en": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+    "question_zh": "《Find or Classify? Dual Strategy for Slot-Value Predictions on Multi-Domain Dialog State Tracking》在实际查阅版本中是否直接引用了Schema-Guided对应的准确目标作品/版本？请查原始参考文献或正文，数据库状态不能当标准答案。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+        "citing_id": "arxiv:1910.03544",
+        "paper_id": "arxiv:1910.03544",
+        "title": "Find or Classify? Dual Strategy for Slot-Value Predictions on Multi-Domain Dialog State Tracking"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/direct_relation-06.json"
+  },
+  {
+    "case_id": "direct_relation-07",
+    "task": "direct_relation",
+    "candidate_labels": {
+      "verdict": "direct_reference",
+      "task": "direct_relation"
+    },
+    "reasoning": "AAAI正式AutoLink PDF正文第2页提及ShadowGNN；第8页参考文献列准确题名、作者及NAACL卷页。",
+    "evidence": [
+      {
+        "source_type": "primary_text",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/download/40672/44633",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-07-pdf/response.pdf",
+        "file_sha256": "73d7c796b6d4bf3464278cc189649b296a870bc98478850951489ef1a51e8d28",
+        "locator": "PDF页序8（从1计）；参考文献或标题作者位置",
+        "observation": "参考文献中Chen等2021年的ShadowGNN对应NAACL 5567–5577；正文第2页也列ShadowGNN。",
+        "rationale": "参考文献中Chen等2021年的ShadowGNN对应NAACL 5567–5577；正文第2页也列ShadowGNN。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:19.377856+08:00",
+        "evidence_id": "direct_relation-07-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.naacl-main.441/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-shadowgnn/response.html",
+        "file_sha256": "0ac603b22f06ff487da66efb006223272b2d7a9c7090883fe11bbdbc834aa92a",
+        "locator": "题名、作者与页码",
+        "observation": "NAACL正式记录对应Graph Projection Neural Network for Text-to-SQL Parser。",
+        "rationale": "NAACL正式记录对应Graph Projection Neural Network for Text-to-SQL Parser。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.031886+08:00",
+        "evidence_id": "direct_relation-07-E02"
+      }
+    ],
+    "limitations": "",
+    "split": "holdout",
+    "question_en": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+    "question_zh": "《AutoLink: Autonomous Schema Exploration and Expansion for Scalable Schema Linking in Text-to-SQL at Scale》在实际查阅版本中是否直接引用了ShadowGNN对应的准确目标作品/版本？请查原始参考文献或正文，数据库状态不能当标准答案。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+        "citing_id": "doi:10.1609/aaai.v40i40.40672",
+        "paper_id": "doi:10.1609/aaai.v40i40.40672",
+        "title": "AutoLink: Autonomous Schema Exploration and Expansion for Scalable Schema Linking in Text-to-SQL at Scale"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/direct_relation-07.json"
+  },
+  {
+    "case_id": "direct_relation-08",
+    "task": "direct_relation",
+    "candidate_labels": {
+      "verdict": "direct_reference",
+      "task": "direct_relation"
+    },
+    "reasoning": "ACL正式PDF第9页参考文献直接列出ShadowGNN，准确作者、题名和NAACL页码与目标相符。",
+    "evidence": [
+      {
+        "source_type": "primary_text",
+        "url": "https://aclanthology.org/2021.findings-acl.270.pdf",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-08-pdf-retry1/response.pdf",
+        "file_sha256": "2347ac49f1fc9068fee89e37cefbb3949d7d4ed15d07f93fd65578f4883360d7",
+        "locator": "PDF页序9（从1计）；参考文献或标题作者位置",
+        "observation": "参考文献列Chen、Chen、Zhao、Cao、Xu、Zhu、Yu的ShadowGNN，NAACL 2021，5567–5577。",
+        "rationale": "参考文献列Chen、Chen、Zhao、Cao、Xu、Zhu、Yu的ShadowGNN，NAACL 2021，5567–5577。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:54:16.938865+08:00",
+        "evidence_id": "direct_relation-08-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.naacl-main.441/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-shadowgnn/response.html",
+        "file_sha256": "0ac603b22f06ff487da66efb006223272b2d7a9c7090883fe11bbdbc834aa92a",
+        "locator": "题名、作者与页码",
+        "observation": "目标正式记录用于对照。",
+        "rationale": "目标正式记录用于对照。",
+        "supports_fields": [
+          "verdict"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.031886+08:00",
+        "evidence_id": "direct_relation-08-E02"
+      }
+    ],
+    "limitations": "",
+    "split": "development",
+    "question_en": "Does the citing work directly reference this exact target/version? Inspect the primary reference list; database status is not gold.",
+    "question_zh": "《Decoupled Dialogue Modeling and Semantic Parsing for Multi-Turn Text-to-SQL》在实际查阅版本中是否直接引用了ShadowGNN对应的准确目标作品/版本？请查原始参考文献或正文，数据库状态不能当标准答案。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+        "citing_id": "doi:10.18653/v1/2021.findings-acl.270",
+        "paper_id": "doi:10.18653/v1/2021.findings-acl.270",
+        "title": "Decoupled Dialogue Modeling and Semantic Parsing for Multi-Turn Text-to-SQL"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/direct_relation-08.json"
+  },
+  {
+    "case_id": "deduplication-01",
+    "task": "deduplication",
+    "candidate_labels": {
+      "same_work_family": "yes",
+      "same_relation": "no",
+      "task": "deduplication"
+    },
+    "reasoning": "两个对象都为arXiv 2208.13629，作者页题名为同一篇Text-to-SQL综述；它们连接的目标一个是LGESQL、另一个是ShadowGNN。 因此作品只计一份，但(target,citing)关系须保留两条。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://arxiv.org/abs/2208.13629",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/dedup-01-arxiv/response.html",
+        "file_sha256": "10fe912f4ac048d78c34a2fcc17170a207daabbb367fd134b406d7cd97fa67e2",
+        "locator": "题名、作者、稳定DOI/arXiv标识",
+        "observation": "两个对象都为arXiv 2208.13629，作者页题名为同一篇Text-to-SQL综述；它们连接的目标一个是LGESQL、另一个是ShadowGNN。",
+        "rationale": "两个对象都为arXiv 2208.13629，作者页题名为同一篇Text-to-SQL综述；它们连接的目标一个是LGESQL、另一个是ShadowGNN。",
+        "supports_fields": [
+          "same_work_family",
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:51:20.259335+08:00",
+        "evidence_id": "deduplication-01-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.acl-long.198/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-lgesql/response.html",
+        "file_sha256": "9f53fc08ef0cc26d6c26e2bf66780502760e03b38f5dcb835d0634dbf7fdb4ca",
+        "locator": "目标论文稳定标识",
+        "observation": "LGESQL与ShadowGNN为不同目标论文。",
+        "rationale": "LGESQL与ShadowGNN为不同目标论文。",
+        "supports_fields": [
+          "same_work_family",
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.263599+08:00",
+        "evidence_id": "deduplication-01-E02"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.naacl-main.441/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-shadowgnn/response.html",
+        "file_sha256": "0ac603b22f06ff487da66efb006223272b2d7a9c7090883fe11bbdbc834aa92a",
+        "locator": "目标论文稳定标识",
+        "observation": "ShadowGNN的正式ID不同于LGESQL。",
+        "rationale": "ShadowGNN的正式ID不同于LGESQL。",
+        "supports_fields": [
+          "same_work_family",
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.031886+08:00",
+        "evidence_id": "deduplication-01-E03"
+      }
+    ],
+    "limitations": "本案只核对记录同一性和关系键，不把题名匹配当作两条引用语境已核实。",
+    "split": "development",
+    "question_en": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+    "question_zh": "这两条《A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions》记录是否属于同一作品族？虽然引用论文相同，分别连接LGESQL和ShadowGNN时，是否仍是同一条引用关系？",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "arxiv:2208.13629",
+        "paper_id": "arxiv:2208.13629",
+        "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions"
+      },
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+        "citing_id": "arxiv:2208.13629",
+        "paper_id": "arxiv:2208.13629",
+        "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/deduplication-01.json"
+  },
+  {
+    "case_id": "deduplication-02",
+    "task": "deduplication",
+    "candidate_labels": {
+      "same_work_family": "yes",
+      "same_relation": "no",
+      "task": "deduplication"
+    },
+    "reasoning": "两个对象同为DOI 10.1002/hpm.70106；出版登记题名和作者对应同一篇医院管理论文，但目标论文不同。 因此作品只计一份，但(target,citing)关系须保留两条。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://api.crossref.org/works/10.1002/hpm.70106",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_1002_hpm_70106/response.json",
+        "file_sha256": "2f6bf9592d8b21c78566e1da6e5e1bccb47a50ab4e5e0d7cec6228b98594c456",
+        "locator": "题名、作者、稳定DOI/arXiv标识",
+        "observation": "两个对象同为DOI 10.1002/hpm.70106；出版登记题名和作者对应同一篇医院管理论文，但目标论文不同。",
+        "rationale": "两个对象同为DOI 10.1002/hpm.70106；出版登记题名和作者对应同一篇医院管理论文，但目标论文不同。",
+        "supports_fields": [
+          "same_work_family",
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:51:11.772754+08:00",
+        "evidence_id": "deduplication-02-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.acl-long.198/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-lgesql/response.html",
+        "file_sha256": "9f53fc08ef0cc26d6c26e2bf66780502760e03b38f5dcb835d0634dbf7fdb4ca",
+        "locator": "目标论文稳定标识",
+        "observation": "LGESQL与ShadowGNN为不同目标论文。",
+        "rationale": "LGESQL与ShadowGNN为不同目标论文。",
+        "supports_fields": [
+          "same_work_family",
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.263599+08:00",
+        "evidence_id": "deduplication-02-E02"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.naacl-main.441/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-shadowgnn/response.html",
+        "file_sha256": "0ac603b22f06ff487da66efb006223272b2d7a9c7090883fe11bbdbc834aa92a",
+        "locator": "目标论文稳定标识",
+        "observation": "ShadowGNN的正式ID不同于LGESQL。",
+        "rationale": "ShadowGNN的正式ID不同于LGESQL。",
+        "supports_fields": [
+          "same_work_family",
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.031886+08:00",
+        "evidence_id": "deduplication-02-E03"
+      }
+    ],
+    "limitations": "本案只核对记录同一性和关系键，不把题名匹配当作两条引用语境已核实。",
+    "split": "development",
+    "question_en": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+    "question_zh": "这两条《Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry》记录是否属于同一作品族？虽然引用论文相同，分别连接LGESQL和ShadowGNN时，是否仍是同一条引用关系？",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.1002/hpm.70106",
+        "paper_id": "doi:10.1002/hpm.70106",
+        "title": "Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry"
+      },
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+        "citing_id": "doi:10.1002/hpm.70106",
+        "paper_id": "doi:10.1002/hpm.70106",
+        "title": "Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/deduplication-02.json"
+  },
+  {
+    "case_id": "deduplication-03",
+    "task": "deduplication",
+    "candidate_labels": {
+      "same_work_family": "yes",
+      "same_relation": "no",
+      "task": "deduplication"
+    },
+    "reasoning": "两个对象同为ACT-SQL的ACL正式ID 2023.findings-emnlp.227，题名作者相同，目标分别为LGESQL和ShadowGNN。 因此作品只计一份，但(target,citing)关系须保留两条。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2023.findings-emnlp.227/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/dedup-03-acl-retry1/response.html",
+        "file_sha256": "3dd4692c96bffbe4ee24ca8dccafd323803c61987f4cb29d038d7141a86b7650",
+        "locator": "题名、作者、稳定DOI/arXiv标识",
+        "observation": "两个对象同为ACT-SQL的ACL正式ID 2023.findings-emnlp.227，题名作者相同，目标分别为LGESQL和ShadowGNN。",
+        "rationale": "两个对象同为ACT-SQL的ACL正式ID 2023.findings-emnlp.227，题名作者相同，目标分别为LGESQL和ShadowGNN。",
+        "supports_fields": [
+          "same_work_family",
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:54:09.559736+08:00",
+        "evidence_id": "deduplication-03-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.acl-long.198/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-lgesql/response.html",
+        "file_sha256": "9f53fc08ef0cc26d6c26e2bf66780502760e03b38f5dcb835d0634dbf7fdb4ca",
+        "locator": "目标论文稳定标识",
+        "observation": "LGESQL与ShadowGNN为不同目标论文。",
+        "rationale": "LGESQL与ShadowGNN为不同目标论文。",
+        "supports_fields": [
+          "same_work_family",
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.263599+08:00",
+        "evidence_id": "deduplication-03-E02"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.naacl-main.441/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-shadowgnn/response.html",
+        "file_sha256": "0ac603b22f06ff487da66efb006223272b2d7a9c7090883fe11bbdbc834aa92a",
+        "locator": "目标论文稳定标识",
+        "observation": "ShadowGNN的正式ID不同于LGESQL。",
+        "rationale": "ShadowGNN的正式ID不同于LGESQL。",
+        "supports_fields": [
+          "same_work_family",
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.031886+08:00",
+        "evidence_id": "deduplication-03-E03"
+      }
+    ],
+    "limitations": "本案只核对记录同一性和关系键，不把题名匹配当作两条引用语境已核实。",
+    "split": "development",
+    "question_en": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+    "question_zh": "这两条《ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought》记录是否属于同一作品族？虽然引用论文相同，分别连接LGESQL和ShadowGNN时，是否仍是同一条引用关系？",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+        "paper_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+        "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought"
+      },
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+        "citing_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+        "paper_id": "doi:10.18653/v1/2023.findings-emnlp.227",
+        "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/deduplication-03.json"
+  },
+  {
+    "case_id": "deduplication-04",
+    "task": "deduplication",
+    "candidate_labels": {
+      "same_work_family": "yes",
+      "same_relation": "no",
+      "task": "deduplication"
+    },
+    "reasoning": "两个对象同为Graphix-T5的AAAI DOI 10.1609/aaai.v37i11.26536，属于同一作品，目标不同。 因此作品只计一份，但(target,citing)关系须保留两条。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26536",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/dedup-04-aaai/response.html",
+        "file_sha256": "35bc986bfed1935d2b09b19a4f0a0fa46c55e34a3f7ee58eb3df147b2f9ddc12",
+        "locator": "题名、作者、稳定DOI/arXiv标识",
+        "observation": "两个对象同为Graphix-T5的AAAI DOI 10.1609/aaai.v37i11.26536，属于同一作品，目标不同。",
+        "rationale": "两个对象同为Graphix-T5的AAAI DOI 10.1609/aaai.v37i11.26536，属于同一作品，目标不同。",
+        "supports_fields": [
+          "same_work_family",
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:51:19.958406+08:00",
+        "evidence_id": "deduplication-04-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.acl-long.198/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-lgesql/response.html",
+        "file_sha256": "9f53fc08ef0cc26d6c26e2bf66780502760e03b38f5dcb835d0634dbf7fdb4ca",
+        "locator": "目标论文稳定标识",
+        "observation": "LGESQL与ShadowGNN为不同目标论文。",
+        "rationale": "LGESQL与ShadowGNN为不同目标论文。",
+        "supports_fields": [
+          "same_work_family",
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.263599+08:00",
+        "evidence_id": "deduplication-04-E02"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.naacl-main.441/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-shadowgnn/response.html",
+        "file_sha256": "0ac603b22f06ff487da66efb006223272b2d7a9c7090883fe11bbdbc834aa92a",
+        "locator": "目标论文稳定标识",
+        "observation": "ShadowGNN的正式ID不同于LGESQL。",
+        "rationale": "ShadowGNN的正式ID不同于LGESQL。",
+        "supports_fields": [
+          "same_work_family",
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.031886+08:00",
+        "evidence_id": "deduplication-04-E03"
+      }
+    ],
+    "limitations": "本案只核对记录同一性和关系键，不把题名匹配当作两条引用语境已核实。",
+    "split": "development",
+    "question_en": "Are these the same scholarly work/version family, and separately are they the same target-to-citing relation? Do not merge cross-target relations.",
+    "question_zh": "这两条《Graphix-T5: Mixing Pre-trained Transformers with Graph-Aware Layers for Text-to-SQL Parsing》记录是否属于同一作品族？虽然引用论文相同，分别连接LGESQL和ShadowGNN时，是否仍是同一条引用关系？",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.1609/aaai.v37i11.26536",
+        "paper_id": "doi:10.1609/aaai.v37i11.26536",
+        "title": "Graphix-T5: Mixing Pre-trained Transformers with Graph-Aware Layers for Text-to-SQL Parsing"
+      },
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+        "citing_id": "doi:10.1609/aaai.v37i11.26536",
+        "paper_id": "doi:10.1609/aaai.v37i11.26536",
+        "title": "Graphix-T5: Mixing Pre-trained Transformers with Graph-Aware Layers for Text-to-SQL Parsing"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/deduplication-04.json"
+  },
+  {
+    "case_id": "deduplication-05",
+    "task": "deduplication",
+    "candidate_labels": {
+      "same_work_family": "yes",
+      "same_relation": "yes",
+      "task": "deduplication"
+    },
+    "reasoning": "出版版与arXiv版标题不同，但五位作者及顺序一致、摘要逐段实质一致、同一动态知识融合方法；两版都在参考文献第18项引用StateNet，支持同作品族且同一目标引用关系。",
+    "evidence": [
+      {
+        "source_type": "primary_text",
+        "url": "https://arxiv.org/pdf/2603.10367",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/dedup-05-pdf/response.pdf",
+        "file_sha256": "3a964dd25b292ba9843f66aa0efdaf8cb559e3d356e37bd44902e6f93a56dfd3",
+        "locator": "PDF页序1（从1计）；参考文献或标题作者位置",
+        "observation": "arXiv 2603.10367v1标题Dynamic Knowledge Fusion...，五位作者为Su、Fang、Jiang、Huang、Song。",
+        "rationale": "arXiv 2603.10367v1标题Dynamic Knowledge Fusion...，五位作者为Su、Fang、Jiang、Huang、Song。",
+        "supports_fields": [
+          "same_work_family"
+        ],
+        "accessed_at": "2026-12-06T22:51:20.982779+08:00",
+        "evidence_id": "deduplication-05-E01"
+      },
+      {
+        "source_type": "primary_text",
+        "url": "https://link.springer.com/content/pdf/10.1007/s44336-026-00037-0.pdf",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/dedup-05-publisher-pdf/response.pdf",
+        "file_sha256": "cadec8925b9bc777d8e43a00dbb9b803b19d62a311488c34f2467a1ecbc403bc",
+        "locator": "PDF页序1（从1计）；参考文献或标题作者位置",
+        "observation": "正式版题名Multi-domain dialogue state tracking based on dynamic knowledge fusion，五名作者顺序及摘要方法与预印本相符，页面印有正式DOI。",
+        "rationale": "正式版题名Multi-domain dialogue state tracking based on dynamic knowledge fusion，五名作者顺序及摘要方法与预印本相符，页面印有正式DOI。",
+        "supports_fields": [
+          "same_work_family"
+        ],
+        "accessed_at": "2026-12-06T22:54:15.974442+08:00",
+        "evidence_id": "deduplication-05-E02"
+      },
+      {
+        "source_type": "primary_text",
+        "url": "https://arxiv.org/pdf/2603.10367",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/dedup-05-pdf/response.pdf",
+        "file_sha256": "3a964dd25b292ba9843f66aa0efdaf8cb559e3d356e37bd44902e6f93a56dfd3",
+        "locator": "PDF页序18（从1计）；参考文献或标题作者位置",
+        "observation": "arXiv版参考文献第18项列StateNet的准确作者、题名和EMNLP 2018页码。",
+        "rationale": "arXiv版参考文献第18项列StateNet的准确作者、题名和EMNLP 2018页码。",
+        "supports_fields": [
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:51:20.982779+08:00",
+        "evidence_id": "deduplication-05-E03"
+      },
+      {
+        "source_type": "primary_text",
+        "url": "https://link.springer.com/content/pdf/10.1007/s44336-026-00037-0.pdf",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/dedup-05-publisher-pdf/response.pdf",
+        "file_sha256": "cadec8925b9bc777d8e43a00dbb9b803b19d62a311488c34f2467a1ecbc403bc",
+        "locator": "PDF页序11（从1计）；参考文献或标题作者位置",
+        "observation": "正式出版版参考文献第18项同样列StateNet。",
+        "rationale": "正式出版版参考文献第18项同样列StateNet。",
+        "supports_fields": [
+          "same_relation"
+        ],
+        "accessed_at": "2026-12-06T22:54:15.974442+08:00",
+        "evidence_id": "deduplication-05-E04"
+      }
+    ],
+    "limitations": "这是对照内容得到的作品族判断，不声称所有正文版本逐字等价。引用存在不等于正向采用。",
+    "split": "holdout",
+    "question_en": "Does the saved publisher DOI/arXiv pair represent the same work, and which publication version supports the citation?",
+    "question_zh": "保存的出版商DOI与arXiv记录是否属于同一作品？哪个具体出版版本支持对目标论文的引用？并分别判断作品族和引用关系是否相同。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "arxiv:2603.10367",
+        "paper_id": "arxiv:2603.10367",
+        "title": "Dynamic Knowledge Fusion for Multi-Domain Dialogue State Tracking"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/deduplication-05.json"
+  },
+  {
+    "case_id": "date_order-01",
+    "task": "date_order",
+    "candidate_labels": {
+      "order": "later",
+      "version_pair": "formal_publication",
+      "citing_precision": "month",
+      "target_precision": "month",
+      "citing_version_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "target_version_id": "doi:10.18653/v1/2021.acl-long.198",
+      "version_note": "正式ACL出版记录月份比较，未借用预印本日期。",
+      "task": "date_order"
+    },
+    "reasoning": "固定版本对：doi:10.18653/v1/2021.emnlp-main.779（2021-11）晚于doi:10.18653/v1/2021.acl-long.198（2021-08）。正式ACL出版记录月份比较，未借用预印本日期。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.emnlp-main.779/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/date-01-acl/response.html",
+        "file_sha256": "85cf5b8b23773305823ab1702b5d4417f52864f76e83368636849a4ef88ed2c3",
+        "locator": "Month/Year或published-print/date-parts",
+        "observation": "引用作品所用日期为2021-11，精度month。正式ACL出版记录月份比较，未借用预印本日期。",
+        "rationale": "引用作品所用日期为2021-11，精度month。正式ACL出版记录月份比较，未借用预印本日期。",
+        "supports_fields": [
+          "order",
+          "version_pair",
+          "citing_precision",
+          "target_precision"
+        ],
+        "accessed_at": "2026-12-06T22:51:25.847077+08:00",
+        "evidence_id": "date_order-01-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.acl-long.198/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-lgesql/response.html",
+        "file_sha256": "9f53fc08ef0cc26d6c26e2bf66780502760e03b38f5dcb835d0634dbf7fdb4ca",
+        "locator": "Month/Year",
+        "observation": "目标版本日期为2021-08，精度month。",
+        "rationale": "目标版本日期为2021-08，精度month。",
+        "supports_fields": [
+          "order",
+          "version_pair",
+          "citing_precision",
+          "target_precision"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.263599+08:00",
+        "evidence_id": "date_order-01-E02"
+      }
+    ],
+    "limitations": "评分时预测与复核必须使用同一版本ID对；本材料不修改冻结预测，不计算跨版本准确率。",
+    "split": "development",
+    "question_en": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+    "question_zh": "比较引用方《PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models》与被引用方《LGESQL》的发表时间。固定所比较的具体版本，并保留日/月/年的实际精度，判断谁先发表。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+        "paper_id": "doi:10.18653/v1/2021.emnlp-main.779",
+        "title": "PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/date_order-01.json"
+  },
+  {
+    "case_id": "date_order-02",
+    "task": "date_order",
+    "candidate_labels": {
+      "order": "later",
+      "version_pair": "preprint_v1",
+      "citing_precision": "day",
+      "target_precision": "day",
+      "citing_version_id": "arxiv:2410.01943v1",
+      "target_version_id": "arxiv:2106.01093v1",
+      "version_note": "双方明确固定v1，采用Submission history首投日期；不混入ICLR正式版日期。",
+      "task": "date_order"
+    },
+    "reasoning": "固定版本对：arxiv:2410.01943v1（2024-10-02）晚于arxiv:2106.01093v1（2021-06-02）。双方明确固定v1，采用Submission history首投日期；不混入ICLR正式版日期。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://arxiv.org/abs/2410.01943v1",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/date-02-arxiv/response.html",
+        "file_sha256": "9e0d6a5198efd2ff3b9e4cb13d4cfe0ca24eb5456ab1a25658096c7e7dab36f9",
+        "locator": "Submission history [v1]",
+        "observation": "引用作品所用日期为2024-10-02，精度day。双方明确固定v1，采用Submission history首投日期；不混入ICLR正式版日期。",
+        "rationale": "引用作品所用日期为2024-10-02，精度day。双方明确固定v1，采用Submission history首投日期；不混入ICLR正式版日期。",
+        "supports_fields": [
+          "order",
+          "version_pair",
+          "citing_precision",
+          "target_precision"
+        ],
+        "accessed_at": "2026-12-06T22:51:21.238296+08:00",
+        "evidence_id": "date_order-02-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://arxiv.org/abs/2106.01093v1",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-lgesql-v1/response.html",
+        "file_sha256": "66a2388d4f2ee4afa69032795f523faadff3f7a73f42ecce01970a6dd3b7963c",
+        "locator": "Submission history [v1]",
+        "observation": "目标版本日期为2021-06-02，精度day。",
+        "rationale": "目标版本日期为2021-06-02，精度day。",
+        "supports_fields": [
+          "order",
+          "version_pair",
+          "citing_precision",
+          "target_precision"
+        ],
+        "accessed_at": "2026-12-06T22:51:21.631705+08:00",
+        "evidence_id": "date_order-02-E02"
+      }
+    ],
+    "limitations": "评分时预测与复核必须使用同一版本ID对；本材料不修改冻结预测，不计算跨版本准确率。",
+    "split": "development",
+    "question_en": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+    "question_zh": "比较引用方《CHASE-SQL: Multi-Path Reasoning and Preference Optimized Candidate Selection in Text-to-SQL》与被引用方《LGESQL》的发表时间。固定所比较的具体版本，并保留日/月/年的实际精度，判断谁先发表。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "arxiv:2410.01943",
+        "paper_id": "arxiv:2410.01943",
+        "title": "CHASE-SQL: Multi-Path Reasoning and Preference Optimized Candidate Selection in Text-to-SQL"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/date_order-02.json"
+  },
+  {
+    "case_id": "date_order-03",
+    "task": "date_order",
+    "candidate_labels": {
+      "order": "later",
+      "version_pair": "formal_publication",
+      "citing_precision": "month",
+      "target_precision": "month",
+      "citing_version_id": "doi:10.18653/v1/2024.findings-acl.324",
+      "target_version_id": "doi:10.18653/v1/2021.acl-long.198",
+      "version_note": "双方采用ACL正式出版年月。",
+      "task": "date_order"
+    },
+    "reasoning": "固定版本对：doi:10.18653/v1/2024.findings-acl.324（2024-08）晚于doi:10.18653/v1/2021.acl-long.198（2021-08）。双方采用ACL正式出版年月。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2024.findings-acl.324/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/date-03-acl/response.html",
+        "file_sha256": "4efc87080b8c5a0a413e7cb09644f60440dcdd2bbfd26cc693b2d305ae540d32",
+        "locator": "Month/Year或published-print/date-parts",
+        "observation": "引用作品所用日期为2024-08，精度month。双方采用ACL正式出版年月。",
+        "rationale": "引用作品所用日期为2024-08，精度month。双方采用ACL正式出版年月。",
+        "supports_fields": [
+          "order",
+          "version_pair",
+          "citing_precision",
+          "target_precision"
+        ],
+        "accessed_at": "2026-12-06T22:51:22.778253+08:00",
+        "evidence_id": "date_order-03-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.acl-long.198/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-lgesql/response.html",
+        "file_sha256": "9f53fc08ef0cc26d6c26e2bf66780502760e03b38f5dcb835d0634dbf7fdb4ca",
+        "locator": "Month/Year",
+        "observation": "目标版本日期为2021-08，精度month。",
+        "rationale": "目标版本日期为2021-08，精度month。",
+        "supports_fields": [
+          "order",
+          "version_pair",
+          "citing_precision",
+          "target_precision"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.263599+08:00",
+        "evidence_id": "date_order-03-E02"
+      }
+    ],
+    "limitations": "评分时预测与复核必须使用同一版本ID对；本材料不修改冻结预测，不计算跨版本准确率。",
+    "split": "development",
+    "question_en": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+    "question_zh": "比较引用方《Before Generation, Align it! A Novel and Effective Strategy for Mitigating Hallucinations in Text-to-SQL Generation》与被引用方《LGESQL》的发表时间。固定所比较的具体版本，并保留日/月/年的实际精度，判断谁先发表。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.18653/v1/2024.findings-acl.324",
+        "paper_id": "doi:10.18653/v1/2024.findings-acl.324",
+        "title": "Before Generation, Align it! A Novel and Effective Strategy for Mitigating Hallucinations in Text-to-SQL Generation"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/date_order-03.json"
+  },
+  {
+    "case_id": "date_order-04",
+    "task": "date_order",
+    "candidate_labels": {
+      "order": "later",
+      "version_pair": "formal_publication",
+      "citing_precision": "month",
+      "target_precision": "month",
+      "citing_version_id": "doi:10.14778/3749646.3749723",
+      "target_version_id": "doi:10.18653/v1/2021.acl-long.198",
+      "version_note": "本案采用published-print的2025-07；另存published-online=2025-09-04。两种日期均晚于目标，但不混为同一精度。",
+      "task": "date_order"
+    },
+    "reasoning": "固定版本对：doi:10.14778/3749646.3749723（2025-07）晚于doi:10.18653/v1/2021.acl-long.198（2021-08）。本案采用published-print的2025-07；另存published-online=2025-09-04。两种日期均晚于目标，但不混为同一精度。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://api.crossref.org/works/10.14778/3749646.3749723",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_14778_3749646_3749723-retry1/response.json",
+        "file_sha256": "01ae940bd188ba349bc2bb81e89acbb7c0dc97769ba0b2bbc542ec716683c220",
+        "locator": "Month/Year或published-print/date-parts",
+        "observation": "引用作品所用日期为2025-07，精度month。本案采用published-print的2025-07；另存published-online=2025-09-04。两种日期均晚于目标，但不混为同一精度。",
+        "rationale": "引用作品所用日期为2025-07，精度month。本案采用published-print的2025-07；另存published-online=2025-09-04。两种日期均晚于目标，但不混为同一精度。",
+        "supports_fields": [
+          "order",
+          "version_pair",
+          "citing_precision",
+          "target_precision"
+        ],
+        "accessed_at": "2026-12-06T22:54:07.899789+08:00",
+        "evidence_id": "date_order-04-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://aclanthology.org/2021.acl-long.198/",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-lgesql/response.html",
+        "file_sha256": "9f53fc08ef0cc26d6c26e2bf66780502760e03b38f5dcb835d0634dbf7fdb4ca",
+        "locator": "Month/Year",
+        "observation": "目标版本日期为2021-08，精度month。",
+        "rationale": "目标版本日期为2021-08，精度month。",
+        "supports_fields": [
+          "order",
+          "version_pair",
+          "citing_precision",
+          "target_precision"
+        ],
+        "accessed_at": "2026-12-06T22:51:16.263599+08:00",
+        "evidence_id": "date_order-04-E02"
+      }
+    ],
+    "limitations": "评分时预测与复核必须使用同一版本ID对；本材料不修改冻结预测，不计算跨版本准确率。",
+    "split": "development",
+    "question_en": "For a specified formal/publication or preprint-v1 version pair, are dates and precision sufficient to establish order? Never treat year-precision Jan 1 as an exact day.",
+    "question_zh": "比较引用方《OmniSQL: Synthesizing High-Quality Text-to-SQL Data at Scale》与被引用方《LGESQL》的发表时间。固定所比较的具体版本，并保留日/月/年的实际精度，判断谁先发表。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.14778/3749646.3749723",
+        "paper_id": "doi:10.14778/3749646.3749723",
+        "title": "OmniSQL: Synthesizing High-Quality Text-to-SQL Data at Scale"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/date_order-04.json"
+  },
+  {
+    "case_id": "publication_scope-01",
+    "task": "publication_scope",
+    "candidate_labels": {
+      "scope": "book",
+      "task": "publication_scope"
+    },
+    "reasoning": "DOI指向整书：登记type=book，has-part列多个章节；出版商页也标Book并展示目录。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://api.crossref.org/works/10.1007/978-3-031-23080-6",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_1007_978_3_031_23080_6/response.json",
+        "file_sha256": "445e802f915e009e1f47fee59fe975d47a388167553901d152c0b5fac41e05f5",
+        "locator": "/message/type；/message/title",
+        "observation": "DOI指向整书：登记type=book，has-part列多个章节；出版商页也标Book并展示目录。",
+        "rationale": "DOI指向整书：登记type=book，has-part列多个章节；出版商页也标Book并展示目录。",
+        "supports_fields": [
+          "scope"
+        ],
+        "accessed_at": "2026-12-06T22:51:12.314315+08:00",
+        "json_pointer": "/message/type",
+        "evidence_id": "publication_scope-01-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://link.springer.com/book/10.1007/978-3-031-23080-6",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/scope-01-publisher/response.html",
+        "file_sha256": "69668ae8f1317b86001f1fb903835d18c8077e24ff73107d1b189992b1913742",
+        "locator": "出版商页面类型及目录",
+        "observation": "DOI指向整书：登记type=book，has-part列多个章节；出版商页也标Book并展示目录。",
+        "rationale": "DOI指向整书：登记type=book，has-part列多个章节；出版商页也标Book并展示目录。",
+        "supports_fields": [
+          "scope"
+        ],
+        "accessed_at": "2026-12-06T22:51:24.319616+08:00",
+        "evidence_id": "publication_scope-01-E02"
+      }
+    ],
+    "limitations": "本案判断当前标识指向的对象粒度，不据综述/期刊类型推断引用意图；保留历史ID，不自动替换正式队列。",
+    "split": "development",
+    "question_en": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+    "question_zh": "标识doi:10.1007/978-3-031-23080-6实际指向的是单篇论文、章节、整本书、会议论文集还是整期？请按出版页/原始记录判断，不从题名或类型推断引用用途。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.1007/978-3-031-23080-6",
+        "paper_id": "doi:10.1007/978-3-031-23080-6",
+        "title": "Neural Approaches to Conversational Information Retrieval"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/publication_scope-01.json"
+  },
+  {
+    "case_id": "publication_scope-02",
+    "task": "publication_scope",
+    "candidate_labels": {
+      "scope": "issue",
+      "task": "publication_scope"
+    },
+    "reasoning": "历史DOI登记type=journal-issue，实际落地页是Vol.36 (2023)的完整目录；不是题名所指单篇论文。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://api.crossref.org/works/10.32473/flairs.36",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_32473_flairs_36/response.json",
+        "file_sha256": "5db615e4c0c266f5de556b942b3ffcc6c796966c083a0cf3789f737c2c0537b1",
+        "locator": "/message/type；/message/title",
+        "observation": "历史DOI登记type=journal-issue，实际落地页是Vol.36 (2023)的完整目录；不是题名所指单篇论文。",
+        "rationale": "历史DOI登记type=journal-issue，实际落地页是Vol.36 (2023)的完整目录；不是题名所指单篇论文。",
+        "supports_fields": [
+          "scope"
+        ],
+        "accessed_at": "2026-12-06T22:51:12.557737+08:00",
+        "json_pointer": "/message/type",
+        "evidence_id": "publication_scope-02-E01"
+      },
+      {
+        "source_type": "primary_record",
+        "url": "https://doi.org/10.32473/flairs.36",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/scope-02-publisher/response.html",
+        "file_sha256": "2b1376df86d3a579d60d069e2a3b06a067540973ef2036f00c138636b9048ac7",
+        "locator": "出版商页面类型及目录",
+        "observation": "历史DOI登记type=journal-issue，实际落地页是Vol.36 (2023)的完整目录；不是题名所指单篇论文。",
+        "rationale": "历史DOI登记type=journal-issue，实际落地页是Vol.36 (2023)的完整目录；不是题名所指单篇论文。",
+        "supports_fields": [
+          "scope"
+        ],
+        "accessed_at": "2026-12-06T22:51:45.926599+08:00",
+        "evidence_id": "publication_scope-02-E02"
+      }
+    ],
+    "limitations": "本案判断当前标识指向的对象粒度，不据综述/期刊类型推断引用意图；保留历史ID，不自动替换正式队列。",
+    "split": "development",
+    "question_en": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+    "question_zh": "标识doi:10.32473/flairs.36实际指向的是单篇论文、章节、整本书、会议论文集还是整期？请按出版页/原始记录判断，不从题名或类型推断引用用途。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "doi:10.32473/flairs.36",
+        "paper_id": "doi:10.32473/flairs.36",
+        "title": "Zero-Shot Generalizable End-to-End Task-Oriented Dialog System using Context Summarization and Domain Schema"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/publication_scope-02.json"
+  },
+  {
+    "case_id": "publication_scope-03",
+    "task": "publication_scope",
+    "candidate_labels": {
+      "scope": "paper",
+      "task": "publication_scope"
+    },
+    "reasoning": "出版登记type=journal-article，对应有明确题名和作者的单篇综述；综述不是整书或整期。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://api.crossref.org/works/10.1109/tkde.2025.3592032",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_1109_tkde_2025_3592032-retry1/response.json",
+        "file_sha256": "3658fbc3ffa23c304246c93acdc42d5300f61d31e3d581e4dad812bbe193b18c",
+        "locator": "/message/type；/message/title",
+        "observation": "出版登记type=journal-article，对应有明确题名和作者的单篇综述；综述不是整书或整期。",
+        "rationale": "出版登记type=journal-article，对应有明确题名和作者的单篇综述；综述不是整书或整期。",
+        "supports_fields": [
+          "scope"
+        ],
+        "accessed_at": "2026-12-06T22:54:08.138686+08:00",
+        "json_pointer": "/message/type",
+        "evidence_id": "publication_scope-03-E01"
+      }
+    ],
+    "limitations": "本案判断当前标识指向的对象粒度，不据综述/期刊类型推断引用意图；保留历史ID，不自动替换正式队列。",
+    "split": "development",
+    "question_en": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+    "question_zh": "标识doi:10.1109/tkde.2025.3592032实际指向的是单篇论文、章节、整本书、会议论文集还是整期？请按出版页/原始记录判断，不从题名或类型推断引用用途。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.1109/tkde.2025.3592032",
+        "paper_id": "doi:10.1109/tkde.2025.3592032",
+        "title": "A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/publication_scope-03.json"
+  },
+  {
+    "case_id": "publication_scope-04",
+    "task": "publication_scope",
+    "candidate_labels": {
+      "scope": "paper",
+      "task": "publication_scope"
+    },
+    "reasoning": "出版登记type=journal-article；PDF有独立题名、作者、摘要及参考文献，指向单篇综述。",
+    "evidence": [
+      {
+        "source_type": "primary_record",
+        "url": "https://api.crossref.org/works/10.70267/cai.v3n6.261276",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_70267_cai_v3n6_261276-retry1/response.json",
+        "file_sha256": "351d03035dfb9b470559dd52fd1db7bdaa9140975b03206f69d4174661cf863a",
+        "locator": "/message/type；/message/title",
+        "observation": "出版登记type=journal-article；PDF有独立题名、作者、摘要及参考文献，指向单篇综述。",
+        "rationale": "出版登记type=journal-article；PDF有独立题名、作者、摘要及参考文献，指向单篇综述。",
+        "supports_fields": [
+          "scope"
+        ],
+        "accessed_at": "2026-12-06T22:54:08.187221+08:00",
+        "json_pointer": "/message/type",
+        "evidence_id": "publication_scope-04-E01"
+      },
+      {
+        "source_type": "primary_text",
+        "url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+        "file": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/scope-04-pdf/response.pdf",
+        "file_sha256": "51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6",
+        "locator": "PDF页序1（从1计）；参考文献或标题作者位置",
+        "observation": "独立题名A Review of Schema Representation and Compression Techniques in Large Language Models，作者Qibin He；并有独立摘要。",
+        "rationale": "独立题名A Review of Schema Representation and Compression Techniques in Large Language Models，作者Qibin He；并有独立摘要。",
+        "supports_fields": [
+          "scope"
+        ],
+        "accessed_at": "2026-12-06T22:51:25.193934+08:00",
+        "evidence_id": "publication_scope-04-E02"
+      }
+    ],
+    "limitations": "本案判断当前标识指向的对象粒度，不据综述/期刊类型推断引用意图；保留历史ID，不自动替换正式队列。",
+    "split": "holdout",
+    "question_en": "Does the identifier resolve to an individual paper, chapter, whole book or proceedings? Record type and granularity without inferring citation intent.",
+    "question_zh": "标识doi:10.70267/cai.v3n6.261276实际指向的是单篇论文、章节、整本书、会议论文集还是整期？请按出版页/原始记录判断，不从题名或类型推断引用用途。",
+    "objects": [
+      {
+        "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+        "citing_id": "doi:10.70267/cai.v3n6.261276",
+        "paper_id": "doi:10.70267/cai.v3n6.261276",
+        "title": "A Review of Schema Representation and Compression Techniques in Large Language Models"
+      }
+    ],
+    "status": "assisted_review_complete_awaiting_human",
+    "performed_by": "Codex (AI assistant)",
+    "human_reviewed": false,
+    "human_reviewer": null,
+    "human_reviewed_at": null,
+    "assisted_review_completed_at": "2026-12-06T23:05:03+08:00",
+    "evidence_rechecked_at": "2026-12-09T13:42:30+08:00",
+    "source_record": "deliverables/member-c-review-24-20261206-final/03_核验结果/publication_scope-04.json"
+  }
+]

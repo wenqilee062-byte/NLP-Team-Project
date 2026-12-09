@@ -10,3 +10,7 @@ __pycache__/
 dist/
 build/
 runs/
+
+# Local review state; the distributed seed contains no reviews.
+catalogue.sqlite
+catalogue.sqlite-*

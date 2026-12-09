@@ -1,0 +1,8 @@
+{
+  "key": "trid-record-direct",
+  "url": "https://trid.trb.org/view/287157",
+  "route": "direct",
+  "requested_at": "2026-12-09T13:35:29+08:00",
+  "error": "ConnectError: All connection attempts failed",
+  "accessed_at": "2026-12-09T13:35:33+08:00"
+}

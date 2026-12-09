@@ -1,0 +1,18 @@
+{
+  "key": "direct-05-ieee-pdf",
+  "url": "https://xplorestaging.ieee.org/ielx8/11272175/11272453/11272621.pdf?arnumber=11272621",
+  "cases": [
+    "direct_relation-05"
+  ],
+  "kind": "pdf",
+  "requested_at": "2026-12-06T22:54:08.837592+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://xplorestaging.ieee.org/document/11272621/;jsessionid=EF4E596E97AB24209AF446990B369AAE",
+  "content_type": "text/html;charset=UTF-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/direct-05-ieee-pdf/response.html",
+  "sha256": "138e9c20cf5d61784ddf7a463cb7cde82cd821285c3ba447608674cb8667356b",
+  "bytes": 47523,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:54:23.259066+08:00"
+}

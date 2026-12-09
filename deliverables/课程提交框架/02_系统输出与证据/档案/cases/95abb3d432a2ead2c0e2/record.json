@@ -1,0 +1,200 @@
+{
+  "id": "95abb3d432a2ead2c0e2",
+  "original": {
+    "evidence_id": null,
+    "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+    "citing_id": "doi:10.62762/tacs.2025.497935",
+    "source_paper_id": "doi:10.62762/tacs.2025.497935",
+    "source_run_id": "20261206-enriched",
+    "check_status": "budget_stopped",
+    "relation_verified": null,
+    "labels": null,
+    "unknown_reason": "Stopped by the retrieval budget before completing the check",
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": null,
+    "context_summary": null,
+    "position": {
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "note": null
+    },
+    "version": null,
+    "check_scope": null,
+    "source_url": null,
+    "citer_identity": {
+      "author_names": [
+        "M. Baig",
+        "Tahir Sher",
+        "A. Rehman",
+        "Saim Sheikh"
+      ],
+      "institutions": [],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": null
+  },
+  "steps": [
+    {
+      "step_id": "S109",
+      "timestamp": "2026-12-08T11:04:19.446304Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 75,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S110",
+      "timestamp": "2026-12-08T11:04:24.694311Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "network_error; searching for another open version",
+      "result": {
+        "candidate_url": "https://doi.org/10.62762/tacs.2025.497935",
+        "error_code": "network_error"
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S111",
+      "timestamp": "2026-12-08T11:04:24.694311Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "evidence_id": null,
+      "trigger": "budget_exhausted",
+      "action": "stop",
+      "decision": "budget_stopped",
+      "reason": "Elapsed-time budget exhausted",
+      "result": {
+        "stop": "budget_stopped",
+        "reason": "Elapsed-time budget exhausted"
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": "budget_stopped",
+      "limitation": null
+    }
+  ],
+  "ai_review": "旧运行先收到非 PDF 响应、再遇网络错误及总时限。补查同一公开下载地址仍收到非 PDF，不能据此说 ShadowGNN 未被引用。",
+  "followup": {
+    "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+    "citing_id": "doi:10.62762/tacs.2025.497935",
+    "original_status": "budget_stopped",
+    "original_events": [
+      {
+        "step_id": "S109",
+        "timestamp": "2026-12-08T11:04:19.446304Z",
+        "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+        "citing_id": "doi:10.62762/tacs.2025.497935",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "not_pdf; searching for another open version",
+        "result": {
+          "candidate_url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+          "error_code": "not_pdf"
+        },
+        "budget": {
+          "requests_used": 75,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S110",
+        "timestamp": "2026-12-08T11:04:24.694311Z",
+        "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+        "citing_id": "doi:10.62762/tacs.2025.497935",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "network_error; searching for another open version",
+        "result": {
+          "candidate_url": "https://doi.org/10.62762/tacs.2025.497935",
+          "error_code": "network_error"
+        },
+        "budget": {
+          "requests_used": 79,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S111",
+        "timestamp": "2026-12-08T11:04:24.694311Z",
+        "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+        "citing_id": "doi:10.62762/tacs.2025.497935",
+        "evidence_id": null,
+        "trigger": "budget_exhausted",
+        "action": "stop",
+        "decision": "budget_stopped",
+        "reason": "Elapsed-time budget exhausted",
+        "result": {
+          "stop": "budget_stopped",
+          "reason": "Elapsed-time budget exhausted"
+        },
+        "budget": {
+          "requests_used": 79,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": "budget_stopped",
+        "limitation": null
+      }
+    ],
+    "attempts": [
+      {
+        "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+        "result": "not_pdf"
+      }
+    ],
+    "hits": [],
+    "review_note": "旧运行先收到非 PDF 响应、再遇网络错误及总时限。补查同一公开下载地址仍收到非 PDF，不能据此说 ShadowGNN 未被引用。"
+  },
+  "documents": [],
+  "extracts": [],
+  "human_reviewed": false
+}

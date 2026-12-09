@@ -1,0 +1,18 @@
+{
+  "key": "dedup-03-acl-retry1",
+  "url": "https://aclanthology.org/2023.findings-emnlp.227/",
+  "cases": [
+    "deduplication-03"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:54:07.945695+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://aclanthology.org/2023.findings-emnlp.227/",
+  "content_type": "text/html; charset=utf-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/dedup-03-acl-retry1/response.html",
+  "sha256": "3dd4692c96bffbe4ee24ca8dccafd323803c61987f4cb29d038d7141a86b7650",
+  "bytes": 42035,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:54:09.559736+08:00"
+}

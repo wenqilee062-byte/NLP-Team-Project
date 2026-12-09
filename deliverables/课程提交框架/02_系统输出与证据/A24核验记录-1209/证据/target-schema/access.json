@@ -1,0 +1,18 @@
+{
+  "key": "target-schema",
+  "url": "https://ojs.aaai.org/index.php/AAAI/article/view/6250",
+  "cases": [
+    "direct_relation-06"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:51:15.017997+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://ojs.aaai.org/index.php/AAAI/article/view/6250",
+  "content_type": "text/html; charset=utf-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/target-schema/response.html",
+  "sha256": "4edb2661b67158856005cb886d8449d7febae53fb083cf8e7bca7d563a7e5d92",
+  "bytes": 24125,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:16.345523+08:00"
+}

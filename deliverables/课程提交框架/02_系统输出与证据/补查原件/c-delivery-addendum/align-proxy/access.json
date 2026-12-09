@@ -1,0 +1,16 @@
+{
+  "key": "align-proxy",
+  "url": "https://aclanthology.org/2024.findings-acl.324.pdf",
+  "route": "proxy",
+  "requested_at": "2026-12-09T14:18:00+08:00",
+  "status_code": 200,
+  "final_url": "https://aclanthology.org/2024.findings-acl.324.pdf",
+  "content_type": "application/pdf",
+  "file": "runs\\c-delivery-addendum\\align-proxy\\response.pdf",
+  "bytes": 1223802,
+  "sha256": "17f0d13d9fd0dce5bbd02151b7f4a9be257174877374177bb6e2ec29a5e6c644",
+  "redirects": [],
+  "is_pdf": true,
+  "pdf_pages": 16,
+  "accessed_at": "2026-12-09T14:18:03+08:00"
+}

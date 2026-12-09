@@ -1,0 +1,9 @@
+{
+  "source_url": "https://www.mdpi.com/2504-2289/10/8/258",
+  "accessed_at": "2026-12-06T22:56:56.353986+08:00",
+  "retrieval_method": "web.run open/find; publisher HTML extracted by web tool; local direct HTTP returned 403",
+  "source_locator": "References item 18 (web extractor line 711), section 1.1.2 (line 221)",
+  "quote": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations.",
+  "observation": "出版商HTML的参考文献第18项列Cao、Chen等作者及ACL 2021的LGESQL，卷1，2541–2555；正文1.1.2用[17,18]引用。与目标ACL记录题名、作者和页码一致。",
+  "limitation": "This file is an attributed excerpt/observation from the primary publisher HTML, not a downloaded PDF or a raw HTML response. The web retrieval may use its index/cache. Exact article PDF revision was not downloaded."
+}

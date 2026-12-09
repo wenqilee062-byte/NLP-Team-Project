@@ -1,0 +1,18 @@
+{
+  "key": "crossref-10_1002_hpm_70106",
+  "url": "https://api.crossref.org/works/10.1002/hpm.70106",
+  "cases": [
+    "deduplication-02"
+  ],
+  "kind": "record",
+  "requested_at": "2026-12-06T22:51:11.436576+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://api.crossref.org/works/10.1002/hpm.70106",
+  "content_type": "application/json",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/crossref-10_1002_hpm_70106/response.json",
+  "sha256": "2f6bf9592d8b21c78566e1da6e5e1bccb47a50ab4e5e0d7cec6228b98594c456",
+  "bytes": 13797,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:11.772754+08:00"
+}

@@ -1,0 +1,9 @@
+{
+  "source_file": "original.pdf",
+  "source_sha256": "70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b",
+  "original_pdf_pages": [
+    2,
+    7
+  ],
+  "description": "按原 PDF 页序复制的核验页，原文件另存。"
+}

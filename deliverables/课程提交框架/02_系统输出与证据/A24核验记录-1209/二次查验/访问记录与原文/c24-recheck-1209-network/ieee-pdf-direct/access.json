@@ -1,0 +1,21 @@
+{
+  "key": "ieee-pdf-direct",
+  "url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+  "route": "direct",
+  "requested_at": "2026-12-09T13:35:33+08:00",
+  "status_code": 200,
+  "final_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621&tag=1",
+  "content_type": "application/pdf",
+  "file": "runs\\c24-recheck-1209-network\\ieee-pdf-direct\\response.pdf",
+  "bytes": 3033514,
+  "sha256": "ab2468148132452b977372f4b55be9c5be2a1afc80a9e30fd6330e413c944e5c",
+  "redirects": [
+    {
+      "url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+      "status_code": 302
+    }
+  ],
+  "is_pdf": true,
+  "pdf_pages": 6,
+  "accessed_at": "2026-12-09T13:35:43+08:00"
+}

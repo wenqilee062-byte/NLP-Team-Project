@@ -1,0 +1,18 @@
+{
+  "key": "oa-work-statenet",
+  "url": "https://api.openalex.org/works/W2963641152",
+  "cases": [
+    "identity-02"
+  ],
+  "kind": "record",
+  "requested_at": "2026-12-06T22:55:47.292975+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://api.openalex.org/works/W2963641152",
+  "content_type": "application/json",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/oa-work-statenet/response.json",
+  "sha256": "03bce5761eadb032c083298a552d2179a0dfb528930beea4e609baeaa548c039",
+  "bytes": 22416,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:55:48.135688+08:00"
+}

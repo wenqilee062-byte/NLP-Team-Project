@@ -1,0 +1,18 @@
+{
+  "key": "dedup-04-aaai",
+  "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26536",
+  "cases": [
+    "deduplication-04"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:51:19.660640+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://ojs.aaai.org/index.php/AAAI/article/view/26536",
+  "content_type": "text/html; charset=utf-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/dedup-04-aaai/response.html",
+  "sha256": "35bc986bfed1935d2b09b19a4f0a0fa46c55e34a3f7ee58eb3df147b2f9ddc12",
+  "bytes": 27673,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:19.958406+08:00"
+}

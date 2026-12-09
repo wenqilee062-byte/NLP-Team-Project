@@ -1,0 +1,8 @@
+{
+  "key": "ssrn-direct",
+  "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=5781602",
+  "route": "direct",
+  "requested_at": "2026-12-09T14:18:01+08:00",
+  "error": "ConnectError: [Errno 11002] getaddrinfo failed",
+  "accessed_at": "2026-12-09T14:18:01+08:00"
+}

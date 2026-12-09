@@ -1,0 +1,18 @@
+{
+  "key": "s2-author",
+  "url": "https://api.semanticscholar.org/graph/v1/author/1390833791?fields=name,affiliations,paperCount,papers.title,papers.externalIds",
+  "cases": [
+    "identity-03"
+  ],
+  "kind": "record",
+  "requested_at": "2026-12-06T22:51:13.134585+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://api.semanticscholar.org/graph/v1/author/1390833791?fields=name,affiliations,paperCount,papers.title,papers.externalIds",
+  "content_type": "application/json",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/s2-author/response.json",
+  "sha256": "d32a4d9ce8ba713326c8c7fec006df077ce7c84c60f99440f789996259662a0d",
+  "bytes": 19208,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:14.234951+08:00"
+}

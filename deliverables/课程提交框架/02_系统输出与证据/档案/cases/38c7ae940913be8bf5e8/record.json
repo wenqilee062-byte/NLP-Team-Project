@@ -1,0 +1,170 @@
+{
+  "id": "38c7ae940913be8bf5e8",
+  "original": {
+    "evidence_id": "E07",
+    "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+    "citing_id": "doi:10.65091/icicset.v3i1.104",
+    "source_paper_id": "doi:10.65091/icicset.v3i1.104",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": null,
+    "unknown_reason": "No clear citation-purpose signal in the located context",
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "ext-to-table data transformation, table aware encoders were developed, which were co-trained with text and tabular data [12]. Other neural network-based approaches, such as graph neural models (e.g., LGESQL) used tables, columns, and question tokens as nodes and the relation of the entities as the messages between them [18]. All of these techniques enabled cross-schema generalization to become mor",
+    "context_summary": "he subsequent wave of work used the schema as a structured context instead of just as unstructured text. In fact, RAT-SQL explicitly learned a question schema alignment, via relation-aware self-attention, and found that much of the improvement on Spider stemmed from the ability to handle schema linking and not from the decoder size. To enable the parsing of column names and cell values to aid in text-to-table data transformation, table aware encoders were developed, which were co-trained with text and tabular data [12]. Other neural network-based approaches, such as graph neural models (e.g.,",
+    "position": {
+      "pdf_page": 2,
+      "printed_page": null,
+      "section": "approach",
+      "note": null
+    },
+    "version": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+    "check_scope": "citation_context",
+    "source_url": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+    "citer_identity": {
+      "author_names": [
+        "S. Shah",
+        "Aman Sheikh",
+        "S. Nath",
+        "Nabin Paudel",
+        "Suyog Lamsal"
+      ],
+      "institutions": [],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S031",
+      "timestamp": "2026-12-08T11:01:54.696745Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\ba9dce6131b775e43b2fad5cc9a48a018f7d6a37f3cb5ee6c80ec676d1af1df3.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 18,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S032",
+      "timestamp": "2026-12-08T11:01:54.782292Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 2,
+        "excerpt": ", LGESQL) used tables, columns, and question tokens as nodes and the relation of the entities as the messages between them [18].",
+        "hit_count": 2,
+        "candidate_url": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94"
+      },
+      "budget": {
+        "requests_used": 18,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S033",
+      "timestamp": "2026-12-08T11:01:54.782292Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": ", LGESQL) used tables, columns, and question tokens as nodes and the relation of the entities as the messages between them [18]."
+      },
+      "budget": {
+        "requests_used": 18,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S034",
+      "timestamp": "2026-12-08T11:01:54.782292Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "evidence_id": "E07",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": null,
+        "unknown_reason": "No clear citation-purpose signal in the located context",
+        "rationale": "section=approach | no supported label",
+        "page": 2
+      },
+      "budget": {
+        "requests_used": 18,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "介绍已有图模型的表示方式。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "046d8ab87d77052ac4f2eee7acb2f8dda3aeffb0a0c5608394d9b94b3920af49",
+      "urls": [
+        "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94"
+      ],
+      "path": "sources/046d8ab87d77052ac4f2eee7acb2f8dda3aeffb0a0c5608394d9b94b3920af49/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+        "retrieved_at": "2026-12-08T11:01:54.694746Z",
+        "byte_length": 3184768,
+        "sha256": "046d8ab87d77052ac4f2eee7acb2f8dda3aeffb0a0c5608394d9b94b3920af49"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/38c7ae940913be8bf5e8/pages-046d8ab87d77.pdf",
+      "original_pages": [
+        2
+      ],
+      "source_sha256": "046d8ab87d77052ac4f2eee7acb2f8dda3aeffb0a0c5608394d9b94b3920af49",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

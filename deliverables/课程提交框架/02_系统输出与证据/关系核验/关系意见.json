@@ -1,0 +1,1634 @@
+[
+  {
+    "code": "E01",
+    "archive_id": "8d037a531f77dba57350",
+    "target": "doi:10.18653/v1/2021.acl-long.198",
+    "target_name": "LGESQL",
+    "citing": "doi:10.1109/tkde.2025.3592032",
+    "title": "A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?",
+    "landing": "https://doi.org/10.1109/tkde.2025.3592032",
+    "pdf_url": "https://arxiv.org/pdf/2408.05109",
+    "version": "arXiv 2408.05109 PDF",
+    "body_translation": "综述称 G3R 使用了 LGESQL 编码器，并借助图注意力捕捉多源信息。",
+    "judgment": "这里做出使用动作的是 G3R 团队；需要 G3R 原文才能单独认定采用。",
+    "category": "二手转述",
+    "original_evidence_id": "E01",
+    "original_status": "partial",
+    "original_labels": [
+      "resource_reuse",
+      "limitation"
+    ],
+    "original_quote": "’s understanding of structural information. S2SQL [79] injects syntactic structure information at the encoding stage using the ELECTRA [106] model, enhancing semantic understanding. G3R [73] uses the LGESQL [107] encoder and Graph Attention Network (GAT) [108] to cap- ture multi-source heterogeneous information. Graphix-T5 [43] adds graph-aware layers, incorporating structural information directly",
+    "original_page": 10,
+    "steps": [
+      "S005",
+      "S006",
+      "S007",
+      "S008"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 10,
+        "anchor": "G3R",
+        "image": "images/E01-passage.png",
+        "clip_pt": [
+          24.5,
+          559.2,
+          318.2,
+          629.1
+        ]
+      },
+      {
+        "page": 20,
+        "anchor": "[107] R.",
+        "image": "images/E01-reference.png",
+        "clip_pt": [
+          24.5,
+          372.6,
+          318.2,
+          440.6
+        ]
+      }
+    ],
+    "sha256": "5f9f6d02c11493e36ba929c9964c4ddc3238d69884430f5ec0734aaf1717ddf1"
+  },
+  {
+    "code": "E02",
+    "archive_id": "502e6d98206ee9b45760",
+    "target": "doi:10.18653/v1/2021.acl-long.198",
+    "target_name": "LGESQL",
+    "citing": "doi:10.1145/3605098.3636065",
+    "title": "Ar-Spider: Text-to-SQL in Arabic",
+    "landing": "https://doi.org/10.1145/3605098.3636065",
+    "pdf_url": "https://arxiv.org/pdf/2402.15012",
+    "version": "arXiv 2402.15012 PDF",
+    "body_translation": "为了研究阿拉伯语任务中的两项挑战，作者选择 LGESQL 和 S2SQL 作基线，并分别用两种跨语言模型测试。",
+    "judgment": "Ar-Spider 实际运行了 LGESQL 作为比较基线。第 5 页说明编码器，第 6 页呈报测试；可候选纳入“实验采用”，不足以推出其优于其他方法。",
+    "category": "实验采用",
+    "original_evidence_id": "E02",
+    "original_status": "partial",
+    "original_labels": [
+      "method_use"
+    ],
+    "original_quote": "nguage, two major challenges have been encoun- tered, namely schema linguistic and SQL structural challenges. In order to handle these issues and conduct the experiments, we adopt two baseline models LGESQL [4] and S2SQL [12], both of which are tested with two cross-lingual models to alleviate the effects of schema linguistic and SQL structure linking challenges. The baselines demonstrate decent s",
+    "original_page": 1,
+    "steps": [
+      "S009",
+      "S010",
+      "S011"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 1,
+        "anchor": "adopt two baseline",
+        "image": "images/E02-passage.png",
+        "clip_pt": [
+          24.5,
+          315.0,
+          318.2,
+          384.1
+        ]
+      },
+      {
+        "page": 7,
+        "anchor": "Ruisheng Cao",
+        "image": "images/E02-reference.png",
+        "clip_pt": [
+          24.5,
+          439.9,
+          318.2,
+          506.9
+        ]
+      },
+      {
+        "page": 5,
+        "anchor": "LGESQL",
+        "image": "images/E02-setup.png",
+        "clip_pt": [
+          293.8,
+          533.1,
+          593.6,
+          602.2
+        ]
+      },
+      {
+        "page": 6,
+        "anchor": "Table 6",
+        "image": "images/E02-results.png",
+        "clip_pt": [
+          24.5,
+          186.0,
+          318.2,
+          255.0
+        ]
+      }
+    ],
+    "sha256": "63cbb99277c75f3838722582eeda3ad10c9ec59eb26b9ddc578c9573d11523ca"
+  },
+  {
+    "code": "E03",
+    "archive_id": "e8673dba07f728abb71e",
+    "target": "doi:10.18653/v1/2021.acl-long.198",
+    "target_name": "LGESQL",
+    "citing": "arxiv:2303.13547",
+    "title": "A comprehensive evaluation of ChatGPT's zero-shot Text-to-SQL capability",
+    "landing": "https://arxiv.org/abs/2303.13547",
+    "pdf_url": "https://arxiv.org/pdf/2303.13547",
+    "version": "arXiv 2303.13547 PDF",
+    "body_translation": "由于本研究只用执行结果评测，作者没有采用仅生成 SQL 骨架的 RatSQL 和 LGESQL 作基线。",
+    "judgment": "第 5 页另称包括 LGESQL 的多项经典工作取得优异结果。评价应归于这组方法；删除原程序对本实验采用的推断。",
+    "category": "否定采用／集体评价",
+    "original_evidence_id": "E03",
+    "original_status": "partial",
+    "original_labels": [
+      "method_use"
+    ],
+    "original_quote": "o-shot ChatGPT models to achieve high exact match accuracy. Baselines. Due to our exclusive reliance on execution-based evaluation, we did not employ baselines such as RatSQL (Wang et al., 2019) and LGESQL (Cao et al., 2021), which generate only SQL skeletons without generating values. In- stead, we primarily utilized three baselines: (1) PICARD (Scholak et al., 2021) is a method for constraining",
+    "original_page": 3,
+    "steps": [
+      "S012",
+      "S013",
+      "S014",
+      "S015"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 3,
+        "anchor": "did not employ",
+        "image": "images/E03-passage.png",
+        "clip_pt": [
+          285.7,
+          420.2,
+          577.4,
+          491.2
+        ]
+      },
+      {
+        "page": 6,
+        "anchor": "Ruisheng Cao",
+        "image": "images/E03-reference.png",
+        "clip_pt": [
+          285.7,
+          477.1,
+          577.4,
+          547.1
+        ]
+      },
+      {
+        "page": 5,
+        "anchor": "many classic works",
+        "image": "images/E03-appraisal.png",
+        "clip_pt": [
+          285.7,
+          537.4,
+          577.4,
+          608.4
+        ]
+      }
+    ],
+    "sha256": "db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d"
+  },
+  {
+    "code": "E04",
+    "archive_id": "fbb79b2c6e3b5cf9c58a",
+    "target": "doi:10.18653/v1/2021.acl-long.198",
+    "target_name": "LGESQL",
+    "citing": "arxiv:2208.13629",
+    "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions",
+    "landing": "https://arxiv.org/abs/2208.13629",
+    "pdf_url": "https://arxiv.org/pdf/2208.13629",
+    "version": "arXiv 2208.13629 PDF",
+    "body_translation": "作者回顾 RATSQL、SADGA 和 LGESQL 使用图神经网络编码数据库模式与问题之间的关系。",
+    "judgment": "支持技术路线概述，无法证明综述实际运行了模型。",
+    "category": "背景",
+    "original_evidence_id": "E04",
+    "original_status": "partial",
+    "original_labels": [],
+    "original_quote": "he advance of pre-trained language models (PLMs), SQLova [10] ﬁrst proposed to leverage the pre-trained language models (PLMs) such as BERT [11] as the base encoder. RATSQL [12], SADGA [13] and LGESQL [14] adopted graph neural network to encode the relational structure between the database schema and a given question. On the decoder side, there are two categories of SQL generation approaches inclu",
+    "original_page": 1,
+    "steps": [
+      "S016",
+      "S017",
+      "S018",
+      "S019"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 1,
+        "anchor": "LGESQL [14]",
+        "image": "images/E04-passage.png",
+        "clip_pt": [
+          293.8,
+          600.0,
+          593.6,
+          669.5
+        ]
+      },
+      {
+        "page": 17,
+        "anchor": "LGESQL:",
+        "image": "images/E04-reference.png",
+        "clip_pt": [
+          24.5,
+          426.9,
+          318.2,
+          496.4
+        ]
+      }
+    ],
+    "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e"
+  },
+  {
+    "code": "E05",
+    "archive_id": "01ab1947cd38e4b8ae2d",
+    "target": "doi:10.18653/v1/2021.acl-long.198",
+    "target_name": "LGESQL",
+    "citing": "doi:10.18653/v1/2021.emnlp-main.779",
+    "title": "PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models",
+    "landing": "https://doi.org/10.18653/v1/2021.emnlp-main.779",
+    "pdf_url": "https://aclanthology.org/2021.emnlp-main.779.pdf",
+    "version": "ACL Anthology PDF",
+    "body_translation": "PICARD 作者称其结果与最接近的竞争者 LGESQL + ELECTRA 相当或更高，见表 1。",
+    "judgment": "支持同任务性能比较。数据集、正面评价和提升幅度均不可直接归给 LGESQL。",
+    "category": "性能比较",
+    "original_evidence_id": "E05",
+    "original_status": "partial",
+    "original_labels": [
+      "resource_reuse",
+      "positive_appraisal",
+      "baseline_comparison"
+    ],
+    "original_quote": "on the devel- opment set and 71.9% on the test set. The execution accuracy results are 79.3% and 75.1%, respectively. These numbers are on par or higher than those of the closest competitor, LGESQL + ELECTRA (Cao et al., 2021) (see Table 1). Furthermore, we achieve a test-suite execution accuracy of 71.9% on Spider’s development set. Our ﬁndings on the CoSQL dialog state tracking dataset (see Tab",
+    "original_page": 4,
+    "steps": [
+      "S020",
+      "S021",
+      "S022",
+      "S023"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 4,
+        "anchor": "closest competitor",
+        "image": "images/E05-passage.png",
+        "clip_pt": [
+          23.8,
+          510.1,
+          309.5,
+          581.1
+        ]
+      },
+      {
+        "page": 6,
+        "anchor": "LGESQL:",
+        "image": "images/E05-reference.png",
+        "clip_pt": [
+          23.8,
+          80.9,
+          309.5,
+          150.8
+        ]
+      }
+    ],
+    "sha256": "500a85a62dd245a2a3ce17e2117e22c35a4a6fb38dc02a4f5e51e7f0ea5cc4d6"
+  },
+  {
+    "code": "E06",
+    "archive_id": "a70ca156716b04975ab9",
+    "target": "doi:10.18653/v1/2021.acl-long.198",
+    "target_name": "LGESQL",
+    "citing": "doi:10.70267/cai.v3n6.261276",
+    "title": "A Review of Schema Representation and Compression Techniques in Large Language Models",
+    "landing": "https://doi.org/10.70267/cai.v3n6.261276",
+    "pdf_url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+    "version": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+    "body_translation": "LGESQL 用行图传播和图剪枝提高编码区分能力。",
+    "judgment": "这是对目标机制的概括；第 1 页说明文章汇总公开结果。",
+    "category": "方法介绍",
+    "original_evidence_id": "E06",
+    "original_status": "partial",
+    "original_labels": [
+      "baseline_comparison"
+    ],
+    "original_quote": "ext-to-SQL applications. This paper compares the publicly reported results of representative methods, including RESDSQL, CHESS, RSL-SQL, CodeS, DAIL-SQL, and MAC-SQL, as well as RAT-SQL, SDSQL, and LGESQL, and points out that schema compression is not simple text deletion. Instead, it combines retrieval, ranking, pruning, structural constraints, and dynamic sub-database construction to balance",
+    "original_page": 1,
+    "steps": [
+      "S024",
+      "S025",
+      "S026"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 11,
+        "anchor": "line-graph propagation",
+        "image": "images/E06-passage.png",
+        "clip_pt": [
+          20.8,
+          323.0,
+          574.5,
+          395.1
+        ]
+      },
+      {
+        "page": 15,
+        "anchor": "LGESQL:",
+        "image": "images/E06-reference.png",
+        "clip_pt": [
+          20.8,
+          451.4,
+          574.5,
+          523.5
+        ]
+      }
+    ],
+    "sha256": "51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6"
+  },
+  {
+    "code": "E07",
+    "archive_id": "38c7ae940913be8bf5e8",
+    "target": "doi:10.18653/v1/2021.acl-long.198",
+    "target_name": "LGESQL",
+    "citing": "doi:10.65091/icicset.v3i1.104",
+    "title": "Evaluating Small and Large Language Models in a Self-Correcting Text-to-SQL Agent for Enterprise ERP Reporting",
+    "landing": "https://doi.org/10.65091/icicset.v3i1.104",
+    "pdf_url": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+    "version": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+    "body_translation": "作者以 LGESQL 为例，说明图模型把表、列和问题词作为节点，把实体关系作为消息。",
+    "judgment": "支持现有方法介绍。",
+    "category": "方法介绍",
+    "original_evidence_id": "E07",
+    "original_status": "partial",
+    "original_labels": [],
+    "original_quote": "ext-to-table data transformation, table aware encoders were developed, which were co-trained with text and tabular data [12]. Other neural network-based approaches, such as graph neural models (e.g., LGESQL) used tables, columns, and question tokens as nodes and the relation of the entities as the messages between them [18]. All of these techniques enabled cross-schema generalization to become mor",
+    "original_page": 2,
+    "steps": [
+      "S031",
+      "S032",
+      "S033",
+      "S034"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 2,
+        "anchor": "LGESQL",
+        "image": "images/E07-passage.png",
+        "clip_pt": [
+          293.8,
+          340.2,
+          593.6,
+          410.2
+        ]
+      },
+      {
+        "page": 14,
+        "anchor": "LGESQL:",
+        "image": "images/E07-reference.png",
+        "clip_pt": [
+          24.5,
+          368.9,
+          318.2,
+          436.9
+        ]
+      }
+    ],
+    "sha256": "046d8ab87d77052ac4f2eee7acb2f8dda3aeffb0a0c5608394d9b94b3920af49"
+  },
+  {
+    "code": "E08",
+    "archive_id": "6999fb4ba27a6ab3faa5",
+    "target": "doi:10.18653/v1/2021.acl-long.198",
+    "target_name": "LGESQL",
+    "citing": "doi:10.1002/hpm.70106",
+    "title": "Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry",
+    "landing": "https://doi.org/10.1002/hpm.70106",
+    "pdf_url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+    "version": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+    "body_translation": "作者在介绍用图网络表示关系数据库时列举了 Shadow GNN 和 LGESQL。",
+    "judgment": "此处可确认预印本对 LGESQL 的举例引用，版本以本卡链接为准。",
+    "category": "背景",
+    "original_evidence_id": "E08",
+    "original_status": "partial",
+    "original_labels": [
+      "method_use"
+    ],
+    "original_quote": "esearch has explored the utilization of graph neural networks to represent relational databases, aiming to enhance the efficiency of utilizing database information. Examples include Shadow GNN [] and LGESQL [25]. With the increase in model parameter size, large language models have demonstrated remarkable capabilities, as seen in models like ChatGLM, ChatGPT, and Llama. These models have achieved",
+    "original_page": 5,
+    "steps": [
+      "S035",
+      "S036",
+      "S037",
+      "S038"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 5,
+        "anchor": "LGESQL [25]",
+        "image": "images/E08-passage.png",
+        "clip_pt": [
+          21.4,
+          262.4,
+          590.6,
+          336.4
+        ]
+      },
+      {
+        "page": 11,
+        "anchor": "LGESQL:",
+        "image": "images/E08-reference.png",
+        "clip_pt": [
+          21.4,
+          150.6,
+          590.6,
+          224.7
+        ]
+      }
+    ],
+    "sha256": "a8c8d3c02ec751307572bc461192daef8003017075fb5f9049ab243f90f9a34e"
+  },
+  {
+    "code": "E09",
+    "archive_id": "6c71472171ed39f2675f",
+    "target": "doi:10.18653/v1/d18-1299",
+    "target_name": "StateNet",
+    "citing": "doi:10.5210/dad.2025.305",
+    "title": "Prior Lessons of Incremental Dialogue and Robot Action Management for the Age of Language Models",
+    "landing": "https://doi.org/10.5210/dad.2025.305",
+    "pdf_url": "https://arxiv.org/pdf/2501.00953",
+    "version": "arXiv 2501.00953 PDF",
+    "body_translation": "维持交互过程中当前对话状态的表示称作对话状态跟踪；作者在此引用 Ren 等。",
+    "judgment": "预印本第 11/29 页；正式版对应第 12/31 页。两者合计一条关系。",
+    "category": "背景",
+    "original_evidence_id": "E09",
+    "original_status": "partial",
+    "original_labels": [
+      "background"
+    ],
+    "original_quote": "lorian A Kunneman, Catharine Oertel, and Koen V Hindriks. A survey on dialogue management in human-robot interaction. J. Hum.-Robot Interact., March 2024. Liliang Ren, Kaige Xie, Lu Chen, and Kai Yu. Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, pages 2780–2786, 2018. Verena Rieser and Oliver Lemon. Reinforceme",
+    "original_page": 29,
+    "steps": [
+      "S039",
+      "S040",
+      "S041",
+      "S042"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 11,
+        "anchor": "Ren et al., 2018",
+        "image": "images/E09-passage.png",
+        "clip_pt": [
+          21.4,
+          672.6,
+          590.6,
+          743.5
+        ]
+      },
+      {
+        "page": 29,
+        "anchor": "Towards universal",
+        "image": "images/E09-reference.png",
+        "clip_pt": [
+          21.4,
+          381.5,
+          590.6,
+          452.4
+        ]
+      }
+    ],
+    "sha256": "25a5b8d2655d4e2838ae9e0bcfcae3a61447d8ad405f6f67d95e054415cff420"
+  },
+  {
+    "code": "E10",
+    "archive_id": "12e3d9338df85a19523a",
+    "target": "doi:10.18653/v1/d18-1299",
+    "target_name": "StateNet",
+    "citing": "doi:10.1007/s10115-022-01744-y",
+    "title": "Conversational question answering: a survey",
+    "landing": "https://doi.org/10.1007/s10115-022-01744-y",
+    "pdf_url": "https://arxiv.org/pdf/2106.00874",
+    "version": "arXiv 2106.00874 PDF",
+    "body_translation": "人们在对话上下文中寻求信息，作者在这句说明后标注了文献 77。",
+    "judgment": "参考条目 DOI 锁定 StateNet，支持背景引用，未说明算法复用。",
+    "category": "背景",
+    "original_evidence_id": "E10",
+    "original_status": "partial",
+    "original_labels": [
+      "resource_reuse"
+    ],
+    "original_quote": "Reddy S, Chen D, Manning CD (2019) CoQA: a conversational question answering challenge. Transactions of the Association for Computational Lin- guistics 7:249–266 77. Ren L, Xie K, Chen L, Yu K (2018) Towards universal dialogue state tracking. In: Proceedings of the Conference on Empirical Methods in Natural Language Processing, EMNLP 2019, pp 2780–2786, DOI 10.18653/v1/d18-1299 78. Richardson M, B",
+    "original_page": 43,
+    "steps": [
+      "S053",
+      "S054",
+      "S055",
+      "S056",
+      "S057",
+      "S058"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 19,
+        "anchor": "[77]",
+        "image": "images/E10-passage.png",
+        "clip_pt": [
+          17.1,
+          363.9,
+          472.6,
+          433.4
+        ]
+      },
+      {
+        "page": 43,
+        "anchor": "Towards universal",
+        "image": "images/E10-reference.png",
+        "clip_pt": [
+          17.1,
+          333.5,
+          472.6,
+          403.0
+        ]
+      }
+    ],
+    "sha256": "66a3c81a6bfd24c0eeecc5b0566800a7d51c7a1ec09dd64bfaa967edff0eaa71"
+  },
+  {
+    "code": "E11",
+    "archive_id": "8a76729dce7a03c695f5",
+    "target": "doi:10.18653/v1/d18-1299",
+    "target_name": "StateNet",
+    "citing": "doi:10.18653/v1/2021.acl-long.135",
+    "title": "A Sequence-to-Sequence Approach to Dialogue State Tracking",
+    "landing": "https://doi.org/10.18653/v1/2021.acl-long.135",
+    "pdf_url": "https://aclanthology.org/2021.acl-long.135.pdf",
+    "version": "ACL Anthology PDF",
+    "body_translation": "表中将 StateNet 描述为不依赖值的数量、跨槽位共享参数并使用预训练词向量。",
+    "judgment": "技术特征被后续工作用于梳理已有方法。",
+    "category": "方法介绍",
+    "original_evidence_id": "E11",
+    "original_status": "partial",
+    "original_labels": [],
+    "original_quote": "andidate list or ﬁnd values from text spans. MultiWOZ2.2 Yes BERT-DST (Chao and Lane, 2019) Use BERT as dialogue context encoder and makes parameter sharing across slots. DSTC2, WOZ2.0, and M2M Yes StateNet (Ren et al., 2018) Independent of number of values, shares parameters across slots and uses pre-trained word vectors. DSTC2 and WOZ2.0 Yes GLAD (Zhong et al., 2018) Use global modules to share",
+    "original_page": 3,
+    "steps": [
+      "S059",
+      "S060",
+      "S061",
+      "S062"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 3,
+        "anchor": "StateNet",
+        "image": "images/E11-passage.png",
+        "clip_pt": [
+          20.8,
+          149.5,
+          574.4,
+          215.8
+        ]
+      },
+      {
+        "page": 11,
+        "anchor": "Towards universal",
+        "image": "images/E11-reference.png",
+        "clip_pt": [
+          20.8,
+          55.2,
+          574.4,
+          125.1
+        ]
+      }
+    ],
+    "sha256": "21b71041f5b7c43e9ada5ca8a36351fab2911fecfba114cf216876011a0ed3f4"
+  },
+  {
+    "code": "E12",
+    "archive_id": "c9170bcaaac913866de1",
+    "target": "doi:10.18653/v1/d18-1299",
+    "target_name": "StateNet",
+    "citing": "doi:10.21437/interspeech.2019-1355",
+    "title": "BERT-DST: Scalable End-to-End Dialogue State Tracking with Bidirectional Encoder Representations from Transformer",
+    "landing": "https://doi.org/10.21437/interspeech.2019-1355",
+    "pdf_url": "https://arxiv.org/pdf/1907.03040",
+    "version": "arXiv 1907.03040 PDF",
+    "body_translation": "表 2 列出 StateNet 在 DSTC2 和 WOZ 2.0 上的联合目标准确率 75.5% 和 88.9%。",
+    "judgment": "可写成结果对照。该行不足以证明本研究重新实现了 StateNet。",
+    "category": "性能比较",
+    "original_evidence_id": "E12",
+    "original_status": "partial",
+    "original_labels": [
+      "resource_reuse",
+      "baseline_comparison"
+    ],
+    "original_quote": "cle Candidates [5] 70.3% - Pointer Network [6] 72.1% - Delex.-Based Model [2] 69.1% 70.8% Delex. + Semantic Dict. [2] 72.9% 83.7% Neural Belief Tracker [2] 73.4% 84.2% GLAD [3] 74.5±0.2% 88.1±0.4% StateNet [4] 75.5% 88.9% BERT-DST PS 69.3±0.4% 87.7±1.1% Table 2: Comparison with prior approaches on DSTC2 and WOZ 2.0 datasets (joint goal accuracy). We report the aver- age and standard deviation of t",
+    "original_page": 4,
+    "steps": [
+      "S068",
+      "S069",
+      "S070",
+      "S071"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 4,
+        "anchor": "StateNet [4]",
+        "image": "images/E12-passage.png",
+        "clip_pt": [
+          20.8,
+          159.8,
+          574.4,
+          228.7
+        ]
+      },
+      {
+        "page": 5,
+        "anchor": "Towards universal",
+        "image": "images/E12-reference.png",
+        "clip_pt": [
+          20.8,
+          177.6,
+          574.4,
+          245.6
+        ]
+      }
+    ],
+    "sha256": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+  },
+  {
+    "code": "E13",
+    "archive_id": "50f88fa69f2f131d855e",
+    "target": "doi:10.18653/v1/d18-1299",
+    "target_name": "StateNet",
+    "citing": "doi:10.1007/978-3-031-23080-6",
+    "title": "Neural Approaches to Conversational Information Retrieval",
+    "landing": "https://doi.org/10.1007/978-3-031-23080-6",
+    "pdf_url": "https://arxiv.org/pdf/2201.05176",
+    "version": "arXiv 2201.05176 PDF",
+    "body_translation": "图 6.11 是上下文问题重写模型，图注署来源为 Ren 等（2018b）。",
+    "judgment": "书目 2018b 指向 StateNet，但图与前文讲问题重写。记录书籍级引用与冲突，暂缓归因图或方法。",
+    "category": "粒度及语义冲突",
+    "original_evidence_id": "E13",
+    "original_status": "partial",
+    "original_labels": [],
+    "original_quote": "Ren, L., Xie, K., Chen, L., and Yu, K. (2018b). Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing (EMNLP), pages 2780–2786. Roberts, A., Raﬀel, C., and Shazeer, N. (",
+    "original_page": 145,
+    "steps": [
+      "S072",
+      "S073",
+      "S074",
+      "S075"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 89,
+        "anchor": "Figure credit",
+        "image": "images/E13-passage.png",
+        "clip_pt": [
+          21.4,
+          550.7,
+          590.6,
+          620.8
+        ]
+      },
+      {
+        "page": 145,
+        "anchor": "Towards universal",
+        "image": "images/E13-reference.png",
+        "clip_pt": [
+          21.4,
+          49.9,
+          590.6,
+          120.0
+        ]
+      }
+    ],
+    "sha256": "74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46"
+  },
+  {
+    "code": "E14",
+    "archive_id": "8f4c47f5477029b9b4b0",
+    "target": "doi:10.18653/v1/d18-1299",
+    "target_name": "StateNet",
+    "citing": "doi:10.32473/flairs.36",
+    "title": "Zero-Shot Generalizable End-to-End Task-Oriented Dialog System using Context Summarization and Domain Schema",
+    "landing": "https://doi.org/10.32473/flairs.36",
+    "pdf_url": "https://arxiv.org/pdf/2303.16252",
+    "version": "arXiv 2303.16252 PDF",
+    "body_translation": "作者在列举对话系统的任务时，以 Ren 等人的论文说明对话状态跟踪。",
+    "judgment": "正文可证背景引用；A 的 DOI 标的是整期，实际查到的是 Mosharrof 等人的单篇预印本；先修正引用方 ID 再做单篇统计。",
+    "category": "粒度待修／背景",
+    "original_evidence_id": "E14",
+    "original_status": "partial",
+    "original_labels": [
+      "method_extension"
+    ],
+    "original_quote": "with knowledge sharing. In Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics, volume 2, 432–437. [Ren et al. 2018] Ren, L.; Xie, K.; Chen, L.; and Yu, K. 2018. Towards universal dialogue state tracking. arXiv preprint arXiv:1810.09587. [Siddique et al. 2021] Siddique, A.; Jamour, F.; Xu, L.; and Hristidis, V. 2021. Generalized zero-shot intent detection via co",
+    "original_page": 8,
+    "steps": [
+      "S081",
+      "S082",
+      "S083",
+      "S084"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 1,
+        "anchor": "Dialogue State Tracking (DST)",
+        "image": "images/E14-passage.png",
+        "clip_pt": [
+          24.5,
+          653.7,
+          318.2,
+          723.7
+        ]
+      },
+      {
+        "page": 8,
+        "anchor": "Towards universal",
+        "image": "images/E14-reference.png",
+        "clip_pt": [
+          24.5,
+          566.0,
+          318.2,
+          635.9
+        ]
+      }
+    ],
+    "sha256": "3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44"
+  },
+  {
+    "code": "E15",
+    "archive_id": "7f4918fccf34d51d36e3",
+    "target": "doi:10.1609/aaai.v34i05.6250",
+    "target_name": "Schema-Guided",
+    "citing": "doi:10.1109/ictai66417.2025.00172",
+    "title": "Comparison of E2E and Pipeline Conversational Architectures for Production Line Rebalancing",
+    "landing": "https://doi.org/10.1109/ictai66417.2025.00172",
+    "pdf_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+    "version": "IEEE 正式版",
+    "body_translation": "流水线的各模块分别承担特定任务，相关句子合引文献 13 至 15。",
+    "judgment": "条目 13 作者和题名误写；卷期页与出版商参考 DOI 指向目标作。支持引用并交代歧义，无法支持复用资源。",
+    "category": "书目有误／背景",
+    "original_evidence_id": "E15",
+    "original_status": "partial",
+    "original_labels": [
+      "resource_reuse"
+    ],
+    "original_quote": "logue management in conversational systems: a review of approaches, challenges, and opportunities,” IEEE Transactions on Cognitive and Developmental Systems, 2021. [13] Y. Chen, L. Wang, and D. Cai, “Schema-guided dialogue state tracking with graph neural networks,” in Proceedings of the AAAI Conference on Artificial Intelligence, vol. 34, no. 05, 2020, pp. 7521–7528. [14] A. Rastogi, X. Zang, S.",
+    "original_page": 7,
+    "steps": [
+      "S085",
+      "S086",
+      "S087",
+      "S088"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 2,
+        "anchor": "[13]",
+        "image": "images/E15-passage.png",
+        "clip_pt": [
+          24.5,
+          603.2,
+          318.2,
+          673.2
+        ]
+      },
+      {
+        "page": 6,
+        "anchor": "[13] Y. Chen",
+        "image": "images/E15-reference.png",
+        "clip_pt": [
+          24.5,
+          670.5,
+          318.2,
+          738.4
+        ]
+      }
+    ],
+    "sha256": "ab2468148132452b977372f4b55be9c5be2a1afc80a9e30fd6330e413c944e5c"
+  },
+  {
+    "code": "E16",
+    "archive_id": "fc60cdf7c0e69a504700",
+    "target": "doi:10.1609/aaai.v34i05.6250",
+    "target_name": "Schema-Guided",
+    "citing": "doi:10.1109/ickg63256.2024.00030",
+    "title": "Beyond Ontology in Dialogue State Tracking for Goal-Oriented Chatbot",
+    "landing": "https://doi.org/10.1109/ickg63256.2024.00030",
+    "pdf_url": "https://arxiv.org/pdf/2410.22767",
+    "version": "arXiv 2410.22767 PDF",
+    "body_translation": "文献 48 用基于图注意力网络的模式图开发多领域对话状态跟踪器。",
+    "judgment": "第 4 页的 SGD 数据集对应 Rastogi 等。实际目标是文献 48，应把该条改为已有方法介绍。",
+    "category": "方法介绍",
+    "original_evidence_id": "E16",
+    "original_status": "partial",
+    "original_labels": [
+      "resource_reuse"
+    ],
+    "original_quote": "most likely candidate dialogue states for the user’s subsequent utterances. IV. EXPERIMENTS SETUP A. Datasets We designed our experiments using three goal-oriented di- alogue benchmark datasets: Schema-Guided Dialogue (SGD) [1], MultiWOZ2.0 [13], and MultiWOZ2.4 [14]. The Multi- WOZ dataset consists of human-to-human conversations and has been revised to correct annotation errors and reduce n",
+    "original_page": 4,
+    "steps": [
+      "S089",
+      "S090",
+      "S091"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 6,
+        "anchor": "[48] developed",
+        "image": "images/E16-passage.png",
+        "clip_pt": [
+          293.8,
+          449.4,
+          593.6,
+          519.4
+        ]
+      },
+      {
+        "page": 8,
+        "anchor": "[48] L. Chen",
+        "image": "images/E16-reference.png",
+        "clip_pt": [
+          293.8,
+          407.6,
+          593.6,
+          475.6
+        ]
+      },
+      {
+        "page": 4,
+        "anchor": "Schema-Guided Dialogue",
+        "image": "images/E16-original.png",
+        "clip_pt": [
+          24.5,
+          104.1,
+          318.2,
+          174.0
+        ]
+      }
+    ],
+    "sha256": "8ba0937abed86a6bce2f0380cad0393988abea738c0c16793ef3feb0f3c9dfc0"
+  },
+  {
+    "code": "E17",
+    "archive_id": "b9049e88964acd89dc21",
+    "target": "doi:10.1609/aaai.v34i05.6250",
+    "target_name": "Schema-Guided",
+    "citing": "doi:10.1561/9781638281436",
+    "title": "Graph Neural Networks for Natural Language Processing: A Survey",
+    "landing": "https://doi.org/10.1561/9781638281436",
+    "pdf_url": "https://arxiv.org/pdf/2106.06090",
+    "version": "arXiv 2106.06090 PDF",
+    "body_translation": "Chen 等提出图注意力匹配网络，同时学习本体模式与对话话语的表示。",
+    "judgment": "沿书目中的 2020a 回到正文。可写进方法综述，无法表明综述作者采用。",
+    "category": "方法介绍",
+    "original_evidence_id": "E17",
+    "original_status": "partial",
+    "original_labels": [
+      "background"
+    ],
+    "original_quote": "uivalence iden- tiﬁcation. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing. 4946–4951. Lu Chen, Boer Lv, Chi Wang, Su Zhu, Bowen Tan, and Kai Yu. 2020a. Schema-Guided Multi- Domain Dialogue State Tracking with Graph Attention Neural Networks. In The Thirty-Fourth 91",
+    "original_page": 91,
+    "steps": [
+      "S092",
+      "S093",
+      "S094",
+      "S095"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 69,
+        "anchor": "graph attention matching network",
+        "image": "images/E17-passage.png",
+        "clip_pt": [
+          21.4,
+          137.1,
+          590.6,
+          208.0
+        ]
+      },
+      {
+        "page": 91,
+        "anchor": "Lu Chen, Boer",
+        "image": "images/E17-reference.png",
+        "clip_pt": [
+          21.4,
+          659.0,
+          590.6,
+          729.9
+        ]
+      }
+    ],
+    "sha256": "d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec"
+  },
+  {
+    "code": "E18",
+    "archive_id": "1802b8f90b72ac43d3b1",
+    "target": "doi:10.1609/aaai.v34i05.6250",
+    "target_name": "Schema-Guided",
+    "citing": "doi:10.18653/v1/2022.acl-long.10",
+    "title": "Dynamic Schema Graph Fusion Network for Multi-Domain Dialogue State Tracking",
+    "landing": "https://doi.org/10.18653/v1/2022.acl-long.10",
+    "pdf_url": "https://aclanthology.org/2022.acl-long.10.pdf",
+    "version": "ACL Anthology PDF",
+    "body_translation": "后续研究将 SST 描述为融合话语和静态模式图的图模型，表中列 SST 的得分为 55.2%。",
+    "judgment": "第 5 页的 SGD-baseline 指向另一篇工作；第 6 页和书目支持目标模型被比较。",
+    "category": "性能比较",
+    "original_evidence_id": "E18",
+    "original_status": "partial",
+    "original_labels": [
+      "method_use",
+      "limitation"
+    ],
+    "original_quote": "aselines We compare with the following existing models, which are divided into two categories. (1) Mod- els that can predict dialogue state on unseen do- mains: SGD-baseline (Rastogi et al., 2020), a schema-guided paradigm that predicts states for unseen domains; FastSGT (Noroozi et al., 2020), a BERT-based model that uses multi-head atten- tion projections to analyze dialogue; Seq2Seq- DU (Feng e",
+    "original_page": 5,
+    "steps": [
+      "S096",
+      "S097",
+      "S098",
+      "S099"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 6,
+        "anchor": "SST (Chen et al., 2020)",
+        "image": "images/E18-passage.png",
+        "clip_pt": [
+          23.8,
+          227.4,
+          309.5,
+          298.6
+        ]
+      },
+      {
+        "page": 9,
+        "anchor": "Lu Chen, Boer",
+        "image": "images/E18-reference.png",
+        "clip_pt": [
+          23.8,
+          414.5,
+          309.5,
+          484.5
+        ]
+      },
+      {
+        "page": 5,
+        "anchor": "SGD-baseline",
+        "image": "images/E18-original.png",
+        "clip_pt": [
+          285.7,
+          632.1,
+          577.4,
+          703.1
+        ]
+      },
+      {
+        "page": 6,
+        "anchor": "55.2%",
+        "image": "images/E18-results.png",
+        "clip_pt": [
+          285.7,
+          660.8,
+          577.4,
+          729.6
+        ]
+      }
+    ],
+    "sha256": "6d0a839767d75fca55b94450ad40af3caa1da086fc3f8bb1ba0344e40ada92c1"
+  },
+  {
+    "code": "E19",
+    "archive_id": "d47acc1f0ca9b5f183ee",
+    "target": "doi:10.18653/v1/2021.naacl-main.441",
+    "target_name": "ShadowGNN",
+    "citing": "doi:10.1609/aaai.v40i40.40672",
+    "title": "AutoLink: Autonomous Schema Exploration and Expansion for Scalable Schema Linking in Text-to-SQL at Scale",
+    "landing": "https://doi.org/10.1609/aaai.v40i40.40672",
+    "pdf_url": "https://arxiv.org/pdf/2511.17190",
+    "version": "arXiv 2511.17190 PDF",
+    "body_translation": "作者在图方法一类中并列列出 RAT-SQL、LGESQL、ShadowGNN 等。",
+    "judgment": "支持图方法分类，未证明该研究实际使用 ShadowGNN。",
+    "category": "背景",
+    "original_evidence_id": "E19",
+    "original_status": "partial",
+    "original_labels": [
+      "limitation"
+    ],
+    "original_quote": "2024), RSL-SQL (Cao et al. 2024); and (iii) graph-based approaches—RAT-SQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SADGA (Cai et al. 2021), S2SQL (Hui et al. 2022), ISESL-SQL (Liu et al. 2022), ShadowGNN (Chen et al. 2021), SchemaGraph- SQL (Safdarian et al. 2025). Building on the above taxonomy, deploying schema link- ing at industrial scale exposes three recurring bottlenecks. First, conte",
+    "original_page": 2,
+    "steps": [
+      "S105",
+      "S106",
+      "S107",
+      "S108"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 2,
+        "anchor": "ShadowGNN",
+        "image": "images/E19-passage.png",
+        "clip_pt": [
+          24.5,
+          549.4,
+          318.2,
+          619.4
+        ]
+      },
+      {
+        "page": 8,
+        "anchor": "ShadowGNN:",
+        "image": "images/E19-reference.png",
+        "clip_pt": [
+          24.5,
+          536.5,
+          318.2,
+          606.4
+        ]
+      }
+    ],
+    "sha256": "58a895be159da377b8ad99994f110b78790623e2a0da0349f8a4e496c080814b"
+  },
+  {
+    "code": "E20",
+    "archive_id": "845c1878cfb38061dd70",
+    "target": "doi:10.18653/v1/2021.naacl-main.441",
+    "target_name": "ShadowGNN",
+    "citing": "arxiv:2208.13629",
+    "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions",
+    "landing": "https://arxiv.org/abs/2208.13629",
+    "pdf_url": "https://arxiv.org/pdf/2208.13629",
+    "version": "arXiv 2208.13629 PDF",
+    "body_translation": "表中列出 ShadowGNN 的 72.3 和 66.1，以及多种其他方法的结果。",
+    "judgment": "支持综述中的性能对照，无法确认重新训练或方法复用。",
+    "category": "性能比较",
+    "original_evidence_id": "E20",
+    "original_status": "partial",
+    "original_labels": [
+      "resource_reuse",
+      "baseline_comparison"
+    ],
+    "original_quote": "and-DR[42] \u0013 \u0013 \u0013 \u0013 58.5 - - - IRNet[4] \u0013 \u0013 \u0013 \u0013 61.9 54.7 - - RYANSQL[7] \u0013 66.6 58.2 - - BRIDGE[43] \u0013 \u0013 \u0013 \u0013 70.0 65.0 70.3 68.3 RATSQL[12] \u0013 \u0013 \u0013 \u0013 69.7 65.6 - - SMBOP [44] \u0013 \u0013 \u0013 \u0013 69.5 71.1 75.0 71.1 ShadowGNN [45] \u0013 \u0013 \u0013 \u0013 \u0013 72.3 66.1 - - RaSaP[17] \u0013 \u0013 \u0013 \u0013 74.7 69.0 - 70.0 SADGA[13] \u0013 \u0013 \u0013 \u0013 73.1 70.1 - - DT-Fixup[46] \u0013 \u0013 \u0013 75.0 70.9 - - T5-Picard[47] \u0013 \u0013 \u0013 \u0013 75.5 71.9 79.3 75.1 LGESQL[14] \u0013 \u0013 \u0013 \u0013 7",
+    "original_page": 7,
+    "steps": [
+      "S114",
+      "S115",
+      "S116",
+      "S117"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 7,
+        "anchor": "ShadowGNN",
+        "image": "images/E20-passage.png",
+        "clip_pt": [
+          21.4,
+          150.5,
+          590.6,
+          216.0
+        ]
+      },
+      {
+        "page": 18,
+        "anchor": "ShadowGNN:",
+        "image": "images/E20-reference.png",
+        "clip_pt": [
+          21.4,
+          346.1,
+          590.6,
+          415.6
+        ]
+      }
+    ],
+    "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e"
+  },
+  {
+    "code": "N01",
+    "archive_id": "7cdf3b21f4e6827d3b6c",
+    "target": "doi:10.18653/v1/2021.acl-long.198",
+    "target_name": "LGESQL",
+    "citing": "doi:10.3390/bdcc10080258",
+    "title": "A Governed NL-to-SQL Architecture for Reliable Clinical Data Querying and Outpatient Schedule Monitoring",
+    "landing": "https://doi.org/10.3390/bdcc10080258",
+    "pdf_url": "https://mdpi-res.com/d_attachment/BDCC/BDCC-10-00258/article_deploy/BDCC-10-00258.pdf",
+    "version": "MDPI 出版社 PDF",
+    "body_translation": "SmBoP 和 LGESQL 等进展凸显了组合解析和更丰富的模式编码的重要性。",
+    "judgment": "新取得出版商 PDF。正文合引 [17,18]，书目 18 对应目标；支持背景性肯定。",
+    "category": "背景",
+    "original_evidence_id": null,
+    "original_status": "full_text_unavailable",
+    "original_labels": [],
+    "original_quote": null,
+    "original_page": null,
+    "steps": [
+      "S001",
+      "S002",
+      "S003",
+      "S004"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 3,
+        "anchor": "reinforced the importance",
+        "image": "images/N01-passage.png",
+        "clip_pt": [
+          20.8,
+          313.6,
+          574.4,
+          383.7
+        ]
+      },
+      {
+        "page": 29,
+        "anchor": "LGESQL:",
+        "image": "images/N01-reference.png",
+        "clip_pt": [
+          20.8,
+          733.0,
+          574.4,
+          802.0
+        ]
+      }
+    ],
+    "sha256": "e61cfc8adc1654df13a54dc303233f01b690fe80bd3a911f0208e5896ee7cd05"
+  },
+  {
+    "code": "N02",
+    "archive_id": "ea1d16880f0709a7bb04",
+    "target": "doi:10.18653/v1/2021.acl-long.198",
+    "target_name": "LGESQL",
+    "citing": "doi:10.1016/j.autcon.2026.107064",
+    "title": "Agent-orchestrated domain-specific large language model for large-scale database-driven geotechnical site characterizations",
+    "landing": "https://doi.org/10.1016/j.autcon.2026.107064",
+    "pdf_url": "",
+    "version": "未取得可查全文",
+    "body_translation": "尚无可核对的正文，无法翻译引用句。",
+    "judgment": "原运行取得 403 或元数据，本次 SSRN 仍返回 403。保留原队列及未知状态；可另加 S01。",
+    "category": "全文待补",
+    "original_evidence_id": null,
+    "original_status": "full_text_unavailable",
+    "original_labels": [],
+    "original_quote": null,
+    "original_page": null,
+    "steps": [
+      "S027",
+      "S028",
+      "S029",
+      "S030"
+    ],
+    "human_confirmed": false,
+    "images": []
+  },
+  {
+    "code": "N03",
+    "archive_id": "b94d2568cb27b4b05f38",
+    "target": "doi:10.18653/v1/d18-1299",
+    "target_name": "StateNet",
+    "citing": "doi:10.1145/3676956",
+    "title": "Mixture-of-Languages Routing for Multilingual Dialogues",
+    "landing": "https://doi.org/10.1145/3676956",
+    "pdf_url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+    "version": "CWI 仓储 PDF",
+    "body_translation": "表 3 在 StateNet 行列出英语指标 88.90，德语与意大利语栏留空。",
+    "judgment": "CWI 仓储 PDF 表格与书目 94 对应，乱码文本层需看截图。该行没有证明作者在各语言重跑。",
+    "category": "性能比较",
+    "original_evidence_id": null,
+    "original_status": "full_text_unavailable",
+    "original_labels": [],
+    "original_quote": null,
+    "original_page": null,
+    "steps": [
+      "S043",
+      "S044",
+      "S045",
+      "S046"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 16,
+        "anchor": "[94]",
+        "image": "images/N03-passage.png",
+        "clip_pt": [
+          21.4,
+          205.2,
+          590.6,
+          277.6
+        ]
+      },
+      {
+        "page": 28,
+        "anchor": "[94]",
+        "image": "images/N03-reference.png",
+        "clip_pt": [
+          21.4,
+          352.6,
+          590.6,
+          423.6
+        ]
+      }
+    ],
+    "sha256": "67aba7e8153a1b7243a265bda5df172e780957ff503e5bdaa9ff9a06f12fbfdb"
+  },
+  {
+    "code": "N04",
+    "archive_id": "bc3d624d1c35fff3382f",
+    "target": "doi:10.18653/v1/d18-1299",
+    "target_name": "StateNet",
+    "citing": "arxiv:2302.08220",
+    "title": "Dialogue State Distillation Network with Inter-Slot Contrastive Learning for Dialogue State Tracking",
+    "landing": "https://arxiv.org/abs/2302.08220",
+    "pdf_url": "http://arxiv.org/pdf/2302.08220",
+    "version": "补查存档 PDF",
+    "body_translation": "作者写明遵循 Ren 等（2018）和 Wang 等（2022b），使用 L2 范数计算与候选槽值的距离。",
+    "judgment": "支持后续工作共同归因的一项距离计算步骤；整套 StateNet 的采用和贡献份额均未确定。",
+    "category": "步骤沿用",
+    "original_evidence_id": null,
+    "original_status": "citation_not_located",
+    "original_labels": [],
+    "original_quote": null,
+    "original_page": null,
+    "steps": [
+      "S047",
+      "S048",
+      "S049",
+      "S050",
+      "S051",
+      "S052"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 5,
+        "anchor": "we use L2 norm",
+        "image": "images/N04-passage.png",
+        "clip_pt": [
+          24.5,
+          623.0,
+          318.2,
+          692.9
+        ]
+      },
+      {
+        "page": 8,
+        "anchor": "Towards Universal",
+        "image": "images/N04-reference.png",
+        "clip_pt": [
+          293.8,
+          614.9,
+          593.6,
+          684.9
+        ]
+      }
+    ],
+    "sha256": "45fbb07a5a019012c78c93ab79f3eec6a9efaf3cd610ca29fa43b6efa3e88dcc"
+  },
+  {
+    "code": "N05",
+    "archive_id": "fd0654d92145f9c4c812",
+    "target": "doi:10.18653/v1/d18-1299",
+    "target_name": "StateNet",
+    "citing": "doi:10.1162/coli_a_00391",
+    "title": "Multi-SimLex: A Large-Scale Evaluation of Multilingual and Crosslingual Lexical Semantic Similarity",
+    "landing": "https://doi.org/10.1162/coli_a_00391",
+    "pdf_url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+    "version": "补查存档 PDF",
+    "body_translation": "作者列举若干自然语言理解任务，对话状态跟踪是其中之一，Ren 等在此被引用。",
+    "judgment": "支持任务举例。",
+    "category": "背景",
+    "original_evidence_id": null,
+    "original_status": "citation_not_located",
+    "original_labels": [],
+    "original_quote": null,
+    "original_page": null,
+    "steps": [
+      "S063",
+      "S064",
+      "S065",
+      "S066",
+      "S067"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 4,
+        "anchor": "Ren et al. 2018",
+        "image": "images/N05-passage.png",
+        "clip_pt": [
+          17.0,
+          424.4,
+          469.0,
+          494.4
+        ]
+      },
+      {
+        "page": 49,
+        "anchor": "Towards universal",
+        "image": "images/N05-reference.png",
+        "clip_pt": [
+          233.3,
+          82.3,
+          471.4,
+          151.2
+        ]
+      }
+    ],
+    "sha256": "501d0efeb9f8e25d891f5c7c217c6ec91168574b796caf0ace71012c45bae60a"
+  },
+  {
+    "code": "N06",
+    "archive_id": "06de7a2868b9b1cd8237",
+    "target": "doi:10.18653/v1/d18-1299",
+    "target_name": "StateNet",
+    "citing": "arxiv:2307.09021",
+    "title": "Towards a Neural Era in Dialogue Management for Collaboration: A Literature Survey",
+    "landing": "https://arxiv.org/abs/2307.09021",
+    "pdf_url": "https://arxiv.org/pdf/2307.09021",
+    "version": "补查存档 PDF",
+    "body_translation": "作者举出对话管理方面的工作，其中包括 Ren 等（2018）。",
+    "judgment": "作者回顾研究领域的发展，未表示自己实现了 StateNet。",
+    "category": "背景",
+    "original_evidence_id": null,
+    "original_status": "citation_not_located",
+    "original_labels": [],
+    "original_quote": null,
+    "original_page": null,
+    "steps": [
+      "S076",
+      "S077",
+      "S078",
+      "S079",
+      "S080"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 1,
+        "anchor": "Ren et al., 2018",
+        "image": "images/N06-passage.png",
+        "clip_pt": [
+          285.7,
+          369.4,
+          577.4,
+          440.3
+        ]
+      },
+      {
+        "page": 23,
+        "anchor": "Liliang Ren",
+        "image": "images/N06-reference.png",
+        "clip_pt": [
+          285.7,
+          374.5,
+          577.4,
+          444.3
+        ]
+      }
+    ],
+    "sha256": "205c3dfaf4662280c20bf198e0118b41647b567ddddbabfed8e9d8172752614f"
+  },
+  {
+    "code": "N07",
+    "archive_id": "6de697e5e531c944335b",
+    "target": "doi:10.1609/aaai.v34i05.6250",
+    "target_name": "Schema-Guided",
+    "citing": "doi:10.1109/tkde.2021.3126456",
+    "title": "A General Survey on Attention Mechanisms in Deep Learning",
+    "landing": "https://doi.org/10.1109/tkde.2021.3126456",
+    "pdf_url": "https://arxiv.org/pdf/2203.14263",
+    "version": "补查存档 PDF",
+    "body_translation": "文献 69 把多维注意力用于扩展图注意力网络，开展对话状态跟踪。",
+    "judgment": "综述具体介绍目标方法；从前次书目命中补到正文。",
+    "category": "方法介绍",
+    "original_evidence_id": null,
+    "original_status": "citation_not_located",
+    "original_labels": [],
+    "original_quote": null,
+    "original_page": null,
+    "steps": [
+      "S100",
+      "S101",
+      "S102",
+      "S103",
+      "S104"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 11,
+        "anchor": "In [69]",
+        "image": "images/N07-passage.png",
+        "clip_pt": [
+          293.8,
+          34.5,
+          593.6,
+          104.0
+        ]
+      },
+      {
+        "page": 19,
+        "anchor": "[69] L. Chen",
+        "image": "images/N07-reference.png",
+        "clip_pt": [
+          24.5,
+          485.6,
+          318.2,
+          553.6
+        ]
+      }
+    ],
+    "sha256": "526187ff6d7cea6acb3dbc106e28aad2a34724a49bdae1b0c9b3069728d171d9"
+  },
+  {
+    "code": "N08",
+    "archive_id": "95abb3d432a2ead2c0e2",
+    "target": "doi:10.18653/v1/2021.naacl-main.441",
+    "target_name": "ShadowGNN",
+    "citing": "doi:10.62762/tacs.2025.497935",
+    "title": "A Systematic Literature Review of Text-to-SQL: Performance, Challenges, and Limitations",
+    "landing": "https://doi.org/10.62762/tacs.2025.497935",
+    "pdf_url": "https://www.icck.org/article/epdf/tacs/532",
+    "version": "ICCK 当前下载版",
+    "body_translation": "当前版表 6 中该段列有 NatSQL+GAP、RASAT 等；早期可检索版表 6 曾列 ShadowGNN 的 72.3 和 66.1。",
+    "judgment": "当前 PDF 表格与早期索引有实质差异。留存同 DOI 两个入口，暂缓将旧表的比较归于当前 PDF。",
+    "category": "版本冲突",
+    "original_evidence_id": null,
+    "original_status": "budget_stopped",
+    "original_labels": [],
+    "original_quote": null,
+    "original_page": null,
+    "steps": [
+      "S109",
+      "S110",
+      "S111"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 18,
+        "anchor": "NatSQL+GAP",
+        "image": "images/N08-passage.png",
+        "clip_pt": [
+          20.8,
+          365.2,
+          574.4,
+          433.3
+        ]
+      }
+    ],
+    "sha256": "3bb42c0d0fb04ad05008e455481a26fcc8fca878f019debcfb405d11aa56b373",
+    "earlier_url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf"
+  },
+  {
+    "code": "N09",
+    "archive_id": "1abe52e1616cf5a2252f",
+    "target": "doi:10.18653/v1/2021.naacl-main.441",
+    "target_name": "ShadowGNN",
+    "citing": "arxiv:2410.06011",
+    "title": "Large Language Model Enhanced Text-to-SQL Generation: A Survey",
+    "landing": "https://arxiv.org/abs/2410.06011",
+    "pdf_url": "https://arxiv.org/pdf/2410.06011",
+    "version": "补查存档 PDF",
+    "body_translation": "综述称 ShadowGNN 使用图投影网络的想法很有前景，可改善模式指代和文本到 SQL 的准确性。",
+    "judgment": "可归为该综述作者对方案的明确评价；这句话没有给出作者实测提升的数值。",
+    "category": "正面评价",
+    "original_evidence_id": null,
+    "original_status": "budget_stopped",
+    "original_labels": [],
+    "original_quote": null,
+    "original_page": null,
+    "steps": [
+      "S112"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 8,
+        "anchor": "promising idea",
+        "image": "images/N09-passage.png",
+        "clip_pt": [
+          293.8,
+          513.1,
+          593.6,
+          583.1
+        ]
+      },
+      {
+        "page": 17,
+        "anchor": "Shadowgnn:",
+        "image": "images/N09-reference.png",
+        "clip_pt": [
+          293.8,
+          224.7,
+          593.6,
+          292.7
+        ]
+      }
+    ],
+    "sha256": "3bd312673e6a1ff2854824b37d78c8701c7c6ca922431e257e02a447978935d0"
+  },
+  {
+    "code": "N10",
+    "archive_id": "ef09a9c475a6e3b3e789",
+    "target": "doi:10.18653/v1/2021.naacl-main.441",
+    "target_name": "ShadowGNN",
+    "citing": "doi:10.1038/s42256-023-00729-y",
+    "title": "A taxonomy and review of generalization research in NLP",
+    "landing": "https://doi.org/10.1038/s42256-023-00729-y",
+    "pdf_url": "https://arxiv.org/pdf/2210.03050",
+    "version": "补查存档 PDF",
+    "body_translation": "书目列出 Chen 等（2021b）的 ShadowGNN 图投影神经网络论文。",
+    "judgment": "当前仅锁定引用条目。尚无明确正文用途，保留未知。",
+    "category": "仅书目",
+    "original_evidence_id": null,
+    "original_status": "budget_stopped",
+    "original_labels": [],
+    "original_quote": null,
+    "original_page": null,
+    "steps": [
+      "S113"
+    ],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 59,
+        "anchor": "ShadowGNN:",
+        "image": "images/N10-passage.png",
+        "clip_pt": [
+          20.8,
+          467.6,
+          574.4,
+          538.5
+        ]
+      }
+    ],
+    "sha256": "f59359dce2e87d82ddb7bd404bcc919bb09b5732a6d448071a2c1d4bc663904c"
+  },
+  {
+    "code": "S01",
+    "archive_id": null,
+    "target": "doi:10.18653/v1/2021.acl-long.198",
+    "target_name": "LGESQL",
+    "citing": "doi:10.18653/v1/2024.findings-acl.324",
+    "title": "Before Generation, Align it! A Novel and Effective Strategy for Mitigating Hallucinations in Text-to-SQL Generation",
+    "landing": "https://doi.org/10.18653/v1/2024.findings-acl.324",
+    "pdf_url": "https://aclanthology.org/2024.findings-acl.324.pdf",
+    "version": "ACL Anthology 正式版",
+    "body_translation": "作者把 LGESQL 与一组模型并列，用于说明已有研究推进了结构表示。",
+    "judgment": "Before Generation, Align it! 来自其余 50 条候选，第 8 页正文与第 10 页书目可回查。可作额外背景案例，单列分母。",
+    "category": "池内追加／背景",
+    "original_evidence_id": null,
+    "original_status": "新增",
+    "original_labels": [],
+    "original_quote": null,
+    "original_page": null,
+    "steps": [],
+    "human_confirmed": false,
+    "images": [
+      {
+        "page": 8,
+        "anchor": "LGESQL",
+        "image": "images/S01-passage.png",
+        "clip_pt": [
+          285.7,
+          684.8,
+          577.4,
+          757.9
+        ]
+      },
+      {
+        "page": 10,
+        "anchor": "LGESQL:",
+        "image": "images/S01-reference.png",
+        "clip_pt": [
+          285.7,
+          251.5,
+          577.4,
+          323.5
+        ]
+      }
+    ],
+    "sha256": "17f0d13d9fd0dce5bbd02151b7f4a9be257174877374177bb6e2ec29a5e6c644"
+  }
+]

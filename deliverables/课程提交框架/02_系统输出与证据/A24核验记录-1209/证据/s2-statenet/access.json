@@ -1,0 +1,18 @@
+{
+  "key": "s2-statenet",
+  "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653/v1/D18-1299?fields=title,authors,externalIds",
+  "cases": [
+    "identity-03"
+  ],
+  "kind": "record",
+  "requested_at": "2026-12-06T22:51:13.555675+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.18653/v1/D18-1299?fields=title,authors,externalIds",
+  "content_type": "application/json",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/s2-statenet/response.json",
+  "sha256": "41497013e2a47e4f46f905410abe87060f3bd9953841a24d2a49524b589f6112",
+  "bytes": 474,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:14.464758+08:00"
+}

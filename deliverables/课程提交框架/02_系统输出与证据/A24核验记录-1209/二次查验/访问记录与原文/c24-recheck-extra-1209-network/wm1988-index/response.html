@@ -1,0 +1,2419 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<base href="http://www.xcdsystem.com/wmsym">
+<link href="/wmsym/images/default/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+<!--[if lte IE 7]>
+<link rel="stylesheet" type="text/css" href="/js/dropdownIE.css" media="screen" />
+<![endif]-->
+<script type="text/javascript" src="/js/jquery-1.9.1.min.js"></script>	
+<script type="text/javascript" language="javascript" src="/js/jquery.dropdownPlain.js"></script>
+<script>
+jQuery(function($) {
+function fixDiv() {
+var $cache = $('#navmenu'); 
+if ($(window).scrollTop() > 200) 
+$cache.css({'position': 'fixed', 'top': '0px'}); 
+else
+$cache.css({'position': 'relative', 'top': 'auto'});
+}
+$(window).scroll(fixDiv);
+fixDiv();
+});
+</script>
+<script>
+$(function() {
+$('.rollover').hover(function() {
+var currentImg = $(this).attr('src');
+$(this).attr('src', $(this).attr('hover'));
+$(this).attr('hover', currentImg);
+}, function() {
+var currentImg = $(this).attr('src');
+$(this).attr('src', $(this).attr('hover'));
+$(this).attr('hover', currentImg);
+});
+});
+</script>
+<style>
+/* Wrapper */
+#bodybg {
+padding: 0px;
+margin: 0px;
+font-family:Verdana, Geneva, sans-serif; 
+font-size:12px;
+height:100%;
+background-color: #e4e4e4;
+} 
+#topbar {
+background: none repeat scroll 0 0 #001a7b;
+min-height:27px;
+padding-top:4px;
+}
+#menu li {font-family:Verdana, Geneva, sans-serif; font-size:16px;}
+#includeContent {
+padding:20px; 
+background-color:white;
+border: 2px 2px 2px solid #001a7b;
+}
+#copyright {background-color:#181818;}
+#copyrighttext {color:#F8F8F8;}
+#xcdfootertext {color:#181818;}
+#xcdfooter {
+background:none;
+}
+/* Primary Colors */
+table.highlightbox, tr.highlightbox, td.highlightbox {background-color:#001a7b;}
+p.highlightbox, h1.highlightbox, h2.highlightbox, h3.highlightbox , h4.highlightbox, font.highlightbox {color: #ffffff; font-weight:bold;}
+table.highlightboxlight, tr.highlightboxlight, td.highlightboxlight {background-color:#050d15;}
+p.highlightboxlight, h1.highlightboxlight, h2.highlightboxlight, h3.highlightboxlight , h4.highlightboxlight, font.highlightboxlight {color: #000;}
+.highlightbox {background-color:#001a7b;}
+/* Basic Styles */
+.fieldlabel {
+font-size:11px;
+font-weight:bold;
+padding-right:10px;
+padding-top:2px;
+}
+.fielddescription {
+font-size:11px;
+}
+#tooltip {
+color: #FFF;
+background-color: #C03;
+font-size:12px;
+font-weight:bold;
+padding-left:5px;
+padding-right:5px;
+vertical-align: super;
+}
+#tooltip:hover {
+color: #000;
+font-size:12px;
+font-weight:bold;
+background-color: #C03;
+padding-left:5px;
+padding-right:5px;
+vertical-align: super;
+}
+/* BUTTONS */
+.cfbutton, .cfbutton_text, .cfbutton_hover, .cfbutton_hover_text
+{
+font-family:Arial;
+font-weight:bold;
+color:#ffffff;
+text-shadow: 0 1px 1px rgba(19,65,88,.8);
+font-size:12px;
+padding:4px 10px 4px 10px;
+background-color: #003368;
+border:none;
+-webkit-border-radius: 8px;
+-moz-border-radius: 8px;
+border-radius: 8px;
+background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#003368), to(#003368));
+background: -moz-linear-gradient(#003368, #003368);
+-webkit-box-shadow:2px 2px 2px rgba(0,0,0,.35);
+-moz-box-shadow:2px 2px 2px rgba(0,0,0,.35);
+box-shadow:2px 2px 2px rgba(0,0,0,.35);
+}
+.cfbutton:active
+{
+color:#ffffff;
+-webkit-box-shadow:1px 1px 2px rgba(0,0,0,.35);
+-moz-box-shadow:1px 1px 2px rgba(0,0,0,.35);
+box-shadow:1px 1px 2px rgba(0,0,0,.35);
+-webkit-transform: translate(1px, 1px);
+-moz-transform: translate(1px, 1px);
+-o-transform: translate(1px, 1px);
+transform: translate(1px, 1px);
+background-color: #181818;
+background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#050d15), to(#050d15));
+background: -moz-linear-gradient(#050d15, #050d15);
+}
+.cfbutton:hover
+{
+color:#ffffff;
+background-color: #001a7b;
+background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#050d15), to(#050d15));
+background: -moz-linear-gradient(#050d15, #050d15);
+}
+.cfbutton:-moz-focus-inner { border: 0; }
+/***** Tables / Forms ******/
+.tableformat1
+{
+background-color: #E2E2E2;
+border:solid;
+border-width:thin;
+border-color: #808080;
+-webkit-border-radius: 8px;
+-moz-border-radius: 8px;
+border-radius: 8px;
+background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#E2E2E2), to(#f8f8f8));
+background: -moz-linear-gradient(#E2E2E2, #f8f8f8);
+-webkit-box-shadow:2px 2px 2px rgba(0,0,0,.35);
+-moz-box-shadow:2px 2px 2px rgba(0,0,0,.35);
+box-shadow:2px 2px 2px rgba(0,0,0,.35); }
+.tableformat2
+{
+background-color: #E2E2E2;
+border:none;
+-webkit-border-radius: 8px;
+-moz-border-radius: 8px;
+border:solid;
+border-width:medium;
+border-color: #808080;
+background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#E2E2E2), to(#E2E2E2));
+background: -moz-linear-gradient(#E2E2E2, #E2E2E2); }
+.tableformat3
+{
+background-color: #E2E2E2;
+border:none;
+-webkit-border-radius: 8px;
+-moz-border-radius: 8px;
+border:solid;
+border-width:thin;
+border-radius: 8px;
+border-color: #808080;
+background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#E2E2E2), to(#ffffff));
+background: -moz-linear-gradient(#E2E2E2, #ffffff); }
+.tableformat4
+{
+background-color: #E2E2E2;
+border:none;
+-webkit-border-radius: 8px;
+-moz-border-radius: 8px;
+border-radius: 8px;
+background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#E2E2E2), to(#ffffff));
+background: -moz-linear-gradient(#E2E2E2, #ffffff); }
+.tableformat5 {
+border-style:solid; 
+border-width:4px; 
+border-color:black;
+-webkit-border-radius: 8px;
+-moz-border-radius: 8px;
+border-radius: 8px;
+background-color:#E2E2E2;
+}
+/**************** Floorplan *********************/
+.floorplan_bg {
+background-color:#999999;
+}
+.AvailableBooth {	
+background-color:#70ce79;
+font-size:12px;
+border-style:solid;
+border-width:1px;
+}
+.AvailableBooth a {
+font-size:12px;
+color:black;
+}
+.AvailableBoothLink {
+color:black;
+font-size:12px;
+}
+.AvailableBooth:hover {	
+background-color:#363;
+font-size:12px;
+}
+.SelectedBooth {
+background-color:#dad671;
+font-size:12px;
+border-style:solid;
+border-width:1px;
+}
+.SelectedBooth a {
+color:black;
+font-size:12px;
+}
+.UnAvailableBooth {
+background-color:#ce7070;
+font-size:12px;
+color:black;
+border-style:solid;
+border-width:1px;
+}
+.UnAvailableBooth a {
+font-size:12px;
+color:black;
+}
+/************* Reg. Progress Bar ****************/
+.ProgressBarLinkPast a {
+font-size:11px; 
+color:black; 
+font-weight:bold;
+}
+.ProgressBarLinkPast a:hover {
+font-size:11px; 
+color:black; 
+font-weight:bold;
+}
+.ProgressBarLinkCurrent a {
+font-size:11px; 
+color:white; 
+font-weight:bold;
+}
+.ProgressBarLinkCurrent a:hover {
+font-size:11px; 
+color:white; 
+font-weight:bold;
+}
+.ProgressBarLinkFuture a {
+font-size:11px; 
+color:black; 
+font-weight:bold;
+}
+.ProgressBarLinkFuture a:hover {
+font-size:11px; 
+color:black; 
+font-weight:bold;
+}
+.ProgessBarCellPast {
+background-color:#EFEFEF;
+}
+.ProgessBarCellCurrent {
+background-color:#001a7b;
+}
+.ProgessBarCellFuture {
+background-color:rgb(215, 234, 202);
+}
+.icon-facebook {
+background-position: -76px 0;
+height: 21px;
+width: 21px;
+background-image: url("/images/social_sprites.png");
+background-repeat: no-repeat;
+display: inline-block;
+}
+.icon-twitter {
+background-position: -161px 0;
+height: 21px;
+width: 22px;
+background-image: url("/images/social_sprites.png");
+background-repeat: no-repeat;
+display: inline-block;
+}
+.moduleformat1
+{
+background-color: #FFFFFF;
+border:solid;
+border-width:thin;
+border-color: #FFFFFF;
+-webkit-border-radius: 8px;
+-moz-border-radius: 8px;
+border-radius: 8px;
+-webkit-box-shadow:6px 6px 6px rgba(0,0,0,.35);
+-moz-box-shadow:6px 6px 6px rgba(0,0,0,.35);
+box-shadow:6px 6px 6px rgba(0,0,0,.35); 
+}
+/*********** WEBSITE DROPDOWN MENU *****************/
+/* LEVEL ONE */
+ul.dropdown { 
+position: relative; list-style:none; 
+margin: 0; padding: 0; background-color:#001a7b;z-index: 1000;
+}
+ul.dropdown li { font-weight: bold; float: left; zoom: 1; color: #ffffff;font-size:14px; }
+ul.dropdown a:hover	{ color: #001a7b; }
+ul.dropdown a:active { color: #001a7b; }
+ul.dropdown li a { display: block; padding: 4px 12px; border-right: 1px solid #001a7b;
+color: #ffffff; text-decoration: none; }
+ul.dropdown li:last-child a { border-right: none; } /* Doesn't work in IE */
+ul.dropdown li.hover,
+ul.dropdown li:hover { background: #c9dff2; color: #001a7b; position: relative; }
+ul.dropdown li.hover a { color: #001a7b; }
+/* LEVEL TWO */
+ul.dropdown ul 
+{ list-style:none; width: 220px; visibility: hidden; position: absolute; top: 100%; left: -40px; }
+ul.dropdown ul li 
+{ font-weight: normal; background: #c9dff2; color: #001a7b; 
+border-bottom: 1px solid #ccc; float: none; }
+/* IE 6 & 7 Needs Inline Block */
+ul.dropdown ul li a	{ border-right: none; width: 100%; display: inline-block; } 
+/* LEVEL THREE */
+ul.dropdown ul ul { left: 80%; top: 0; list-style:none; }
+ul.dropdown li:hover > ul { visibility: visible; }
+.blueHighlight {color:#001a7b;font-weight:normal;font-size:22px;}
+.blueHighlightBold {color:#001a7b;font-size:22px;}
+.orangeHighlightBold {color:#d96727;font-size:22px;}
+h5 {color:#001a7b;font-size:18px;}
+.moduleformat1_title {
+font-size:16px; border-bottom: 3px solid #D8D8D8;margin-bottom:-4px;margin-top:5px;
+}
+ul#latestnews {margin: 8px 0 5px -20px;}
+li#latestnews {margin-bottom:8px;}
+a#latestnews {color:black;margin-bottom:2px;}
+#MainColClass {
+background-color: #FFFFFF;
+border:solid;
+border-width:thin;
+border-color: #FFFFFF;
+-webkit-border-radius: 8px;
+-moz-border-radius: 8px;
+border-radius: 8px;
+-webkit-box-shadow:6px 6px 6px rgba(0,0,0,.35);
+-moz-box-shadow:6px 6px 6px rgba(0,0,0,.35);
+box-shadow:6px 6px 6px rgba(0,0,0,.35); 
+padding:10px;
+}
+</style>
+<title>WM Symposia</title>
+</HEAD>
+<BODY id="bodybg">
+<DIV align="center">
+<DIV ALIGN="CENTER" id="contentwrapper">
+<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0" width="850">
+<TR VALIGN="TOP">
+<TD colspan="2" align="left" id="headerbg">
+<img src="/wmsym/webimages/rotatingHeader/header4.jpg">
+</td> 
+</TR>
+<tr id="navmenu"><td colspan="100%" class="highlightbox">
+</td></tr>
+<TR VALIGN="TOP">
+<TD align="left" colspan="100%">
+<div id="includeContent">
+<h3 align="center">WMS Papers - 1988</h3>
+<p>&nbsp;</p>
+<table border="0" width="100%">
+<tr><td></td><td></td><td></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<center>
+<table width="100%"><tr><td align="left">
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>LOW LEVEL LIQUID WASTE PROCESSING</strong><BR />Chair(s): S. Dam, T. Hillmer, Co-Chairs</p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>3</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Pretreatment and Bed Materials for Improved Liquid Radwaste Processing</b><br>&nbsp; <em> O. E. Ekechukwu </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/1.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>21</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>The Possibilities of Use of Zeolite and Hydroxide Carrier in Liquid Radioactive Waste Treatment</b><br>&nbsp; <em> Z. Lovasic </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/2.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>29</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Development of a New Powdered Resin for Water Purification in Nuclear Power Plants</b><br>&nbsp; <em> K Chino </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/3.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>39</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>The Decontamination of Spent Regenerant by Ion Exchange and Filtration</b><br>&nbsp; <em> H. G. Sutter </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/4.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>43</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Waste Management Aspects of Entire PWR Loop Decontamination</b><br>&nbsp; <em> A. P. Murray </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/5.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>PROGRESS REPORT: SITING OF NEW LLW DISPOSAL FACILITY</strong><BR />Chair(s): I. Stucker, E. Helminski</p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>55</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>New York's Response to the National LLRW Disposal Legislation</b><br>&nbsp; <em> A. F. Orazio </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/6.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>61</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Impact of Liability and Site Closure and Long-Term Care Issues on Future Siting Efforts</b><br>&nbsp; <em> E. M. Carlin </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/7.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>69</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Developing a LLW Disposal Facility in California: An Update</b><br>&nbsp; <em> SA. Romano </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/8.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>73</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>In-Situ Low Level Waste Management</b><br>&nbsp; <em> T. I. Grant </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/9.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>79</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Progress in Siting a New Low-Level Radioactive Waste Disposal Facility in Illinois</b><br>&nbsp; <em> T. R. Lash </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/10.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>87</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>LLRWP AA of 1985: Improving Radwaste Disposal Through Increased Application of Federalism</b><br>&nbsp; <em> D. M. Berkovitz </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/11.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>POSTER - TRANSPORTATION OF NUCLEAR WASTE III AND OTHER WASTE DISPOSAL MATIERS</strong><BR />Chair(s): P. Stoner, T. Sonntag</p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>95</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Gas Generation from CH-TRU Wastes: Transport Packaging Design Implications of Regulatory Requirements</b><br>&nbsp; <em> W. Bracey </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/12.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>101</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Structural Analysis Methods and Models Used for the Evaluation of a Radioactive Waste Transport Packaging</b><br>&nbsp; <em> A. G. Eggers </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/13.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>107</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Quality Assurance Aspects in Using Ductile Cast Iron for Transportation Casks</b><br>&nbsp; <em> K B. Sorenson </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/14.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>113</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Development of Circumferential Honeycomb Impact Limiters for a Defense High Level Waste Shipping Cask</b><br>&nbsp; <em> A. Zimmer </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/15.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>119</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Criticality Control for Spent Fuel Transportation in High-Capacity Truck Casks</b><br>&nbsp; <em> S.Su </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/16.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>127</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Dry Spent Fuel Cask Transporter Equipment Design Testing and and Operational Features</b><br>&nbsp; <em> KA. Thieme </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/17.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>133</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Transportation Package for Remote-Handled TR U Waste</b><br>&nbsp; <em> G. I. Quinn </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/18.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>135</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Development of Simplified Analysis Codes for 9- M Drop and 1- M Puncture Tests for a Radioactive Material Transport Cask</b><br>&nbsp; <em> K Asada </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/19.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>145</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>New Generation Legal Weight Spent Fuel Shipping Cask</b><br>&nbsp; <em> R.J. Meyer </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/20.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>151</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>State GEN/State NET -- A Methodology to Assess Local-Area Routing Alternatives</b><br>&nbsp; <em> J. W. Cashwell </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/21.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>155</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Tracking Radioactive Shipments Using Radio-Navigation and Satellite Telecommunication Systems</b><br>&nbsp; <em> L. H. Hannon </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/22.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>163</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>TRANSNET -- Online Transportation Risk Analysis of Public Use</b><br>&nbsp; <em> J. W. Cashwell </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/23.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>169</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>The Low-Level Waste Handling Challenge at the Feed Materials Production Center</b><br>&nbsp; <em> J. E. Hannon </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/24.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>175</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>TRICAM: The Transportation Risk and Cost Analysis Model or the Civilian Radioactive Waste Management Program</b><br>&nbsp; <em> S. Gupta </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/25.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>185</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Equipment of the Handling of Thorium Materials</b><br>&nbsp; <em> S. W. Heisler, Jr.</em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/26.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>193</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Radioactive Materials Packaging (RAMPAC) Database</b><br>&nbsp; <em> K L. Driscoll </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/27.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>197</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Metal Toxicity Evaluation of Savannah River Plant Saltstone Comparison of EP and TCLP Test Results</b><br>&nbsp; <em> C. A. Langton </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/28.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>205</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Preliminary Comparative Risk Assessment for Hanford Waste Sites</b><br>&nbsp; <em> R. F. Weiner </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/29.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>213</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Risk-Based Financial Assurance for Transport of Low-Level Radioactive Waste</b><br>&nbsp; <em> J. Karam </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/30.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>223</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>A Decision Analysis Technique for Evaluating and Comparing Work Directed Towards Minimizing the Generation of Nuclear Waste</b><br>&nbsp; <em> R. E. Thieme </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/31.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>229</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Asphalt Solidification of Mixed Wastes</b><br>&nbsp; <em> A. J. Mattus </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/32.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>235</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Fee Structures for Low-Level Radioactive Waste Disposal</b><br>&nbsp; <em> A. A. Sutherland </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/33.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>241</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Disposal Technology Alternative Assessment Using Multiattribute Utility Estimation</b><br>&nbsp; <em> V. C. Rogers </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/34.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>245</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Contact - Handled (CH) Mock Waste Retrieval Demonstration</b><br>&nbsp; <em> C. R. Kelley </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/35.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>249</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Regional Screening and Selection of Candidate Sites for California's Low-Level Radioactive Waste Disposal Facility</b><br>&nbsp; <em> W. G. Hamer </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/36.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>255</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Studies to Determine the Fate of Radioactive Wastes Disposed of by Underground Injection at Oak Ridge National Laboratory</b><br>&nbsp; <em> C. S. Haase </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/37.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>265</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Low- Level Radioactive Waste Prototype License Application Project</b><br>&nbsp; <em> J. E. Conner </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/38.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>269</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Sensitivity of Radionuclide Transport in Groundwater to Source and Site Characteristics</b><br>&nbsp; <em> J. C. Walton </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/39.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>277</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Thermal Simulation of Drift Emplacement Geotechnical and Geophysical Investigations in and Around Backfilled Galleries</b><br>&nbsp; <em> J. U. Schneefu </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/40.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>283</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Dams as Sealing Systems in Rock Salt Formations - Test Dam Construction</b><br>&nbsp; <em> H. J. Engelmann </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/41.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>LLRW STABILIZATION AND DEWATERING </strong><BR />Chair(s): R. Propst, M. Spall</p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>291</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Operational Experience with Volume Reduction and Bitumen Solidification at Clinton Power Station</b><br>&nbsp; <em> R. A. Chalifoux </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/42.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>301</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Initial Operating Experience of the Solid Radwaste System at the Hope Creek Generating Station</b><br>&nbsp; <em> L. M. Silvey </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/43.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>307</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Alternative Method of Solidification for Low-level Class A Radioactive Waste</b><br>&nbsp; <em> K S. Mayo </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/44.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>313</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Solidification of Low Level Salt Solutions with Microwaves</b><br>&nbsp; <em> H. Genthner </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/45.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>319</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Quick Dry The Advanced Dewatering Process</b><br>&nbsp; <em> I. C. Homer </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/46.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>327</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Radwaste Disposal Drum Centrifuge</b><br>&nbsp; <em> L. S. Rubin </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/47.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>335</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Properties of a Composite Polyethylene Fiberglass Reinforced Plastic High Integrity Container for the Disposal of Low Level Radioactive Waste</b><br>&nbsp; <em> H. Lowenberg </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/48.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>USDOE LOW LEVEL WASTE MANAGEMENT I</strong><BR />Chair(s): I. Arthur, T. Brazley</p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>343</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Technical, Political and Institutional Challenges Associated With the Uranium Mill Tailings Remedial Action Project</b><br>&nbsp; <em> W. I. Arthur</em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/49.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>351</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Uranium Mill Tailings Remedial Action Project Vicinity Property Program</b><br>&nbsp; <em> L. E. Little </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/50.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>357</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Progress and Problems in the Formerly Utilized Sites Remedial Action Program and Surplus Facilities Management Program</b><br>&nbsp; <em> I. I. Fiore </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/51.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>363</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>FUSRAP the Past, the Present, and the Future</b><br>&nbsp; <em> G. K. Hovey </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/52.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>371</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Technical Measurements Support to DOE Reme4ial Action Programs</b><br>&nbsp; <em> I. R. Duray </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/53.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>381</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Progress on the UMTRA Project: The Role of the Inclusion Survey Contractor</b><br>&nbsp; <em> C. A. Little </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/54.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>387</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Remedial Action at the National Guard Armory and the University of Chicago in Chicago, Illinois</b><br>&nbsp; <em> N. J. Antonas </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/55.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>393</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>The Applicability of CERCLA and SARA to Releases of Radioactive Materials</b><br>&nbsp; <em> S. R. Miller </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/56.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>397</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>DO E Regulation of Low-Level Waste-1988 and Beyond</b><br>&nbsp; <em> T. C. Chee </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/57.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>LLW Plant Waste Management</strong><BR />Chair(s): R. Coley, M. Vandale</p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>403</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Reduction at Indian Point Units 1 & 2 Turning Around the Large Volume Generator</b><br>&nbsp; <em> M. J. Spall </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/58.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>411</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Dry Active Waste Processing at River Bend Station Uitlizing the Hydro Nuclear Dry Active Waste Volume Reduction System</b><br>&nbsp; <em> T. P. Anthony </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/59.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>419</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>U sing Bar Codes to Manage Radwaste in a Nuclear Power Facility</b><br>&nbsp; <em> T. E. Morris </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/60.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>423</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>The Development and Implementation of a Dry Active Waste (DA W) Sorting Program at Catawba Nuclear Station</b><br>&nbsp; <em> I. H. Schulte </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/61.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>429</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Practicable Assay System for Radionuclide Quantification of Disposal Packages</b><br>&nbsp; <em> T. Yagi </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/62.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>437</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>American Nuclear Insurers: Industry Radioactive Waste Management Experiences</b><br>&nbsp; <em> R. A. Oliveira </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/63.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>POSTER - LLRW MANAGEMENT, PROCESSES, SYSTEMS AND EQUIPMENT</strong><BR />Chair(s): R. Doyle, A. Ingalsbe </p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>445</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Storage and Measurement Demonstration of Wastes Containing Conditioned Tritium and Radium Sources</b><br>&nbsp; <em> G. Gestennann </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/64.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>451</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Estimation of Dry Solids in Radwaste Slurries and Solutions</b><br>&nbsp; <em> G. M.Andrus </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/65.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>455</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Detection and Characterization of Very Low Level Transuranic Elements in Drummed Waste Before Storage</b><br>&nbsp; <em> N. Bardy </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/66.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>461</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Modification to Segregate High-Activity and Low-Activity Resin at Braidwood Station</b><br>&nbsp; <em> I. R. Thuot </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/67.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>465</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Vacuum Drying and Supercompaction Applied to Repacking of Waste Immobilized in Urea Formaldehyde</b><br>&nbsp; <em> E. Benavides </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/68.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>469</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>From Evaporators to Ion Exchange: Experience at Four PWRS</b><br>&nbsp; <em> C. Jensen </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/69.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>471</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Pelletizing Method for Concentrated Wastes Generated from Fuel Reprocessing Plants</b><br>&nbsp; <em> M. Toyohara </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/70.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>477</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Optimization of PWR Waste Water Treatment: A Case Study-Consolidated Edison-Indian Point II</b><br>&nbsp; <em> W.A.Homyk </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/71.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>483</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>A Cost Effective Approach to Silica Reduction</b><br>&nbsp; <em> B. Goncarovs </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/72.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>487</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>End Point Moisture Detection for Dewatered Media a New Approach</b><br>&nbsp; <em> L. H. Grob </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/73.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>493</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>TMI-2 Equipment Decontamination Facilities Evaluation</b><br>&nbsp; <em> C. P. Deltete </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/74.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>497</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Millstone #1 Recirculation Piping and RWCU Piping Decontamination</b><br>&nbsp; <em> T. L. Sonntag </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/75.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>505</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Decontamination and Disposal of Sb-124 at Palo Verde Nuclear Generating Station</b><br>&nbsp; <em> A. D. Miller </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/76.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>509</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Development of Bagless Transfer Systems at British Nuclear Fuels PLC (BNFL)</b><br>&nbsp; <em> M.Astall </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/77.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>515</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Specialized Equipment for the Nuclear and Hazardous Environment Industries</b><br>&nbsp; <em> M.Howden </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/78.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>523</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Irradiated Reactor Components: Processing and Packaging Methodology for Volume Effectiveness</b><br>&nbsp; <em> L. F. Sears </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/79.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>527</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Radioactive Package Container System for Remote Handling of Low-Level Radioactive Waste</b><br>&nbsp; <em> L. E. Ulbricht </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/80.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>533</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Fully Automated Low Level Waste Storage Facility</b><br>&nbsp; <em> T. Kometani </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/81.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>537</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Development of an Advanced Off-Gas Scrubber for and Incinerating Melter</b><br>&nbsp; <em> H. Wakui </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/82.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>543</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Investigation of the Pitting Corrosion of Low Carbon Steel Containers</b><br>&nbsp; <em> S. F. Mughabghab </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/83.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>549</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>A Mechanistic Model for Leaching From Low-Level Radioactive Waste Packages</b><br>&nbsp; <em> C. R. Kempf </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/84.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>561</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Treatment of Cs-137 by Zeolite Impregnated with Various Metalic Ions and Zinc Ferrocyanide</b><br>&nbsp; <em> S. J. Yeh </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/85.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>567</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Decommissioning and Remedial Action Progress at the Weldon Spring Uranium Feed Materials Plant</b><br>&nbsp; <em> R.A. Rogers </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/86.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>573</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Future Low-Level Radwaste Disposal Technology a Burial Site Operator's Concept </b><br>&nbsp; <em> R. I. Dabolt </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/86a.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>579</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Effects of Vegetation and Soil-Surface Cover Treatments on the Hydrologic Behavior of Low-Level Waste Trench Caps</b><br>&nbsp; <em> E.A. Lopez </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/87.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>LLRW CLASSIFICATION AND WASTE FORM CHARACfERIZATION</strong><BR />Chair(s): A. Clements, E. Tamuzzer </p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>589</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Characterization of Low-Level Waste From the Industrial Sector, and Near-Term Projection of Waste Volumes and Types</b><br>&nbsp; <em> D. R. MacKenzie </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/88.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>595</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Waste Classification of a Spent Fuel Assembly Cage</b><br>&nbsp; <em> L. McCarten </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/89.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>599</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>A Technical Basis for Meeting Waste Form Stability Requirements of 10 CFR 61</b><br>&nbsp; <em> W. Y. Chang </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/90.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>607</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Biodegradation of Ion-Exchange Media</b><br>&nbsp; <em> B. S. Bowennan </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/91.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>613</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>The Effect of Cure Conditions on the Stability of Cement Waste Forms After Immersion in Water</b><br>&nbsp; <em> B. Siskind </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/92.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>619</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Effects of Chemical and Gamma Irradiation Environments on the Mechanical Properties of High-Density Polyethylene (HDPE)</b><br>&nbsp; <em> P.Soo </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/93.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>LLW - REGULATION AND LICENSING</strong><BR />Chair(s): I. Sunneier, R. Murray</p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>629</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Analysis of the Reduction in Waste Volumes Received for Disposal at the Low-Level Radioactive Waste Site in the State of Washington</b><br>&nbsp; <em> S.Ko </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/94.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>637</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Greater- Than-Class C Low-Level Radioactive Waste Management Concepts</b><br>&nbsp; <em> M.A. Knecht </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/95.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>651</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>The Regulation of Radioactive Waste Management in the U.K.: Problems and New Perspectives</b><br>&nbsp; <em> F. Berkhout </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/97.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>657</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>New York State's Criteria for LLRW Disposal Facility Siting and Disposal Method Selection</b><br>&nbsp; <em> S. N. Thompson </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/98.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>843</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Surveillance and Maintenance of the West Valley State Licensed Low-Level Radioactive Waste Disposal Area 1983-1987</b><br>&nbsp; <em> D. B. Anderson </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/96.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>POSTER - LLW, REMEDIAL ACfIONS AND DECONTAMINATION</strong><BR />Chair(s): T. Row, A. Rizzo</p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>663</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Regulatory and Institutional Issues for Development of Remedial Action Strategies at ORNL</b><br>&nbsp; <em> D. C. Kocher </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/99.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>669</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Evaluation of Wastewater Treatment Systems for the Uranium Mill Tailings Remedial Action Project Lakeview, Oregon Site</b><br>&nbsp; <em> H. R. Meyer </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/100.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>681</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Planning at Selected UMTRA Project Sites</b><br>&nbsp; <em> V.A. Dery </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/101.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>689</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Characterization and Remedial Planning for Non-Radiological Toxicants at UMTRA Project Sites</b><br>&nbsp; <em> C. C. Reith </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/102.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>695</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>A Field Study Designed to Select the In-Situ Instrument Most Useful for Estimating Uranium Contamination in Soil</b><br>&nbsp; <em> S. Green </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/103.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>703</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Development of a Cement-Based Grout for Immobilization of a Low-Level Waste Stream Containing Sodium Sulfate</b><br>&nbsp; <em> T. L. Sams </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/104.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>711</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>In Situ Vitrification Preliminary Results From the First Large-Scale Radioactive Test</b><br>&nbsp; <em> I. L. Buelt </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/105.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>725</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Evaluation of Commercially Available Decontamination Chemicals</b><br>&nbsp; <em> E.A. Shurte </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/106.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>733</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Recycle of Sodium Carbonate Solution Solves Significant Low-Level Waste Problems at ICPP</b><br>&nbsp; <em> B. R. Wheeler </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/107.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>739</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Status of the Design and Construction of the Niagara Falls Storage Site</b><br>&nbsp; <em> I.A. Blanke </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/108.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>745</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Dewatering Radioactive Pitchblende Residues at the Niagra Falls Storage Site</b><br>&nbsp; <em> I. W. Grindstaff </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/109.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>751</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Final Design and Start-up of the Transportable Grout Equipment Facility at Hanford</b><br>&nbsp; <em> E. G. Collins </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/110.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>763</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Biological Treatment of Nitrate Bearing Wastewater From a Uranium Production Plant</b><br>&nbsp; <em> A. K Benear </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/111.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>771</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Impact of Groundwater Protection Standards on UMTRA Project</b><br>&nbsp; <em> M. L. Matthews </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/112.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>775</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Internal Monitoring System for Radioactive Waste Disposal</b><br>&nbsp; <em> I.A. Blanke </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/113.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>781</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Secondary Concentration of Air-Released Uranium Through Watershed Runoff at the Feed Materials Production Center, Fernald, Ohio</b><br>&nbsp; <em> L. Lehman </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/114.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>785</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Presto-II Computer Code for Safety Assessment on Shallow Land Disposal of Low-Level Wastes</b><br>&nbsp; <em> I. Uslu </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/115.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>789</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Evaluation of On-Site Compaction and On-Site Fabrication of Modular Concrete Canisters for the State of Texas</b><br>&nbsp; <em> R. D. Baird </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/116.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>795</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>The Establishment of Computer Codes for Radiological Assessment on LL W Final Disposal in Taiwan</b><br>&nbsp; <em> C. C. Yang </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/117.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>805</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Control of Water Inftltration into Near Surface LLW Disposal Units</b><br>&nbsp; <em> E. O'Donnell </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/118.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>811</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Modeling the Flow of Water in and Around Shallow Burial Tenches</b><br>&nbsp; <em> C. I. Suen </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/119.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>821</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Prediction of the Migration of Radionuclides to the Boundary of a Shallow Land Burial Trench</b><br>&nbsp; <em> T. M. Sullivan </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/120.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>833</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Candidate Sites Selection for the California Low Level Radioactive Waste Disposal Facility</b><br>&nbsp; <em> M. F. Winsor </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/121.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>839</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Baseline Air Monitoring for LLW Disposal Sites</b><br>&nbsp; <em> B. Campbell </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/122.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>845</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Development of an In-Situ Subsurface Radioactivity Detection System - The "RADCONE"</b><br>&nbsp; <em> M.A. Marton </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/123.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>853</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>An Underground Repository for Radioactive Waste in Sweden</b><br>&nbsp; <em> T.Hedman </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/124.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>861</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Remedial Action Progress by the U.S. Department of Energy in New Jersey</b><br>&nbsp; <em> I. R. Kannard </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/125.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>869</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Low- Level Radioactive Waste Site Selection and Site Characterization Handbooks</b><br>&nbsp; <em> I. A. Tullis </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/126.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>871</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Fracture Analysis: Applications in Hazardous Waste Management</b><br>&nbsp; <em> C. S. Cigler </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/127.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>877</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Use of Image Analysis for Evaluating Concrete as a Waste Isolation Medium</b><br>&nbsp; <em> W. F. Buckingham </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/128.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>BELOW REGULATORY CONCERN (BRC) WASTE AND DRY ACTIVE WASTE PROCESSING</strong><BR />Chair(s): I. Edwards, P. I. Robinson </p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>883</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>An Update of the EPRI Below Regulatory Concern Research Program</b><br>&nbsp; <em> P. I. Robinson </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/129.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>887</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Evaluation of Candidate Waste Streams for Inclusion in the EPRI BRC Program</b><br>&nbsp; <em> G. S. Daloisio </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/130.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>895</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Comparison of Results from Impacts-BRC and Impacts Codes for Typical BRC Low-Level Waste Cases</b><br>&nbsp; <em> D. W. Chan </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/131.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>901</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Pursuit of Agreement State Approval of In-Place Disposal and Landspreading of Slightly Contaminated Soil</b><br>&nbsp; <em> D. Chan </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/132.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>907</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Transportation Worker Exposure From the Transport of BRC Radwaste</b><br>&nbsp; <em> N. E. Hertel </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/133.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>911</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Waste Management With Special Emphasis on Volume Reduction</b><br>&nbsp; <em> K G.lanberg </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/134.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>913</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Incineration of Spent Ion Exchange Resins and Solidification of Ash</b><br>&nbsp; <em> R. Wuertz </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/135.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>MIXED WASTE - INSTITUTIONAL</strong><BR />Chair(s): M. S. Kearney, L. Borduin</p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>919</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Mixed Waste Regulation: Current Legal and Regulatory Issues Affecting Mixed Waste Generators</b><br>&nbsp; <em> D. I. Silvennan </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/136.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>923</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Revised Defmition of Hazardous Waste RCRA Waste Characteristic Testing Changes</b><br>&nbsp; <em> O. Callaway </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/137.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>929</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Regulation of Radioactive Mixed Waste at the Waste Isolation Pilot Plant (WIPP) Under the Resource Conservation and Recovery Act (R CRA)</b><br>&nbsp; <em> R. P. Hansen </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/138.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>935</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Mixed Waste Management in Washington and the Northwest Compact</b><br>&nbsp; <em> E. M. Carlin </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/139.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>939</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Applying the "De Minimis" Concept to Mixed Wastes</b><br>&nbsp; <em> J. P. Davis </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/140.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>945</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Analysis of the Impact of the ByProduct Rule on the u.s. Department of Energy's Grand Junction Remedial Action Programs</b><br>&nbsp; <em> K L. Falconer </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/141.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>951</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Strategic Planning For Waste Management: Characterization of Chemically and Radioactively Hazardous Waste and Treatment, and Disposal Capabilities for Diverse and Varied Multisite Operations</b><br>&nbsp; <em> R. L. Jolley </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/142.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>MIXED WASTE TECHNOLOGY</strong><BR />Chair(s): M. Kaczmarsky, R. L. Jolley </p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>957</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Mixed Waste Treatment at the Idaho National Engineering Laboratory</b><br>&nbsp; <em> M. M. Larsen </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/143.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>963</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Savannah River Plant Separations Department Mixed Waste Program</b><br>&nbsp; <em> W. M. Wierzbicki </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/144.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>969</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Mixed Waste Management Operations at the Idaho Chemical Processing Plant</b><br>&nbsp; <em> T. F. Pointer </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/145.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>975</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Remedial Actions for Mixed ChemicallRadioactive Wastes at the Colonie Interim Storage Site</b><br>&nbsp; <em> M. F. Tardiff </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/146.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>979</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Dilute Chemical Decontamination Resins and the Mixed Waste Issue</b><br>&nbsp; <em> R. P. Denault </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/147.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>985</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Example of Processing and Disposal of Mixed Wastes</b><br>&nbsp; <em> K. Johnson </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/148.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<table cellspacing="0" width="100%">
+<tr bgcolor="#A0A0A4"><td colspan="3"><p align="left"><strong>SAFETY AND PERFORMANCE ASSESSMENT OF LLW DISPOSAL</strong><BR />Chair(s): P. Columbo, S. Hana</p></td></tr>
+<tr>
+<td valign="top" width="50" align="left"><p align="left"><strong>Page No.</strong></p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><strong>Paper Title & Author</strong></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75"></td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>989</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Development of a General Model to Predict the Rate of Radionuclide Release (Source Term) From a Low-Level Waste Shallow Land Burial Facility</b><br>&nbsp; <em> T. M. Sullivan </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/149.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>995</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>500 year Concrete for a Radioactive Waste Repository</b><br>&nbsp; <em> K E. Philipose </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/150.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>1001</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Safety Analyses for the Planned Konrad Repository</b><br>&nbsp; <em> H. Illi </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/151.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>1011</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Probabilistic Assessment of Radiological Impacts From Transuranics in Waste at the Savannah River Plant</b><br>&nbsp; <em> J. Cohen </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/152.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>1015</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Progress in Developing New Commercial LLRW Disposal Facilities and DOE Assistance</b><br>&nbsp; <em> T. D. Tait </em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/153.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>1019</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Results of Field Testing of Waste Forms Using Lysimeters</b><br>&nbsp; <em> J. W. McConnell</em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/154.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr onMouseover="this.bgColor='#EDF0F3'" onMouseout="this.bgColor=''">
+<td valign="top" width="50" align="left"><p>1031</p></td>
+<td valign="top" width="500" align="left">
+<p align="left"><b>Evaluation Of Alternatives To Shallow Land Burial At The Radioactive Waste Management Complex</b><br>&nbsp; <em>F. Cerven</em></p>
+</td>
+<td valign="top" style="padding-left:20px;" align="left" width="75">
+<p align="left">
+<a href="https://archivedproceedings.econference.io/wmsym/1988/V1/155.pdf" target="_blank"
+>View Paper</a>
+</p>
+</td>
+</tr>
+<tr><td colspan="3">&nbsp;</td></tr>
+</table>
+<br>
+</td></tr></table>
+</center>
+</div>
+</td></tr>
+</TABLE>
+</DIV>
+</DIV>
+</BODY>
+</HTML>

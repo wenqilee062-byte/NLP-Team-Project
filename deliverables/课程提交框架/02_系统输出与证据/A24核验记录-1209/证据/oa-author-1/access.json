@@ -1,0 +1,18 @@
+{
+  "key": "oa-author-1",
+  "url": "https://api.openalex.org/authors/A5101471992",
+  "cases": [
+    "identity-02"
+  ],
+  "kind": "record",
+  "requested_at": "2026-12-06T22:51:12.555894+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://api.openalex.org/authors/A5101471992",
+  "content_type": "application/json",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/oa-author-1/response.json",
+  "sha256": "54c2a012ad5f2ed31da25d441b1c1b2bb687279e37da7940da99e9429633c33e",
+  "bytes": 18969,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:13.133578+08:00"
+}

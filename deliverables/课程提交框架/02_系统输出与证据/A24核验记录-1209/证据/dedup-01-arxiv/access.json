@@ -1,0 +1,18 @@
+{
+  "key": "dedup-01-arxiv",
+  "url": "https://arxiv.org/abs/2208.13629",
+  "cases": [
+    "deduplication-01"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:51:19.381123+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://arxiv.org/abs/2208.13629",
+  "content_type": "text/html; charset=utf-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/dedup-01-arxiv/response.html",
+  "sha256": "10fe912f4ac048d78c34a2fcc17170a207daabbb367fd134b406d7cd97fa67e2",
+  "bytes": 41784,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:20.259335+08:00"
+}

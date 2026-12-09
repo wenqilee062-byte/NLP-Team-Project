@@ -1,0 +1,16 @@
+{
+  "key": "cwi-proxy",
+  "route": "proxy",
+  "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+  "requested_at": "2026-12-09T14:16:05+08:00",
+  "status_code": 200,
+  "final_url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+  "content_type": "application/pdf",
+  "file": "runs\\c-delivery-network\\cwi-proxy\\response.pdf",
+  "bytes": 7346640,
+  "sha256": "67aba7e8153a1b7243a265bda5df172e780957ff503e5bdaa9ff9a06f12fbfdb",
+  "redirects": [],
+  "is_pdf": true,
+  "pdf_pages": 32,
+  "accessed_at": "2026-12-09T14:16:10+08:00"
+}

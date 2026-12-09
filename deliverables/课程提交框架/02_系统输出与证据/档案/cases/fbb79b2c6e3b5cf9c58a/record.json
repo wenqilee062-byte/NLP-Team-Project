@@ -1,0 +1,181 @@
+{
+  "id": "fbb79b2c6e3b5cf9c58a",
+  "original": {
+    "evidence_id": "E04",
+    "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+    "citing_id": "arxiv:2208.13629",
+    "source_paper_id": "arxiv:2208.13629",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": null,
+    "unknown_reason": "No clear citation-purpose signal in the located context",
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "he advance of pre-trained language models (PLMs), SQLova [10] ﬁrst proposed to leverage the pre-trained language models (PLMs) such as BERT [11] as the base encoder. RATSQL [12], SADGA [13] and LGESQL [14] adopted graph neural network to encode the relational structure between the database schema and a given question. On the decoder side, there are two categories of SQL generation approaches inclu",
+    "context_summary": "er respec- tively. On the encoder side, several general neural networks are widely used to globally reason over natural language query and database schema. IRNet [4] encoded the ques- tion and the table schema separately with bi-directional LSTM [5] and self-attention mechanism [6]. RYANSQL [7] employed convolutional neural network [8] with dense connection [9] for question/schema encoding. With the advance of pre-trained language models (PLMs), SQLova [10] ﬁrst proposed to leverage the pre-trained language models (PLMs) such as BERT [11] as the base encoder. RATSQL [12], SADGA [13] and LGESQL",
+    "position": {
+      "pdf_page": 1,
+      "printed_page": null,
+      "section": "method",
+      "note": null
+    },
+    "version": "arXiv 2208.13629 PDF",
+    "check_scope": "citation_context",
+    "source_url": "https://arxiv.org/pdf/2208.13629",
+    "citer_identity": {
+      "author_names": [
+        "Qin, Bowen",
+        "Hui, Binyuan",
+        "Wang, Lihan",
+        "Yang, Min",
+        "Li, Jinyang",
+        "Li, Binhua",
+        "Geng, Ruiying",
+        "Cao, Rongyu",
+        "Sun, Jian",
+        "Si, Luo",
+        "Huang, Fei",
+        "Li, Yongbin"
+      ],
+      "institutions": [
+        "Chinese Academy of Sciences",
+        "Shenzhen Institutes of Advanced Technology",
+        "Alibaba Group (China)"
+      ],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S016",
+      "timestamp": "2026-12-08T11:01:34.216471Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2208.13629",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\4f6cde8df402daa45d5b00dbcaebd9aede90bb50522cee94cf4a900cae02638d.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S017",
+      "timestamp": "2026-12-08T11:01:34.282403Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 1,
+        "excerpt": "RATSQL [12], SADGA [13] and LGESQL [14] adopted graph neural network to encode the relational structure between the database schema and a given question.",
+        "hit_count": 7,
+        "candidate_url": "https://arxiv.org/pdf/2208.13629"
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S018",
+      "timestamp": "2026-12-08T11:01:34.282403Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "RATSQL [12], SADGA [13] and LGESQL [14] adopted graph neural network to encode the relational structure between the database schema and a given question."
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S019",
+      "timestamp": "2026-12-08T11:01:34.282403Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": "E04",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": null,
+        "unknown_reason": "No clear citation-purpose signal in the located context",
+        "rationale": "section=method | no supported label",
+        "page": 1
+      },
+      "budget": {
+        "requests_used": 6,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "第 1 页在回顾已有模型时介绍 LGESQL 如何用图神经网络编码结构，第 17 页 [14] 对应目标作。该片段支持背景介绍。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e",
+      "urls": [
+        "https://arxiv.org/pdf/2208.13629"
+      ],
+      "path": "sources/d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/2208.13629",
+        "retrieved_at": "2026-12-08T10:38:23.014722Z",
+        "byte_length": 2476392,
+        "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/fbb79b2c6e3b5cf9c58a/pages-d8d28e609d31.pdf",
+      "original_pages": [
+        1
+      ],
+      "source_sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,18 @@
+{
+  "key": "crossref-10_1109_tkde_2025_3592032-retry1",
+  "url": "https://api.crossref.org/works/10.1109/tkde.2025.3592032",
+  "cases": [
+    "publication_scope-03"
+  ],
+  "kind": "record",
+  "requested_at": "2026-12-06T22:54:07.848957+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://api.crossref.org/works/10.1109/tkde.2025.3592032",
+  "content_type": "application/json",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/crossref-10_1109_tkde_2025_3592032-retry1/response.json",
+  "sha256": "3658fbc3ffa23c304246c93acdc42d5300f61d31e3d581e4dad812bbe193b18c",
+  "bytes": 24735,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:54:08.138686+08:00"
+}

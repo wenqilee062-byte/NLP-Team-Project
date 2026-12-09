@@ -1,0 +1,16 @@
+{
+  "key": "icck-direct",
+  "url": "https://www.icck.org/article/epdf/tacs/532",
+  "route": "direct",
+  "requested_at": "2026-12-09T14:17:57+08:00",
+  "status_code": 200,
+  "final_url": "https://www.icck.org/article/epdf/tacs/532",
+  "content_type": "application/pdf",
+  "file": "runs\\c-delivery-addendum\\icck-direct\\response.pdf",
+  "bytes": 4828578,
+  "sha256": "3bb42c0d0fb04ad05008e455481a26fcc8fca878f019debcfb405d11aa56b373",
+  "redirects": [],
+  "is_pdf": true,
+  "pdf_pages": 24,
+  "accessed_at": "2026-12-09T14:18:00+08:00"
+}

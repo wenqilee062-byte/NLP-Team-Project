@@ -1,0 +1,18 @@
+{
+  "key": "direct-03-pdf",
+  "url": "https://journals.uic.edu/ojs/index.php/dad/article/download/13353/12124",
+  "cases": [
+    "direct_relation-03"
+  ],
+  "kind": "pdf",
+  "requested_at": "2026-12-06T22:51:16.346514+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://journals.uic.edu/ojs/index.php/dad/article/download/13353/12124",
+  "content_type": "application/pdf",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/direct-03-pdf/response.pdf",
+  "sha256": "92f0c0e78a61d5f1fdc74fd208393b9d9e5c7b625ed6b2c6c9fa0a57080dee39",
+  "bytes": 654813,
+  "is_pdf": true,
+  "accessed_at": "2026-12-06T22:51:21.351991+08:00"
+}

@@ -1,0 +1,18 @@
+{
+  "key": "direct-04-oa",
+  "url": "https://api.openalex.org/works/W1581565558",
+  "cases": [
+    "direct_relation-04"
+  ],
+  "kind": "record",
+  "requested_at": "2026-12-06T22:54:08.187221+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://api.openalex.org/works/W1581565558",
+  "content_type": "application/json",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/direct-04-oa/response.json",
+  "sha256": "7b6acff491d4c2de3d1ae1eecae058953ad06f52a35650f42cca888c7bf6e0b2",
+  "bytes": 8053,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:54:08.836593+08:00"
+}

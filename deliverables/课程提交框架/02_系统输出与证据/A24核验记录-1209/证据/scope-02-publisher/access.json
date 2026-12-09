@@ -1,0 +1,18 @@
+{
+  "key": "scope-02-publisher",
+  "url": "https://doi.org/10.32473/flairs.36",
+  "cases": [
+    "publication_scope-02"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:51:21.632704+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://journals.flvc.org/FLAIRS/en/issue/view/6114",
+  "content_type": "text/html; charset=utf-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/scope-02-publisher/response.html",
+  "sha256": "2b1376df86d3a579d60d069e2a3b06a067540973ef2036f00c138636b9048ac7",
+  "bytes": 119895,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:45.926599+08:00"
+}

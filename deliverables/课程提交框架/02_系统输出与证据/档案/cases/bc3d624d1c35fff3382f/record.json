@@ -1,0 +1,404 @@
+{
+  "id": "bc3d624d1c35fff3382f",
+  "original": {
+    "evidence_id": null,
+    "paper_id": "doi:10.18653/v1/d18-1299",
+    "citing_id": "arxiv:2302.08220",
+    "source_paper_id": "arxiv:2302.08220",
+    "source_run_id": "20261206-enriched",
+    "check_status": "citation_not_located",
+    "relation_verified": false,
+    "labels": null,
+    "unknown_reason": "not_pdf",
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": null,
+    "context_summary": null,
+    "position": {
+      "pdf_page": null,
+      "printed_page": null,
+      "section": null,
+      "note": null
+    },
+    "version": null,
+    "check_scope": null,
+    "source_url": null,
+    "citer_identity": {
+      "author_names": [
+        "Jing Xu",
+        "Dandan Song",
+        "Chong Liu",
+        "Siu-Cheung Hui",
+        "Fei Li",
+        "Qi Ju",
+        "Xiaonan He",
+        "Jian Xie"
+      ],
+      "institutions": [],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": null
+  },
+  "steps": [
+    {
+      "step_id": "S047",
+      "timestamp": "2026-12-08T11:02:52.703110Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch http://arxiv.org/pdf/2302.08220",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\fc60cf3dd89e34e7367f83174f952ca92c5d8a84ffcb523ca37824c717161f56.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 30,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S048",
+      "timestamp": "2026-12-08T11:02:52.755636Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "citation_not_found_in_this_version",
+      "action": "locate_citation",
+      "decision": "try_next_version",
+      "reason": "No target alias surfaced in this version; trying another public version",
+      "result": {
+        "page_count": 9,
+        "candidate_url": "http://arxiv.org/pdf/2302.08220"
+      },
+      "budget": {
+        "requests_used": 30,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S049",
+      "timestamp": "2026-12-08T11:02:53.075244Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2302.08220",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\68e1899bf910eaf2b00192a78cab82fed9f7ce87458ae3d6b94e0c94c12701d1.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 31,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S050",
+      "timestamp": "2026-12-08T11:02:53.132146Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "citation_not_found_in_this_version",
+      "action": "locate_citation",
+      "decision": "try_next_version",
+      "reason": "No target alias surfaced in this version; trying another public version",
+      "result": {
+        "page_count": 9,
+        "candidate_url": "https://arxiv.org/pdf/2302.08220"
+      },
+      "budget": {
+        "requests_used": 31,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S051",
+      "timestamp": "2026-12-08T11:02:54.034278Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "not_pdf; searching for another open version",
+      "result": {
+        "candidate_url": "http://arxiv.org/abs/2302.08220",
+        "error_code": "not_pdf"
+      },
+      "budget": {
+        "requests_used": 35,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S052",
+      "timestamp": "2026-12-08T11:02:54.034278Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "not_pdf",
+      "result": {
+        "candidate_urls": [
+          "http://arxiv.org/pdf/2302.08220",
+          "https://arxiv.org/pdf/2302.08220",
+          "http://arxiv.org/abs/2302.08220",
+          "https://ojs.aaai.org/index.php/AAAI/article/download/26620/26392",
+          "https://doi.org/10.1609/aaai.v37i11.26620",
+          "https://api.semanticscholar.org/graph/v1/paper/c4abda222d53e19b381f99e27afce74195d6a6cb",
+          "https://api.openalex.org/works/W4382318248"
+        ],
+        "fetched_any": true,
+        "last_error": "not_pdf"
+      },
+      "budget": {},
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    }
+  ],
+  "ai_review": "已恢复。第 5 页作者明确写 following (Ren et al. 2018; Wang et al. 2022b) 后采用 L2 范数计算距离。第 8 页书目对应 StateNet。旧规则逐字找完整标题，因换行而漏检，也未使用作者年份寻找正文。此处支持引用了相应计算做法，推广到采用整套 StateNet 需要更多证据。",
+  "followup": {
+    "paper_id": "doi:10.18653/v1/d18-1299",
+    "citing_id": "arxiv:2302.08220",
+    "original_status": "citation_not_located",
+    "original_events": [
+      {
+        "step_id": "S047",
+        "timestamp": "2026-12-08T11:02:52.703110Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "arxiv:2302.08220",
+        "evidence_id": null,
+        "trigger": "citation_needs_body_text",
+        "action": "fetch",
+        "decision": "fetch http://arxiv.org/pdf/2302.08220",
+        "reason": "Full text required to locate and read the citation passage",
+        "result": {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\fc60cf3dd89e34e7367f83174f952ca92c5d8a84ffcb523ca37824c717161f56.pdf",
+          "from_cache": false
+        },
+        "budget": {
+          "requests_used": 30,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S048",
+        "timestamp": "2026-12-08T11:02:52.755636Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "arxiv:2302.08220",
+        "evidence_id": null,
+        "trigger": "citation_not_found_in_this_version",
+        "action": "locate_citation",
+        "decision": "try_next_version",
+        "reason": "No target alias surfaced in this version; trying another public version",
+        "result": {
+          "page_count": 9,
+          "candidate_url": "http://arxiv.org/pdf/2302.08220"
+        },
+        "budget": {
+          "requests_used": 30,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S049",
+        "timestamp": "2026-12-08T11:02:53.075244Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "arxiv:2302.08220",
+        "evidence_id": null,
+        "trigger": "citation_needs_body_text",
+        "action": "fetch",
+        "decision": "fetch https://arxiv.org/pdf/2302.08220",
+        "reason": "Full text required to locate and read the citation passage",
+        "result": {
+          "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\68e1899bf910eaf2b00192a78cab82fed9f7ce87458ae3d6b94e0c94c12701d1.pdf",
+          "from_cache": false
+        },
+        "budget": {
+          "requests_used": 31,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S050",
+        "timestamp": "2026-12-08T11:02:53.132146Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "arxiv:2302.08220",
+        "evidence_id": null,
+        "trigger": "citation_not_found_in_this_version",
+        "action": "locate_citation",
+        "decision": "try_next_version",
+        "reason": "No target alias surfaced in this version; trying another public version",
+        "result": {
+          "page_count": 9,
+          "candidate_url": "https://arxiv.org/pdf/2302.08220"
+        },
+        "budget": {
+          "requests_used": 31,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S051",
+        "timestamp": "2026-12-08T11:02:54.034278Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "arxiv:2302.08220",
+        "evidence_id": null,
+        "trigger": "retrieval_failed",
+        "action": "fetch_alternate_version",
+        "decision": "try_alternate_public_version",
+        "reason": "not_pdf; searching for another open version",
+        "result": {
+          "candidate_url": "http://arxiv.org/abs/2302.08220",
+          "error_code": "not_pdf"
+        },
+        "budget": {
+          "requests_used": 35,
+          "cache_hits": 4,
+          "max_followup_rounds": 2
+        },
+        "stop_reason": null,
+        "limitation": null
+      },
+      {
+        "step_id": "S052",
+        "timestamp": "2026-12-08T11:02:54.034278Z",
+        "target_paper_id": "doi:10.18653/v1/d18-1299",
+        "citing_id": "arxiv:2302.08220",
+        "evidence_id": null,
+        "trigger": "citation_unresolved",
+        "action": "stop_unknown",
+        "decision": "refuse_forced_classification",
+        "reason": "not_pdf",
+        "result": {
+          "candidate_urls": [
+            "http://arxiv.org/pdf/2302.08220",
+            "https://arxiv.org/pdf/2302.08220",
+            "http://arxiv.org/abs/2302.08220",
+            "https://ojs.aaai.org/index.php/AAAI/article/download/26620/26392",
+            "https://doi.org/10.1609/aaai.v37i11.26620",
+            "https://api.semanticscholar.org/graph/v1/paper/c4abda222d53e19b381f99e27afce74195d6a6cb",
+            "https://api.openalex.org/works/W4382318248"
+          ],
+          "fetched_any": true,
+          "last_error": "not_pdf"
+        },
+        "budget": {},
+        "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+        "limitation": null
+      }
+    ],
+    "attempts": [],
+    "hits": [
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\fc60cf3dd89e34e7367f83174f952ca92c5d8a84ffcb523ca37824c717161f56.pdf",
+        "url": "http://arxiv.org/pdf/2302.08220",
+        "page": 5,
+        "target_title_found": false,
+        "author_or_alias_found": true,
+        "excerpt": " t is ﬁrst fed into a linear layer with layer normaliza- tion as follows: o Sj t = LayerNorm \u0010 W 5c Sj t \u0011 (26) where W 5 ∈Rdout×dout is a trainable matrix. After that, following (Ren et al. 2018; Wang et al. 2022b), we use L2 norm to obtain the distances between oSj t and candidate values of sj. We obtain the loss Lvalue as follows: pvalue j,t = exp \u0010 −∥o Sj t −hV t j ∥2 \u0011 P v∈V(sj) exp \u0010 −∥o Sj t −hv∥2 \u0011 (27) Lvalue = 1 T · J T X t=1 J X j=1 −log pvalue j,t (28) where hV t j is the representation of golden value for sj and V(sj) denotes the candidate value set of sj. Optimization To push each module to focus on its optimization objective, we employ a two-phase optimization strategy. First, we op- timize the joint objective of Lphase1 as follows: Lphase1 = Lvalue + Ldsd (29) After that, we ﬁx the parameters of the Dialogue State Distillation module based on development datasets and then optimize the joint objective of Lphase2 as follows: Lphase2 = Lvalue + Lcl (30) Performance Evaluat",
+        "page_text": "Ndialogue \u0000st j \u0001 = n st′ j : t′ ̸= t o (20) I \u0000st j \u0001 = P \u0000st j \u0001 ∪Nturn \u0000st j \u0001 ∪Ndialogue \u0000st j \u0001 (21) where Nturn \u0000st j \u0001 and Ndialogue \u0000st j \u0001 denote the turn-level and dialogue-level selected sets respectively. Contrastive learning pushes representations of the given instance st j and the negative samples in Nturn \u0000st j \u0001 away. Thus, the similar- ity of the learned representations between the given instance st j and the negative samples in Nturn \u0000st j \u0001 will be reduced. It helps capture the co-updated relations between slots at the same turn. On the other hand, we reduce the similarity of the learned representations between the same slot at different di- alogue turns. As a result, distinguishing these subtle repre- sentation differences for the same slot can help our model perceive the state changes of each slot better as the dialogue continues. Contrastive Learning Loss We ﬁrst integrate the output of Encoder and Dialogue State Distillation, thus utilizing the previous dialogue state information: c Sj t = f Sj t + rstu j,t (22) Then, we follow (Chen et al. 2020b; Khosla et al. 2020) to map cSj t into a new space, where contrastive learning is used to improve the quality of learning, as follows: z Sj t = W 3ReLU \u0010 W 4c Sj t \u0011 (23) where W 3 ∈Rd1×d2 and W 4 ∈Rd2×dout are train- able matrices. Note that d1 and d2 are the dimensional pa- rameters. After that, we obtain the contrastive learning loss Lcl based on Normalized Temperature-scaled Cross Entropy (NT-Xent) (Chen et al. 2020b) as follows: Lcl j,t = X stp∈P(st j) log exp \u0010 sim \u0010 z Sj t , z Sp t \u0011 /τ \u0011 P st′ n ∈I(st j)\\st j exp \u0010 sim \u0010 z Sj t , zSn t′ \u0011 /τ \u0011 (24) Lcl = 1 T · J T X t=1 J X j=1 − 1 |P \u0000st j \u0001 |Lcl j,t (25) where sim \u0010 zSj t , zSp t \u0011 = zSj t ⊤zSp t /∥zSj t ∥2 ∥zSp t ∥2 and τ is a temperature parameter. Decoder In this module, we aim to predict the value for each slot. Given the slot sj at the t-th turn, the integrated representa- tion cSj t is ﬁrst fed into a linear layer with layer normaliza- tion as follows: o Sj t = LayerNorm \u0010 W 5c Sj t \u0011 (26) where W 5 ∈Rdout×dout is a trainable matrix. After that, following (Ren et al. 2018; Wang et al. 2022b), we use L2 norm to obtain the distances between oSj t and candidate values of sj. We obtain the loss Lvalue as follows: pvalue j,t = exp \u0010 −∥o Sj t −hV t j ∥2 \u0011 P v∈V(sj) exp \u0010 −∥o Sj t −hv∥2 \u0011 (27) Lvalue = 1 T · J T X t=1 J X j=1 −log pvalue j,t (28) where hV t j is the representation of golden value for sj and V(sj) denotes the candidate value set of sj. Optimization To push each module to focus on its optimization objective, we employ a two-phase optimization strategy. First, we op- timize the joint objective of Lphase1 as follows: Lphase1 = Lvalue + Ldsd (29) After that, we ﬁx the parameters of the Dialogue State Distillation module based on development datasets and then optimize the joint objective of Lphase2 as follows: Lphase2 = Lvalue + Lcl (30) Performance Evaluation Experimental Setup Dataset We evaluate our proposed model on the widely used MultiWOZ 2.0 (Budzianowski et al. 2018) and Multi- WOZ 2.1 (Eric et al. 2020) datasets. MultiWOZ 2.0 includes over 10,000 dialogues and 35 slots across 7 domains. Mul- tiWOZ 2.1 is the modiﬁed version of MultiWOZ 2.0 and corrects previous annotation errors of MultiWOZ 2.0. Metrics Following previous works on the two datasets, we use Joint Goal Accuracy (Joint GA) as our evaluation met- rics. It is calculated as the proportion of dialogue turns for which the value of each slot is correctly predicted. Training Details For all modules, we follow (Wang et al. 2022b; Feng et al. 2022) to use the pre-trained BERT-base- uncased model for Base Encoder. The number of heads is set to 4 for the multi-head attention mechanism. In Encoder, the number of stacked layers in the transformer encoder is set to 6. In Dialogue State Distillation, we set the balancing coefﬁ- cient α to 0.8 and 0.6 for MultiWOZ 2.0 and MultiWOZ 2.1 respectively. In Inter-slot Contrastive Learning, we set d1 to 512, d2 to 512 and the temperature parameter τ to 0.01. In the two-phase optimization strategy, the epoch of the ﬁrst phase training is set to 100 and it stops early when the val- idation loss is not decreased for 15 consecutive epochs. As for the second phase training, we set the epoch to 15. More- over, we set the batch size to 8 and 16 on four NVIDIA Tesla V100 GPUs during the ﬁrst phase and second phase training respectively. Adam is used as the optimizer with learning rates of 1 × 10−4 and 1 × 10−5 during the ﬁrst phase and second phase training respectively, and the warmup propor- tion is set to 0.1 during all training processes. Baselines We use the following models as baselines for comparison with our proposed model: TripPy (Heck et al. 2020) combines three copy strategies for slot value predic- tions; DST-Picklist (Zhang et al. 2020a) ﬁrst predicts slot updating information and then extracts the values of all slots via category classiﬁcation; SST (Chen et al. 2020a) integrates schema graph and dialogue context, and con- trols the slot updating information from previous dialogue"
+      },
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\fc60cf3dd89e34e7367f83174f952ca92c5d8a84ffcb523ca37824c717161f56.pdf",
+        "url": "http://arxiv.org/pdf/2302.08220",
+        "page": 8,
+        "target_title_found": true,
+        "author_or_alias_found": false,
+        "excerpt": "ing. In Proceedings of the 56th Annual Meeting of the Asso- ciation for Computational Linguistics (Volume 2: Short Pa- pers), 432–437. Ren, L.; Xie, K.; Chen, L.; and Yu, K. 2018. Towards Universal Dialogue State Tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Lan- guage Processing, 2780–2786. Saha, S.; Yadav, P.; and Bansal, M. 2022. Explanation Graph Generation via Pre-trained Language Models: An Empirical",
+        "page_text": "Acknowledgements This work is supported by National Key Research and Development Program of China (Grant No. 2020YFC0832606), National Natural Science Founda- tion of China (Grant Nos. 61976021, U1811262), and Beijing Academy of Artiﬁcial Intelligence (BAAI). References Budzianowski, P.; Wen, T.-H.; Tseng, B.-H.; Casanueva, I.; Ultes, S.; Ramadan, O.; and Gasic, M. 2018. MultiWOZ-A Large-Scale Multi-Domain Wizard-of-Oz Dataset for Task- Oriented Dialogue Modelling. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, 5016–5026. Chen, L.; Lv, B.; Wang, C.; Zhu, S.; Tan, B.; and Yu, K. 2020a. Schema-guided multi-domain dialogue state track- ing with graph attention neural networks. In Proceedings of the AAAI Conference on Artiﬁcial Intelligence, volume 34, 7521–7528. Chen, T.; Kornblith, S.; Norouzi, M.; and Hinton, G. 2020b. A simple framework for contrastive learning of visual repre- sentations. In International conference on machine learning, 1597–1607. PMLR. Dai, Y.; Li, H.; Li, Y.; Sun, J.; Huang, F.; Si, L.; and Zhu, X. 2021. Preview, Attend and Review: Schema-Aware Cur- riculum Learning for Multi-Domain Dialogue State Track- ing. In Proceedings of the 59th Annual Meeting of the As- sociation for Computational Linguistics and the 11th Inter- national Joint Conference on Natural Language Processing (Volume 2: Short Papers), 879–885. Das, S. S. S.; Katiyar, A.; Passonneau, R. J.; and Zhang, R. 2022. CONTaiNER: Few-Shot Named Entity Recognition via Contrastive Learning. In Proceedings of the 60th An- nual Meeting of the Association for Computational Linguis- tics (Volume 1: Long Papers), 6338–6353. Eric, M.; Goel, R.; Paul, S.; Sethi, A.; Agarwal, S.; Gao, S.; Kumar, A.; Goyal, A.; Ku, P.; and Hakkani-Tur, D. 2020. MultiWOZ 2.1: A Consolidated Multi-Domain Dialogue Dataset with State Corrections and State Tracking Baselines. In Proceedings of the 12th Language Resources and Evalu- ation Conference, 422–428. Feng, Y.; Lipani, A.; Ye, F.; Zhang, Q.; and Yilmaz, E. 2022. Dynamic Schema Graph Fusion Network for Multi-Domain Dialogue State Tracking. In Proceedings of the 60th An- nual Meeting of the Association for Computational Linguis- tics (Volume 1: Long Papers), 115–126. Gao, S.; Sethi, A.; Agarwal, S.; Chung, T.; and Hakkani-Tur, D. 2019. Dialog State Tracking: A Neural Reading Com- prehension Approach. In Proceedings of the 20th Annual SIGdial Meeting on Discourse and Dialogue, 264–273. Guo, J.; Shuang, K.; Li, J.; Wang, Z.; and Liu, Y. 2022. Be- yond the Granularity: Multi-Perspective Dialogue Collabo- rative Selection for Dialogue State Tracking. In Proceedings of the 60th Annual Meeting of the Association for Computa- tional Linguistics (Volume 1: Long Papers), 2320–2332. Heck, M.; van Niekerk, C.; Lubis, N.; Geishauser, C.; Lin, H.-C.; Moresi, M.; and Gasic, M. 2020. TripPy: A Triple Copy Strategy for Value Independent Neural Dialog State Tracking. In Proceedings of the 21th Annual Meeting of the Special Interest Group on Discourse and Dialogue, 35–44. Hinton, G.; Vinyals, O.; and Dean, J. 2015. Distill- ing the Knowledge in a Neural Network. arXiv preprint arXiv:1503.02531. Hosseini-Asl, E.; McCann, B.; Wu, C.-S.; Yavuz, S.; and Socher, R. 2020. A simple language model for task-oriented dialogue. Advances in Neural Information Processing Sys- tems, 33: 20179–20191. Kenton, J. D. M.-W. C.; and Toutanova, L. K. 2019. BERT: Pre-training of Deep Bidirectional Transformers for Lan- guage Understanding. In Proceedings of NAACL-HLT, 4171–4186. Khosla, P.; Teterwak, P.; Wang, C.; Sarna, A.; Tian, Y.; Isola, P.; Maschinot, A.; Liu, C.; and Krishnan, D. 2020. Super- vised contrastive learning. Advances in Neural Information Processing Systems, 33: 18661–18673. Kim, S.; Yang, S.; Kim, G.; and Lee, S.-W. 2020. Efﬁcient Dialogue State Tracking by Selectively Overwriting Mem- ory. In Proceedings of the 58th Annual Meeting of the Asso- ciation for Computational Linguistics, 567–582. Lee, H.; Lee, J.; and Kim, T.-Y. 2019. SUMBT: Slot- Utterance Matching for Universal and Scalable Belief Tracking. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, 5478–5483. Li, S.; Yavuz, S.; Hashimoto, K.; Li, J.; Niu, T.; Rajani, N.; Yan, X.; Zhou, Y.; and Xiong, C. 2021. CoCo: Controllable Counterfactuals for Evaluating Dialogue State Trackers. In International Conference on Learning Representations. Lin, W.; Tseng, B.-H.; and Byrne, B. 2021. Knowledge- Aware Graph-Enhanced GPT-2 for Dialogue State Tracking. In Proceedings of the 2021 Conference on Empirical Meth- ods in Natural Language Processing, 7871–7881. Mi, F.; Wang, Y.; and Li, Y. 2022. Cins: Comprehensive instruction for few-shot learning in task-oriented dialog sys- tems. In Proceedings of the AAAI Conference on Artiﬁcial Intelligence, volume 36, 11076–11084. Ouyang, Y.; Chen, M.; Dai, X.; Zhao, Y.; Huang, S.; and Chen, J. 2020. Dialogue state tracking with explicit slot connection modeling. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, 34–40. Ramadan, O.; Budzianowski, P.; and Gasic, M. 2018. Large- Scale Multi-Domain Belief Tracking with Knowledge Shar- ing. In Proceedings of the 56th Annual Meeting of the Asso- ciation for Computational Linguistics (Volume 2: Short Pa- pers), 432–437. Ren, L.; Xie, K.; Chen, L.; and Yu, K. 2018. Towards Universal Dialogue State Tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Lan- guage Processing, 2780–2786. Saha, S.; Yadav, P.; and Bansal, M. 2022. Explanation Graph Generation via Pre-trained Language Models: An Empirical"
+      },
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\68e1899bf910eaf2b00192a78cab82fed9f7ce87458ae3d6b94e0c94c12701d1.pdf",
+        "url": "https://arxiv.org/pdf/2302.08220",
+        "page": 5,
+        "target_title_found": false,
+        "author_or_alias_found": true,
+        "excerpt": " t is ﬁrst fed into a linear layer with layer normaliza- tion as follows: o Sj t = LayerNorm \u0010 W 5c Sj t \u0011 (26) where W 5 ∈Rdout×dout is a trainable matrix. After that, following (Ren et al. 2018; Wang et al. 2022b), we use L2 norm to obtain the distances between oSj t and candidate values of sj. We obtain the loss Lvalue as follows: pvalue j,t = exp \u0010 −∥o Sj t −hV t j ∥2 \u0011 P v∈V(sj) exp \u0010 −∥o Sj t −hv∥2 \u0011 (27) Lvalue = 1 T · J T X t=1 J X j=1 −log pvalue j,t (28) where hV t j is the representation of golden value for sj and V(sj) denotes the candidate value set of sj. Optimization To push each module to focus on its optimization objective, we employ a two-phase optimization strategy. First, we op- timize the joint objective of Lphase1 as follows: Lphase1 = Lvalue + Ldsd (29) After that, we ﬁx the parameters of the Dialogue State Distillation module based on development datasets and then optimize the joint objective of Lphase2 as follows: Lphase2 = Lvalue + Lcl (30) Performance Evaluat",
+        "page_text": "Ndialogue \u0000st j \u0001 = n st′ j : t′ ̸= t o (20) I \u0000st j \u0001 = P \u0000st j \u0001 ∪Nturn \u0000st j \u0001 ∪Ndialogue \u0000st j \u0001 (21) where Nturn \u0000st j \u0001 and Ndialogue \u0000st j \u0001 denote the turn-level and dialogue-level selected sets respectively. Contrastive learning pushes representations of the given instance st j and the negative samples in Nturn \u0000st j \u0001 away. Thus, the similar- ity of the learned representations between the given instance st j and the negative samples in Nturn \u0000st j \u0001 will be reduced. It helps capture the co-updated relations between slots at the same turn. On the other hand, we reduce the similarity of the learned representations between the same slot at different di- alogue turns. As a result, distinguishing these subtle repre- sentation differences for the same slot can help our model perceive the state changes of each slot better as the dialogue continues. Contrastive Learning Loss We ﬁrst integrate the output of Encoder and Dialogue State Distillation, thus utilizing the previous dialogue state information: c Sj t = f Sj t + rstu j,t (22) Then, we follow (Chen et al. 2020b; Khosla et al. 2020) to map cSj t into a new space, where contrastive learning is used to improve the quality of learning, as follows: z Sj t = W 3ReLU \u0010 W 4c Sj t \u0011 (23) where W 3 ∈Rd1×d2 and W 4 ∈Rd2×dout are train- able matrices. Note that d1 and d2 are the dimensional pa- rameters. After that, we obtain the contrastive learning loss Lcl based on Normalized Temperature-scaled Cross Entropy (NT-Xent) (Chen et al. 2020b) as follows: Lcl j,t = X stp∈P(st j) log exp \u0010 sim \u0010 z Sj t , z Sp t \u0011 /τ \u0011 P st′ n ∈I(st j)\\st j exp \u0010 sim \u0010 z Sj t , zSn t′ \u0011 /τ \u0011 (24) Lcl = 1 T · J T X t=1 J X j=1 − 1 |P \u0000st j \u0001 |Lcl j,t (25) where sim \u0010 zSj t , zSp t \u0011 = zSj t ⊤zSp t /∥zSj t ∥2 ∥zSp t ∥2 and τ is a temperature parameter. Decoder In this module, we aim to predict the value for each slot. Given the slot sj at the t-th turn, the integrated representa- tion cSj t is ﬁrst fed into a linear layer with layer normaliza- tion as follows: o Sj t = LayerNorm \u0010 W 5c Sj t \u0011 (26) where W 5 ∈Rdout×dout is a trainable matrix. After that, following (Ren et al. 2018; Wang et al. 2022b), we use L2 norm to obtain the distances between oSj t and candidate values of sj. We obtain the loss Lvalue as follows: pvalue j,t = exp \u0010 −∥o Sj t −hV t j ∥2 \u0011 P v∈V(sj) exp \u0010 −∥o Sj t −hv∥2 \u0011 (27) Lvalue = 1 T · J T X t=1 J X j=1 −log pvalue j,t (28) where hV t j is the representation of golden value for sj and V(sj) denotes the candidate value set of sj. Optimization To push each module to focus on its optimization objective, we employ a two-phase optimization strategy. First, we op- timize the joint objective of Lphase1 as follows: Lphase1 = Lvalue + Ldsd (29) After that, we ﬁx the parameters of the Dialogue State Distillation module based on development datasets and then optimize the joint objective of Lphase2 as follows: Lphase2 = Lvalue + Lcl (30) Performance Evaluation Experimental Setup Dataset We evaluate our proposed model on the widely used MultiWOZ 2.0 (Budzianowski et al. 2018) and Multi- WOZ 2.1 (Eric et al. 2020) datasets. MultiWOZ 2.0 includes over 10,000 dialogues and 35 slots across 7 domains. Mul- tiWOZ 2.1 is the modiﬁed version of MultiWOZ 2.0 and corrects previous annotation errors of MultiWOZ 2.0. Metrics Following previous works on the two datasets, we use Joint Goal Accuracy (Joint GA) as our evaluation met- rics. It is calculated as the proportion of dialogue turns for which the value of each slot is correctly predicted. Training Details For all modules, we follow (Wang et al. 2022b; Feng et al. 2022) to use the pre-trained BERT-base- uncased model for Base Encoder. The number of heads is set to 4 for the multi-head attention mechanism. In Encoder, the number of stacked layers in the transformer encoder is set to 6. In Dialogue State Distillation, we set the balancing coefﬁ- cient α to 0.8 and 0.6 for MultiWOZ 2.0 and MultiWOZ 2.1 respectively. In Inter-slot Contrastive Learning, we set d1 to 512, d2 to 512 and the temperature parameter τ to 0.01. In the two-phase optimization strategy, the epoch of the ﬁrst phase training is set to 100 and it stops early when the val- idation loss is not decreased for 15 consecutive epochs. As for the second phase training, we set the epoch to 15. More- over, we set the batch size to 8 and 16 on four NVIDIA Tesla V100 GPUs during the ﬁrst phase and second phase training respectively. Adam is used as the optimizer with learning rates of 1 × 10−4 and 1 × 10−5 during the ﬁrst phase and second phase training respectively, and the warmup propor- tion is set to 0.1 during all training processes. Baselines We use the following models as baselines for comparison with our proposed model: TripPy (Heck et al. 2020) combines three copy strategies for slot value predic- tions; DST-Picklist (Zhang et al. 2020a) ﬁrst predicts slot updating information and then extracts the values of all slots via category classiﬁcation; SST (Chen et al. 2020a) integrates schema graph and dialogue context, and con- trols the slot updating information from previous dialogue"
+      },
+      {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\68e1899bf910eaf2b00192a78cab82fed9f7ce87458ae3d6b94e0c94c12701d1.pdf",
+        "url": "https://arxiv.org/pdf/2302.08220",
+        "page": 8,
+        "target_title_found": true,
+        "author_or_alias_found": false,
+        "excerpt": "ing. In Proceedings of the 56th Annual Meeting of the Asso- ciation for Computational Linguistics (Volume 2: Short Pa- pers), 432–437. Ren, L.; Xie, K.; Chen, L.; and Yu, K. 2018. Towards Universal Dialogue State Tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Lan- guage Processing, 2780–2786. Saha, S.; Yadav, P.; and Bansal, M. 2022. Explanation Graph Generation via Pre-trained Language Models: An Empirical",
+        "page_text": "Acknowledgements This work is supported by National Key Research and Development Program of China (Grant No. 2020YFC0832606), National Natural Science Founda- tion of China (Grant Nos. 61976021, U1811262), and Beijing Academy of Artiﬁcial Intelligence (BAAI). References Budzianowski, P.; Wen, T.-H.; Tseng, B.-H.; Casanueva, I.; Ultes, S.; Ramadan, O.; and Gasic, M. 2018. MultiWOZ-A Large-Scale Multi-Domain Wizard-of-Oz Dataset for Task- Oriented Dialogue Modelling. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, 5016–5026. Chen, L.; Lv, B.; Wang, C.; Zhu, S.; Tan, B.; and Yu, K. 2020a. Schema-guided multi-domain dialogue state track- ing with graph attention neural networks. In Proceedings of the AAAI Conference on Artiﬁcial Intelligence, volume 34, 7521–7528. Chen, T.; Kornblith, S.; Norouzi, M.; and Hinton, G. 2020b. A simple framework for contrastive learning of visual repre- sentations. In International conference on machine learning, 1597–1607. PMLR. Dai, Y.; Li, H.; Li, Y.; Sun, J.; Huang, F.; Si, L.; and Zhu, X. 2021. Preview, Attend and Review: Schema-Aware Cur- riculum Learning for Multi-Domain Dialogue State Track- ing. In Proceedings of the 59th Annual Meeting of the As- sociation for Computational Linguistics and the 11th Inter- national Joint Conference on Natural Language Processing (Volume 2: Short Papers), 879–885. Das, S. S. S.; Katiyar, A.; Passonneau, R. J.; and Zhang, R. 2022. CONTaiNER: Few-Shot Named Entity Recognition via Contrastive Learning. In Proceedings of the 60th An- nual Meeting of the Association for Computational Linguis- tics (Volume 1: Long Papers), 6338–6353. Eric, M.; Goel, R.; Paul, S.; Sethi, A.; Agarwal, S.; Gao, S.; Kumar, A.; Goyal, A.; Ku, P.; and Hakkani-Tur, D. 2020. MultiWOZ 2.1: A Consolidated Multi-Domain Dialogue Dataset with State Corrections and State Tracking Baselines. In Proceedings of the 12th Language Resources and Evalu- ation Conference, 422–428. Feng, Y.; Lipani, A.; Ye, F.; Zhang, Q.; and Yilmaz, E. 2022. Dynamic Schema Graph Fusion Network for Multi-Domain Dialogue State Tracking. In Proceedings of the 60th An- nual Meeting of the Association for Computational Linguis- tics (Volume 1: Long Papers), 115–126. Gao, S.; Sethi, A.; Agarwal, S.; Chung, T.; and Hakkani-Tur, D. 2019. Dialog State Tracking: A Neural Reading Com- prehension Approach. In Proceedings of the 20th Annual SIGdial Meeting on Discourse and Dialogue, 264–273. Guo, J.; Shuang, K.; Li, J.; Wang, Z.; and Liu, Y. 2022. Be- yond the Granularity: Multi-Perspective Dialogue Collabo- rative Selection for Dialogue State Tracking. In Proceedings of the 60th Annual Meeting of the Association for Computa- tional Linguistics (Volume 1: Long Papers), 2320–2332. Heck, M.; van Niekerk, C.; Lubis, N.; Geishauser, C.; Lin, H.-C.; Moresi, M.; and Gasic, M. 2020. TripPy: A Triple Copy Strategy for Value Independent Neural Dialog State Tracking. In Proceedings of the 21th Annual Meeting of the Special Interest Group on Discourse and Dialogue, 35–44. Hinton, G.; Vinyals, O.; and Dean, J. 2015. Distill- ing the Knowledge in a Neural Network. arXiv preprint arXiv:1503.02531. Hosseini-Asl, E.; McCann, B.; Wu, C.-S.; Yavuz, S.; and Socher, R. 2020. A simple language model for task-oriented dialogue. Advances in Neural Information Processing Sys- tems, 33: 20179–20191. Kenton, J. D. M.-W. C.; and Toutanova, L. K. 2019. BERT: Pre-training of Deep Bidirectional Transformers for Lan- guage Understanding. In Proceedings of NAACL-HLT, 4171–4186. Khosla, P.; Teterwak, P.; Wang, C.; Sarna, A.; Tian, Y.; Isola, P.; Maschinot, A.; Liu, C.; and Krishnan, D. 2020. Super- vised contrastive learning. Advances in Neural Information Processing Systems, 33: 18661–18673. Kim, S.; Yang, S.; Kim, G.; and Lee, S.-W. 2020. Efﬁcient Dialogue State Tracking by Selectively Overwriting Mem- ory. In Proceedings of the 58th Annual Meeting of the Asso- ciation for Computational Linguistics, 567–582. Lee, H.; Lee, J.; and Kim, T.-Y. 2019. SUMBT: Slot- Utterance Matching for Universal and Scalable Belief Tracking. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, 5478–5483. Li, S.; Yavuz, S.; Hashimoto, K.; Li, J.; Niu, T.; Rajani, N.; Yan, X.; Zhou, Y.; and Xiong, C. 2021. CoCo: Controllable Counterfactuals for Evaluating Dialogue State Trackers. In International Conference on Learning Representations. Lin, W.; Tseng, B.-H.; and Byrne, B. 2021. Knowledge- Aware Graph-Enhanced GPT-2 for Dialogue State Tracking. In Proceedings of the 2021 Conference on Empirical Meth- ods in Natural Language Processing, 7871–7881. Mi, F.; Wang, Y.; and Li, Y. 2022. Cins: Comprehensive instruction for few-shot learning in task-oriented dialog sys- tems. In Proceedings of the AAAI Conference on Artiﬁcial Intelligence, volume 36, 11076–11084. Ouyang, Y.; Chen, M.; Dai, X.; Zhao, Y.; Huang, S.; and Chen, J. 2020. Dialogue state tracking with explicit slot connection modeling. In Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics, 34–40. Ramadan, O.; Budzianowski, P.; and Gasic, M. 2018. Large- Scale Multi-Domain Belief Tracking with Knowledge Shar- ing. In Proceedings of the 56th Annual Meeting of the Asso- ciation for Computational Linguistics (Volume 2: Short Pa- pers), 432–437. Ren, L.; Xie, K.; Chen, L.; and Yu, K. 2018. Towards Universal Dialogue State Tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Lan- guage Processing, 2780–2786. Saha, S.; Yadav, P.; and Bansal, M. 2022. Explanation Graph Generation via Pre-trained Language Models: An Empirical"
+      }
+    ],
+    "review_note": "已恢复。第 5 页作者明确写 following (Ren et al. 2018; Wang et al. 2022b) 后采用 L2 范数计算距离。第 8 页书目对应 StateNet。旧规则逐字找完整标题，因换行而漏检，也未使用作者年份寻找正文。此处支持引用了相应计算做法，推广到采用整套 StateNet 需要更多证据。"
+  },
+  "documents": [
+    {
+      "sha256": "45fbb07a5a019012c78c93ab79f3eec6a9efaf3cd610ca29fa43b6efa3e88dcc",
+      "urls": [
+        "http://arxiv.org/pdf/2302.08220",
+        "https://arxiv.org/pdf/2302.08220"
+      ],
+      "path": "sources/45fbb07a5a019012c78c93ab79f3eec6a9efaf3cd610ca29fa43b6efa3e88dcc/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "http://arxiv.org/pdf/2302.08220",
+        "retrieved_at": "2026-12-08T11:02:52.702110Z",
+        "byte_length": 988977,
+        "sha256": "45fbb07a5a019012c78c93ab79f3eec6a9efaf3cd610ca29fa43b6efa3e88dcc"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/bc3d624d1c35fff3382f/pages-45fbb07a5a01.pdf",
+      "original_pages": [
+        5,
+        8
+      ],
+      "source_sha256": "45fbb07a5a019012c78c93ab79f3eec6a9efaf3cd610ca29fa43b6efa3e88dcc",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

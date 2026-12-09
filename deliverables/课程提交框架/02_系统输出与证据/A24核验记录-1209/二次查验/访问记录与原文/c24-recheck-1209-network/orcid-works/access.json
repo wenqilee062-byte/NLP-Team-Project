@@ -1,0 +1,15 @@
+{
+  "key": "orcid-works",
+  "url": "https://pub.orcid.org/v3.0/0000-0001-8687-4806/works",
+  "route": "proxy",
+  "requested_at": "2026-12-09T13:35:46+08:00",
+  "status_code": 200,
+  "final_url": "https://pub.orcid.org/v3.0/0000-0001-8687-4806/works",
+  "content_type": "application/vnd.orcid+xml;charset=UTF-8",
+  "file": "runs\\c24-recheck-1209-network\\orcid-works\\response.html",
+  "bytes": 18001,
+  "sha256": "914be91c417b8c39febdd522a5fb38f3f14232614599107dc12d6ef4913dd599",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T13:35:47+08:00"
+}

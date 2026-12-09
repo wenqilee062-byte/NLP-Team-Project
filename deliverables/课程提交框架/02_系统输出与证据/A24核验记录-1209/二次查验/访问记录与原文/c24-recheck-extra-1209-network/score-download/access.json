@@ -1,0 +1,15 @@
+{
+  "key": "score-download",
+  "url": "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476?download=true",
+  "route": "proxy",
+  "requested_at": "2026-12-09T13:37:17+08:00",
+  "status_code": 403,
+  "final_url": "https://dl.acm.org/doi/pdf/10.1145/3847445.3847476?download=true",
+  "content_type": "text/html; charset=UTF-8",
+  "file": "runs\\c24-recheck-extra-1209-network\\score-download\\response.html",
+  "bytes": 5324,
+  "sha256": "f30eddda556d86d9c9086f80f952e7e5f7d94c8a4745e5e5561a7fcf77498186",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T13:37:18+08:00"
+}

@@ -1,0 +1,5 @@
+# Additional C report dependencies; A's frozen dependency lock is unchanged.
+-r requirements.lock
+Jinja2==3.1.6
+MarkupSafe==3.0.2
+PyMuPDF==1.25.4

@@ -1,0 +1,353 @@
+{
+  "5f9f6d02c11493e36ba929c9964c4ddc3238d69884430f5ec0734aaf1717ddf1": {
+    "sha256": "5f9f6d02c11493e36ba929c9964c4ddc3238d69884430f5ec0734aaf1717ddf1",
+    "urls": [
+      "https://arxiv.org/pdf/2408.05109"
+    ],
+    "path": "sources/5f9f6d02c11493e36ba929c9964c4ddc3238d69884430f5ec0734aaf1717ddf1/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2408.05109",
+      "retrieved_at": "2026-12-08T10:38:17.890934Z",
+      "byte_length": 6799267,
+      "sha256": "5f9f6d02c11493e36ba929c9964c4ddc3238d69884430f5ec0734aaf1717ddf1"
+    }
+  },
+  "63cbb99277c75f3838722582eeda3ad10c9ec59eb26b9ddc578c9573d11523ca": {
+    "sha256": "63cbb99277c75f3838722582eeda3ad10c9ec59eb26b9ddc578c9573d11523ca",
+    "urls": [
+      "https://arxiv.org/pdf/2402.15012"
+    ],
+    "path": "sources/63cbb99277c75f3838722582eeda3ad10c9ec59eb26b9ddc578c9573d11523ca/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2402.15012",
+      "retrieved_at": "2026-12-08T10:38:20.223843Z",
+      "byte_length": 701800,
+      "sha256": "63cbb99277c75f3838722582eeda3ad10c9ec59eb26b9ddc578c9573d11523ca"
+    }
+  },
+  "db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d": {
+    "sha256": "db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d",
+    "urls": [
+      "https://arxiv.org/pdf/2303.13547"
+    ],
+    "path": "sources/db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2303.13547",
+      "retrieved_at": "2026-12-08T10:38:20.880766Z",
+      "byte_length": 327567,
+      "sha256": "db79ddf4411915f6c129f4a707b8476912c1585734698688584ffdac8f64d11d"
+    }
+  },
+  "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e": {
+    "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e",
+    "urls": [
+      "https://arxiv.org/pdf/2208.13629"
+    ],
+    "path": "sources/d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2208.13629",
+      "retrieved_at": "2026-12-08T10:38:23.014722Z",
+      "byte_length": 2476392,
+      "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e"
+    }
+  },
+  "500a85a62dd245a2a3ce17e2117e22c35a4a6fb38dc02a4f5e51e7f0ea5cc4d6": {
+    "sha256": "500a85a62dd245a2a3ce17e2117e22c35a4a6fb38dc02a4f5e51e7f0ea5cc4d6",
+    "urls": [
+      "https://aclanthology.org/2021.emnlp-main.779.pdf"
+    ],
+    "path": "sources/500a85a62dd245a2a3ce17e2117e22c35a4a6fb38dc02a4f5e51e7f0ea5cc4d6/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://aclanthology.org/2021.emnlp-main.779.pdf",
+      "retrieved_at": "2026-12-08T11:01:36.358402Z",
+      "byte_length": 251920,
+      "sha256": "500a85a62dd245a2a3ce17e2117e22c35a4a6fb38dc02a4f5e51e7f0ea5cc4d6"
+    }
+  },
+  "51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6": {
+    "sha256": "51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6",
+    "urls": [
+      "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712"
+    ],
+    "path": "sources/51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+      "retrieved_at": "2026-12-08T11:01:38.742653Z",
+      "byte_length": 918271,
+      "sha256": "51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6"
+    }
+  },
+  "046d8ab87d77052ac4f2eee7acb2f8dda3aeffb0a0c5608394d9b94b3920af49": {
+    "sha256": "046d8ab87d77052ac4f2eee7acb2f8dda3aeffb0a0c5608394d9b94b3920af49",
+    "urls": [
+      "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94"
+    ],
+    "path": "sources/046d8ab87d77052ac4f2eee7acb2f8dda3aeffb0a0c5608394d9b94b3920af49/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+      "retrieved_at": "2026-12-08T11:01:54.694746Z",
+      "byte_length": 3184768,
+      "sha256": "046d8ab87d77052ac4f2eee7acb2f8dda3aeffb0a0c5608394d9b94b3920af49"
+    }
+  },
+  "a8c8d3c02ec751307572bc461192daef8003017075fb5f9049ab243f90f9a34e": {
+    "sha256": "a8c8d3c02ec751307572bc461192daef8003017075fb5f9049ab243f90f9a34e",
+    "urls": [
+      "https://www.researchsquare.com/article/rs-3990012/latest.pdf"
+    ],
+    "path": "sources/a8c8d3c02ec751307572bc461192daef8003017075fb5f9049ab243f90f9a34e/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+      "retrieved_at": "2026-12-08T11:01:57.630721Z",
+      "byte_length": 963725,
+      "sha256": "a8c8d3c02ec751307572bc461192daef8003017075fb5f9049ab243f90f9a34e"
+    }
+  },
+  "25a5b8d2655d4e2838ae9e0bcfcae3a61447d8ad405f6f67d95e054415cff420": {
+    "sha256": "25a5b8d2655d4e2838ae9e0bcfcae3a61447d8ad405f6f67d95e054415cff420",
+    "urls": [
+      "https://arxiv.org/pdf/2501.00953"
+    ],
+    "path": "sources/25a5b8d2655d4e2838ae9e0bcfcae3a61447d8ad405f6f67d95e054415cff420/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2501.00953",
+      "retrieved_at": "2026-12-08T11:01:58.991057Z",
+      "byte_length": 685934,
+      "sha256": "25a5b8d2655d4e2838ae9e0bcfcae3a61447d8ad405f6f67d95e054415cff420"
+    }
+  },
+  "45fbb07a5a019012c78c93ab79f3eec6a9efaf3cd610ca29fa43b6efa3e88dcc": {
+    "sha256": "45fbb07a5a019012c78c93ab79f3eec6a9efaf3cd610ca29fa43b6efa3e88dcc",
+    "urls": [
+      "http://arxiv.org/pdf/2302.08220",
+      "https://arxiv.org/pdf/2302.08220"
+    ],
+    "path": "sources/45fbb07a5a019012c78c93ab79f3eec6a9efaf3cd610ca29fa43b6efa3e88dcc/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "http://arxiv.org/pdf/2302.08220",
+      "retrieved_at": "2026-12-08T11:02:52.702110Z",
+      "byte_length": 988977,
+      "sha256": "45fbb07a5a019012c78c93ab79f3eec6a9efaf3cd610ca29fa43b6efa3e88dcc"
+    }
+  },
+  "66a3c81a6bfd24c0eeecc5b0566800a7d51c7a1ec09dd64bfaa967edff0eaa71": {
+    "sha256": "66a3c81a6bfd24c0eeecc5b0566800a7d51c7a1ec09dd64bfaa967edff0eaa71",
+    "urls": [
+      "https://arxiv.org/pdf/2106.00874"
+    ],
+    "path": "sources/66a3c81a6bfd24c0eeecc5b0566800a7d51c7a1ec09dd64bfaa967edff0eaa71/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2106.00874",
+      "retrieved_at": "2026-12-08T11:02:57.061550Z",
+      "byte_length": 2045094,
+      "sha256": "66a3c81a6bfd24c0eeecc5b0566800a7d51c7a1ec09dd64bfaa967edff0eaa71"
+    }
+  },
+  "21b71041f5b7c43e9ada5ca8a36351fab2911fecfba114cf216876011a0ed3f4": {
+    "sha256": "21b71041f5b7c43e9ada5ca8a36351fab2911fecfba114cf216876011a0ed3f4",
+    "urls": [
+      "https://aclanthology.org/2021.acl-long.135.pdf"
+    ],
+    "path": "sources/21b71041f5b7c43e9ada5ca8a36351fab2911fecfba114cf216876011a0ed3f4/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://aclanthology.org/2021.acl-long.135.pdf",
+      "retrieved_at": "2026-12-08T11:02:59.651895Z",
+      "byte_length": 643345,
+      "sha256": "21b71041f5b7c43e9ada5ca8a36351fab2911fecfba114cf216876011a0ed3f4"
+    }
+  },
+  "501d0efeb9f8e25d891f5c7c217c6ec91168574b796caf0ace71012c45bae60a": {
+    "sha256": "501d0efeb9f8e25d891f5c7c217c6ec91168574b796caf0ace71012c45bae60a",
+    "urls": [
+      "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf"
+    ],
+    "path": "sources/501d0efeb9f8e25d891f5c7c217c6ec91168574b796caf0ace71012c45bae60a/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+      "retrieved_at": "2026-12-08T11:03:04.495574Z",
+      "byte_length": 1237966,
+      "sha256": "501d0efeb9f8e25d891f5c7c217c6ec91168574b796caf0ace71012c45bae60a"
+    }
+  },
+  "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931": {
+    "sha256": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+    "urls": [
+      "https://arxiv.org/pdf/1907.03040"
+    ],
+    "path": "sources/e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/1907.03040",
+      "retrieved_at": "2026-12-08T11:03:04.942183Z",
+      "byte_length": 351935,
+      "sha256": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    }
+  },
+  "74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46": {
+    "sha256": "74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46",
+    "urls": [
+      "https://arxiv.org/pdf/2201.05176"
+    ],
+    "path": "sources/74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2201.05176",
+      "retrieved_at": "2026-12-08T11:03:16.247111Z",
+      "byte_length": 17596180,
+      "sha256": "74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46"
+    }
+  },
+  "205c3dfaf4662280c20bf198e0118b41647b567ddddbabfed8e9d8172752614f": {
+    "sha256": "205c3dfaf4662280c20bf198e0118b41647b567ddddbabfed8e9d8172752614f",
+    "urls": [
+      "https://arxiv.org/pdf/2307.09021"
+    ],
+    "path": "sources/205c3dfaf4662280c20bf198e0118b41647b567ddddbabfed8e9d8172752614f/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2307.09021",
+      "retrieved_at": "2026-12-08T11:03:20.620780Z",
+      "byte_length": 3244392,
+      "sha256": "205c3dfaf4662280c20bf198e0118b41647b567ddddbabfed8e9d8172752614f"
+    }
+  },
+  "3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44": {
+    "sha256": "3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44",
+    "urls": [
+      "https://arxiv.org/pdf/2303.16252"
+    ],
+    "path": "sources/3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2303.16252",
+      "retrieved_at": "2026-12-08T11:03:32.541144Z",
+      "byte_length": 445554,
+      "sha256": "3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44"
+    }
+  },
+  "70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b": {
+    "sha256": "70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b",
+    "urls": [
+      "https://hal.science/hal-05565676v1/document"
+    ],
+    "path": "sources/70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://hal.science/hal-05565676v1/document",
+      "retrieved_at": "2026-12-08T11:03:55.390261Z",
+      "byte_length": 3196725,
+      "sha256": "70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b"
+    }
+  },
+  "8ba0937abed86a6bce2f0380cad0393988abea738c0c16793ef3feb0f3c9dfc0": {
+    "sha256": "8ba0937abed86a6bce2f0380cad0393988abea738c0c16793ef3feb0f3c9dfc0",
+    "urls": [
+      "https://arxiv.org/pdf/2410.22767"
+    ],
+    "path": "sources/8ba0937abed86a6bce2f0380cad0393988abea738c0c16793ef3feb0f3c9dfc0/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2410.22767",
+      "retrieved_at": "2026-12-08T11:03:56.745363Z",
+      "byte_length": 1741303,
+      "sha256": "8ba0937abed86a6bce2f0380cad0393988abea738c0c16793ef3feb0f3c9dfc0"
+    }
+  },
+  "d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec": {
+    "sha256": "d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec",
+    "urls": [
+      "https://arxiv.org/pdf/2106.06090"
+    ],
+    "path": "sources/d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2106.06090",
+      "retrieved_at": "2026-12-08T11:04:00.616921Z",
+      "byte_length": 3831882,
+      "sha256": "d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec"
+    }
+  },
+  "6d0a839767d75fca55b94450ad40af3caa1da086fc3f8bb1ba0344e40ada92c1": {
+    "sha256": "6d0a839767d75fca55b94450ad40af3caa1da086fc3f8bb1ba0344e40ada92c1",
+    "urls": [
+      "https://aclanthology.org/2022.acl-long.10.pdf"
+    ],
+    "path": "sources/6d0a839767d75fca55b94450ad40af3caa1da086fc3f8bb1ba0344e40ada92c1/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://aclanthology.org/2022.acl-long.10.pdf",
+      "retrieved_at": "2026-12-08T11:04:03.110743Z",
+      "byte_length": 583889,
+      "sha256": "6d0a839767d75fca55b94450ad40af3caa1da086fc3f8bb1ba0344e40ada92c1"
+    }
+  },
+  "526187ff6d7cea6acb3dbc106e28aad2a34724a49bdae1b0c9b3069728d171d9": {
+    "sha256": "526187ff6d7cea6acb3dbc106e28aad2a34724a49bdae1b0c9b3069728d171d9",
+    "urls": [
+      "https://arxiv.org/pdf/2203.14263"
+    ],
+    "path": "sources/526187ff6d7cea6acb3dbc106e28aad2a34724a49bdae1b0c9b3069728d171d9/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2203.14263",
+      "retrieved_at": "2026-12-08T11:04:05.218172Z",
+      "byte_length": 3500962,
+      "sha256": "526187ff6d7cea6acb3dbc106e28aad2a34724a49bdae1b0c9b3069728d171d9"
+    }
+  },
+  "58a895be159da377b8ad99994f110b78790623e2a0da0349f8a4e496c080814b": {
+    "sha256": "58a895be159da377b8ad99994f110b78790623e2a0da0349f8a4e496c080814b",
+    "urls": [
+      "https://arxiv.org/pdf/2511.17190"
+    ],
+    "path": "sources/58a895be159da377b8ad99994f110b78790623e2a0da0349f8a4e496c080814b/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2511.17190",
+      "retrieved_at": "2026-12-08T11:04:11.174033Z",
+      "byte_length": 1590374,
+      "sha256": "58a895be159da377b8ad99994f110b78790623e2a0da0349f8a4e496c080814b"
+    }
+  },
+  "3bd312673e6a1ff2854824b37d78c8701c7c6ca922431e257e02a447978935d0": {
+    "sha256": "3bd312673e6a1ff2854824b37d78c8701c7c6ca922431e257e02a447978935d0",
+    "urls": [
+      "https://arxiv.org/pdf/2410.06011"
+    ],
+    "path": "sources/3bd312673e6a1ff2854824b37d78c8701c7c6ca922431e257e02a447978935d0/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2410.06011",
+      "retrieved_at": "2026-12-08T13:52:20.419630Z",
+      "byte_length": 514312,
+      "sha256": "3bd312673e6a1ff2854824b37d78c8701c7c6ca922431e257e02a447978935d0"
+    }
+  },
+  "f59359dce2e87d82ddb7bd404bcc919bb09b5732a6d448071a2c1d4bc663904c": {
+    "sha256": "f59359dce2e87d82ddb7bd404bcc919bb09b5732a6d448071a2c1d4bc663904c",
+    "urls": [
+      "https://arxiv.org/pdf/2210.03050"
+    ],
+    "path": "sources/f59359dce2e87d82ddb7bd404bcc919bb09b5732a6d448071a2c1d4bc663904c/original.pdf",
+    "download_record": {
+      "schema_version": 1,
+      "url": "https://arxiv.org/pdf/2210.03050",
+      "retrieved_at": "2026-12-08T13:52:21.512035Z",
+      "byte_length": 2586015,
+      "sha256": "f59359dce2e87d82ddb7bd404bcc919bb09b5732a6d448071a2c1d4bc663904c"
+    }
+  }
+}

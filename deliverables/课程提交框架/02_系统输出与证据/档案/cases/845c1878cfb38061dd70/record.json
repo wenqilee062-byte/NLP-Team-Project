@@ -1,0 +1,187 @@
+{
+  "id": "845c1878cfb38061dd70",
+  "original": {
+    "evidence_id": "E20",
+    "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+    "citing_id": "arxiv:2208.13629",
+    "source_paper_id": "arxiv:2208.13629",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": [
+      "resource_reuse",
+      "baseline_comparison"
+    ],
+    "unknown_reason": null,
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "and-DR[42] \u0013 \u0013 \u0013 \u0013 58.5 - - - IRNet[4] \u0013 \u0013 \u0013 \u0013 61.9 54.7 - - RYANSQL[7] \u0013 66.6 58.2 - - BRIDGE[43] \u0013 \u0013 \u0013 \u0013 70.0 65.0 70.3 68.3 RATSQL[12] \u0013 \u0013 \u0013 \u0013 69.7 65.6 - - SMBOP [44] \u0013 \u0013 \u0013 \u0013 69.5 71.1 75.0 71.1 ShadowGNN [45] \u0013 \u0013 \u0013 \u0013 \u0013 72.3 66.1 - - RaSaP[17] \u0013 \u0013 \u0013 \u0013 74.7 69.0 - 70.0 SADGA[13] \u0013 \u0013 \u0013 \u0013 73.1 70.1 - - DT-Fixup[46] \u0013 \u0013 \u0013 75.0 70.9 - - T5-Picard[47] \u0013 \u0013 \u0013 \u0013 75.5 71.9 79.3 75.1 LGESQL[14] \u0013 \u0013 \u0013 \u0013 7",
+    "context_summary": "st important architecture decisions (SL - Schema Linking, DSL - Domain Speciﬁc Language). Model Encoder Decoder EM Dev EM Test EX Dev EX Test SL LSTM Transformer GNN LSTM Transformer Grammar Sketch DSL Constrained Decoding Re-Ranking Seq2Seq baseline [23] \u0013 \u0013 1.8 4.8 - - TypeSQL[38] \u0013 \u0013 \u0013 8.9 8.2 - - SyntaxSQLNet [39] \u0013 \u0013 \u0013 25.0 - - GNN [40] \u0013 \u0013 \u0013 \u0013 51.3 - - - EditSQL[41] \u0013 \u0013 \u0013 57.6 53.4 - - Bertrand-DR[42] \u0013 \u0013 \u0013 \u0013 58.5 - - - IRNet[4] \u0013 \u0013 \u0013 \u0013 61.9 54.7 - - RYANSQL[7] \u0013 66.6 58.2 - - BRIDGE[43] \u0013 \u0013 \u0013 \u0013 70.0 65.0 70.3 68.3 RATSQL[12] \u0013 \u0013 \u0013 \u0013 69.7 65.6 - - SMBOP [44] \u0013 \u0013 \u0013 \u0013 69.5 71.1 75.0 71.1 S",
+    "position": {
+      "pdf_page": 7,
+      "printed_page": null,
+      "section": "method",
+      "note": null
+    },
+    "version": "arXiv 2208.13629 PDF",
+    "check_scope": "citation_context",
+    "source_url": "https://arxiv.org/pdf/2208.13629",
+    "citer_identity": {
+      "author_names": [
+        "Qin, Bowen",
+        "Hui, Binyuan",
+        "Wang, Lihan",
+        "Yang, Min",
+        "Li, Jinyang",
+        "Li, Binhua",
+        "Geng, Ruiying",
+        "Cao, Rongyu",
+        "Sun, Jian",
+        "Si, Luo",
+        "Huang, Fei",
+        "Li, Yongbin"
+      ],
+      "institutions": [
+        "Chinese Academy of Sciences",
+        "Shenzhen Institutes of Advanced Technology",
+        "Alibaba Group (China)"
+      ],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S114",
+      "timestamp": "2026-12-08T11:04:24.694814Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2208.13629",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\4f6cde8df402daa45d5b00dbcaebd9aede90bb50522cee94cf4a900cae02638d.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 5,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S115",
+      "timestamp": "2026-12-08T11:04:24.753809Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 7,
+        "excerpt": "1 ShadowGNN [45] \u0013 \u0013 \u0013 \u0013 \u0013 72.",
+        "hit_count": 3,
+        "candidate_url": "https://arxiv.org/pdf/2208.13629"
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 5,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S116",
+      "timestamp": "2026-12-08T11:04:24.753809Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "1 ShadowGNN [45] \u0013 \u0013 \u0013 \u0013 \u0013 72."
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 5,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S117",
+      "timestamp": "2026-12-08T11:04:24.753809Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": "E20",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "resource_reuse",
+          "baseline_comparison"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=method | labels=resource_reuse,baseline_comparison | signals=baseline_comparison:baseline; resource_reuse:dataset",
+        "page": 7
+      },
+      "budget": {
+        "requests_used": 79,
+        "cache_hits": 5,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "表格列出 ShadowGNN 性能作为比较对象，缺少复用模型的直接证据。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e",
+      "urls": [
+        "https://arxiv.org/pdf/2208.13629"
+      ],
+      "path": "sources/d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/2208.13629",
+        "retrieved_at": "2026-12-08T10:38:23.014722Z",
+        "byte_length": 2476392,
+        "sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/845c1878cfb38061dd70/pages-d8d28e609d31.pdf",
+      "original_pages": [
+        7
+      ],
+      "source_sha256": "d8d28e609d31110157dc3d05c875f75cfdc074ecdea91504a2278401fb69c80e",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

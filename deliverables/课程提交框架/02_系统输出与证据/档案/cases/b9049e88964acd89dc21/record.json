@@ -1,0 +1,184 @@
+{
+  "id": "b9049e88964acd89dc21",
+  "original": {
+    "evidence_id": "E17",
+    "paper_id": "doi:10.1609/aaai.v34i05.6250",
+    "citing_id": "doi:10.1561/9781638281436",
+    "source_paper_id": "doi:10.1561/9781638281436",
+    "source_run_id": "20261206-enriched",
+    "check_status": "partial",
+    "relation_verified": true,
+    "labels": [
+      "background"
+    ],
+    "unknown_reason": null,
+    "include_in_main": null,
+    "inclusion_reason": null,
+    "quote": "uivalence iden- tiﬁcation. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing. 4946–4951. Lu Chen, Boer Lv, Chi Wang, Su Zhu, Bowen Tan, and Kai Yu. 2020a. Schema-Guided Multi- Domain Dialogue State Tracking with Graph Attention Neural Networks. In The Thirty-Fourth 91",
+    "context_summary": "questions. arXiv preprint arXiv:1704.00051 (2017). Hongshen Chen, Xiaorui Liu, Dawei Yin, and Jiliang Tang. 2017b. A survey on dialogue systems: Recent advances and new frontiers. Acm Sigkdd Explorations Newsletter 19, 2 (2017), 25–35. Jing Chen, Qingcai Chen, Xin Liu, Haijun Yang, Daohe Lu, and Buzhou Tang. 2018a. The bq corpus: A large-scale domain-speciﬁc chinese corpus for sentence semantic equivalence iden- tiﬁcation. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing. 4946–4951. Lu Chen, Boer Lv, Chi Wang, Su Zhu, Bowen Tan, and Kai Yu. 2020a. Schem",
+    "position": {
+      "pdf_page": 91,
+      "printed_page": null,
+      "section": null,
+      "note": null
+    },
+    "version": "arXiv 2106.06090 PDF",
+    "check_scope": "citation_context",
+    "source_url": "https://arxiv.org/pdf/2106.06090",
+    "citer_identity": {
+      "author_names": [
+        "Lingfei Wu",
+        "Yu Chen",
+        "Kai Shen",
+        "Xiaojie Guo",
+        "Hanning Gao",
+        "Shucheng Li",
+        "Jian Pei",
+        "Bo Long"
+      ],
+      "institutions": [
+        "Rensselaer Polytechnic Institute",
+        "Zhejiang University",
+        "Central China Normal University",
+        "Nanjing University",
+        "Simon Fraser University",
+        "Jingdong (China)"
+      ],
+      "disambiguation_status": "unknown",
+      "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+      "honors_review_status": "not_started",
+      "honors": [],
+      "note": "Honors require an official grantor source and are not inferred from a name or institution."
+    },
+    "author_overlap": "no_overlap_confirmed",
+    "chronology_status": null,
+    "chronology_note": null,
+    "reviewer": null,
+    "reviewed_at": null,
+    "notes": "Deterministic-rule classification retained as a proposed, not final, human judgment."
+  },
+  "steps": [
+    {
+      "step_id": "S092",
+      "timestamp": "2026-12-08T11:04:00.619913Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2106.06090",
+      "reason": "Full text required to locate and read the citation passage",
+      "result": {
+        "path": "D:\\NLP_team_proj\\NLP-Team-Project\\.cache\\fulltext\\b88996aa2987bb234427e49bbbc5bf9c7787d579f286625f29c6f811c9c5d810.pdf",
+        "from_cache": false
+      },
+      "budget": {
+        "requests_used": 60,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S093",
+      "timestamp": "2026-12-08T11:04:00.857291Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "evidence_id": null,
+      "trigger": "citation_located",
+      "action": "locate_citation",
+      "decision": "use_first_verifiable_hit",
+      "reason": "Target alias found verbatim in fetched full text",
+      "result": {
+        "page": 91,
+        "excerpt": "Schema-Guided Multi- Domain Dialogue State Tracking with Graph Attention Neural Networks.",
+        "hit_count": 1,
+        "candidate_url": "https://arxiv.org/pdf/2106.06090"
+      },
+      "budget": {
+        "requests_used": 60,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S094",
+      "timestamp": "2026-12-08T11:04:00.858294Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "evidence_id": null,
+      "trigger": "citation_amount_too_brief_or_unspecific",
+      "action": "expand_context",
+      "decision": "widen_reading_window",
+      "reason": "The located sentence alone did not support a label; widening to the surrounding passage",
+      "result": {
+        "sentence": "Schema-Guided Multi- Domain Dialogue State Tracking with Graph Attention Neural Networks."
+      },
+      "budget": {
+        "requests_used": 60,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S095",
+      "timestamp": "2026-12-08T11:04:00.858294Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "evidence_id": "E17",
+      "trigger": "citation_located",
+      "action": "classify",
+      "decision": "classify_citation_intent",
+      "reason": "Classified the located passage into the agreed label set",
+      "result": {
+        "labels": [
+          "background"
+        ],
+        "unknown_reason": null,
+        "rationale": "section=unknown | labels=background | signals=background:survey; resource_reuse:corpus",
+        "page": 91
+      },
+      "budget": {
+        "requests_used": 60,
+        "cache_hits": 4,
+        "max_followup_rounds": 2
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ],
+  "ai_review": "命中目标论文书目，需从引用标记追到正文。",
+  "followup": null,
+  "documents": [
+    {
+      "sha256": "d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec",
+      "urls": [
+        "https://arxiv.org/pdf/2106.06090"
+      ],
+      "path": "sources/d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec/original.pdf",
+      "download_record": {
+        "schema_version": 1,
+        "url": "https://arxiv.org/pdf/2106.06090",
+        "retrieved_at": "2026-12-08T11:04:00.616921Z",
+        "byte_length": 3831882,
+        "sha256": "d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec"
+      }
+    }
+  ],
+  "extracts": [
+    {
+      "path": "cases/b9049e88964acd89dc21/pages-d692c55b2270.pdf",
+      "original_pages": [
+        91
+      ],
+      "source_sha256": "d692c55b22701fcf330c79828c3ec16a944dac93b89deaec3ce063d4715400ec",
+      "description": "从原 PDF 抽取的页面，文件页序按 original_pages 映射"
+    }
+  ],
+  "human_reviewed": false
+}

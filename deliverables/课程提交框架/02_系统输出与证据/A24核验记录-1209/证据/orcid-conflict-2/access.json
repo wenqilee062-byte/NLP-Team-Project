@@ -1,0 +1,18 @@
+{
+  "key": "orcid-conflict-2",
+  "url": "https://pub.orcid.org/v3.0/0000-0003-1927-2391/person",
+  "cases": [
+    "identity-02"
+  ],
+  "kind": "record",
+  "requested_at": "2026-12-06T22:51:12.583840+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://pub.orcid.org/v3.0/0000-0003-1927-2391/person",
+  "content_type": "application/json;charset=UTF-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/orcid-conflict-2/response.json",
+  "sha256": "3b97bb84d11901134ecc5cf2ecc1e5fe0e2d5a58cf07d4d63d1c6e89271c718a",
+  "bytes": 2580,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:13.572331+08:00"
+}

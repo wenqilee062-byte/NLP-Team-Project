@@ -1,0 +1,18 @@
+{
+  "key": "date-01-acl",
+  "url": "https://aclanthology.org/2021.emnlp-main.779/",
+  "cases": [
+    "date_order-01"
+  ],
+  "kind": "html",
+  "requested_at": "2026-12-06T22:51:20.927079+08:00",
+  "retry_count": 0,
+  "status_code": 200,
+  "final_url": "https://aclanthology.org/2021.emnlp-main.779/",
+  "content_type": "text/html; charset=utf-8",
+  "file": "deliverables/member-c-review-24-20261206/02_证据材料/date-01-acl/response.html",
+  "sha256": "85cf5b8b23773305823ab1702b5d4417f52864f76e83368636849a4ef88ed2c3",
+  "bytes": 41557,
+  "is_pdf": false,
+  "accessed_at": "2026-12-06T22:51:25.847077+08:00"
+}

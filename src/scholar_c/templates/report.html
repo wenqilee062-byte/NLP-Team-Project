@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>陈露代表作引用调研报告 · 阶段版</title>
+<style>body{font:16px/1.8 'Microsoft YaHei',sans-serif;background:#f5f7fa;color:#203142;margin:0}main{max-width:1140px;margin:auto;padding:36px}h1{border-top:5px solid #15776d;padding-top:24px}h2{margin-top:36px}aside{padding:18px;background:#fff0d4;border-left:4px solid #b47e18}table{width:100%;border-collapse:collapse;background:white;font-size:14px}td,th{border:1px solid #d7e1e8;padding:10px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#e6efef}section{padding:20px;background:white;margin:24px 0}small{color:#637080}a{color:#0a6580}blockquote{border-left:3px solid #167b70;padding:10px 18px;background:#f0f6f5}footer{margin-top:40px;font-size:13px}@media print{body{background:white}main{padding:0}tr{break-inside:avoid}h2{break-after:avoid}}</style>
+<main><h1>陈露四篇代表作的引用调研</h1><p>研究方向：Text-to-SQL与对话。正式检索截止：2026-12-05。运行：{{b.run_id}}</p>
+<aside>阶段报告：正式B证据 {{b.evidence|length}} 条，主要结论 {{b.conclusions|length}} 条。当前尚未完成B正文证据回传及独立人工验收。零条已核实结论表示证据未到位，不表示没有学术影响。</aside>
+<h2>调查范围与选择依据</h2><p>四篇代表作由团队确认纳入，兼顾方向、成熟度及公开资料条件。每篇最多20条候选，计划深读按10/10/5/5分配。候选和深读额度均不等于实际读过的数量，摘要、数据库引用边和全文链接不能替代正文证据。</p>
+<table><tr><th>代表作</th><th>年份</th><th>贡献与入选依据</th></tr>{% for p in b.representatives %}<tr><td>{{p.title}}</td><td>{{p.year}}</td><td>{{p.contribution}}<br><small>{{p.selection_reason}}</small></td></tr>{% endfor %}</table>
+<h2>覆盖统计</h2><table><tr><th>指标</th><th>本次结果</th><th>口径</th></tr>
+<tr><td>正式候选</td><td>{{b.coverage.candidate_relations}}条关系 / {{b.coverage.unique_candidate_record_ids}}个记录ID</td><td>保留未深读候选作分母</td></tr>
+<tr><td>计划深读</td><td>{{b.coverage.planned_deep_relations}}条关系 / {{b.coverage.unique_planned_deep_record_ids}}个记录ID</td><td>不等于独立团队数</td></tr>
+<tr><td>实际尝试 / 已核查</td><td>{{b.coverage.attempted_relations}} / {{b.coverage.verified_relations}}</td><td>按目标—引用关系去重</td></tr>
+<tr><td>独立外部正向支持</td><td>{{b.coverage.independent_external_positive_relations}}</td><td>须有正文证据且已核对无作者重合</td></tr>
+<tr><td>正向支持比例</td><td>{{'暂不可计算' if b.coverage.positive_support_rate is none else b.coverage.positive_support_rate}}</td><td>主结论支持关系/实际尝试关系，不是模型准确率</td></tr>
+</table><p>状态分布：{% for status,count in b.coverage.status_counts.items() %} {{status}}：{{count}}；{% endfor %}</p>
+{% for p in b.representatives %}<section><h2>{{loop.index}}. {{p.title}}</h2><p>{{p.contribution}}</p><p>候选{{b.coverage.per_target[p.paper_id].candidate_relations}}条，计划深读{{b.coverage.per_target[p.paper_id].planned_deep_relations}}条，当前已核查{{b.coverage.per_target[p.paper_id].verified_relations}}条。</p>
+{% for c in b.conclusions if c.paper_id==p.paper_id %}<p id="{{c.conclusion_id}}"><b>{{c.conclusion_id}}</b> {{c.text}}<br>支持范围：{{c.support_scope}}。证据：{% for eid in c.evidence_ids %}<a href="#{{eid}}">{{eid}}</a> {% endfor %}</p>{% else %}<p>待B回传符合证据要求的核查记录。现阶段不生成正面评价、方法采用、扩展或重要学者引用结论。</p>{% endfor %}</section>{% endfor %}
+<h2>原文证据与回查</h2>{% for e in b.evidence %}<section id="{{e.evidence_id}}"><h3>{{e.evidence_id}}</h3><p>目标：{{e.paper_id}}；引用者：{{e.citing_id}}</p>{% if e.quote %}<blockquote>{{e.quote}}</blockquote>{% endif %}<p>状态：{{e.check_status}}；标签：{{e.labels}}；作者重合：{{e.author_overlap}}</p><p>版本：{{e.version}}；PDF页序：{{e.position.pdf_page}}；印刷页码：{{e.position.printed_page}}；章节：{{e.position.section}}</p>{% if e.source_url %}<a href="{{e.source_url}}">原始来源</a>{% endif %}<p>{{e.inclusion_reason or e.unknown_reason or ''}}</p></section>{% else %}<p>当前正式证据表为空，CSV仅保留表头。之前24例AI辅助核验属于另一个评测材料集，未混入这里。</p>{% endfor %}
+<h2>局限、误判与人工修正</h2><p>本次是有界抽样，不能从80条候选推断全网召回率，也不按引用篇数直接比较总体影响力。全文缺失与用途未知单列。自引、其他作者重合、关系未知均不计入独立外部支持。知名共同作者不等于其个人显性评价。</p><p>所有人工修正应另存原值、新值、理由、证据、真实复核者和时间。当前没有编造人工修正或独立人工完成记录。结构校验不能替代原文语义回查。</p>
+<h2>附表与复现</h2><p><a href="evidence_table.csv">证据CSV</a> · <a href="candidate_coverage.csv">全部候选覆盖表</a> · <a href="coverage_stats.json">覆盖统计JSON</a> · <a href="consistency.json">一致性检查</a> · <a href="report_bundle.json">完整报告数据</a></p>
+<footer>报告生成于{{b.created_at}}。确定性模板生成，不调用模型API；正文证据和身份荣誉须另行实际核查。</footer></main></html>

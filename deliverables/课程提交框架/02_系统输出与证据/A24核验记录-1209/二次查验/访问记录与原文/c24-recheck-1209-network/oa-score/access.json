@@ -1,0 +1,15 @@
+{
+  "key": "oa-score",
+  "url": "https://api.openalex.org/works/https://doi.org/10.1145/3847445.3847476",
+  "route": "proxy",
+  "requested_at": "2026-12-09T13:35:43+08:00",
+  "status_code": 200,
+  "final_url": "https://api.openalex.org/works/https://doi.org/10.1145/3847445.3847476",
+  "content_type": "application/json",
+  "file": "runs\\c24-recheck-1209-network\\oa-score\\response.json",
+  "bytes": 19795,
+  "sha256": "dcecac99335ff6fc98370e56860416dfccf962a23d9c48543f1432cbf4b66f78",
+  "redirects": [],
+  "is_pdf": false,
+  "accessed_at": "2026-12-09T13:35:46+08:00"
+}
