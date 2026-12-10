@@ -26,6 +26,8 @@ from urllib.parse import urlsplit
 from pydantic import ValidationError
 
 from .fulltext import PdfHttpClient
+from .llm_agent import LLMAgent
+from .llm_client import LLMClient, LLMConfig, LLMError
 from .models import Evidence, Envelope, ProcessStep
 from .orchestrator import Agent, AgentConfig
 from scholar_a.consumer import ConsumerError, read_handoff
@@ -179,6 +181,13 @@ def build_parser() -> argparse.ArgumentParser:
     run.add_argument("--max-requests", type=int, help="Override the network-attempt budget")
     run.add_argument("--max-seconds", type=float, help="Override the elapsed-time budget")
     run.add_argument("--proxy", help="HTTP(S) proxy URL")
+    run.add_argument("--engine", choices=("rules", "llm"), default="rules", help="Classification & decision engine")
+    run.add_argument("--llm-model", default=None, help="Override LLM model id (e.g. deepseek-chat, qwen3.8-27b)")
+    run.add_argument("--llm-cache-dir", type=Path, default=None, help="Disk cache for LLM replies")
+    run.add_argument("--llm-offline", action="store_true", help="Serve cached LLM replies only")
+    run.add_argument("--extra-url-map", type=Path, default=None, help="Optional JSON mapping citing_id -> extra open PDF URLs")
+    run.add_argument("--secondary-cache-dir", type=Path, default=None, help="Optional local cache for secondary reference lookups")
+    run.add_argument("--crop-screenshots", action="store_true", help="Optionally auto-crop local PNG screenshots around located PDF passages")
 
     schema = subparsers.add_parser("export-schema", help="Export the two formal JSON Schemas")
     schema.add_argument("--output", type=Path, default=Path("schemas"))
@@ -221,29 +230,107 @@ def _run(args: argparse.Namespace) -> None:
         proxy=proxy, offline=args.offline,
         semantic_followup_rounds=config.get("semantic_followup_rounds", 2), mode=args.mode,
     )
+    engine = getattr(args, "engine", "rules")
+    extra_urls: dict[str, list[str]] = {}
+    if getattr(args, "extra_url_map", None):
+        extra_urls = json.loads(Path(args.extra_url_map).read_text(encoding="utf-8"))
+
+    followups = []
+    report_sections: dict[str, Any] = {}
+    screenshots_index: dict[str, Any] = {}
+    screenshot_seconds = 0.0
+    table_scans_triggered = 0
+    crop_enabled = bool(getattr(args, "crop_screenshots", False))
+    llm_stats: dict[str, Any] = {
+        "provider": config.get("provider", ""),
+        "model_id": config.get("model_id", ""),
+        "llm_calls": 0,
+        "llm_cache_hits": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0,
+        "total_latency_seconds": 0.0,
+    }
+    llm_events: list[dict[str, Any]] = []
+
     with PdfHttpClient(cache_dir=cache_dir, max_requests=max_requests, max_seconds=max_seconds,
                        retries=retries, timeout=timeout, proxy=proxy, offline=args.offline) as client:
-        agent = Agent(package, client, agent_config)
-        evidence, process, summary = agent.run(args.mode)
+        if engine == "llm":
+            llm_cfg = LLMConfig.from_env(
+                project_root=root,
+                model=getattr(args, "llm_model", None),
+                offline=bool(getattr(args, "llm_offline", False)),
+            )
+            llm_cache = getattr(args, "llm_cache_dir", None) or (root / ".cache" / "llm")
+            sec_cache = getattr(args, "secondary_cache_dir", None)
+            shots_dir = (output / "screenshots") if crop_enabled else None
+            with LLMClient(llm_cfg, llm_cache) as llm_client:
+                llm_agent = LLMAgent(
+                    package,
+                    client,
+                    llm_client,
+                    agent_config,
+                    extra_url_map=extra_urls,
+                    secondary_cache_dir=sec_cache,
+                    screenshots_dir=shots_dir,
+                )
+                evidence, process, summary, followups, report_sections = llm_agent.run(args.mode)
+                llm_stats = llm_client.stats()
+                llm_events = list(llm_client.events)
+                screenshots_index = dict(llm_agent.screenshots)
+                screenshot_seconds = round(llm_agent.screenshot_seconds, 3)
+                table_scans_triggered = llm_agent.table_scans_triggered
+        else:
+            agent = Agent(package, client, agent_config)
+            evidence, process, summary = agent.run(args.mode)
         request_events = list(client.events)
     run_id = package.run_id
     created_at = datetime.now(UTC)
-    output.mkdir(parents=True, exist_ok=False)
+    output.mkdir(parents=True, exist_ok=crop_enabled)
     _write(output / "evidence.json", Envelope[list[Evidence]](run_id=run_id, created_at=created_at, data=evidence))
     _write(output / "process_log.json", Envelope[list[ProcessStep]](run_id=run_id, created_at=created_at, data=process))
     summary_payload = {
         "schema_version": "0.1", "run_id": run_id, "created_at": created_at.isoformat().replace("+00:00", "Z"),
         "data": {**summary.as_dict(),
-                 "provider": config.get("provider", ""), "model_id": config.get("model_id", ""),
-                 "llm_calls": 0, "parser": config.get("parser", "pymupdf"),
+                 **llm_stats,
+                 "engine": engine,
+                 "secondary_followups": len(followups),
+                 "table_scans_triggered": table_scans_triggered,
+                 "screenshots_enabled": crop_enabled,
+                 "screenshots_count": len(screenshots_index),
+                 "screenshot_seconds": screenshot_seconds,
+                 "parser": config.get("parser", "pymupdf"),
                  "semantic_followup_rounds": agent_config.semantic_followup_rounds,
-                 "deterministic_only": True,
-                 "limitation": "Deterministic-rule classification; not a human confirmation of citation intent."},
+                 "deterministic_only": engine != "llm",
+                 "limitation": (
+                     "LLM-driven citation analysis with autonomous multi-page reading, honor verification, and secondary reference followup."
+                     if engine == "llm"
+                     else "Deterministic-rule classification; not a human confirmation of citation intent."
+                 )},
     }
     (output / "run_summary.json").write_text(json.dumps(summary_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (output / "request_events.json").write_text(json.dumps(request_events, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if engine == "llm":
+        (output / "llm_events.json").write_text(json.dumps(llm_events, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        (output / "secondary_followups.json").write_text(
+            json.dumps([f.as_dict() for f in followups], ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+        if screenshots_index:
+            (output / "screenshots_index.json").write_text(
+                json.dumps(screenshots_index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+            )
+        (output / "llm_survey_summary.json").write_text(
+            json.dumps(report_sections, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+        md_lines = [f"# {package.scholar.name}四篇代表作学术影响力调研报告（LLM 智能体自动生成）", ""]
+        if report_sections.get("overall_summary"):
+            md_lines += ["## 总体发现", "", report_sections["overall_summary"], ""]
+        for key in ("LGESQL", "StateNet", "Schema-Guided", "ShadowGNN"):
+            if report_sections.get(key):
+                md_lines += [f"## {key}", "", report_sections[key], ""]
+        (output / "llm_survey_report.md").write_text("\n".join(md_lines) + "\n", encoding="utf-8")
     _print_json({"run_id": run_id, "output_dir": str(output.resolve()), **summary.as_dict(),
-                 "process_steps": len(process), "llm_calls": 0})
+                 "process_steps": len(process), **llm_stats, "secondary_followups": len(followups)})
 
 
 def _write(path: Path, envelope) -> None:
@@ -268,7 +355,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     except CliError as error:
         print(f"error: {error}", file=sys.stderr)
         return 2
-    except (OSError, ValueError, ValidationError) as error:
+    except (OSError, ValueError, ValidationError, LLMError) as error:
         print(f"error: operation failed ({type(error).__name__}); inspect saved run records if present", file=sys.stderr)
         return 1
     except KeyboardInterrupt:

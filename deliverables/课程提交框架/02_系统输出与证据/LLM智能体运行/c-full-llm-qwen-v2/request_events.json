@@ -1,0 +1,353 @@
+[
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://mdpi-res.com/d_attachment/BDCC/BDCC-10-00258/article_deploy/BDCC-10-00258.pdf",
+    "timestamp": "2026-12-09T18:08:58.911249Z",
+    "retrieved_at": "2026-12-09T17:39:36.667402Z",
+    "cache_key": "c4b6dfb12634e19a06924b5048e4f8c19edb11c33660c50c5d125d22dde828f1"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2408.05109",
+    "timestamp": "2026-12-09T18:09:03.494268Z",
+    "retrieved_at": "2026-12-08T10:38:17.890934Z",
+    "cache_key": "24de391bafeecf79efe271ef70bde98fb7299c647a446143d03f04cb970d809e"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2402.15012",
+    "timestamp": "2026-12-09T18:09:15.649104Z",
+    "retrieved_at": "2026-12-08T10:38:20.223843Z",
+    "cache_key": "86b86239fd11fcfead06dfc69724e81c022381f976be5a9ff8cf2cbca14f9bb1"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2303.13547",
+    "timestamp": "2026-12-09T18:09:24.024564Z",
+    "retrieved_at": "2026-12-08T10:38:20.880766Z",
+    "cache_key": "ce876da5f2260eef7e78bfd7c93d782a066cd7dc199c89c68d9479e177072db2"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2208.13629",
+    "timestamp": "2026-12-09T18:09:28.701384Z",
+    "retrieved_at": "2026-12-08T10:38:23.014722Z",
+    "cache_key": "4f6cde8df402daa45d5b00dbcaebd9aede90bb50522cee94cf4a900cae02638d"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://aclanthology.org/2021.emnlp-main.779.pdf",
+    "timestamp": "2026-12-09T18:09:35.084788Z",
+    "retrieved_at": "2026-12-08T11:01:36.358402Z",
+    "cache_key": "850f6082f7d96879385e54283ce1b84efbac5a7a7e67b4f48c5ac888f0ac03b0"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+    "timestamp": "2026-12-09T18:09:45.363226Z",
+    "retrieved_at": "2026-12-08T11:01:38.742653Z",
+    "cache_key": "2e3ccdd509d517c5c1054b260bd90a451c1aabab3b547dacc59b425ae1e5287f"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://doi.org/10.2139/ssrn.5781602",
+    "timestamp": "2026-12-09T18:09:48.243817Z",
+    "cache_key": "ec4863158f0b9b8014247109fc85af2a9cca95f84f29958079cda9ddd0a8a7dc"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+    "timestamp": "2026-12-09T18:09:48.243817Z",
+    "cache_key": "99f73de1269d76d799dc57518a14dce284b858ed5c95eb61f069f1ea9b8b9e6e"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W7163148334",
+    "timestamp": "2026-12-09T18:09:48.243817Z",
+    "cache_key": "6e2952a6c32429b06ca5d50e02543cea66a7e237afb6221d27a8bc04ad3be65c"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://doi.org/10.1016/j.autcon.2026.107064",
+    "timestamp": "2026-12-09T18:09:48.243817Z",
+    "cache_key": "1907c0cc3cdc72988f821ca6db31bd13ce782ede8109b972c2c9b79ada5a5ca9"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+    "timestamp": "2026-12-09T18:09:48.243817Z",
+    "retrieved_at": "2026-12-08T11:01:54.694746Z",
+    "cache_key": "ba9dce6131b775e43b2fad5cc9a48a018f7d6a37f3cb5ee6c80ec676d1af1df3"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+    "timestamp": "2026-12-09T18:09:55.277215Z",
+    "retrieved_at": "2026-12-08T11:01:57.630721Z",
+    "cache_key": "6e59df082d6d4098f6603cb6b14d65b055b5fac6c763ff5805c9a32f92156963"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2501.00953",
+    "timestamp": "2026-12-09T18:10:00.945554Z",
+    "retrieved_at": "2026-12-08T11:01:58.991057Z",
+    "cache_key": "68fd92b19375e7dbb637e53e6a871bfc43b1cdd36f02d30a26e67fe74ddef2a1"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+    "timestamp": "2026-12-09T18:10:09.024436Z",
+    "retrieved_at": "2026-12-09T17:39:36.669385Z",
+    "cache_key": "de057ddb2680aac22de300a6e7f1eea0c0ef933da4d83c3430a95e256aa1f1bf"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://doi.org/10.1145/3676956",
+    "timestamp": "2026-12-09T18:10:09.083530Z",
+    "cache_key": "9b611803566d07762a0a85e0e6a306c3db6ac26ea1ca99fe6e1ecb6de7cd995e"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+    "timestamp": "2026-12-09T18:10:09.084531Z",
+    "cache_key": "fe1ca4cc69bb26d3b630df0c7f568952aa160dab3718c92e6f0cf1a55448c477"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://ir.cwi.nl/pub/34493",
+    "timestamp": "2026-12-09T18:10:09.084531Z",
+    "cache_key": "7a64a5e0ddff761b8455dd6ce58a586d12eb6924fd6d14806d082bb8c37f5e08"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "http://arxiv.org/pdf/2302.08220",
+    "timestamp": "2026-12-09T18:10:09.084531Z",
+    "retrieved_at": "2026-12-08T11:02:52.702110Z",
+    "cache_key": "fc60cf3dd89e34e7367f83174f952ca92c5d8a84ffcb523ca37824c717161f56"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+    "timestamp": "2026-12-09T18:10:15.676068Z",
+    "cache_key": "d52cb3eba570051c7b213ef570670d3c555bf9b92ab41daea9a2c3a901c17c41"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://researchers.mq.edu.au/files/214811500/211004463.pdf",
+    "timestamp": "2026-12-09T18:10:15.676068Z",
+    "cache_key": "7ab0a27d9e9975dbe573a9aa55038d5c89ef1d2a9001eb4aace8f78875c63e14"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2106.00874",
+    "timestamp": "2026-12-09T18:10:15.677097Z",
+    "retrieved_at": "2026-12-08T11:02:57.061550Z",
+    "cache_key": "136cca68c7b6f32954f9e7b2d5732f4bb9b73a9ac83a97de4edbd2f9864422ee"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://aclanthology.org/2021.acl-long.135.pdf",
+    "timestamp": "2026-12-09T18:10:23.014105Z",
+    "retrieved_at": "2026-12-08T11:02:59.651895Z",
+    "cache_key": "d817038f10441f96c544488d01be41f0ca49f1afbd3ad2a34708a79af89680c4"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://direct.mit.edu/coli/article-pdf/46/4/847/1888287/coli_a_00391.pdf",
+    "timestamp": "2026-12-09T18:10:28.101162Z",
+    "cache_key": "7b9a51b92e9a5e1a3cfa03bd03b4b173e6ba23dbde52391de169b54695ff27b1"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://www.research.ed.ac.uk/files/290405656/Multi_SimLex_VULIC_DOA03102020_VOR_CC_BY_NC_ND.pdf",
+    "timestamp": "2026-12-09T18:10:28.101162Z",
+    "cache_key": "b4f142689a3ab4ea18a9d5d6dcb13c0f4b566471510cb4805555cff01f88b962"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+    "timestamp": "2026-12-09T18:10:28.102159Z",
+    "retrieved_at": "2026-12-08T11:03:04.495574Z",
+    "cache_key": "e7ac6a7ff957e68dd15b470f3c73fbd1696c2b53cf38dcedbb8498e20fa5443f"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/1907.03040",
+    "timestamp": "2026-12-09T18:10:33.788819Z",
+    "retrieved_at": "2026-12-08T11:03:04.942183Z",
+    "cache_key": "6f639a165ee66e7742a4a24edb9dc1967a3ef3c8281be2e6dda96b8d1a914802"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2201.05176",
+    "timestamp": "2026-12-09T18:10:39.932384Z",
+    "retrieved_at": "2026-12-08T11:03:16.247111Z",
+    "cache_key": "7caddb735ba8de2134b4f42a0948537ffd7c4c1e4fdc579948025076a610ed0a"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2307.09021",
+    "timestamp": "2026-12-09T18:10:48.380170Z",
+    "retrieved_at": "2026-12-08T11:03:20.620780Z",
+    "cache_key": "0cde7d29db5b3a3a8371c711177c375614cad40a7bc7a8b109296096a226a0cd"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2303.16252",
+    "timestamp": "2026-12-09T18:10:52.322354Z",
+    "retrieved_at": "2026-12-08T11:03:32.541144Z",
+    "cache_key": "04a2f4fa110950c7fdd8da72e4e002dc65ca4482f0cfd4a130781864d2ec4387"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+    "timestamp": "2026-12-09T18:10:58.763295Z",
+    "retrieved_at": "2026-12-09T17:39:50.911075Z",
+    "cache_key": "524bcb55f23c673138a35bc3a3c2e1e4219d7cbbcfb395e4d477ebf805022b22"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2410.22767",
+    "timestamp": "2026-12-09T18:11:05.487657Z",
+    "retrieved_at": "2026-12-08T11:03:56.745363Z",
+    "cache_key": "dd2216effbfa2fe168fa70eacb1a223ba7eea54cbdec08974f96a8302c7a10ab"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2106.06090",
+    "timestamp": "2026-12-09T18:11:36.282290Z",
+    "retrieved_at": "2026-12-08T11:04:00.616921Z",
+    "cache_key": "b88996aa2987bb234427e49bbbc5bf9c7787d579f286625f29c6f811c9c5d810"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://aclanthology.org/2022.acl-long.10.pdf",
+    "timestamp": "2026-12-09T18:11:41.339715Z",
+    "retrieved_at": "2026-12-08T11:04:03.110743Z",
+    "cache_key": "9d2a4b0e31f394b728997b522a0146016da86b92695f92fa5feff443def46b3a"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2203.14263",
+    "timestamp": "2026-12-09T18:11:46.771884Z",
+    "retrieved_at": "2026-12-08T11:04:05.218172Z",
+    "cache_key": "de859d7a77e8f1cd8e13a9cbc0fae71dc973d0a3a1646afd904d2a7afd0a4777"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2511.17190",
+    "timestamp": "2026-12-09T18:11:52.887315Z",
+    "retrieved_at": "2026-12-08T11:04:11.174033Z",
+    "cache_key": "e85ee5286daf8a6e2c45617eb621234bca8b2645ac42db8d37e7f74f15fe5ba8"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://www.icck.org/article/epdf/tacs/532",
+    "timestamp": "2026-12-09T18:11:59.621684Z",
+    "retrieved_at": "2026-12-09T17:39:36.673385Z",
+    "cache_key": "0ffd62044953d957ae37be2a56e4db996b262869d0465ed9f5e8165ba93c8874"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+    "timestamp": "2026-12-09T18:11:59.671734Z",
+    "cache_key": "f30fe69bfcbc5e6d0a85f0c297015a31a4fa0db4e3ac8f572842c7ef08b25ea1"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://doi.org/10.62762/tacs.2025.497935",
+    "timestamp": "2026-12-09T18:11:59.671734Z",
+    "cache_key": "c3e55cb506d7ef941e4d4cb0b22067fbb0a6d35fada9e3ea44d2878f77e6261c"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/42269e5802fb97a5e36661a2d16f5b605091c9be",
+    "timestamp": "2026-12-09T18:11:59.671734Z",
+    "cache_key": "1ca0f25f11ad2e5bf56b12a8f0fbaae743aad380247037f21491cbf867ee788d"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2410.06011",
+    "timestamp": "2026-12-09T18:11:59.672724Z",
+    "retrieved_at": "2026-12-08T13:52:20.419630Z",
+    "cache_key": "e8e65dd873dae104cc177cd4bb9e02b4f1086dcbaec2fe560c78bf4f5e1680b9"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://www.nature.com/articles/s42256-023-00729-y.pdf",
+    "timestamp": "2026-12-09T18:12:07.667365Z",
+    "cache_key": "335ac1886633639e2ac80bcdfd21f016d3ad9e0e6a1001690a954828356c2c13"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://pure.uva.nl/ws/files/163653413/s42256-023-00729-y.pdf",
+    "timestamp": "2026-12-09T18:12:07.667365Z",
+    "cache_key": "d22d1517f2f51d09b208e963ba0441e2397002334d3c80892f4a04b87a603c95"
+  },
+  {
+    "event": "offline_cache_miss",
+    "method": "GET",
+    "url": "https://pure.uva.nl/ws/files/134557282/2210.03050v1.pdf",
+    "timestamp": "2026-12-09T18:12:07.667365Z",
+    "cache_key": "caea6c800912199de7d836625eea4039ace0c1b85015d97386fa80ef61b95aa1"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2210.03050",
+    "timestamp": "2026-12-09T18:12:07.667365Z",
+    "retrieved_at": "2026-12-08T13:52:21.512035Z",
+    "cache_key": "dda90bbf0e6a00ecc4bec1b8af390841743fcbd51f52eb344f20303b64c9c9bd"
+  },
+  {
+    "event": "cache_hit",
+    "method": "GET",
+    "url": "https://arxiv.org/pdf/2208.13629",
+    "timestamp": "2026-12-09T18:12:07.826364Z",
+    "retrieved_at": "2026-12-08T10:38:23.014722Z",
+    "cache_key": "4f6cde8df402daa45d5b00dbcaebd9aede90bb50522cee94cf4a900cae02638d"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "pdf": "deliverables\\课程提交框架\\01_课程设计报告\\figures\\fig1_model_comparison.pdf",
+  "auditable": true,
+  "verdict": "REVIEW REQUIRED",
+  "page_count": 1,
+  "visible_text_box_count": 58,
+  "text_trace_count": 58,
+  "stroke_path_count": 53,
+  "filled_region_count": 51,
+  "image_region_count": 0,
+  "summary": {
+    "fail": 0,
+    "warn": 1,
+    "contained_fill_overlays": 1,
+    "contained_image_overlays": 0
+  },
+  "thresholds": {
+    "text_inset_pt": 0.6,
+    "min_overlap_ratio": 0.05,
+    "clipping_tolerance_pt": 0.5
+  },
+  "findings": [
+    {
+      "severity": "WARN",
+      "kind": "text-fill-edge",
+      "page": 1,
+      "message": "Text partially overlaps the edge of 1 filled region(s)",
+      "text": "Qwen3.8-27B v2",
+      "text_bbox": [
+        340.2257995605469,
+        95.1766357421875,
+        393.9281005859375,
+        101.6766357421875
+      ],
+      "other_text": null,
+      "other_bbox": [
+        322.8591003417969,
+        41.779205322265625,
+        414.9360046386719,
+        100.74720764160156
+      ],
+      "object_count": 1,
+      "object_indexes": [
+        35000
+      ]
+    }
+  ]
+}

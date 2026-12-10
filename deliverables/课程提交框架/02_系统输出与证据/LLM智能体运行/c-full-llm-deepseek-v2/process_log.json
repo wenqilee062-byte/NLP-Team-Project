@@ -1,0 +1,3631 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-enriched",
+  "created_at": "2026-12-09T17:52:52.250813Z",
+  "data": [
+    {
+      "step_id": "S001",
+      "timestamp": "2026-12-09T17:46:38.149364Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://mdpi-res.com/d_attachment/BDCC/BDCC-10-00258/article_deploy/BDCC-10-00258.pdf",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\c4b6dfb12634e19a06924b5048e4f8c19edb11c33660c50c5d125d22dde828f1.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 1,
+        "llm_calls": 0,
+        "llm_cache_hits": 0,
+        "llm_tokens": 0
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S002",
+      "timestamp": "2026-12-09T17:46:38.250260Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 2,
+        "pages": [
+          3,
+          3
+        ],
+        "bibliography_page": 29,
+        "ref_number": "18"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 1,
+        "llm_calls": 0,
+        "llm_cache_hits": 0,
+        "llm_tokens": 0
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S003",
+      "timestamp": "2026-12-09T17:46:38.250260Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          3,
+          3
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 1,
+        "llm_calls": 0,
+        "llm_cache_hits": 0,
+        "llm_tokens": 0
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S004",
+      "timestamp": "2026-12-09T17:46:42.645793Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "evidence_id": "E01",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The citing paper mentions LGESQL in a literature review as one of several advances, describing its contribution without using it in their own experiments, so it is background.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 3,
+        "concise_finding_zh": "引文将LGESQL列为背景进展，肯定其强化组合解析与模式编码的重要性，未实际采用。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 1,
+        "llm_calls": 1,
+        "llm_cache_hits": 0,
+        "llm_tokens": 2084
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S005",
+      "timestamp": "2026-12-09T17:46:42.645793Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1109/tkde.2025.3592032",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2408.05109",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\24de391bafeecf79efe271ef70bde98fb7299c647a446143d03f04cb970d809e.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 2,
+        "llm_calls": 1,
+        "llm_cache_hits": 0,
+        "llm_tokens": 2084
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S006",
+      "timestamp": "2026-12-09T17:46:42.897867Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1109/tkde.2025.3592032",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 2,
+        "pages": [
+          10,
+          10
+        ],
+        "bibliography_page": 20,
+        "ref_number": "107"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 2,
+        "llm_calls": 1,
+        "llm_cache_hits": 0,
+        "llm_tokens": 2084
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S007",
+      "timestamp": "2026-12-09T17:46:42.897867Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1109/tkde.2025.3592032",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          10,
+          10
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 2,
+        "llm_calls": 1,
+        "llm_cache_hits": 0,
+        "llm_tokens": 2084
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S008",
+      "timestamp": "2026-12-09T17:46:58.640744Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1109/tkde.2025.3592032",
+      "evidence_id": "E02",
+      "trigger": "notable_author_identified_by_llm",
+      "action": "verify_identity",
+      "decision": "verify_official_honors",
+      "reason": "Cross-checked citing author byline against official academic honor records and publication year",
+      "result": {
+        "honors_found": [
+          {
+            "title": "Guoliang Li — IEEE Fellow",
+            "year": 2022,
+            "temporal_context": "both",
+            "verified": true
+          }
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 2,
+        "llm_calls": 2,
+        "llm_cache_hits": 0,
+        "llm_tokens": 4207
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S009",
+      "timestamp": "2026-12-09T17:46:58.641744Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1109/tkde.2025.3592032",
+      "evidence_id": "E02",
+      "trigger": "llm_detected_secondary_adoption_claim",
+      "action": "follow_secondary_reference",
+      "decision": "trace_reference_73_G3R",
+      "reason": "LLM identified a second-hand adoption claim and triggered primary-source verification",
+      "result": {
+        "followup_code": "X01",
+        "ref_number": 73,
+        "work_name": "G3R",
+        "ref_text": "Y. Xiang, Q.-W. Zhang, X. Zhang, and et al., “G3r: A graph-guided generate-and-rerank framework for complex and cross-domain text-to- sql generation,” in Findings of ACL, 2023."
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 2,
+        "llm_calls": 2,
+        "llm_cache_hits": 0,
+        "llm_tokens": 4207
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S010",
+      "timestamp": "2026-12-09T17:47:37.916813Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2023.findings-acl.23",
+      "evidence_id": "X01",
+      "trigger": "secondary_primary_fulltext_analyzed",
+      "action": "classify",
+      "decision": "verify_secondary_primary_adoption",
+      "reason": "LLM analyzed primary source retrieved from secondary citation reference",
+      "result": {
+        "parent": "E02",
+        "labels": [
+          "method_use",
+          "baseline_comparison"
+        ],
+        "include_in_main": true,
+        "page": 7,
+        "concise_finding_zh": "G3R框架采用LGESQL编码器作为其生成器组件，并在Spider及Spider-DK基准上将其列为对比基线，验证了LGESQL的实用性与竞争力。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 2,
+        "llm_calls": 3,
+        "llm_cache_hits": 0,
+        "llm_tokens": 7440
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S011",
+      "timestamp": "2026-12-09T17:47:37.916813Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1109/tkde.2025.3592032",
+      "evidence_id": "E02",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The passage describes a third-party work (G3R) using the LGESQL encoder, which is a second-hand mention, so it is labeled as background with secondary follow-up needed.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 10,
+        "concise_finding_zh": "综述指出G3R采用LGESQL编码器与GAT捕获异构信息，属背景性转述。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 2,
+        "llm_calls": 3,
+        "llm_cache_hits": 0,
+        "llm_tokens": 7440
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S012",
+      "timestamp": "2026-12-09T17:47:37.916813Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1145/3605098.3636065",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2402.15012",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\86b86239fd11fcfead06dfc69724e81c022381f976be5a9ff8cf2cbca14f9bb1.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 3,
+        "llm_calls": 3,
+        "llm_cache_hits": 0,
+        "llm_tokens": 7440
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S013",
+      "timestamp": "2026-12-09T17:47:37.942996Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1145/3605098.3636065",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 6,
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "bibliography_page": 7,
+        "ref_number": "4"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 3,
+        "llm_calls": 3,
+        "llm_cache_hits": 0,
+        "llm_tokens": 7440
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S014",
+      "timestamp": "2026-12-09T17:47:37.942996Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1145/3605098.3636065",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 3,
+        "llm_calls": 3,
+        "llm_cache_hits": 0,
+        "llm_tokens": 7440
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S015",
+      "timestamp": "2026-12-09T17:48:08.929689Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1145/3605098.3636065",
+      "evidence_id": "E03",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "引用论文明确将LGESQL作为基线模型用于其阿拉伯语text-to-SQL实验，并报告了性能，属于方法使用和基线比较。",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "method_use",
+          "baseline_comparison"
+        ],
+        "adoption_status": "used",
+        "include_in_main": true,
+        "page": 1,
+        "concise_finding_zh": "引用论文采用LGESQL作为基线模型，在阿拉伯语Spider数据集上评估其性能，并报告了准确率结果。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 3,
+        "llm_calls": 4,
+        "llm_cache_hits": 0,
+        "llm_tokens": 10338
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S016",
+      "timestamp": "2026-12-09T17:48:08.930703Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2303.13547",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\ce876da5f2260eef7e78bfd7c93d782a066cd7dc199c89c68d9479e177072db2.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 4,
+        "llm_calls": 4,
+        "llm_cache_hits": 0,
+        "llm_tokens": 10338
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S017",
+      "timestamp": "2026-12-09T17:48:08.949070Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 4,
+        "pages": [
+          3,
+          3,
+          5,
+          5
+        ],
+        "bibliography_page": 6,
+        "ref_number": null
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 4,
+        "llm_calls": 4,
+        "llm_cache_hits": 0,
+        "llm_tokens": 10338
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S018",
+      "timestamp": "2026-12-09T17:48:08.949070Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          3,
+          3,
+          5,
+          5
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 4,
+        "llm_calls": 4,
+        "llm_cache_hits": 0,
+        "llm_tokens": 10338
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S019",
+      "timestamp": "2026-12-09T17:48:14.907019Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "evidence_id": "E04",
+      "trigger": "notable_author_identified_by_llm",
+      "action": "verify_identity",
+      "decision": "verify_official_honors",
+      "reason": "Cross-checked citing author byline against official academic honor records and publication year",
+      "result": {
+        "honors_found": [
+          {
+            "title": "Philip S. Yu — ACM Fellow & IEEE Fellow (2016 SIGKDD Innovation Award)",
+            "year": 2016,
+            "temporal_context": "both",
+            "verified": true
+          }
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 4,
+        "llm_calls": 5,
+        "llm_cache_hits": 0,
+        "llm_tokens": 12932
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S020",
+      "timestamp": "2026-12-09T17:48:14.907019Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "evidence_id": "E04",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "Passage 3 provides positive appraisal of LGESQL as a classic work, while Passage 1 explicitly states it was not employed as a baseline, so adoption_status is 'not_used' and labels include positive_appraisal and background.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "positive_appraisal",
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 5,
+        "concise_finding_zh": "引用论文指出LGESQL在Spider数据集上取得优异结果，但因其不生成值而未将其用作基线。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 4,
+        "llm_calls": 5,
+        "llm_cache_hits": 0,
+        "llm_tokens": 12932
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S021",
+      "timestamp": "2026-12-09T17:48:14.907911Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2208.13629",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\4f6cde8df402daa45d5b00dbcaebd9aede90bb50522cee94cf4a900cae02638d.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 5,
+        "llm_calls": 5,
+        "llm_cache_hits": 0,
+        "llm_tokens": 12932
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S022",
+      "timestamp": "2026-12-09T17:48:14.966374Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 6,
+        "pages": [
+          1,
+          1,
+          2,
+          7,
+          8,
+          13
+        ],
+        "bibliography_page": 17,
+        "ref_number": "14"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 5,
+        "llm_calls": 5,
+        "llm_cache_hits": 0,
+        "llm_tokens": 12932
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S023",
+      "timestamp": "2026-12-09T17:48:14.966374Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          1,
+          1,
+          2,
+          7,
+          8,
+          13
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 5,
+        "llm_calls": 5,
+        "llm_cache_hits": 0,
+        "llm_tokens": 12932
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S024",
+      "timestamp": "2026-12-09T17:48:24.785543Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": "E05",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The survey describes LGESQL's method in background sections and includes it in a performance comparison table, but does not adopt or extend it in the survey's own experiments.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background",
+          "baseline_comparison"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 8,
+        "concise_finding_zh": "综述将LGESQL作为背景方法介绍，描述其边中心图构建与双RGAN结构，并在基准表中对比其性能。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 5,
+        "llm_calls": 6,
+        "llm_cache_hits": 0,
+        "llm_tokens": 16059
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S025",
+      "timestamp": "2026-12-09T17:48:24.786955Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://aclanthology.org/2021.emnlp-main.779.pdf",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\850f6082f7d96879385e54283ce1b84efbac5a7a7e67b4f48c5ac888f0ac03b0.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 6,
+        "llm_calls": 6,
+        "llm_cache_hits": 0,
+        "llm_tokens": 16059
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S026",
+      "timestamp": "2026-12-09T17:48:24.805182Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 4,
+        "pages": [
+          4,
+          4,
+          5,
+          5
+        ],
+        "bibliography_page": 6,
+        "ref_number": null
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 6,
+        "llm_calls": 6,
+        "llm_cache_hits": 0,
+        "llm_tokens": 16059
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S027",
+      "timestamp": "2026-12-09T17:48:24.805182Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          4,
+          4,
+          5,
+          5
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 6,
+        "llm_calls": 6,
+        "llm_cache_hits": 0,
+        "llm_tokens": 16059
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S028",
+      "timestamp": "2026-12-09T17:48:35.552103Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "evidence_id": "E06",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The passages only compare PICARD's results against LGESQL as a baseline in tables and text, with no indication of adopting or extending the method.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "baseline_comparison"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 4,
+        "concise_finding_zh": "PICARD将LGESQL+ELECTRA作为最强基线进行性能对比，未采用其方法。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 6,
+        "llm_calls": 7,
+        "llm_cache_hits": 0,
+        "llm_tokens": 18993
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S029",
+      "timestamp": "2026-12-09T17:48:35.553103Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.70267/cai.v3n6.261276",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\2e3ccdd509d517c5c1054b260bd90a451c1aabab3b547dacc59b425ae1e5287f.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 7,
+        "llm_calls": 7,
+        "llm_cache_hits": 0,
+        "llm_tokens": 18993
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S030",
+      "timestamp": "2026-12-09T17:48:35.586301Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.70267/cai.v3n6.261276",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 6,
+        "pages": [
+          1,
+          6,
+          6,
+          11,
+          11,
+          13
+        ],
+        "bibliography_page": 15,
+        "ref_number": "19"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 7,
+        "llm_calls": 7,
+        "llm_cache_hits": 0,
+        "llm_tokens": 18993
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S031",
+      "timestamp": "2026-12-09T17:48:35.586301Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.70267/cai.v3n6.261276",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          1,
+          6,
+          6,
+          11,
+          11,
+          13
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 7,
+        "llm_calls": 7,
+        "llm_cache_hits": 0,
+        "llm_tokens": 18993
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S032",
+      "timestamp": "2026-12-09T17:48:41.416033Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.70267/cai.v3n6.261276",
+      "evidence_id": "E07",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The citing paper describes LGESQL's own techniques (line-graph propagation, graph pruning) as background, not as methods used in its own experiments.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 11,
+        "concise_finding_zh": "综述指出LGESQL采用线图传播与图剪枝提升编码判别力，属背景性描述。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 7,
+        "llm_calls": 8,
+        "llm_cache_hits": 0,
+        "llm_tokens": 21592
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S033",
+      "timestamp": "2026-12-09T17:48:41.416555Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://doi.org/10.2139/ssrn.5781602",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 7,
+        "llm_calls": 8,
+        "llm_cache_hits": 0,
+        "llm_tokens": 21592
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S034",
+      "timestamp": "2026-12-09T17:48:41.416555Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/8b1dd507a81c48a1c7fe9736b921c2920236aa95",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 7,
+        "llm_calls": 8,
+        "llm_cache_hits": 0,
+        "llm_tokens": 21592
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S035",
+      "timestamp": "2026-12-09T17:48:41.416555Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://api.openalex.org/works/W7163148334",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 7,
+        "llm_calls": 8,
+        "llm_cache_hits": 0,
+        "llm_tokens": 21592
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S036",
+      "timestamp": "2026-12-09T17:48:41.416555Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://doi.org/10.1016/j.autcon.2026.107064",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 7,
+        "llm_calls": 8,
+        "llm_cache_hits": 0,
+        "llm_tokens": 21592
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S037",
+      "timestamp": "2026-12-09T17:48:41.416555Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "offline_cache_miss",
+      "result": {},
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 7,
+        "llm_calls": 8,
+        "llm_cache_hits": 0,
+        "llm_tokens": 21592
+      },
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    },
+    {
+      "step_id": "S038",
+      "timestamp": "2026-12-09T17:48:41.416555Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\ba9dce6131b775e43b2fad5cc9a48a018f7d6a37f3cb5ee6c80ec676d1af1df3.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 8,
+        "llm_calls": 8,
+        "llm_cache_hits": 0,
+        "llm_tokens": 21592
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S039",
+      "timestamp": "2026-12-09T17:48:41.473589Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 3,
+        "pages": [
+          2,
+          2,
+          2
+        ],
+        "bibliography_page": 14,
+        "ref_number": "18"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 8,
+        "llm_calls": 8,
+        "llm_cache_hits": 0,
+        "llm_tokens": 21592
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S040",
+      "timestamp": "2026-12-09T17:48:41.473589Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          2,
+          2,
+          2
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 8,
+        "llm_calls": 8,
+        "llm_cache_hits": 0,
+        "llm_tokens": 21592
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S041",
+      "timestamp": "2026-12-09T17:48:48.430149Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "evidence_id": "E08",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The passages describe LGESQL's approach in a related-work survey context, attributing the action to LGESQL itself, not to the citing paper's own experiments, so it is background with no adoption.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 2,
+        "concise_finding_zh": "引用论文将LGESQL作为图神经模型背景介绍，描述其节点与关系消息机制，未实际采用。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 8,
+        "llm_calls": 9,
+        "llm_cache_hits": 0,
+        "llm_tokens": 23826
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S042",
+      "timestamp": "2026-12-09T17:48:48.431149Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\6e59df082d6d4098f6603cb6b14d65b055b5fac6c763ff5805c9a32f92156963.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 9,
+        "llm_calls": 9,
+        "llm_cache_hits": 0,
+        "llm_tokens": 23826
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S043",
+      "timestamp": "2026-12-09T17:48:48.458141Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 2,
+        "pages": [
+          5,
+          5
+        ],
+        "bibliography_page": 11,
+        "ref_number": "25"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 9,
+        "llm_calls": 9,
+        "llm_cache_hits": 0,
+        "llm_tokens": 23826
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S044",
+      "timestamp": "2026-12-09T17:48:48.458141Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          5,
+          5
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 9,
+        "llm_calls": 9,
+        "llm_cache_hits": 0,
+        "llm_tokens": 23826
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S045",
+      "timestamp": "2026-12-09T17:48:55.698669Z",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "evidence_id": "E09",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The citing paper mentions LGESQL as an example of graph neural network approaches in related work, without using it in their own experiments, so it is background only.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 5,
+        "concise_finding_zh": "引用论文将LGESQL列为图神经网络增强文本到SQL的既有方法，仅作背景介绍，未实际采用。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 9,
+        "llm_calls": 10,
+        "llm_cache_hits": 0,
+        "llm_tokens": 25791
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S046",
+      "timestamp": "2026-12-09T17:48:55.698669Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.5210/dad.2025.305",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2501.00953",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\68fd92b19375e7dbb637e53e6a871bfc43b1cdd36f02d30a26e67fe74ddef2a1.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 10,
+        "llm_calls": 10,
+        "llm_cache_hits": 0,
+        "llm_tokens": 25791
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S047",
+      "timestamp": "2026-12-09T17:48:55.741868Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.5210/dad.2025.305",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 1,
+        "pages": [
+          11
+        ],
+        "bibliography_page": 29,
+        "ref_number": null
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 10,
+        "llm_calls": 10,
+        "llm_cache_hits": 0,
+        "llm_tokens": 25791
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S048",
+      "timestamp": "2026-12-09T17:49:02.391422Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.5210/dad.2025.305",
+      "evidence_id": "E10",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The passage only cites the target as a general reference for the dialogue state tracking task, with no adoption or extension by the citing paper's own system.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 11,
+        "concise_finding_zh": "引用论文将Ren等2018年工作列为对话状态跟踪任务的背景文献，未实际采用其方法。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 10,
+        "llm_calls": 11,
+        "llm_cache_hits": 0,
+        "llm_tokens": 27477
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S049",
+      "timestamp": "2026-12-09T17:49:02.391422Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://ir.cwi.nl/pub/34493/34493.pdf",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\de057ddb2680aac22de300a6e7f1eea0c0ef933da4d83c3430a95e256aa1f1bf.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 11,
+        "llm_calls": 11,
+        "llm_cache_hits": 0,
+        "llm_tokens": 27477
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S050",
+      "timestamp": "2026-12-09T17:49:02.449969Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "citation_not_found_in_this_version",
+      "action": "fetch_alternate_version",
+      "decision": "try_next_version",
+      "reason": "Target citation not located in extracted text of this PDF version",
+      "result": {
+        "candidate_url": "https://ir.cwi.nl/pub/34493/34493.pdf",
+        "page_count": 32
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 11,
+        "llm_calls": 11,
+        "llm_cache_hits": 0,
+        "llm_tokens": 27477
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S051",
+      "timestamp": "2026-12-09T17:49:02.450966Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://doi.org/10.1145/3676956",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 11,
+        "llm_calls": 11,
+        "llm_cache_hits": 0,
+        "llm_tokens": 27477
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S052",
+      "timestamp": "2026-12-09T17:49:02.450966Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://research.vu.nl/en/publications/3ae8ce1f-c769-4d92-8d8c-b432a0779c7c",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 11,
+        "llm_calls": 11,
+        "llm_cache_hits": 0,
+        "llm_tokens": 27477
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S053",
+      "timestamp": "2026-12-09T17:49:02.450966Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://ir.cwi.nl/pub/34493",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 11,
+        "llm_calls": 11,
+        "llm_cache_hits": 0,
+        "llm_tokens": 27477
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S054",
+      "timestamp": "2026-12-09T17:49:02.450966Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "offline_cache_miss",
+      "result": {},
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 11,
+        "llm_calls": 11,
+        "llm_cache_hits": 0,
+        "llm_tokens": 27477
+      },
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    },
+    {
+      "step_id": "S055",
+      "timestamp": "2026-12-09T17:49:02.450966Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch http://arxiv.org/pdf/2302.08220",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\fc60cf3dd89e34e7367f83174f952ca92c5d8a84ffcb523ca37824c717161f56.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 12,
+        "llm_calls": 11,
+        "llm_cache_hits": 0,
+        "llm_tokens": 27477
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S056",
+      "timestamp": "2026-12-09T17:49:02.495675Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 1,
+        "pages": [
+          5
+        ],
+        "bibliography_page": 8,
+        "ref_number": null
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 12,
+        "llm_calls": 11,
+        "llm_cache_hits": 0,
+        "llm_tokens": 27477
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S057",
+      "timestamp": "2026-12-09T17:49:11.716008Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "evidence_id": "E11",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "引用论文明确说明遵循Ren et al. (2018)的方法，在自身解码器中使用L2范数计算距离，属于直接方法使用。",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "method_use"
+        ],
+        "adoption_status": "used",
+        "include_in_main": true,
+        "page": 5,
+        "concise_finding_zh": "引用论文在解码器模块中采用Ren等人2018年提出的L2范数距离计算方法，用于槽值预测。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 12,
+        "llm_calls": 12,
+        "llm_cache_hits": 0,
+        "llm_tokens": 29405
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S058",
+      "timestamp": "2026-12-09T17:49:11.717030Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 12,
+        "llm_calls": 12,
+        "llm_cache_hits": 0,
+        "llm_tokens": 29405
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S059",
+      "timestamp": "2026-12-09T17:49:11.717030Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://researchers.mq.edu.au/files/214811500/211004463.pdf",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 12,
+        "llm_calls": 12,
+        "llm_cache_hits": 0,
+        "llm_tokens": 29405
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S060",
+      "timestamp": "2026-12-09T17:49:11.717550Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2106.00874",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\136cca68c7b6f32954f9e7b2d5732f4bb9b73a9ac83a97de4edbd2f9864422ee.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 13,
+        "llm_calls": 12,
+        "llm_cache_hits": 0,
+        "llm_tokens": 29405
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S061",
+      "timestamp": "2026-12-09T17:49:11.798666Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 1,
+        "pages": [
+          19
+        ],
+        "bibliography_page": 43,
+        "ref_number": "77"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 13,
+        "llm_calls": 12,
+        "llm_cache_hits": 0,
+        "llm_tokens": 29405
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S062",
+      "timestamp": "2026-12-09T17:49:24.155348Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "evidence_id": "E12",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The passage cites the target paper as background motivation for conversational QA, without adopting or extending its method.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 19,
+        "concise_finding_zh": "该综述引用StateNet以说明单轮问答不符合真实对话场景，仅作背景支撑，未采用其方法。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 13,
+        "llm_calls": 13,
+        "llm_cache_hits": 0,
+        "llm_tokens": 31174
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S063",
+      "timestamp": "2026-12-09T17:49:24.156360Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.18653/v1/2021.acl-long.135",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://aclanthology.org/2021.acl-long.135.pdf",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\d817038f10441f96c544488d01be41f0ca49f1afbd3ad2a34708a79af89680c4.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 14,
+        "llm_calls": 13,
+        "llm_cache_hits": 0,
+        "llm_tokens": 31174
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S064",
+      "timestamp": "2026-12-09T17:49:24.210169Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.18653/v1/2021.acl-long.135",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 6,
+        "pages": [
+          2,
+          3,
+          3,
+          6,
+          6,
+          7
+        ],
+        "bibliography_page": 11,
+        "ref_number": null
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 14,
+        "llm_calls": 13,
+        "llm_cache_hits": 0,
+        "llm_tokens": 31174
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S065",
+      "timestamp": "2026-12-09T17:49:24.210169Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.18653/v1/2021.acl-long.135",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          2,
+          3,
+          3,
+          6,
+          6,
+          7
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 14,
+        "llm_calls": 13,
+        "llm_cache_hits": 0,
+        "llm_tokens": 31174
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S066",
+      "timestamp": "2026-12-09T17:49:30.812784Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.18653/v1/2021.acl-long.135",
+      "evidence_id": "E13",
+      "trigger": "notable_author_identified_by_llm",
+      "action": "verify_identity",
+      "decision": "verify_official_honors",
+      "reason": "Cross-checked citing author byline against official academic honor records and publication year",
+      "result": {
+        "honors_found": [
+          {
+            "title": "Hang Li — ACM Fellow",
+            "year": 2022,
+            "temporal_context": "current",
+            "verified": true
+          }
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 14,
+        "llm_calls": 14,
+        "llm_cache_hits": 0,
+        "llm_tokens": 34465
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S067",
+      "timestamp": "2026-12-09T17:49:30.812784Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.18653/v1/2021.acl-long.135",
+      "evidence_id": "E13",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The citing paper lists StateNet as a baseline in its experimental comparison, but does not adopt or extend it, so the label is baseline_comparison and adoption_status is not_used.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "baseline_comparison"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 6,
+        "concise_finding_zh": "本文在WOZ2.0与DSTC2上将StateNet列为基线进行性能比较，未采用其方法。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 14,
+        "llm_calls": 14,
+        "llm_cache_hits": 0,
+        "llm_tokens": 34465
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S068",
+      "timestamp": "2026-12-09T17:49:30.813827Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://direct.mit.edu/coli/article-pdf/46/4/847/1888287/coli_a_00391.pdf",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 14,
+        "llm_calls": 14,
+        "llm_cache_hits": 0,
+        "llm_tokens": 34465
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S069",
+      "timestamp": "2026-12-09T17:49:30.813827Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://www.research.ed.ac.uk/files/290405656/Multi_SimLex_VULIC_DOA03102020_VOR_CC_BY_NC_ND.pdf",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 14,
+        "llm_calls": 14,
+        "llm_cache_hits": 0,
+        "llm_tokens": 34465
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S070",
+      "timestamp": "2026-12-09T17:49:30.813827Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\e7ac6a7ff957e68dd15b470f3c73fbd1696c2b53cf38dcedbb8498e20fa5443f.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 15,
+        "llm_calls": 14,
+        "llm_cache_hits": 0,
+        "llm_tokens": 34465
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S071",
+      "timestamp": "2026-12-09T17:49:30.916951Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 1,
+        "pages": [
+          4
+        ],
+        "bibliography_page": 49,
+        "ref_number": null
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 15,
+        "llm_calls": 14,
+        "llm_cache_hits": 0,
+        "llm_tokens": 34465
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S072",
+      "timestamp": "2026-12-09T17:49:42.389584Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "evidence_id": "E14",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The passage only cites Ren et al. 2018 as an example of a task benefiting from semantic similarity, with no adoption or appraisal, so it is background.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 4,
+        "concise_finding_zh": "引文将Ren等2018年工作列为对话状态跟踪领域示例，仅作背景提及，未采用其方法。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 15,
+        "llm_calls": 15,
+        "llm_cache_hits": 0,
+        "llm_tokens": 36357
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S073",
+      "timestamp": "2026-12-09T17:49:42.390606Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/1907.03040",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\6f639a165ee66e7742a4a24edb9dc1967a3ef3c8281be2e6dda96b8d1a914802.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 16,
+        "llm_calls": 15,
+        "llm_cache_hits": 0,
+        "llm_tokens": 36357
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S074",
+      "timestamp": "2026-12-09T17:49:42.419357Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 3,
+        "pages": [
+          1,
+          4,
+          4
+        ],
+        "bibliography_page": 5,
+        "ref_number": "4"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 16,
+        "llm_calls": 15,
+        "llm_cache_hits": 0,
+        "llm_tokens": 36357
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S075",
+      "timestamp": "2026-12-09T17:49:42.419357Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          1,
+          4,
+          4
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 16,
+        "llm_calls": 15,
+        "llm_cache_hits": 0,
+        "llm_tokens": 36357
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S076",
+      "timestamp": "2026-12-09T17:49:48.604549Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "evidence_id": "E15",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "StateNet仅出现在对比表格中作为基线，未在方法或实验中被采用，故标注为baseline_comparison且adoption_status为not_used。",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "baseline_comparison"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 4,
+        "concise_finding_zh": "BERT-DST在DSTC2与WOZ2.0上将StateNet作为基线进行性能对比，未采用其方法。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 16,
+        "llm_calls": 16,
+        "llm_cache_hits": 0,
+        "llm_tokens": 38947
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S077",
+      "timestamp": "2026-12-09T17:49:48.604549Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2201.05176",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\7caddb735ba8de2134b4f42a0948537ffd7c4c1e4fdc579948025076a610ed0a.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 17,
+        "llm_calls": 16,
+        "llm_cache_hits": 0,
+        "llm_tokens": 38947
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S078",
+      "timestamp": "2026-12-09T17:49:48.827511Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 3,
+        "pages": [
+          88,
+          88,
+          89
+        ],
+        "bibliography_page": 145,
+        "ref_number": null
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 17,
+        "llm_calls": 16,
+        "llm_cache_hits": 0,
+        "llm_tokens": 38947
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S079",
+      "timestamp": "2026-12-09T17:49:48.827511Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          88,
+          88,
+          89
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 17,
+        "llm_calls": 16,
+        "llm_cache_hits": 0,
+        "llm_tokens": 38947
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S080",
+      "timestamp": "2026-12-09T17:50:02.660534Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "evidence_id": "E16",
+      "trigger": "notable_author_identified_by_llm",
+      "action": "verify_identity",
+      "decision": "verify_official_honors",
+      "reason": "Cross-checked citing author byline against official academic honor records and publication year",
+      "result": {
+        "honors_found": [
+          {
+            "title": "Jianfeng Gao — IEEE/ACM/ACL Fellow",
+            "year": null,
+            "temporal_context": "unknown",
+            "verified": false
+          }
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 17,
+        "llm_calls": 17,
+        "llm_cache_hits": 0,
+        "llm_tokens": 41173
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S081",
+      "timestamp": "2026-12-09T17:50:02.660534Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "evidence_id": "E16",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The body passages describe the cited work as a question rewriting model, which conflicts with the target paper's task of dialogue state tracking, so the citation is not verified as referring to the target paper.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": false,
+        "labels": null,
+        "adoption_status": "unknown",
+        "include_in_main": false,
+        "page": 88,
+        "concise_finding_zh": "引文将Ren等2018描述为序列到序列的上下文问题改写模型，与目标论文的对话状态跟踪任务不符，引用不匹配。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 17,
+        "llm_calls": 17,
+        "llm_cache_hits": 0,
+        "llm_tokens": 41173
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S082",
+      "timestamp": "2026-12-09T17:50:02.661523Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2307.09021",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\0cde7d29db5b3a3a8371c711177c375614cad40a7bc7a8b109296096a226a0cd.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 18,
+        "llm_calls": 17,
+        "llm_cache_hits": 0,
+        "llm_tokens": 41173
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S083",
+      "timestamp": "2026-12-09T17:50:02.707070Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 1,
+        "pages": [
+          1
+        ],
+        "bibliography_page": 23,
+        "ref_number": null
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 18,
+        "llm_calls": 17,
+        "llm_cache_hits": 0,
+        "llm_tokens": 41173
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S084",
+      "timestamp": "2026-12-09T17:50:06.353588Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "evidence_id": "E17",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The citing survey mentions Ren et al. (2018) as an example of deep learning-based dialogue management, which is a background description of the target work, not an adoption or extension by the citing authors.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 1,
+        "concise_finding_zh": "综述将Ren等2018年工作列为对话管理深度学习方法之一，仅作背景介绍，未实际采用。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 18,
+        "llm_calls": 18,
+        "llm_cache_hits": 0,
+        "llm_tokens": 42935
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S085",
+      "timestamp": "2026-12-09T17:50:06.354588Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2303.16252",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\04a2f4fa110950c7fdd8da72e4e002dc65ca4482f0cfd4a130781864d2ec4387.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 19,
+        "llm_calls": 18,
+        "llm_cache_hits": 0,
+        "llm_tokens": 42935
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S086",
+      "timestamp": "2026-12-09T17:50:06.396240Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 1,
+        "pages": [
+          1
+        ],
+        "bibliography_page": 8,
+        "ref_number": null
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 19,
+        "llm_calls": 18,
+        "llm_cache_hits": 0,
+        "llm_tokens": 42935
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S087",
+      "timestamp": "2026-12-09T17:50:17.950619Z",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "evidence_id": "E18",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The passage only mentions the target work as an example of DST in a list of modular components, with no adoption or appraisal, so it is background.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 1,
+        "concise_finding_zh": "引文将Ren等人2018年的工作作为对话状态跟踪领域的背景性引用，未在自身系统中采用或扩展。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 19,
+        "llm_calls": 19,
+        "llm_cache_hits": 0,
+        "llm_tokens": 44748
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S088",
+      "timestamp": "2026-12-09T17:50:17.951619Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\524bcb55f23c673138a35bc3a3c2e1e4219d7cbbcfb395e4d477ebf805022b22.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 20,
+        "llm_calls": 19,
+        "llm_cache_hits": 0,
+        "llm_tokens": 44748
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S089",
+      "timestamp": "2026-12-09T17:50:17.976617Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 1,
+        "pages": [
+          2
+        ],
+        "bibliography_page": 6,
+        "ref_number": "13"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 20,
+        "llm_calls": 19,
+        "llm_cache_hits": 0,
+        "llm_tokens": 44748
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S090",
+      "timestamp": "2026-12-09T17:50:49.641760Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "evidence_id": "E19",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The passage only cites the target as part of a general description of pipeline architectures, without any adoption or extension by the citing paper's own work.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 2,
+        "concise_finding_zh": "引用方将目标论文作为流水线架构的组成部分之一进行背景性引用，未实际采用或扩展其方法。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 20,
+        "llm_calls": 20,
+        "llm_cache_hits": 0,
+        "llm_tokens": 46528
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S091",
+      "timestamp": "2026-12-09T17:50:49.641760Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ickg63256.2024.00030",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2410.22767",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\dd2216effbfa2fe168fa70eacb1a223ba7eea54cbdec08974f96a8302c7a10ab.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 21,
+        "llm_calls": 20,
+        "llm_cache_hits": 0,
+        "llm_tokens": 46528
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S092",
+      "timestamp": "2026-12-09T17:50:49.672427Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ickg63256.2024.00030",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 3,
+        "pages": [
+          4,
+          6,
+          7
+        ],
+        "bibliography_page": 8,
+        "ref_number": "48"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 21,
+        "llm_calls": 20,
+        "llm_cache_hits": 0,
+        "llm_tokens": 46528
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S093",
+      "timestamp": "2026-12-09T17:50:49.672427Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ickg63256.2024.00030",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          4,
+          6,
+          7
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 21,
+        "llm_calls": 20,
+        "llm_cache_hits": 0,
+        "llm_tokens": 46528
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S094",
+      "timestamp": "2026-12-09T17:51:04.552179Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ickg63256.2024.00030",
+      "evidence_id": "E20",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "Passage 2 describes what the target paper did (developed a tracker), which is background, not adoption by the citing paper.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 6,
+        "concise_finding_zh": "引文在相关工作综述中描述目标论文开发了基于GAT的schema图多域对话状态追踪器，属背景介绍，未实际采用。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 21,
+        "llm_calls": 21,
+        "llm_cache_hits": 0,
+        "llm_tokens": 48731
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S095",
+      "timestamp": "2026-12-09T17:51:04.553089Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2106.06090",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\b88996aa2987bb234427e49bbbc5bf9c7787d579f286625f29c6f811c9c5d810.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 22,
+        "llm_calls": 21,
+        "llm_cache_hits": 0,
+        "llm_tokens": 48731
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S096",
+      "timestamp": "2026-12-09T17:51:04.784736Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 6,
+        "pages": [
+          14,
+          23,
+          24,
+          25,
+          26,
+          28
+        ],
+        "bibliography_page": 91,
+        "ref_number": null
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 22,
+        "llm_calls": 21,
+        "llm_cache_hits": 0,
+        "llm_tokens": 48731
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S097",
+      "timestamp": "2026-12-09T17:51:04.784736Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          14,
+          23,
+          24,
+          25,
+          26,
+          28
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 22,
+        "llm_calls": 21,
+        "llm_cache_hits": 0,
+        "llm_tokens": 48731
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S098",
+      "timestamp": "2026-12-09T17:51:14.616366Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "evidence_id": "E21",
+      "trigger": "notable_author_identified_by_llm",
+      "action": "verify_identity",
+      "decision": "verify_official_honors",
+      "reason": "Cross-checked citing author byline against official academic honor records and publication year",
+      "result": {
+        "honors_found": [
+          {
+            "title": "Jian Pei — ACM Fellow",
+            "year": 2015,
+            "temporal_context": "both",
+            "verified": true
+          }
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 22,
+        "llm_calls": 22,
+        "llm_cache_hits": 0,
+        "llm_tokens": 51690
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S099",
+      "timestamp": "2026-12-09T17:51:14.616366Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "evidence_id": "E21",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The survey describes the target paper's method as an example of dynamic graph construction, which is background description, not adoption by the citing authors.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 24,
+        "concise_finding_zh": "综述将陈等2020年提出的图注意力机制归为动态图构建的背景方法，未用于自身实验。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 22,
+        "llm_calls": 22,
+        "llm_cache_hits": 0,
+        "llm_tokens": 51690
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S100",
+      "timestamp": "2026-12-09T17:51:14.617374Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://aclanthology.org/2022.acl-long.10.pdf",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\9d2a4b0e31f394b728997b522a0146016da86b92695f92fa5feff443def46b3a.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 23,
+        "llm_calls": 22,
+        "llm_cache_hits": 0,
+        "llm_tokens": 51690
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S101",
+      "timestamp": "2026-12-09T17:51:14.676185Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 6,
+        "pages": [
+          2,
+          2,
+          5,
+          6,
+          6,
+          6
+        ],
+        "bibliography_page": 9,
+        "ref_number": null
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 23,
+        "llm_calls": 22,
+        "llm_cache_hits": 0,
+        "llm_tokens": 51690
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S102",
+      "timestamp": "2026-12-09T17:51:14.676185Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          2,
+          2,
+          5,
+          6,
+          6,
+          6
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 23,
+        "llm_calls": 22,
+        "llm_cache_hits": 0,
+        "llm_tokens": 51690
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S103",
+      "timestamp": "2026-12-09T17:51:31.583845Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "evidence_id": "E22",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The passages describe the target paper's approach as background and list it as a baseline in experiments, but the citing paper does not adopt or extend it.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background",
+          "baseline_comparison"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 2,
+        "concise_finding_zh": "引文将目标工作归为基于预定义模式图的槽域关系建模方法，并在实验中作为基线比较，未直接采用。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 23,
+        "llm_calls": 23,
+        "llm_cache_hits": 0,
+        "llm_tokens": 54605
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S104",
+      "timestamp": "2026-12-09T17:51:31.584460Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2203.14263",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\de859d7a77e8f1cd8e13a9cbc0fae71dc973d0a3a1646afd904d2a7afd0a4777.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 24,
+        "llm_calls": 23,
+        "llm_cache_hits": 0,
+        "llm_tokens": 54605
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S105",
+      "timestamp": "2026-12-09T17:51:31.675636Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 1,
+        "pages": [
+          11
+        ],
+        "bibliography_page": 19,
+        "ref_number": "69"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 24,
+        "llm_calls": 23,
+        "llm_cache_hits": 0,
+        "llm_tokens": 54605
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S106",
+      "timestamp": "2026-12-09T17:51:38.897381Z",
+      "target_paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "evidence_id": "E23",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The survey describes what the target paper does (extending GAT with multi-dimensional attention), so it is background, not method use by the citing paper.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 11,
+        "concise_finding_zh": "综述指出目标论文将多维注意力扩展至图注意力网络用于对话状态跟踪，属背景描述。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 24,
+        "llm_calls": 24,
+        "llm_cache_hits": 0,
+        "llm_tokens": 56375
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S107",
+      "timestamp": "2026-12-09T17:51:38.898375Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2511.17190",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\e85ee5286daf8a6e2c45617eb621234bca8b2645ac42db8d37e7f74f15fe5ba8.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 25,
+        "llm_calls": 24,
+        "llm_cache_hits": 0,
+        "llm_tokens": 56375
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S108",
+      "timestamp": "2026-12-09T17:51:38.967239Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 2,
+        "pages": [
+          2,
+          2
+        ],
+        "bibliography_page": 8,
+        "ref_number": null
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 25,
+        "llm_calls": 24,
+        "llm_cache_hits": 0,
+        "llm_tokens": 56375
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S109",
+      "timestamp": "2026-12-09T17:51:38.967239Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          2,
+          2
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 25,
+        "llm_calls": 24,
+        "llm_cache_hits": 0,
+        "llm_tokens": 56375
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S110",
+      "timestamp": "2026-12-09T17:51:52.196050Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "evidence_id": "E24",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The citing paper lists ShadowGNN among graph-based schema linking approaches in a taxonomy, describing the target's own method category without adopting or extending it in their experiments.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 2,
+        "concise_finding_zh": "AutoLink将ShadowGNN归类为图基模式链接方法，仅作背景综述，未实际采用或扩展。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 25,
+        "llm_calls": 25,
+        "llm_cache_hits": 0,
+        "llm_tokens": 58704
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S111",
+      "timestamp": "2026-12-09T17:51:52.196050Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://www.icck.org/article/epdf/tacs/532",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\0ffd62044953d957ae37be2a56e4db996b262869d0465ed9f5e8165ba93c8874.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 26,
+        "llm_calls": 25,
+        "llm_cache_hits": 0,
+        "llm_tokens": 58704
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S112",
+      "timestamp": "2026-12-09T17:51:52.246060Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "evidence_id": null,
+      "trigger": "citation_not_found_in_this_version",
+      "action": "fetch_alternate_version",
+      "decision": "try_next_version",
+      "reason": "Target citation not located in extracted text of this PDF version",
+      "result": {
+        "candidate_url": "https://www.icck.org/article/epdf/tacs/532",
+        "page_count": 24
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 26,
+        "llm_calls": 25,
+        "llm_cache_hits": 0,
+        "llm_tokens": 58704
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S113",
+      "timestamp": "2026-12-09T17:51:52.247058Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 26,
+        "llm_calls": 25,
+        "llm_cache_hits": 0,
+        "llm_tokens": 58704
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S114",
+      "timestamp": "2026-12-09T17:51:52.247058Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://doi.org/10.62762/tacs.2025.497935",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 26,
+        "llm_calls": 25,
+        "llm_cache_hits": 0,
+        "llm_tokens": 58704
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S115",
+      "timestamp": "2026-12-09T17:51:52.247058Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://api.semanticscholar.org/graph/v1/paper/42269e5802fb97a5e36661a2d16f5b605091c9be",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 26,
+        "llm_calls": 25,
+        "llm_cache_hits": 0,
+        "llm_tokens": 58704
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S116",
+      "timestamp": "2026-12-09T17:51:52.247058Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "evidence_id": null,
+      "trigger": "citation_unresolved",
+      "action": "stop_unknown",
+      "decision": "refuse_forced_classification",
+      "reason": "offline_cache_miss",
+      "result": {},
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 26,
+        "llm_calls": 25,
+        "llm_cache_hits": 0,
+        "llm_tokens": 58704
+      },
+      "stop_reason": "Unable to locate or obtain the citation; purpose unknown, not negative",
+      "limitation": null
+    },
+    {
+      "step_id": "S117",
+      "timestamp": "2026-12-09T17:51:52.247058Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2410.06011",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2410.06011",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\e8e65dd873dae104cc177cd4bb9e02b4f1086dcbaec2fe560c78bf4f5e1680b9.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 27,
+        "llm_calls": 25,
+        "llm_cache_hits": 0,
+        "llm_tokens": 58704
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S118",
+      "timestamp": "2026-12-09T17:51:52.307321Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2410.06011",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 4,
+        "pages": [
+          2,
+          8,
+          8,
+          8
+        ],
+        "bibliography_page": 17,
+        "ref_number": "95"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 27,
+        "llm_calls": 25,
+        "llm_cache_hits": 0,
+        "llm_tokens": 58704
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S119",
+      "timestamp": "2026-12-09T17:51:52.307321Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2410.06011",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          2,
+          8,
+          8,
+          8
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 27,
+        "llm_calls": 25,
+        "llm_cache_hits": 0,
+        "llm_tokens": 58704
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S120",
+      "timestamp": "2026-12-09T17:52:09.913486Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2410.06011",
+      "evidence_id": "E25",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "Passage 2-4 explicitly describe ShadowGNN's method and give positive appraisal ('promising idea'), but the citing paper does not adopt or extend it in its own experiments, so labels are positive_appraisal and adoption_status is not_used.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "positive_appraisal"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": true,
+        "page": 8,
+        "concise_finding_zh": "综述评价ShadowGNN提出的图投影神经网络为有前景的思路，可提升模式引用与Text-to-SQL准确率。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 27,
+        "llm_calls": 26,
+        "llm_cache_hits": 0,
+        "llm_tokens": 61225
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S121",
+      "timestamp": "2026-12-09T17:52:09.915408Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1038/s42256-023-00729-y",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://www.nature.com/articles/s42256-023-00729-y.pdf",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 27,
+        "llm_calls": 26,
+        "llm_cache_hits": 0,
+        "llm_tokens": 61225
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S122",
+      "timestamp": "2026-12-09T17:52:09.915408Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1038/s42256-023-00729-y",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://pure.uva.nl/ws/files/163653413/s42256-023-00729-y.pdf",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 27,
+        "llm_calls": 26,
+        "llm_cache_hits": 0,
+        "llm_tokens": 61225
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S123",
+      "timestamp": "2026-12-09T17:52:09.915408Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1038/s42256-023-00729-y",
+      "evidence_id": null,
+      "trigger": "retrieval_failed",
+      "action": "fetch_alternate_version",
+      "decision": "try_alternate_public_version",
+      "reason": "offline_cache_miss; trying next candidate source",
+      "result": {
+        "candidate_url": "https://pure.uva.nl/ws/files/134557282/2210.03050v1.pdf",
+        "error_code": "offline_cache_miss"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 27,
+        "llm_calls": 26,
+        "llm_cache_hits": 0,
+        "llm_tokens": 61225
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S124",
+      "timestamp": "2026-12-09T17:52:09.915408Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1038/s42256-023-00729-y",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2210.03050",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\dda90bbf0e6a00ecc4bec1b8af390841743fcbd51f52eb344f20303b64c9c9bd.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 28,
+        "llm_calls": 26,
+        "llm_cache_hits": 0,
+        "llm_tokens": 61225
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S125",
+      "timestamp": "2026-12-09T17:52:10.077083Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1038/s42256-023-00729-y",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 0,
+        "pages": [],
+        "bibliography_page": 59,
+        "ref_number": null
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 28,
+        "llm_calls": 26,
+        "llm_cache_hits": 0,
+        "llm_tokens": 61225
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S126",
+      "timestamp": "2026-12-09T17:52:10.077083Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1038/s42256-023-00729-y",
+      "evidence_id": null,
+      "trigger": "bibliography_only_no_body_passage",
+      "action": "stop_unknown",
+      "decision": "keep_purpose_unknown",
+      "reason": "Bibliography entry located but no body citation context was extracted",
+      "result": {
+        "bibliography_page": 59
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 28,
+        "llm_calls": 26,
+        "llm_cache_hits": 0,
+        "llm_tokens": 61225
+      },
+      "stop_reason": "Bibliography only; body context not located",
+      "limitation": null
+    },
+    {
+      "step_id": "S127",
+      "timestamp": "2026-12-09T17:52:10.078086Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "citation_needs_body_text",
+      "action": "fetch",
+      "decision": "fetch https://arxiv.org/pdf/2208.13629",
+      "reason": "Retrieving full text for LLM citation context verification",
+      "result": {
+        "path": ".cache\\fulltext-llm\\4f6cde8df402daa45d5b00dbcaebd9aede90bb50522cee94cf4a900cae02638d.pdf",
+        "from_cache": true
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 29,
+        "llm_calls": 26,
+        "llm_cache_hits": 0,
+        "llm_tokens": 61225
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S128",
+      "timestamp": "2026-12-09T17:52:10.137989Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "fulltext_parsed",
+      "action": "locate_citation",
+      "decision": "collect_multipage_evidence",
+      "reason": "Collected target passages and bibliography entry across all PDF pages",
+      "result": {
+        "passage_count": 6,
+        "pages": [
+          7,
+          7,
+          7,
+          8,
+          8,
+          9
+        ],
+        "bibliography_page": 18,
+        "ref_number": "45"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 29,
+        "llm_calls": 26,
+        "llm_cache_hits": 0,
+        "llm_tokens": 61225
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S129",
+      "timestamp": "2026-12-09T17:52:10.137989Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": null,
+      "trigger": "multiple_citation_passages_detected",
+      "action": "expand_context",
+      "decision": "aggregate_multipage_context",
+      "reason": "Multiple pages reference the target work; aggregating cross-page evidence to avoid partial-context bias",
+      "result": {
+        "pages": [
+          7,
+          7,
+          7,
+          8,
+          8,
+          9
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 29,
+        "llm_calls": 26,
+        "llm_cache_hits": 0,
+        "llm_tokens": 61225
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S130",
+      "timestamp": "2026-12-09T17:52:22.012955Z",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "evidence_id": "E26",
+      "trigger": "multipage_passages_ready",
+      "action": "classify",
+      "decision": "llm_semantic_classification",
+      "reason": "The citing survey describes ShadowGNN's approach in background sections (structure modeling and DSL), but does not adopt it in their own experiments; hence background label and not_used status.",
+      "result": {
+        "model": "deepseek-chat",
+        "from_cache": false,
+        "relation_verified": true,
+        "labels": [
+          "background"
+        ],
+        "adoption_status": "not_used",
+        "include_in_main": false,
+        "page": 8,
+        "concise_finding_zh": "综述将ShadowGNN作为图投影方法进行背景介绍，描述其通过抽象表示提升泛化能力，未在自身实验中采用。"
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 29,
+        "llm_calls": 27,
+        "llm_cache_hits": 0,
+        "llm_tokens": 64759
+      },
+      "stop_reason": null,
+      "limitation": null
+    },
+    {
+      "step_id": "S131",
+      "timestamp": "2026-12-09T17:52:52.249800Z",
+      "target_paper_id": null,
+      "citing_id": null,
+      "evidence_id": null,
+      "trigger": "all_relations_and_followups_complete",
+      "action": "classify",
+      "decision": "synthesize_chinese_survey_report",
+      "reason": "Generated formal Chinese impact summaries strictly grounded in verified evidence records",
+      "result": {
+        "model": "deepseek-chat",
+        "sections": [
+          "LGESQL",
+          "StateNet",
+          "Schema-Guided",
+          "ShadowGNN",
+          "overall_summary"
+        ]
+      },
+      "budget": {
+        "pdf_requests": 0,
+        "pdf_cache_hits": 29,
+        "llm_calls": 28,
+        "llm_cache_hits": 0,
+        "llm_tokens": 69119
+      },
+      "stop_reason": null,
+      "limitation": null
+    }
+  ]
+}

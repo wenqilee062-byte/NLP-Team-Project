@@ -15,3 +15,7 @@ runs/
 catalogue.sqlite
 catalogue.sqlite-*
 **/人工验收/
+**/ppt_workspace/
+~$*.pptx
+~$*.docx
+~$*.xlsx

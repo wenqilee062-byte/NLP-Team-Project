@@ -1,0 +1,366 @@
+[
+  {
+    "timestamp": "2026-12-09T18:09:03.493262Z",
+    "tag": "classify_doi:10.3390/bdcc10080258",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "3e359fe72447d716",
+    "latency_seconds": 4.469,
+    "usage": {
+      "completion_tokens": 242,
+      "prompt_tokens": 1899,
+      "total_tokens": 2141
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:09:09.704274Z",
+    "tag": "classify_doi:10.1109/tkde.2025.359203",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "a8240bc38c628509",
+    "latency_seconds": 4.36,
+    "usage": {
+      "completion_tokens": 234,
+      "prompt_tokens": 1984,
+      "total_tokens": 2218
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:09:15.648105Z",
+    "tag": "followup_X01",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "a94973dc1b5365c0",
+    "latency_seconds": 3.953,
+    "usage": {
+      "completion_tokens": 214,
+      "prompt_tokens": 3105,
+      "total_tokens": 3319
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:09:24.023564Z",
+    "tag": "classify_doi:10.1145/3605098.3636065",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "ee0071f37680a042",
+    "latency_seconds": 5.984,
+    "usage": {
+      "completion_tokens": 272,
+      "prompt_tokens": 2762,
+      "total_tokens": 3034
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:09:28.701384Z",
+    "tag": "classify_arxiv:2303.13547",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "df5ba58ef5cdb000",
+    "latency_seconds": 4.297,
+    "usage": {
+      "completion_tokens": 267,
+      "prompt_tokens": 2453,
+      "total_tokens": 2720
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:09:35.083797Z",
+    "tag": "classify_arxiv:2208.13629",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "ea5bef8ea3504702",
+    "latency_seconds": 4.329,
+    "usage": {
+      "completion_tokens": 244,
+      "prompt_tokens": 2998,
+      "total_tokens": 3242
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:09:45.362216Z",
+    "tag": "classify_doi:10.18653/v1/2021.emnlp-m",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "17a28a2727d58874",
+    "latency_seconds": 8.25,
+    "usage": {
+      "completion_tokens": 223,
+      "prompt_tokens": 2869,
+      "total_tokens": 3092
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:09:48.242813Z",
+    "tag": "classify_doi:10.70267/cai.v3n6.261276",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "4c42c8061f9f45f6",
+    "latency_seconds": 2.844,
+    "usage": {
+      "completion_tokens": 216,
+      "prompt_tokens": 2486,
+      "total_tokens": 2702
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:09:55.276207Z",
+    "tag": "classify_doi:10.65091/icicset.v3i1.10",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "2ad1f07e9e9034fc",
+    "latency_seconds": 3.531,
+    "usage": {
+      "completion_tokens": 229,
+      "prompt_tokens": 2062,
+      "total_tokens": 2291
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:10:00.944560Z",
+    "tag": "classify_doi:10.1002/hpm.70106",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "8da79d6925834dc6",
+    "latency_seconds": 2.828,
+    "usage": {
+      "completion_tokens": 203,
+      "prompt_tokens": 1854,
+      "total_tokens": 2057
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:10:09.023436Z",
+    "tag": "classify_doi:10.5210/dad.2025.305",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "918b6735b69a3b4d",
+    "latency_seconds": 4.578,
+    "usage": {
+      "completion_tokens": 242,
+      "prompt_tokens": 1483,
+      "total_tokens": 1725
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:10:15.675559Z",
+    "tag": "classify_arxiv:2302.08220",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "889bacf73b36bf59",
+    "latency_seconds": 4.89,
+    "usage": {
+      "completion_tokens": 250,
+      "prompt_tokens": 1722,
+      "total_tokens": 1972
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:10:23.014105Z",
+    "tag": "classify_doi:10.1007/s10115-022-01744",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "330c88ca1f553eef",
+    "latency_seconds": 5.875,
+    "usage": {
+      "completion_tokens": 276,
+      "prompt_tokens": 1613,
+      "total_tokens": 1889
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:10:28.101162Z",
+    "tag": "classify_doi:10.18653/v1/2021.acl-lon",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "f66f679465e1adf6",
+    "latency_seconds": 4.625,
+    "usage": {
+      "completion_tokens": 274,
+      "prompt_tokens": 3187,
+      "total_tokens": 3461
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:10:33.787820Z",
+    "tag": "classify_doi:10.1162/coli_a_00391",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "d192066f3104ad5d",
+    "latency_seconds": 3.969,
+    "usage": {
+      "completion_tokens": 210,
+      "prompt_tokens": 1746,
+      "total_tokens": 1956
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:10:39.932384Z",
+    "tag": "classify_doi:10.21437/interspeech.201",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "9ad164725c4666b4",
+    "latency_seconds": 3.765,
+    "usage": {
+      "completion_tokens": 205,
+      "prompt_tokens": 2497,
+      "total_tokens": 2702
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:10:48.379172Z",
+    "tag": "classify_doi:10.1007/978-3-031-23080-",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "a50cb1b478180a8d",
+    "latency_seconds": 5.859,
+    "usage": {
+      "completion_tokens": 295,
+      "prompt_tokens": 1980,
+      "total_tokens": 2275
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:10:52.321432Z",
+    "tag": "classify_arxiv:2307.09021",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "9073b35abce21629",
+    "latency_seconds": 3.437,
+    "usage": {
+      "completion_tokens": 206,
+      "prompt_tokens": 1587,
+      "total_tokens": 1793
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:10:58.763295Z",
+    "tag": "classify_doi:10.32473/flairs.36",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "adb70b4b8080ee9b",
+    "latency_seconds": 3.546,
+    "usage": {
+      "completion_tokens": 200,
+      "prompt_tokens": 1671,
+      "total_tokens": 1871
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:11:05.486642Z",
+    "tag": "classify_doi:10.1109/ictai66417.2025.",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "0403fe3a5480cf15",
+    "latency_seconds": 3.938,
+    "usage": {
+      "completion_tokens": 308,
+      "prompt_tokens": 1621,
+      "total_tokens": 1929
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:11:36.281283Z",
+    "tag": "classify_doi:10.1109/ickg63256.2024.0",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "0476f64e27bcb64d",
+    "latency_seconds": 28.359,
+    "usage": {
+      "completion_tokens": 211,
+      "prompt_tokens": 2081,
+      "total_tokens": 2292
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:11:41.339198Z",
+    "tag": "classify_doi:10.1561/9781638281436",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "ffae9fd233c09948",
+    "latency_seconds": 4.829,
+    "usage": {
+      "completion_tokens": 365,
+      "prompt_tokens": 2923,
+      "total_tokens": 3288
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:11:46.771884Z",
+    "tag": "classify_doi:10.18653/v1/2022.acl-lon",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "7c325a8b99abebb5",
+    "latency_seconds": 3.906,
+    "usage": {
+      "completion_tokens": 234,
+      "prompt_tokens": 2835,
+      "total_tokens": 3069
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:11:52.886308Z",
+    "tag": "classify_doi:10.1109/tkde.2021.312645",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "d4ba0b0ca4ed0ba2",
+    "latency_seconds": 3.671,
+    "usage": {
+      "completion_tokens": 205,
+      "prompt_tokens": 1619,
+      "total_tokens": 1824
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:11:59.620758Z",
+    "tag": "classify_doi:10.1609/aaai.v40i40.4067",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "4b511b5d8b7143c0",
+    "latency_seconds": 4.047,
+    "usage": {
+      "completion_tokens": 203,
+      "prompt_tokens": 2128,
+      "total_tokens": 2331
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:12:07.666364Z",
+    "tag": "classify_arxiv:2410.06011",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "0194f9211f9a337c",
+    "latency_seconds": 5.735,
+    "usage": {
+      "completion_tokens": 268,
+      "prompt_tokens": 2311,
+      "total_tokens": 2579
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:12:12.479151Z",
+    "tag": "classify_arxiv:2208.13629",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "822632ce29675a68",
+    "latency_seconds": 4.187,
+    "usage": {
+      "completion_tokens": 230,
+      "prompt_tokens": 3433,
+      "total_tokens": 3663
+    }
+  },
+  {
+    "timestamp": "2026-12-09T18:12:24.866122Z",
+    "tag": "synthesize_survey_report",
+    "model": "qwen3.8-27b",
+    "from_cache": false,
+    "cache_key": "02cb674c53d35c86",
+    "latency_seconds": 10.219,
+    "usage": {
+      "completion_tokens": 839,
+      "prompt_tokens": 4171,
+      "total_tokens": 5010
+    }
+  }
+]

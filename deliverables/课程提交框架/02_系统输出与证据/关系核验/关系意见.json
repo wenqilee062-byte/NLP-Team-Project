@@ -10,7 +10,7 @@
     "pdf_url": "https://arxiv.org/pdf/2408.05109",
     "version": "arXiv 2408.05109 PDF",
     "body_translation": "综述称 G3R 使用了 LGESQL 编码器，并借助图注意力捕捉多源信息。",
-    "judgment": "这里做出使用动作的是 G3R 团队；需要 G3R 原文才能单独认定采用。",
+    "judgment": "IEEE Fellow 所在团队在综述中转述后续工作 G3R 复用了 LGESQL 编码器，属二手线索。",
     "category": "二手转述",
     "original_evidence_id": "E01",
     "original_status": "partial",
@@ -142,7 +142,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 10、20、19"
+    "suggested_evidence_locator": "二手转述见 PDF 第 10 页，文献 [73] 见第 19 页，LGESQL 书目见第 20 页"
   },
   {
     "code": "E02",
@@ -155,7 +155,7 @@
     "pdf_url": "https://arxiv.org/pdf/2402.15012",
     "version": "arXiv 2402.15012 PDF",
     "body_translation": "为了研究阿拉伯语任务中的两项挑战，作者选择 LGESQL 和 S2SQL 作基线，并分别用两种跨语言模型测试。",
-    "judgment": "Ar-Spider 实际运行了 LGESQL 作为比较基线。第 5 页说明编码器，第 6 页呈报测试；可候选纳入“实验采用”，不足以推出其优于其他方法。",
+    "judgment": "后续研究在阿拉伯语 Text-to-SQL 任务中采用 LGESQL 作为基线，并结合跨语言编码器与 CSR 方法对其进行了扩展。",
     "category": "实验采用",
     "original_evidence_id": "E02",
     "original_status": "partial",
@@ -238,10 +238,11 @@
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
     },
     "proposed_labels": [
-      "method_use"
+      "method_use",
+      "method_extension"
     ],
     "proposed_adoption_status": "used",
-    "suggested_evidence_locator": "PDF 页序 1、7、5、6"
+    "suggested_evidence_locator": "基线采用与扩展见 PDF 第 1、5 页，实验结果见第 6 页表 6，书目见第 7 页"
   },
   {
     "code": "E03",
@@ -254,7 +255,7 @@
     "pdf_url": "https://arxiv.org/pdf/2303.13547",
     "version": "arXiv 2303.13547 PDF",
     "body_translation": "由于本研究只用执行结果评测，作者没有采用仅生成 SQL 骨架的 RatSQL 和 LGESQL 作基线。",
-    "judgment": "第 5 页另称包括 LGESQL 的多项经典工作取得优异结果。评价应归于这组方法；删除原程序对本实验采用的推断。",
+    "judgment": "ACM/IEEE Fellow 所在团队在 Spider 评测中对含 LGESQL 的经典工作给出明确正面评价，但本次实验未采用该方法作为基线。",
     "category": "正向评价（集体）",
     "original_evidence_id": "E03",
     "original_status": "partial",
@@ -368,7 +369,7 @@
       "positive_appraisal"
     ],
     "proposed_adoption_status": "not_used",
-    "suggested_evidence_locator": "正向评价见 PDF 第 5 页，未采用见第 3 页"
+    "suggested_evidence_locator": "正面评价见 PDF 第 5 页，未采用见第 3 页，书目见第 6 页，作者署名见第 1 页"
   },
   {
     "code": "E04",
@@ -381,7 +382,7 @@
     "pdf_url": "https://arxiv.org/pdf/2208.13629",
     "version": "arXiv 2208.13629 PDF",
     "body_translation": "作者回顾 RATSQL、SADGA 和 LGESQL 使用图神经网络编码数据库模式与问题之间的关系。",
-    "judgment": "支持技术路线概述，无法证明综述实际运行了模型。",
+    "judgment": "综述在梳理图神经网络模式编码路线时介绍了 LGESQL，并在对比表中收录其 Spider 指标。",
     "category": "背景",
     "original_evidence_id": "E04",
     "original_status": "partial",
@@ -444,7 +445,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 1、17"
+    "suggested_evidence_locator": "背景与机制介绍见 PDF 第 1、8 页，对比表见第 7 页，书目见第 17 页"
   },
   {
     "code": "E05",
@@ -457,7 +458,7 @@
     "pdf_url": "https://aclanthology.org/2021.emnlp-main.779.pdf",
     "version": "ACL Anthology PDF",
     "body_translation": "PICARD 作者称其结果与最接近的竞争者 LGESQL + ELECTRA 相当或更高，见表 1。",
-    "judgment": "支持同任务性能比较。数据集、正面评价和提升幅度均不可直接归给 LGESQL。",
+    "judgment": "后续工作 PICARD 将 LGESQL + ELECTRA 作为同期强基线列入实验性能对照表。",
     "category": "性能比较",
     "original_evidence_id": "E05",
     "original_status": "partial",
@@ -524,7 +525,7 @@
       "baseline_comparison"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 4、6"
+    "suggested_evidence_locator": "性能比较见 PDF 第 4 页表 1，书目见第 6 页"
   },
   {
     "code": "E06",
@@ -537,7 +538,7 @@
     "pdf_url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
     "version": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
     "body_translation": "LGESQL 用行图传播和图剪枝提高编码区分能力。",
-    "judgment": "这是对目标机制的概括；第 1 页说明文章汇总公开结果。",
+    "judgment": "综述在梳理模式表示方法时介绍了 LGESQL 的行图传播与图剪枝机制。",
     "category": "方法介绍",
     "original_evidence_id": "E06",
     "original_status": "partial",
@@ -601,7 +602,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 11、15"
+    "suggested_evidence_locator": "方法介绍见 PDF 第 11 页，书目见第 15 页"
   },
   {
     "code": "E07",
@@ -614,7 +615,7 @@
     "pdf_url": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
     "version": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
     "body_translation": "作者以 LGESQL 为例，说明图模型把表、列和问题词作为节点，把实体关系作为消息。",
-    "judgment": "支持现有方法介绍。",
+    "judgment": "后续工作以 LGESQL 为例介绍了基于图神经网络的数据库模式与问题编码方法，属方法介绍。",
     "category": "方法介绍",
     "original_evidence_id": "E07",
     "original_status": "partial",
@@ -677,7 +678,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 2、14"
+    "suggested_evidence_locator": "方法介绍见 PDF 第 2 页，书目见第 14 页"
   },
   {
     "code": "E08",
@@ -690,7 +691,7 @@
     "pdf_url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
     "version": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
     "body_translation": "作者在介绍用图网络表示关系数据库时列举了 Shadow GNN 和 LGESQL。",
-    "judgment": "此处可确认预印本对 LGESQL 的举例引用，版本以本卡链接为准。",
+    "judgment": "预印本在介绍关系数据库图网络表示路径时并列提及 LGESQL，属背景引用。",
     "category": "背景",
     "original_evidence_id": "E08",
     "original_status": "partial",
@@ -755,7 +756,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 5、11"
+    "suggested_evidence_locator": "背景提及见 PDF 第 5 页，书目见第 11 页"
   },
   {
     "code": "E09",
@@ -768,7 +769,7 @@
     "pdf_url": "https://arxiv.org/pdf/2501.00953",
     "version": "arXiv 2501.00953 PDF",
     "body_translation": "维持交互过程中当前对话状态的表示称作对话状态跟踪；作者在此引用 Ren 等。",
-    "judgment": "预印本第 11/29 页；正式版对应第 12/31 页。两者合计一条关系。",
+    "judgment": "后续文献在界定对话状态跟踪任务时引用了 StateNet，属背景性提及。",
     "category": "背景",
     "original_evidence_id": "E09",
     "original_status": "partial",
@@ -833,7 +834,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 11、29"
+    "suggested_evidence_locator": "背景引用见预印本 PDF 第 11 页、书目见第 29 页（正式版第 12、31 页）"
   },
   {
     "code": "E10",
@@ -846,7 +847,7 @@
     "pdf_url": "https://arxiv.org/pdf/2106.00874",
     "version": "arXiv 2106.00874 PDF",
     "body_translation": "人们在对话上下文中寻求信息，作者在这句说明后标注了文献 77。",
-    "judgment": "参考条目 DOI 锁定 StateNet，支持背景引用，未说明算法复用。",
+    "judgment": "综述在介绍多轮对话信息检索背景时引用 StateNet，未涉及方法复用。",
     "category": "背景",
     "original_evidence_id": "E10",
     "original_status": "partial",
@@ -913,7 +914,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 19、43"
+    "suggested_evidence_locator": "背景引用见 PDF 第 19 页文献 [77]，书目见第 43 页"
   },
   {
     "code": "E11",
@@ -926,7 +927,7 @@
     "pdf_url": "https://aclanthology.org/2021.acl-long.135.pdf",
     "version": "ACL Anthology PDF",
     "body_translation": "表中将 StateNet 描述为不依赖值的数量、跨槽位共享参数并使用预训练词向量。",
-    "judgment": "技术特征被后续工作用于梳理已有方法。",
+    "judgment": "后续序列到序列对话状态跟踪研究梳理了 StateNet 的架构特征，并在 WOZ2.0 与 DSTC2 实验表中将其列为基线开展性能比较。",
     "category": "方法介绍",
     "original_evidence_id": "E11",
     "original_status": "partial",
@@ -1039,10 +1040,10 @@
       "rationale": "展示排序采用证据层级×10＋已核实且早于所查版本的荣誉加1；属于展示规则，非科学影响力估计。"
     },
     "proposed_labels": [
-      "background"
+      "baseline_comparison"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 3、11"
+    "suggested_evidence_locator": "特征梳理见 PDF 第 3 页，WOZ2.0/DSTC2 性能对比见第 6–7 页表 5，书目见第 11 页"
   },
   {
     "code": "E12",
@@ -1055,7 +1056,7 @@
     "pdf_url": "https://arxiv.org/pdf/1907.03040",
     "version": "arXiv 1907.03040 PDF",
     "body_translation": "表 2 列出 StateNet 在 DSTC2 和 WOZ 2.0 上的联合目标准确率 75.5% 和 88.9%。",
-    "judgment": "可写成结果对照。该行不足以证明本研究重新实现了 StateNet。",
+    "judgment": "后续工作 BERT-DST 在实验对比表中列出 StateNet 于 DSTC2 与 WOZ 2.0 的联合目标准确率开展性能比较。",
     "category": "性能比较",
     "original_evidence_id": "E12",
     "original_status": "partial",
@@ -1121,7 +1122,7 @@
       "baseline_comparison"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 4、5"
+    "suggested_evidence_locator": "性能比较见 PDF 第 4 页表 2，书目见第 5 页"
   },
   {
     "code": "E13",
@@ -1134,7 +1135,7 @@
     "pdf_url": "https://arxiv.org/pdf/2201.05176",
     "version": "arXiv 2201.05176 PDF",
     "body_translation": "图 6.11 是上下文问题重写模型，图注署来源为 Ren 等（2018b）。",
-    "judgment": "书目 2018b 指向 StateNet，但图与前文讲问题重写。记录书籍级引用与冲突，暂缓归因图或方法。",
+    "judgment": "专著文末书目指向 StateNet，但正文图 6.11 讨论问题重写任务，存在书籍粒度与图文冲突，暂缓归因。",
     "category": "粒度及语义冲突",
     "original_evidence_id": "E13",
     "original_status": "partial",
@@ -1228,7 +1229,7 @@
     },
     "proposed_labels": null,
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 89、145"
+    "suggested_evidence_locator": "图注冲突见 PDF 第 89 页图 6.11，书目见第 145 页"
   },
   {
     "code": "E14",
@@ -1241,7 +1242,7 @@
     "pdf_url": "https://arxiv.org/pdf/2303.16252",
     "version": "arXiv 2303.16252 PDF",
     "body_translation": "作者在列举对话系统的任务时，以 Ren 等人的论文说明对话状态跟踪。",
-    "judgment": "正文可证背景引用；A 的 DOI 标的是整期，实际查到的是 Mosharrof 等人的单篇预印本；先修正引用方 ID 再做单篇统计。",
+    "judgment": "单篇预印本在列举对话系统任务时背景引用 StateNet；上游 DOI 指向整期会议录，待修复单篇映射。",
     "category": "粒度待修／背景",
     "original_evidence_id": "E14",
     "original_status": "partial",
@@ -1306,7 +1307,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 1、8"
+    "suggested_evidence_locator": "背景引用见单篇预印本 PDF 第 1 页，书目见第 8 页"
   },
   {
     "code": "E15",
@@ -1319,7 +1320,7 @@
     "pdf_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
     "version": "IEEE 正式版",
     "body_translation": "流水线的各模块分别承担特定任务，相关句子合引文献 13 至 15。",
-    "judgment": "条目 13 作者和题名误写；卷期页与出版商参考 DOI 指向目标作。支持引用并交代歧义，无法支持复用资源。",
+    "judgment": "后续文献在介绍流水线对话架构时合并引用 Schema-Guided，属背景性提及，未构成资源复用。",
     "category": "书目有误／背景",
     "original_evidence_id": "E15",
     "original_status": "partial",
@@ -1384,7 +1385,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 2、6"
+    "suggested_evidence_locator": "背景合引见 PDF 第 2 页，书目与参考 DOI 见第 6 页"
   },
   {
     "code": "E16",
@@ -1397,7 +1398,7 @@
     "pdf_url": "https://arxiv.org/pdf/2410.22767",
     "version": "arXiv 2410.22767 PDF",
     "body_translation": "文献 48 用基于图注意力网络的模式图开发多领域对话状态跟踪器。",
-    "judgment": "第 4 页的 SGD 数据集对应 Rastogi 等。实际目标是文献 48，应把该条改为已有方法介绍。",
+    "judgment": "后续研究介绍了 Schema-Guided 基于图注意力网络的多领域对话状态跟踪方法，属方法介绍。",
     "category": "方法介绍",
     "original_evidence_id": "E16",
     "original_status": "partial",
@@ -1472,7 +1473,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 6、8、4"
+    "suggested_evidence_locator": "目标方法介绍见 PDF 第 6 页文献 [48]，书目见第 8 页"
   },
   {
     "code": "E17",
@@ -1485,7 +1486,7 @@
     "pdf_url": "https://arxiv.org/pdf/2106.06090",
     "version": "arXiv 2106.06090 PDF",
     "body_translation": "Chen 等提出图注意力匹配网络，同时学习本体模式与对话话语的表示。",
-    "judgment": "沿书目中的 2020a 回到正文。可写进方法综述，无法表明综述作者采用。",
+    "judgment": "ACM Fellow 所在团队在大型图神经网络综述中介绍了 Schema-Guided 的图注意力匹配网络机制，属方法梳理。",
     "category": "方法介绍",
     "original_evidence_id": "E17",
     "original_status": "partial",
@@ -1598,7 +1599,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 69、91"
+    "suggested_evidence_locator": "方法介绍见 PDF 第 69 页，书目见第 91 页"
   },
   {
     "code": "E18",
@@ -1611,7 +1612,7 @@
     "pdf_url": "https://aclanthology.org/2022.acl-long.10.pdf",
     "version": "ACL Anthology PDF",
     "body_translation": "后续研究将 SST 描述为融合话语和静态模式图的图模型，表中列 SST 的得分为 55.2%。",
-    "judgment": "第 5 页的 SGD-baseline 指向另一篇工作；第 6 页和书目支持目标模型被比较。",
+    "judgment": "后续研究将目标模型 SST 列入实验对比表开展性能比较，未直接复用其方法。",
     "category": "性能比较",
     "original_evidence_id": "E18",
     "original_status": "partial",
@@ -1699,7 +1700,7 @@
       "baseline_comparison"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 6、9、5、6"
+    "suggested_evidence_locator": "SST 性能比较见 PDF 第 6 页，书目见第 9 页"
   },
   {
     "code": "E19",
@@ -1712,7 +1713,7 @@
     "pdf_url": "https://arxiv.org/pdf/2511.17190",
     "version": "arXiv 2511.17190 PDF",
     "body_translation": "作者在图方法一类中并列列出 RAT-SQL、LGESQL、ShadowGNN 等。",
-    "judgment": "支持图方法分类，未证明该研究实际使用 ShadowGNN。",
+    "judgment": "文献在综述图结构模式链接方法时并列提及 ShadowGNN，属背景分类引用。",
     "category": "背景",
     "original_evidence_id": "E19",
     "original_status": "partial",
@@ -1777,7 +1778,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 2、8"
+    "suggested_evidence_locator": "技术分类提及见 PDF 第 2 页，书目见第 8 页"
   },
   {
     "code": "E20",
@@ -1790,7 +1791,7 @@
     "pdf_url": "https://arxiv.org/pdf/2208.13629",
     "version": "arXiv 2208.13629 PDF",
     "body_translation": "表中列出 ShadowGNN 的 72.3 和 66.1，以及多种其他方法的结果。",
-    "judgment": "支持综述中的性能对照，无法确认重新训练或方法复用。",
+    "judgment": "综述在性能对照表中收录 ShadowGNN 的 Spider 公开成绩开展横向比较。",
     "category": "性能比较",
     "original_evidence_id": "E20",
     "original_status": "partial",
@@ -1856,7 +1857,7 @@
       "baseline_comparison"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 7、18"
+    "suggested_evidence_locator": "性能比较见 PDF 第 7 页，书目见第 18 页"
   },
   {
     "code": "N01",
@@ -1869,7 +1870,7 @@
     "pdf_url": "https://mdpi-res.com/d_attachment/BDCC/BDCC-10-00258/article_deploy/BDCC-10-00258.pdf",
     "version": "MDPI 出版社 PDF",
     "body_translation": "SmBoP 和 LGESQL 等进展凸显了组合解析和更丰富的模式编码的重要性。",
-    "judgment": "新取得出版商 PDF。正文合引 [17,18]，书目 18 对应目标；支持背景性肯定。",
+    "judgment": "文献在引言中合引 SmBoP 与 LGESQL 以说明结构化模式编码的重要性，属背景性肯定。",
     "category": "背景",
     "original_evidence_id": null,
     "original_status": "full_text_unavailable",
@@ -1932,7 +1933,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 3、29"
+    "suggested_evidence_locator": "背景合引见 MDPI PDF 第 3 页，书目见第 29 页"
   },
   {
     "code": "N02",
@@ -1945,7 +1946,7 @@
     "pdf_url": "",
     "version": "未取得可查全文",
     "body_translation": "尚无可核对的正文，无法翻译引用句。",
-    "judgment": "Semantic Scholar 的 LGESQL 入向引用接口第 9 条收录此文章，contexts 和 intents 为空。它是数据库收录的引用边；正文与参考文献尚待独立核对，引用用途未知。SSRN 返回 403。",
+    "judgment": "仅 Semantic Scholar 入向接口收录该引用边，因缺少可读正文未能确认用途，未纳入正向统计。",
     "category": "全文待补",
     "original_evidence_id": null,
     "original_status": "full_text_unavailable",
@@ -1982,7 +1983,7 @@
     },
     "proposed_labels": null,
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": ""
+    "suggested_evidence_locator": "暂缺可读原文（见 N02数据库依据.json，SSRN 返回 403）"
   },
   {
     "code": "N03",
@@ -1995,7 +1996,7 @@
     "pdf_url": "https://ir.cwi.nl/pub/34493/34493.pdf",
     "version": "CWI 仓储 PDF",
     "body_translation": "表 3 在 StateNet 行列出英语指标 88.90，德语与意大利语栏留空。",
-    "judgment": "CWI 仓储 PDF 表格与书目 94 对应，乱码文本层需看截图。该行没有证明作者在各语言重跑。",
+    "judgment": "KNAW 成员所在团队在多语言对话实验表中列出 StateNet 的英语基准成绩开展性能对照。",
     "category": "性能比较",
     "original_evidence_id": null,
     "original_status": "full_text_unavailable",
@@ -2091,7 +2092,7 @@
       "baseline_comparison"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 16、28"
+    "suggested_evidence_locator": "性能对照见 CWI PDF 第 16 页表 3，书目见第 28 页"
   },
   {
     "code": "N04",
@@ -2104,7 +2105,7 @@
     "pdf_url": "http://arxiv.org/pdf/2302.08220",
     "version": "补查存档 PDF",
     "body_translation": "作者写明遵循 Ren 等（2018）和 Wang 等（2022b），使用 L2 范数计算与候选槽值的距离。",
-    "judgment": "支持后续工作共同归因的一项距离计算步骤；整套 StateNet 的采用和贡献份额均未确定。",
+    "judgment": "后续对话状态跟踪研究在核心距离度量环节沿用了 StateNet 与 Wang 等人的 L2 范数计算步骤。",
     "category": "步骤沿用",
     "original_evidence_id": null,
     "original_status": "citation_not_located",
@@ -2169,7 +2170,7 @@
       "method_use"
     ],
     "proposed_adoption_status": "used",
-    "suggested_evidence_locator": "PDF 页序 5、8"
+    "suggested_evidence_locator": "距离计算步骤沿用见 PDF 第 5 页，书目见第 8 页"
   },
   {
     "code": "N05",
@@ -2182,7 +2183,7 @@
     "pdf_url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
     "version": "补查存档 PDF",
     "body_translation": "作者列举若干自然语言理解任务，对话状态跟踪是其中之一，Ren 等在此被引用。",
-    "judgment": "支持任务举例。",
+    "judgment": "文献在列举自然语言理解下游任务时以 StateNet 作为对话状态跟踪示例，属背景引用。",
     "category": "背景",
     "original_evidence_id": null,
     "original_status": "citation_not_located",
@@ -2246,7 +2247,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 4、49"
+    "suggested_evidence_locator": "背景举例见 PDF 第 4 页，书目见第 49 页"
   },
   {
     "code": "N06",
@@ -2259,7 +2260,7 @@
     "pdf_url": "https://arxiv.org/pdf/2307.09021",
     "version": "补查存档 PDF",
     "body_translation": "作者举出对话管理方面的工作，其中包括 Ren 等（2018）。",
-    "judgment": "作者回顾研究领域的发展，未表示自己实现了 StateNet。",
+    "judgment": "综述在回顾神经对话管理研究进展时提及 StateNet，属背景性引用。",
     "category": "背景",
     "original_evidence_id": null,
     "original_status": "citation_not_located",
@@ -2323,7 +2324,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 1、23"
+    "suggested_evidence_locator": "背景回顾见 PDF 第 1 页，书目见第 23 页"
   },
   {
     "code": "N07",
@@ -2336,7 +2337,7 @@
     "pdf_url": "https://arxiv.org/pdf/2203.14263",
     "version": "补查存档 PDF",
     "body_translation": "文献 69 把多维注意力用于扩展图注意力网络，开展对话状态跟踪。",
-    "judgment": "综述具体介绍目标方法；从前次书目命中补到正文。",
+    "judgment": "综述介绍了 Schema-Guided 利用多维注意力扩展图注意力网络进行对话状态跟踪的方法。",
     "category": "方法介绍",
     "original_evidence_id": null,
     "original_status": "citation_not_located",
@@ -2400,7 +2401,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 11、19"
+    "suggested_evidence_locator": "方法介绍见 PDF 第 11 页文献 [69]，书目见第 19 页"
   },
   {
     "code": "N08",
@@ -2413,7 +2414,7 @@
     "pdf_url": "https://www.icck.org/article/epdf/tacs/532",
     "version": "ICCK 当前下载版",
     "body_translation": "当前版表 6 中该段列有 NatSQL+GAP、RASAT 等；早期可检索版表 6 曾列 ShadowGNN 的 72.3 和 66.1。",
-    "judgment": "当前 PDF 表格与早期索引有实质差异。留存同 DOI 两个入口，暂缓将旧表的比较归于当前 PDF。",
+    "judgment": "现行下载版表 6 与早期索引版存在实质差异且全文未复现 ShadowGNN，保留版本冲突暂缓归因。",
     "category": "版本冲突",
     "original_evidence_id": null,
     "original_status": "budget_stopped",
@@ -2463,7 +2464,7 @@
     },
     "proposed_labels": null,
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 18"
+    "suggested_evidence_locator": "版本差异见 ICCK 现行版 PDF 第 18 页表 6"
   },
   {
     "code": "N09",
@@ -2476,7 +2477,7 @@
     "pdf_url": "https://arxiv.org/pdf/2410.06011",
     "version": "补查存档 PDF",
     "body_translation": "综述称 ShadowGNN 使用图投影网络的想法很有前景，可改善模式指代和文本到 SQL 的准确性。",
-    "judgment": "可归为该综述作者对方案的明确评价；这句话没有给出作者实测提升的数值。",
+    "judgment": "后续综述明确评价 ShadowGNN 的图投影网络思路很有前景，有助于提升模式指代与查询生成准确性。",
     "category": "正面评价",
     "original_evidence_id": null,
     "original_status": "budget_stopped",
@@ -2536,7 +2537,7 @@
       "positive_appraisal"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 8、17"
+    "suggested_evidence_locator": "正面评价见 PDF 第 8 页，书目见第 17 页"
   },
   {
     "code": "N10",
@@ -2549,7 +2550,7 @@
     "pdf_url": "https://arxiv.org/pdf/2210.03050",
     "version": "补查存档 PDF",
     "body_translation": "书目列出 Chen 等（2021b）的 ShadowGNN 图投影神经网络论文。",
-    "judgment": "当前仅锁定引用条目。尚无明确正文用途，保留未知。",
+    "judgment": "目前仅在文末参考文献中锁定 ShadowGNN 条目，正文具体语境尚未定位，暂记用途未知。",
     "category": "仅书目",
     "original_evidence_id": null,
     "original_status": "budget_stopped",
@@ -2596,7 +2597,7 @@
     },
     "proposed_labels": null,
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 59"
+    "suggested_evidence_locator": "书目见 PDF 第 59 页，正文位置待查"
   },
   {
     "code": "S01",
@@ -2609,7 +2610,7 @@
     "pdf_url": "https://aclanthology.org/2024.findings-acl.324.pdf",
     "version": "ACL Anthology 正式版",
     "body_translation": "作者把 LGESQL 与一组模型并列，用于说明已有研究推进了结构表示。",
-    "judgment": "Before Generation, Align it! 来自其余 50 条候选，第 8 页正文与第 10 页书目可回查。可作额外背景案例，单列分母。",
+    "judgment": "后续工作在综述结构表示进展时将 LGESQL 与多篇代表作并列提及，属背景性引用。",
     "category": "池内追加／背景",
     "original_evidence_id": null,
     "original_status": "新增",
@@ -2667,7 +2668,7 @@
       "background"
     ],
     "proposed_adoption_status": "unknown",
-    "suggested_evidence_locator": "PDF 页序 8、10"
+    "suggested_evidence_locator": "背景引用见 PDF 第 8 页，书目见第 10 页"
   },
   {
     "code": "X01",
@@ -2680,7 +2681,7 @@
     "pdf_url": "https://aclanthology.org/2023.findings-acl.23.pdf",
     "version": "Findings ACL 2023 正式 PDF",
     "body_translation": "作者使用 LGESQL 编码器对问题和数据库模式做联合表示，并在此输入上设计图引导生成及重排序。",
-    "judgment": "原文第 4 页直接说明使用编码器，第 7 页说明 8 层编码器，第 10 页书目对应目标，第 12 页附录解释所用编码机制。可归因到编码器组件的采用与后续框架构建。G3R 对基线的整体提升不可全部归给 LGESQL。",
+    "judgment": "后续工作 G3R 直接复用 LGESQL 编码器生成问题与模式联合表示，并在此基础上构建生成—重排序框架。",
     "category": "组件采用与后续框架构建",
     "acceptance_decision": "建议纳入直接组件采用候选",
     "original_evidence_id": null,
@@ -2760,7 +2761,7 @@
       "method_use"
     ],
     "proposed_adoption_status": "used",
-    "suggested_evidence_locator": "PDF 页序 4、7、10、12",
+    "suggested_evidence_locator": "编码器采用见 PDF 第 4 页，实现配置见第 7 页，书目见第 10 页，附录见第 12 页",
     "scholar_profiles": [],
     "high_value": {
       "known_scholar_positive": "not_established",

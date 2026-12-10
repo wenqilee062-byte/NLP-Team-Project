@@ -4,14 +4,18 @@ import html
 import json
 import os
 import secrets
+import subprocess
+import sys
 import tempfile
+import threading
+import time
 import sqlite3
 from datetime import datetime, timezone
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
-from .workspace import DEFAULT_WORKSPACE, read
+from .workspace import DEFAULT_WORKSPACE, ROOT, read
 from .review_labels import LABEL_NAMES
 
 
@@ -92,6 +96,209 @@ def serve(workspace, port):
     token = secrets.token_urlsafe(32)
     frontend = Path(__file__).parent/"templates/assistant.html"
 
+    runner_lock = threading.Lock()
+    runner_state = {
+        "status": "idle",
+        "run_id": None,
+        "params": None,
+        "output_dir": None,
+        "started_at": None,
+        "finished_at": None,
+        "elapsed_seconds": 0.0,
+        "logs": [],
+        "error": None,
+        "result": None,
+    }
+
+    def _has_llm_env():
+        env_file = ROOT / ".env"
+        if os.environ.get("LLM_API_KEY"):
+            return True
+        if env_file.is_file():
+            for line in env_file.read_text(encoding="utf-8", errors="ignore").splitlines():
+                if line.strip().startswith("LLM_API_KEY=") and len(line.strip().split("=", 1)[1].strip()) > 4:
+                    return True
+        return False
+
+    def _load_run_result(out_dir: Path):
+        def _rjson(p: Path):
+            return json.loads(p.read_text(encoding="utf-8")) if p.is_file() else None
+        summary_env = _rjson(out_dir / "run_summary.json") or {}
+        evidence_env = _rjson(out_dir / "evidence.json") or {}
+        process_env = _rjson(out_dir / "process_log.json") or {}
+        followups = _rjson(out_dir / "secondary_followups.json") or []
+        survey_json = _rjson(out_dir / "llm_survey_summary.json") or {}
+        shots_idx = _rjson(out_dir / "screenshots_index.json") or {}
+        run_tag = out_dir.name
+        report_md_path = out_dir / "llm_survey_report.md"
+        report_md = report_md_path.read_text(encoding="utf-8") if report_md_path.is_file() else ""
+        # Load target titles from handoff for clean table rendering
+        handoff_dir = ROOT / "handoff" / "20261206-member-b"
+        rep_map = {}
+        citing_map = {}
+        rep_env = _rjson(handoff_dir / "representative_papers.json") or {}
+        for r in rep_env.get("data", []):
+            short = r["title"].split(":")[0].strip()
+            if "StateNet" in r["title"] or "Universal Dialogue State Tracking" in r["title"]:
+                short = "StateNet"
+            elif "Schema-Guided" in r["title"]:
+                short = "Schema-Guided"
+            elif "ShadowGNN" in r["title"]:
+                short = "ShadowGNN"
+            elif "LGESQL" in r["title"]:
+                short = "LGESQL"
+            rep_map[r["paper_id"]] = short
+        rq_env = _rjson(handoff_dir / "reading_queue.json") or {}
+        for c in rq_env.get("data") or []:
+            citing_map[(c.get("target_paper_id"), c.get("citing_id"))] = {
+                "title": c.get("title", ""),
+                "year": c.get("year"),
+                "venue": c.get("venue") or "",
+            }
+        rows = []
+        for ev in evidence_env.get("data", []):
+            tid = ev.get("paper_id") or ev.get("target_paper_id") or ""
+            cmeta = citing_map.get((tid, ev.get("citing_id")), {})
+            honors = [
+                f'{h.get("title", "")} ({h.get("year") or "?"})'
+                for h in ((ev.get("citer_identity") or {}).get("honors") or [])
+                if h.get("verified")
+            ]
+            rows.append({
+                "evidence_id": ev.get("evidence_id") or "UNLOCATED",
+                "target_name": rep_map.get(tid, tid),
+                "citing_title": cmeta.get("title") or ev.get("citing_id", ""),
+                "year": cmeta.get("year"),
+                "check_status": ev.get("check_status"),
+                "labels": ev.get("labels"),
+                "include_in_main": bool(ev.get("include_in_main")),
+                "page": (ev.get("position") or {}).get("pdf_page"),
+                "quote": ev.get("quote") or "",
+                "finding": ev.get("inclusion_reason") or ev.get("context_summary") or ev.get("unknown_reason") or "",
+                "honors": honors,
+                "source_url": ev.get("source_url") or "",
+                "screenshot_url": (
+                    f"/api/agent/screenshot/{run_tag}/{shots_idx[ev.get('evidence_id')]['filename']}"
+                    if ev.get("evidence_id") in shots_idx else ""
+                ),
+            })
+        enriched_followups = []
+        for fu in followups:
+            fu_copy = dict(fu)
+            fu_copy["target_name"] = rep_map.get(fu.get("target_paper_id", ""), fu.get("target_paper_id", "LGESQL"))
+            fcode = fu.get("code") or ""
+            fu_copy["screenshot_url"] = (
+                f"/api/agent/screenshot/{run_tag}/{shots_idx[fcode]['filename']}"
+                if fcode in shots_idx else ""
+            )
+            enriched_followups.append(fu_copy)
+        return {
+            "summary": summary_env.get("data", {}),
+            "evidence_rows": rows,
+            "followups": enriched_followups,
+            "process_steps": process_env.get("data", []),
+            "survey_sections": survey_json,
+            "report_md": report_md,
+        }
+
+    def _run_agent_worker(params: dict):
+        ts = datetime.now().strftime("%Y%m%d-%H%M%S")
+        engine = params["engine"]
+        model = params["llm_model"]
+        mode = params["mode"]
+        offline = params["offline"]
+        crop_screenshots = bool(params.get("crop_screenshots", False))
+        tag = f"gui-{ts}-{engine}-{model if engine == 'llm' else 'rules'}-{mode}".replace("/", "_")
+        out_dir = ROOT / "runs" / tag
+        cmd = [
+            sys.executable, "-m", "scholar_b", "run",
+            "--mode", mode,
+            "--engine", engine,
+            "--handoff", str(ROOT / "handoff" / "20261206-member-b"),
+            "--output", str(out_dir),
+            "--cache-dir", str(ROOT / ".cache" / "fulltext-llm"),
+            "--extra-url-map", str(ROOT / ".cache" / "extra_open_pdf_urls.json"),
+            "--secondary-cache-dir", str(ROOT / "deliverables" / "课程提交框架" / "02_系统输出与证据" / "高价值证据" / "来源"),
+        ]
+        if engine == "llm":
+            cmd += ["--llm-model", model]
+            if crop_screenshots:
+                cmd += ["--crop-screenshots"]
+            if offline:
+                cmd += ["--llm-cache-dir", str(ROOT / ".cache" / "llm"), "--offline", "--llm-offline"]
+            else:
+                cmd += ["--llm-cache-dir", str(ROOT / "runs" / f"{tag}-llmcache"), "--offline"]
+        else:
+            if offline:
+                cmd += ["--offline"]
+
+        env = os.environ.copy()
+        env["PYTHONPATH"] = str(ROOT / "src")
+        env["PYTHONUNBUFFERED"] = "1"
+        t0 = time.monotonic()
+
+        with runner_lock:
+            runner_state.update(
+                status="running",
+                run_id=tag,
+                params=params,
+                output_dir=str(out_dir.relative_to(ROOT).as_posix()),
+                started_at=datetime.now(timezone.utc).isoformat(),
+                finished_at=None,
+                elapsed_seconds=0.0,
+                logs=[
+                    f"[{ts}] 启动真实端到端智能体进程（绝不读取成员 C 人工核验表）",
+                    f"引擎={engine} | 模型={model if engine=='llm' else 'deterministic-rules'} | 范围={mode} | 模式={'离线缓存秒级重放' if offline else '联网调用致远一号 API'}",
+                    f"输出目录：{out_dir.relative_to(ROOT).as_posix()}",
+                    "正在执行：读取上游交接包 → 获取/解析 PDF → 跨页定位引文 → 自主语义推理与工具决策...",
+                ],
+                error=None,
+                result=None,
+            )
+
+        try:
+            proc = subprocess.Popen(
+                cmd,
+                cwd=str(ROOT),
+                env=env,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+            )
+            stdout, stderr = proc.communicate(timeout=600)
+            elapsed = round(time.monotonic() - t0, 2)
+            if proc.returncode != 0:
+                with runner_lock:
+                    runner_state["status"] = "failed"
+                    runner_state["elapsed_seconds"] = elapsed
+                    runner_state["finished_at"] = datetime.now(timezone.utc).isoformat()
+                    runner_state["error"] = (stderr or stdout or f"Exit code {proc.returncode}").strip()[-800:]
+                    runner_state["logs"].append(f"运行失败（退出码 {proc.returncode}）：{runner_state['error']}")
+                return
+            result_data = _load_run_result(out_dir)
+            with runner_lock:
+                runner_state["status"] = "completed"
+                runner_state["elapsed_seconds"] = elapsed
+                runner_state["finished_at"] = datetime.now(timezone.utc).isoformat()
+                runner_state["result"] = result_data
+                summ = result_data["summary"]
+                runner_state["logs"].append(
+                    f"运行完成（耗时 {elapsed}s）！共执行 {len(result_data['process_steps'])} 步，"
+                    f"定位 {sum(1 for r in result_data['evidence_rows'] if r['evidence_id'] != 'UNLOCATED')}/{len(result_data['evidence_rows'])} 条，"
+                    f"自主纳入主结论 {sum(1 for r in result_data['evidence_rows'] if r['include_in_main'])} 条，"
+                    f"二跳追查 {len(result_data['followups'])} 条，实验表扩读 {summ.get('table_scans_triggered', 0)} 次，"
+                    f"现场截图 {summ.get('screenshots_count', 0)} 张（{summ.get('screenshot_seconds', 0)}s），Token 消耗 {summ.get('total_tokens', 0)}。"
+                )
+        except Exception as exc:
+            with runner_lock:
+                runner_state["status"] = "failed"
+                runner_state["elapsed_seconds"] = round(time.monotonic() - t0, 2)
+                runner_state["finished_at"] = datetime.now(timezone.utc).isoformat()
+                runner_state["error"] = f"{type(exc).__name__}: {exc}"
+                runner_state["logs"].append(f"异常终止：{runner_state['error']}")
+
     class Handler(SimpleHTTPRequestHandler):
         def __init__(self, *args, **kwargs):
             super().__init__(*args, directory=str(workspace), **kwargs)
@@ -112,6 +319,28 @@ def serve(workspace, port):
 
         def do_GET(self):
             query = urlparse(self.path)
+            if query.path.startswith("/api/agent/screenshot/"):
+                from urllib.parse import unquote
+                parts = [p for p in unquote(query.path.removeprefix("/api/agent/screenshot/")).split("/") if p]
+                if len(parts) != 2 or not parts[1].endswith(".png"):
+                    return self.send_error(404)
+                runs_root = (ROOT / "runs").resolve()
+                target = (runs_root / parts[0] / "screenshots" / parts[1]).resolve()
+                if not target.is_relative_to(runs_root) or not target.is_file():
+                    return self.send_error(404)
+                return self.send_bytes(target.read_bytes(), "image/png")
+            if query.path == "/api/agent/status":
+                with runner_lock:
+                    snap = dict(runner_state)
+                    if snap["status"] == "running" and snap["started_at"]:
+                        try:
+                            st = datetime.fromisoformat(snap["started_at"])
+                            snap["elapsed_seconds"] = round((datetime.now(timezone.utc) - st).total_seconds(), 1)
+                        except Exception:
+                            pass
+                snap["token"] = token
+                snap["has_llm_env"] = _has_llm_env()
+                return self.send_bytes(json.dumps(snap, ensure_ascii=False).encode())
             if query.path == "/api/audit/state":
                 from .review_store import ReviewStore
                 desk = workspace.parent / "关系核验"
@@ -119,6 +348,17 @@ def serve(workspace, port):
                     return self.send_error(404)
                 return self.send_bytes(json.dumps(dict(ReviewStore(desk).state(), token=token),
                                                   ensure_ascii=False).encode())
+            if query.path.startswith("/dashboard"):
+                from urllib.parse import unquote
+                base = (workspace.parent / "可视化看板").resolve()
+                sub = query.path.removeprefix("/dashboard").lstrip("/") or "index.html"
+                target = (base / unquote(sub)).resolve()
+                if not target.is_relative_to(base) or not target.is_file() or target.suffix not in {".html", ".png", ".json", ".js", ".css"}:
+                    return self.send_error(404)
+                mime = {".png":"image/png", ".json":"application/json; charset=utf-8",
+                        ".js":"text/javascript; charset=utf-8", ".css":"text/css; charset=utf-8",
+                        ".html":"text/html; charset=utf-8"}[target.suffix]
+                return self.send_bytes(target.read_bytes(), mime)
             if query.path.startswith("/audit/"):
                 from urllib.parse import unquote
                 base = (workspace.parent / "关系核验").resolve()
@@ -138,7 +378,6 @@ def serve(workspace, port):
                 key=query.path.removeprefix("/reference/")
                 if key not in references:
                     return self.send_error(404)
-                from .workspace import ROOT
                 body=(ROOT/references[key]).read_text(encoding="utf-8")
                 return self.send_bytes(('<meta charset="utf-8"><style>pre{white-space:pre-wrap;font:16px/1.8 sans-serif;max-width:1050px;margin:40px auto;padding:20px}</style><pre>'+html.escape(body)+'</pre>').encode(),"text/html; charset=utf-8")
             if query.path == "/":
@@ -181,7 +420,7 @@ def serve(workspace, port):
             return self.send_error(404)
 
         def do_POST(self):
-            if self.path not in {"/api/review", "/api/audit/save"}:
+            if self.path not in {"/api/review", "/api/audit/save", "/api/agent/run"}:
                 return self.send_error(404)
             if self.headers.get("X-Review-Token") != token:
                 return self.send_error(403)
@@ -190,6 +429,32 @@ def serve(workspace, port):
                 if not 0 < length < (64000 if self.path == "/api/audit/save" else 20000):
                     raise ValueError()
                 data=json.loads(self.rfile.read(length))
+                if self.path == "/api/agent/run":
+                    engine = data.get("engine", "llm")
+                    llm_model = data.get("llm_model", "qwen3.8-27b")
+                    mode = data.get("mode", "pilot")
+                    offline = bool(data.get("offline", True))
+                    crop_screenshots = bool(data.get("crop_screenshots", False))
+                    if engine not in {"llm", "rules"} or mode not in {"pilot", "full"}:
+                        raise ValueError()
+                    if llm_model not in {"qwen3.8-27b", "deepseek-chat", "deepseek-reasoner"}:
+                        raise ValueError()
+                    if engine == "llm" and not offline and not _has_llm_env():
+                        return self.send_bytes(
+                            json.dumps({"started": False, "error": "未检测到本地 .env 中的 LLM_API_KEY，无法联网调用；请切换到“离线缓存秒级重放”模式。"}, ensure_ascii=False).encode(),
+                            status=400,
+                        )
+                    with runner_lock:
+                        if runner_state["status"] == "running":
+                            return self.send_bytes(
+                                json.dumps({"started": False, "error": "已有智能体任务正在运行中，请等待本轮完成。"}, ensure_ascii=False).encode(),
+                                status=409,
+                            )
+                        runner_state["status"] = "running"
+                    params = {"engine": engine, "llm_model": llm_model, "mode": mode, "offline": offline, "crop_screenshots": crop_screenshots}
+                    t = threading.Thread(target=_run_agent_worker, args=(params,), daemon=True)
+                    t.start()
+                    return self.send_bytes(json.dumps({"started": True, "params": params}, ensure_ascii=False).encode())
                 if self.path == "/api/audit/save":
                     from .review_store import ReviewStore
                     state = ReviewStore(workspace.parent / "关系核验").save(data)

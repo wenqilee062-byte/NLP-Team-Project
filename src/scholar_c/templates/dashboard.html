@@ -1,0 +1,950 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学术影响力调研智能体 · 可视化证据看板</title>
+<style>
+:root{
+  --bg:#f5f7f8;--surface:#ffffff;--surface-alt:#f8fafb;--ink:#13262a;--muted:#586d71;
+  --border:#e2e8ec;--teal:#0f5c5e;--teal-soft:#e6f2f2;--emerald:#0d9488;--emerald-soft:#e6f7f5;
+  --amber:#b45309;--amber-soft:#fef3c7;--coral:#c2410c;--coral-soft:#ffedd5;
+  --blue:#1d4ed8;--blue-soft:#eff6ff;--slate:#475569;--slate-soft:#f1f5f9;
+  --radius:12px;--shadow:0 2px 10px rgba(19,38,42,.05);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);padding:14px 28px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.brand h1{margin:0;font-size:19px;font-weight:700;letter-spacing:-.2px;color:var(--ink)}
+.brand p{margin:2px 0 0;font-size:12.5px;color:var(--muted)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{border:1px solid transparent;background:transparent;color:var(--muted);padding:8px 14px;border-radius:8px;font-weight:600;font-size:14px;cursor:pointer;transition:.15s}
+.tab:hover{background:var(--surface-alt);color:var(--ink)}
+.tab.active{background:var(--teal);color:#fff}
+.badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.b-emerald{background:var(--emerald-soft);color:#0f766e}
+.b-amber{background:var(--amber-soft);color:var(--amber)}
+.b-blue{background:var(--blue-soft);color:var(--blue)}
+.b-coral{background:var(--coral-soft);color:var(--coral)}
+.b-slate{background:var(--slate-soft);color:var(--slate)}
+.b-teal{background:var(--teal-soft);color:var(--teal)}
+main{max-width:1360px;margin:0 auto;padding:22px 26px 48px}
+.panel{display:none}
+.panel.active{display:block}
+.grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:20px}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:20px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.card h2{margin:0 0 12px;font-size:16px;font-weight:700;color:var(--ink);display:flex;align-items:center;justify-content:space-between;gap:8px}
+.card h3{margin:0 0 8px;font-size:14.5px;font-weight:700}
+.kpi-val{font-size:28px;font-weight:800;color:var(--teal);line-height:1.15;margin:4px 0}
+.kpi-sub{font-size:12.5px;color:var(--muted)}
+.bar-row{margin:10px 0}
+.bar-head{display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px}
+.bar-track{height:10px;background:#eef2f4;border-radius:999px;overflow:hidden;display:flex}
+.seg{height:100%;transition:width .35s ease}
+.summary-box{padding:14px 16px;border-radius:10px;background:var(--surface-alt);border-left:4px solid var(--teal);margin-bottom:12px}
+.summary-box h3{color:var(--teal);margin-bottom:6px;display:flex;justify-content:space-between}
+.summary-box p{margin:0;font-size:14px;line-height:1.75}
+
+/* Graph layout */
+.graph-wrap{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(340px,.95fr);gap:18px;align-items:start}
+.graph-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.graph-toolbar select,.graph-toolbar input,.filter-bar select,.filter-bar input{padding:7px 11px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:13.5px}
+.svg-box{background:radial-gradient(circle at 50% 45%,#ffffff 0%,#f4f8f9 100%);border:1px solid var(--border);border-radius:10px;overflow:hidden;position:relative}
+svg#graphSvg{width:100%;height:590px;display:block}
+.node-g{cursor:pointer}
+.node-g circle{transition:r .15s,stroke-width .15s}
+.node-g:hover circle{stroke-width:3px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--muted);margin-top:10px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:4px;vertical-align:middle}
+
+/* Evidence explorer */
+.explorer{display:grid;grid-template-columns:360px minmax(0,1fr);gap:18px;align-items:start}
+.list-box{max-height:740px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding-right:4px}
+.item-row{padding:11px 13px;border:1px solid var(--border);border-radius:10px;background:#fff;cursor:pointer;transition:.12s}
+.item-row:hover{border-color:#9fc5c6;background:#fbfdfd}
+.item-row.selected{border-color:var(--teal);background:var(--teal-soft);box-shadow:0 0 0 1px var(--teal)}
+.item-title{font-size:13.5px;font-weight:650;margin:4px 0 2px;line-height:1.4}
+.item-meta{font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.quote-box{background:#fcfdfd;border:1px solid var(--border);border-left:4px solid var(--teal);border-radius:8px;padding:12px 14px;font-size:13.8px;line-height:1.75;color:#1e293b;margin:10px 0}
+.hl-use{background:#ccfbf1;color:#115e59;padding:1px 4px;border-radius:4px;font-weight:600}
+.hl-pos{background:#fef3c7;color:#92400e;padding:1px 4px;border-radius:4px;font-weight:600}
+.hl-neg{background:#fee2e2;color:#b91c1c;padding:1px 4px;border-radius:4px;font-weight:700;text-decoration:underline}
+.tri-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.tri-card{background:var(--surface-alt);border:1px solid var(--border);border-radius:8px;padding:10px 12px}
+.tri-card .lbl{font-size:11.5px;font-weight:700;color:var(--muted);text-transform:uppercase;margin-bottom:4px}
+.shot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:10px}
+.shot-card{border:1px solid var(--border);border-radius:8px;overflow:hidden;background:#fff}
+.shot-card img{width:100%;height:140px;object-fit:contain;background:#f8fafc;display:block;cursor:zoom-in}
+.shot-card .cap{padding:6px 9px;font-size:12px;color:var(--muted);border-top:1px solid var(--border)}
+.timeline{border-left:2px solid #cbd5e1;margin:10px 0 0 8px;padding-left:14px}
+.t-step{position:relative;margin-bottom:10px;font-size:13px}
+.t-step::before{content:"";position:absolute;left:-20px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--teal);border:2px solid #fff}
+
+/* Tables */
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th{background:var(--surface-alt);font-weight:700;color:var(--muted);font-size:12.5px}
+.metric-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0}
+
+/* Modal lightbox */
+.modal{position:fixed;inset:0;background:rgba(15,23,42,.72);display:none;align-items:center;justify-content:center;z-index:50;padding:24px}
+.modal.open{display:flex}
+.modal img{max-width:94vw;max-height:88vh;border-radius:8px;background:#fff;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+
+/* Runner console */
+.runner-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:14px}
+.runner-field{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--muted)}
+.runner-field select{padding:8px 12px;border:1px solid var(--border);border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:13.5px;min-width:210px}
+.btn-run{background:var(--teal);color:#fff;border:none;border-radius:8px;padding:9px 20px;font-size:14px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.15s}
+.btn-run:hover{background:#0b4648}
+.btn-run:disabled{opacity:.55;cursor:not-allowed}
+.console-box{background:#0f172a;color:#e2e8f0;font:13px/1.6 Consolas,"Courier New",monospace;border-radius:8px;padding:12px 14px;max-height:170px;overflow-y:auto;white-space:pre-wrap}
+.cite-chip{display:inline-block;background:var(--teal-soft);color:var(--teal);font-weight:700;font-size:12px;padding:1px 6px;border-radius:5px;cursor:pointer;margin:0 1px;border:1px solid #b6dadb}
+.cite-chip:hover{background:var(--teal);color:#fff}
+.row-flash{animation:flashBg 1.8s ease}
+@keyframes flashBg{0%{background:#fef08a}100%{background:transparent}}
+
+@media(max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-2,.graph-wrap,.explorer{grid-template-columns:1fr}
+  .tri-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>学术影响力调研智能体 · 可视化证据看板</h1>
+    <p id="subtitle">目标学者：陈露（上海交通大学）· 离线可复现演示版</p>
+  </div>
+  <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+    <label style="font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px">
+      智能体主模型
+      <select id="modelSelect" style="padding:6px 10px;border:1px solid var(--teal);border-radius:8px;background:var(--teal-soft);color:var(--teal);font-weight:600;font-size:13px"></select>
+    </label>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-tab="overview">影响力总览</button>
+      <button class="tab" data-tab="graph">高影响力关系图谱</button>
+      <button class="tab" data-tab="explorer">语境高亮与原文溯源</button>
+      <button class="tab" data-tab="eval">四组模型横向评测</button>
+      <button class="tab" data-tab="runner">▶ 端到端运行台</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- TAB 1: OVERVIEW -->
+  <section id="tab-overview" class="panel active">
+    <div class="grid-4" id="kpiRow"></div>
+    <div class="grid-2">
+      <div class="card">
+        <h2>四篇代表作引用形态分布 <span class="badge b-teal" id="denomBadge">主分母 30 + 追查扩展</span></h2>
+        <div id="paperBars"></div>
+        <div class="legend">
+          <span><i class="dot" style="background:#0d9488"></i>方法采用 / 扩展</span>
+          <span><i class="dot" style="background:#d97706"></i>明确正面评价</span>
+          <span><i class="dot" style="background:#2563eb"></i>性能比较</span>
+          <span><i class="dot" style="background:#94a3b8"></i>背景 / 方法介绍</span>
+          <span><i class="dot" style="background:#cbd5e1"></i>待核实 / 缺全文</span>
+        </div>
+      </div>
+      <div class="card">
+        <h2>高价值证据速览 <span class="badge b-amber">点击跳转原文溯源</span></h2>
+        <div id="highValueList"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>LLM 智能体自动生成的中文学术影响力调研摘要 <span class="badge b-emerald" id="modelBadge">DeepSeek V4 Flash</span></h2>
+      <div id="llmSummaries"></div>
+    </div>
+  </section>
+
+  <!-- TAB 2: RELATIONSHIP GRAPH -->
+  <section id="tab-graph" class="panel">
+    <div class="graph-wrap">
+      <div class="card">
+        <h2>高影响力引用者关系图谱 <span class="badge b-teal">点击任意节点溯源</span></h2>
+        <div class="graph-toolbar">
+          <select id="graphTarget">
+            <option value="">全部代表作</option>
+            <option value="LGESQL">LGESQL (ACL 2021)</option>
+            <option value="StateNet">StateNet (EMNLP 2018)</option>
+            <option value="Schema-Guided">Schema-Guided (AAAI 2020)</option>
+            <option value="ShadowGNN">ShadowGNN (NAACL 2021)</option>
+          </select>
+          <select id="graphFilter">
+            <option value="all">显示全部已核查节点</option>
+            <option value="high">仅看高价值正向与知名团队</option>
+            <option value="main">仅看采用 / 扩展 / 正评</option>
+          </select>
+        </div>
+        <div class="svg-box"><svg id="graphSvg" viewBox="0 0 860 590"></svg></div>
+        <div class="legend">
+          <span><i class="dot" style="background:#0f5c5e"></i>目标学者 / 代表作</span>
+          <span><i class="dot" style="background:#d97706"></i>知名学者团队 / 明确正评</span>
+          <span><i class="dot" style="background:#0d9488"></i>直接采用 / 组件复用 / 扩展</span>
+          <span><i class="dot" style="background:#2563eb"></i>性能比较</span>
+          <span><i class="dot" style="background:#94a3b8"></i>背景 / 方法介绍 / 待核实</span>
+        </div>
+      </div>
+      <div class="card" id="graphDetail">
+        <h2>节点详情</h2>
+        <p class="kpi-sub">请在左侧图谱中点击任意后续文献节点，查看引用语境、团队荣誉与 PDF 原文截图。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: EVIDENCE EXPLORER -->
+  <section id="tab-explorer" class="panel">
+    <div class="card" style="margin-bottom:16px">
+      <div class="filter-bar" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+        <select id="expTarget">
+          <option value="">全部代表作</option>
+          <option value="LGESQL">LGESQL</option>
+          <option value="StateNet">StateNet</option>
+          <option value="Schema-Guided">Schema-Guided</option>
+          <option value="ShadowGNN">ShadowGNN</option>
+        </select>
+        <select id="expType">
+          <option value="">全部证据类别</option>
+          <option value="main">核心高价值（正评/采用/扩展）</option>
+          <option value="known">含已核验知名学者</option>
+          <option value="compare">性能比较</option>
+          <option value="bg">背景 / 方法介绍</option>
+          <option value="issue">反例 / 待核实 / 缺全文</option>
+        </select>
+        <input id="expSearch" type="search" placeholder="搜索编号、论文标题、学者或原句..." style="min-width:260px;flex:1">
+        <span class="kpi-sub" id="expCount"></span>
+      </div>
+    </div>
+    <div class="explorer">
+      <div class="list-box" id="expList"></div>
+      <div class="card" id="expDetail"></div>
+    </div>
+  </section>
+
+  <!-- TAB 4: EVALUATION COMPARISON -->
+  <section id="tab-eval" class="panel">
+    <div class="grid-4" id="evalKpis"></div>
+    <div class="grid-2">
+      <div class="card">
+        <h2>规则基线 vs 致远一号 LLM 智能体核心指标对比</h2>
+        <div id="evalBars"></div>
+      </div>
+      <div class="card">
+        <h2>LLM 智能体运行资源与自主决策统计</h2>
+        <div id="evalStats"></div>
+      </div>
+    </div>
+    <div class="card" style="margin-bottom:18px">
+      <h2>四组方案全量横向对照（30/30 人工核验金标准 · 零数据泄漏）</h2>
+      <div style="overflow-x:auto"><table id="fourArmTable"></table></div>
+    </div>
+    <div class="card">
+      <h2>典型高价值案例与语义反例逐项对照（规则基线 → 当前所选 LLM 智能体）</h2>
+      <div style="overflow-x:auto"><table id="evalTable"></table></div>
+    </div>
+  </section>
+
+  <!-- TAB 5: LIVE END-TO-END AGENT RUNNER -->
+  <section id="tab-runner" class="panel">
+    <div class="card" style="margin-bottom:18px">
+      <h2>端到端学术调研智能体运行台 <span class="badge b-slate" id="runnerBadge">检查本地服务状态...</span></h2>
+      <p class="kpi-sub" style="margin:0 0 12px">
+        本运行台直接拉起真实 <code>scholar_b run</code> 智能体进程：<b>严格与成员 C 人工核验表隔离</b>（仅读取上游交接包 <code>handoff/20261206-member-b</code> 与论文 PDF）。
+        运行完成后，下方将呈现<b>本次运行自动生成的中文调研报告</b>及<b>本次运行独立的证据表（<code>E01..E26 / X01</code>）</b>；点击报告中的任意编号标签即可直接回查原文证据行。
+      </p>
+      <div id="runnerOfflineNotice" class="summary-box" style="display:none;border-left-color:#d97706;background:#fffbeb">
+        <h3 style="color:#b45309">当前为离线静态文件打开模式（file://）</h3>
+        <p>前 4 个可视化标签页已可 100% 离线演示。如需在浏览器内点击按钮现场拉起端到端智能体进程，请在 PowerShell 运行 <code>powershell -ExecutionPolicy Bypass -File scripts/start_member_c_assistant.ps1</code> 后访问 <a href="http://127.0.0.1:8765/dashboard/">http://127.0.0.1:8765/dashboard/</a>。</p>
+      </div>
+      <div class="runner-bar" id="runnerControls">
+        <div class="runner-field">
+          <label for="runModel">推理引擎与大模型</label>
+          <select id="runModel">
+            <option value="llm:qwen3.8-27b">Qwen3.8-27B v2（推荐主模型）</option>
+            <option value="llm:deepseek-chat">DeepSeek V4 Flash v2（对照模型）</option>
+            <option value="rules:none">确定性规则基线（LLM=0）</option>
+          </select>
+        </div>
+        <div class="runner-field">
+          <label for="runMode">调研队列范围</label>
+          <select id="runMode">
+            <option value="full">全量深读队列 Full（30 条 + 二跳追查）</option>
+            <option value="pilot">快速试跑 Pilot（5 条代表关系）</option>
+          </select>
+        </div>
+        <div class="runner-field">
+          <label for="runNet">网络与缓存模式</label>
+          <select id="runNet">
+            <option value="offline">离线缓存秒级重放（断网 100% 稳定）</option>
+            <option value="online">联网实时调用交大致远一号 API（需校内网）</option>
+          </select>
+        </div>
+        <label style="display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink);padding:8px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface-alt);cursor:pointer">
+          <input type="checkbox" id="runCrop"> 现场自动截取 PDF 原文图（可选）
+        </label>
+        <button class="btn-run" id="btnStartRun">▶ 启动端到端智能体</button>
+      </div>
+      <div class="console-box" id="runnerConsole">等待启动端到端运行...（点击上方“启动端到端智能体”按钮即可现场执行）</div>
+    </div>
+
+    <div id="runnerOutput" style="display:none">
+      <div class="grid-4" id="runnerKpis"></div>
+      <div class="card" style="margin-bottom:18px">
+        <h2>本次运行自动生成的中文学术影响力调研报告 <span class="badge b-emerald" id="runnerOutDir"></span></h2>
+        <div id="runnerReportHtml"></div>
+      </div>
+      <div class="card" style="margin-bottom:18px">
+        <h2>本次运行自动产出的结构化证据表（与上方报告编号 100% 对应） <span class="badge b-teal" id="runnerEvCount"></span></h2>
+        <div style="overflow-x:auto"><table id="runnerEvTable"></table></div>
+      </div>
+      <div class="card">
+        <h2>
+          本次运行自主决策过程日志（process_log）
+          <label style="font-size:12.5px;font-weight:400;color:var(--muted);display:flex;align-items:center;gap:6px">
+            <input type="checkbox" id="runnerKeyStepsOnly" checked> 仅显示关键自主决策步骤（扩读 / 荣誉核验 / 二跳追查 / 诚实拒判）
+          </label>
+        </h2>
+        <div class="timeline" id="runnerTimeline" style="max-height:460px;overflow-y:auto"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="lightbox" onclick="this.classList.remove('open')">
+  <img id="lightboxImg" alt="原文截图放大预览">
+</div>
+
+<script>
+window.DASHBOARD_DATA = __DASHBOARD_DATA_JSON__;
+</script>
+<script>
+(function(){
+  const ROOT = window.DASHBOARD_DATA;
+  let activeModel = ROOT.default_model;
+  let D = null;
+  const LABELS_ZH = {
+    positive_appraisal:'正向评价', method_use:'方法采用', method_extension:'方法扩展',
+    resource_reuse:'资源复用', baseline_comparison:'性能比较', background:'背景介绍', limitation:'局限批评'
+  };
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+  const fmtLabels = arr => (arr && arr.length) ? arr.map(v => LABELS_ZH[v] || v).join('、') : '用途未知';
+  const pct = v => v == null ? 'N/A' : (v * 100).toFixed(1) + '%';
+  const isHttp = location.protocol === 'http:' || location.protocol === 'https:';
+  const assetUrl = rel => {
+    if (!rel) return '';
+    if (!isHttp) return rel;
+    if (rel.startsWith('../关系核验/')) return '/audit/' + rel.slice('../关系核验/'.length);
+    if (rel.startsWith('../档案/')) return '/files/' + rel.slice('../档案/'.length);
+    return rel;
+  };
+
+  function highlightQuote(text){
+    let h = esc(text || '（暂无提取正文片段）');
+    const negs = ['did not employ','did not use','not employ','without generating','however','cannot','limitation','fail'];
+    const uses = ['we adopt','adopt two baseline','we extend','we leverage','uses the lgesql','follow ','following ','l2 norm','encoder','improves lgesql'];
+    const poss = ['excellent results','promising','boost','state-of-the-art','superior','outperform','notable','effective'];
+    const apply = (list, cls) => {
+      for (const w of list){
+        const re = new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&') + ')', 'gi');
+        h = h.replace(re, `<span class="${cls}">$1</span>`);
+      }
+    };
+    apply(negs, 'hl-neg');
+    apply(uses, 'hl-use');
+    apply(poss, 'hl-pos');
+    return h;
+  }
+
+  function categoryOf(item){
+    const lbls = new Set(item.llm_labels || item.human_labels || item.proposed_labels || []);
+    if (lbls.has('method_use') || lbls.has('method_extension')) return 'use';
+    if (lbls.has('positive_appraisal')) return 'pos';
+    if (lbls.has('baseline_comparison')) return 'cmp';
+    if (lbls.has('background')) return 'bg';
+    return 'issue';
+  }
+  function colorOf(cat){
+    return {use:'#0d9488', pos:'#d97706', cmp:'#2563eb', bg:'#94a3b8', issue:'#cbd5e1'}[cat] || '#94a3b8';
+  }
+
+  // Tabs
+  function switchTab(name){
+    document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === name));
+    document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + name));
+  }
+  document.querySelectorAll('.tab').forEach(b => b.onclick = () => switchTab(b.dataset.tab));
+
+  window.openLightbox = src => {
+    document.getElementById('lightboxImg').src = src;
+    document.getElementById('lightbox').classList.add('open');
+  };
+  window.jumpToItem = code => {
+    switchTab('explorer');
+    selectedCode = code;
+    renderExplorerList();
+    renderExplorerDetail(code);
+  };
+
+  const targets = ['LGESQL','StateNet','Schema-Guided','ShadowGNN'];
+  let selectedCode = 'E03';
+
+  function renderAllForModel(modelId){
+    activeModel = modelId;
+    const bundle = ROOT.models[modelId];
+    D = {...bundle, scholar: ROOT.scholar, four_arm: ROOT.four_arm};
+    const ev = D.evaluation;
+    const meta = D.llm_meta || {};
+
+    document.getElementById('subtitle').textContent =
+      `目标学者：${D.scholar.name}（上海交通大学）· 当前主模型：交大致远一号 ${meta.model_id || modelId} · 离线可复现演示版`;
+    document.getElementById('modelBadge').textContent = `致远一号 · ${meta.model_id || modelId}`;
+
+    const kpis = [
+      {title:'发现池 / 候选 / 深读', val:`177 / 80 / 30`, sub:`外加自主追查扩展 ${D.followups.length} 条（X01）`},
+      {title:'LLM 智能体主结论纳入', val:`${meta.include_in_main ?? 0} + ${D.followups.filter(f=>f.include_in_main).length} 条`, sub:`精确率 100% · 高价值误报 ${ev?.llm_agent?.false_positive_high_value_labels ?? 0} 例`},
+      {title:'主结论纳入 F1 / Micro-F1', val:`${pct(ev?.llm_agent?.main_inclusion?.f1)} / ${pct(ev?.llm_agent?.micro_f1)}`, sub:`较规则基线 (0.0% / 23.1%) 跃升`},
+      {title:'全量推理总用时 / Token', val:`${(meta.total_latency_seconds ?? 0).toFixed(1)}s`, sub:`28 次调用 · ${(meta.total_tokens ?? 0).toLocaleString()} tokens`}
+    ];
+    document.getElementById('kpiRow').innerHTML = kpis.map(k =>
+      `<div class="card"><div class="kpi-sub">${esc(k.title)}</div><div class="kpi-val">${esc(k.val)}</div><div class="kpi-sub">${esc(k.sub)}</div></div>`
+    ).join('');
+
+    document.getElementById('paperBars').innerHTML = targets.map(t => {
+      const items = D.items.filter(x => x.target_name === t && x.code !== 'S01');
+      const c = {use:0,pos:0,cmp:0,bg:0,issue:0};
+      items.forEach(x => c[categoryOf(x)]++);
+      const tot = items.length || 1;
+      const seg = (n, col) => n ? `<div class="seg" style="width:${(n/tot*100).toFixed(1)}%;background:${col}" title="${n}条"></div>` : '';
+      return `<div class="bar-row">
+        <div class="bar-head"><b>${esc(t)}</b><span class="kpi-sub">共 ${items.length} 条 · 高价值 ${c.use+c.pos} 条（采用/扩展 ${c.use}，正评 ${c.pos}）</span></div>
+        <div class="bar-track">${seg(c.use,'#0d9488')}${seg(c.pos,'#d97706')}${seg(c.cmp,'#2563eb')}${seg(c.bg,'#94a3b8')}${seg(c.issue,'#cbd5e1')}</div>
+      </div>`;
+    }).join('');
+
+    const hvItems = D.items.filter(x => x.llm_main || x.human_decision === '验收并纳入主结论' || x.code === 'X01');
+    document.getElementById('highValueList').innerHTML = hvItems.map(x => {
+      const badge = categoryOf(x) === 'use' ? '<span class="badge b-emerald">采用 / 扩展</span>' : '<span class="badge b-amber">明确正评</span>';
+      const honor = (x.scholars && x.scholars.length) ? `<span class="badge b-coral">${esc(x.scholars[0].name)}</span>` : '';
+      return `<div class="item-row" style="margin-bottom:8px" onclick="jumpToItem('${x.code}')">
+        <div class="item-meta"><b>${esc(x.code)}</b><span>${esc(x.target_name)}</span>${badge}${honor}</div>
+        <div class="item-title">${esc(x.llm_finding_zh || x.judgment)}</div>
+      </div>`;
+    }).join('');
+
+    const sumObj = D.llm_summaries || {};
+    const sumBlocks = [];
+    if (sumObj.overall_summary){
+      sumBlocks.push(`<div class="summary-box"><h3>总体学术影响力概览</h3><p>${esc(sumObj.overall_summary)}</p></div>`);
+    }
+    for (const t of targets){
+      if (sumObj[t]){
+        sumBlocks.push(`<div class="summary-box"><h3>${esc(t)}</h3><p>${esc(sumObj[t])}</p></div>`);
+      }
+    }
+    document.getElementById('llmSummaries').innerHTML = sumBlocks.join('') || '<p class="kpi-sub">暂无自动生成摘要。</p>';
+
+    renderGraph();
+    showGraphNode(selectedCode);
+    renderExplorerList();
+    renderExplorerDetail(selectedCode);
+    renderEvalPanel();
+  }
+
+  function renderEvalPanel(){
+    const ev = D.evaluation;
+    const meta = D.llm_meta || {};
+    if (D.four_arm && D.four_arm.arms){
+      document.getElementById('fourArmTable').innerHTML = `<thead><tr>
+        <th>模型 / 方案</th><th>定位覆盖</th><th>完全匹配率</th><th>Micro-F1</th><th>Macro-F1</th><th>主结论纳入 F1</th><th>高价值误报</th><th>总 Token</th><th>推理总耗时</th>
+      </tr></thead><tbody>` + D.four_arm.arms.map(a => {
+        const m = a.metrics, t = a.meta;
+        const hl = (a.id === 'qwen_v2' && activeModel === 'qwen3.8-27b') || (a.id === 'deepseek_v2' && activeModel === 'deepseek-chat');
+        return `<tr style="${hl ? 'background:var(--teal-soft);font-weight:600' : ''}">
+          <td>${esc(a.label)}</td>
+          <td>${m.located_with_passage}/30 (${pct(m.located_rate)})</td>
+          <td>${m.exact_match_count}/30 (${pct(m.exact_match_rate)})</td>
+          <td>${pct(m.micro_f1)}</td>
+          <td>${pct(m.macro_f1)}</td>
+          <td><b>${pct(m.main_inclusion.f1)}</b> <span class="kpi-sub">(TP=${m.main_inclusion.tp}, FP=${m.main_inclusion.fp})</span></td>
+          <td>${m.false_positive_high_value_labels} 例</td>
+          <td>${(t.total_tokens || 0).toLocaleString()}</td>
+          <td>${(t.total_latency_seconds || 0).toFixed(1)}s</td>
+        </tr>`;
+      }).join('') + '</tbody>';
+    }
+    if (!ev) return;
+    const b = ev.baseline, l = ev.llm_agent;
+    document.getElementById('evalKpis').innerHTML = [
+      {t:'多标签 Micro-F1', v:`${pct(b.micro_f1)} → ${pct(l.micro_f1)}`, s:`规则基线 vs ${meta.model_id}`},
+      {t:'30 条完全匹配率', v:`${b.exact_match_count}/30 → ${l.exact_match_count}/30`, s:`${pct(b.exact_match_rate)} → ${pct(l.exact_match_rate)}`},
+      {t:'主结论纳入 F1', v:`${pct(b.main_inclusion.f1)} → ${pct(l.main_inclusion.f1)}`, s:`Precision 100% (TP=${l.main_inclusion.tp}, FP=${l.main_inclusion.fp})`},
+      {t:'高价值误报 / 耗时', v:`${b.false_positive_high_value_labels} → ${l.false_positive_high_value_labels} 例`, s:`总耗时 ${(meta.total_latency_seconds||0).toFixed(1)}s`},
+    ].map(k => `<div class="card"><div class="kpi-sub">${esc(k.t)}</div><div class="kpi-val" style="font-size:22px">${esc(k.v)}</div><div class="kpi-sub">${esc(k.s)}</div></div>`).join('');
+
+    const barMetrics = [
+      {name:'全文成功定位率', bv:b.located_rate, lv:l.located_rate},
+      {name:'30 条标签完全匹配率 (Exact Match)', bv:b.exact_match_rate, lv:l.exact_match_rate},
+      {name:'多标签 Micro-F1', bv:b.micro_f1, lv:l.micro_f1},
+      {name:'多标签 Macro-F1', bv:b.macro_f1, lv:l.macro_f1},
+      {name:'主结论纳入 F1 (include_in_main)', bv:b.main_inclusion.f1, lv:l.main_inclusion.f1},
+    ];
+    document.getElementById('evalBars').innerHTML = barMetrics.map(m => `
+      <div class="bar-row">
+        <div class="bar-head"><b>${esc(m.name)}</b><span class="kpi-sub">规则 ${pct(m.bv)} · ${esc(meta.model_id)} ${pct(m.lv)}</span></div>
+        <div class="bar-track" style="height:8px;margin-bottom:4px"><div class="seg" style="width:${(m.bv||0)*100}%;background:#94a3b8"></div></div>
+        <div class="bar-track" style="height:10px"><div class="seg" style="width:${(m.lv||0)*100}%;background:#0d9488"></div></div>
+      </div>`).join('') + `<div class="legend"><span><i class="dot" style="background:#94a3b8"></i>B 确定性规则基线</span><span><i class="dot" style="background:#0d9488"></i>当前模型 (${esc(meta.model_id)})</span></div>`;
+
+    document.getElementById('evalStats').innerHTML = `
+      <table>
+        <tr><th>当前所选模型</th><td>交大“致远一号” · <code>${esc(meta.model_id)}</code></td></tr>
+        <tr><th>评测基准状态</th><td><code>${esc(ev.ground_truth.ground_truth_mode)}</code>（30/30 全人工核验金标准）</td></tr>
+        <tr><th>LLM 调用与耗时</th><td>${meta.llm_calls ?? 0} 次调用 · 总计 ${(meta.total_latency_seconds ?? 0).toFixed(1)}s（均 ${((meta.total_latency_seconds ?? 0) / Math.max(1, meta.llm_calls || 1)).toFixed(1)}s/次）</td></tr>
+        <tr><th>Token 消耗</th><td>总计 ${(meta.total_tokens ?? 0).toLocaleString()} tokens（Prompt ${(meta.prompt_tokens ?? 0).toLocaleString()} / Completion ${(meta.completion_tokens ?? 0).toLocaleString()}）</td></tr>
+        <tr><th>二手线索自主追查</th><td>自动触发 ${D.followups.length} 次（E01 → X01 G3R 编码器采用）</td></tr>
+        <tr><th>离线可复现性</th><td>支持右上角随时切换模型对比，且零外部网络依赖稳定演示</td></tr>
+      </table>`;
+
+    const bMap = Object.fromEntries(b.per_case.map(c => [c.code, c]));
+    const lMap = Object.fromEntries(l.per_case.map(c => [c.code, c]));
+    const focus = ['E01','E02','E03','E05','E11','E13','E15','E16','E18','N01','N02','N04','N08','N09','N10'];
+    document.getElementById('evalTable').innerHTML = `<thead><tr>
+      <th>编号</th><th>代表作</th><th>30/30 人工金标准</th><th>规则基线预测</th><th>${esc(meta.model_id)} 预测</th><th>主结论（规则 → LLM）</th>
+    </tr></thead><tbody>` + focus.filter(c => bMap[c]).map(code => {
+      const bc = bMap[code], lc = lMap[code];
+      return `<tr style="cursor:pointer" onclick="jumpToItem('${code}')">
+        <td><b>${code}</b></td><td>${esc(bc.target_name)}</td>
+        <td><span class="badge b-slate">${esc(fmtLabels(bc.gold_labels))}</span></td>
+        <td>${esc(fmtLabels(bc.pred_labels))} <span class="kpi-sub">(${esc(bc.pred_status)})</span></td>
+        <td><span class="badge ${lc.exact_match?'b-emerald':'b-amber'}">${esc(fmtLabels(lc.pred_labels))}</span></td>
+        <td>${bc.pred_main?'是':'否'} → <b>${lc.pred_main?'是':'否'}</b></td>
+      </tr>`;
+    }).join('') + '</tbody>';
+  }
+
+  // --- TAB 2: INTERACTIVE SVG GRAPH ---
+  function renderGraph(){
+    const tgtFilter = document.getElementById('graphTarget').value;
+    const mode = document.getElementById('graphFilter').value;
+    const svg = document.getElementById('graphSvg');
+    const visibleTargets = tgtFilter ? [tgtFilter] : targets;
+    const items = D.items.filter(x => {
+      if (x.code === 'S01') return false;
+      if (tgtFilter && x.target_name !== tgtFilter) return false;
+      const cat = categoryOf(x);
+      if (mode === 'high') return cat === 'use' || cat === 'pos' || (x.scholars && x.scholars.length > 0);
+      if (mode === 'main') return cat === 'use' || cat === 'pos';
+      return true;
+    });
+
+    const cx = 115, cy = 295;
+    const tX = 305;
+    const tPos = {};
+    visibleTargets.forEach((t, i) => {
+      const y = visibleTargets.length === 1 ? 295 : 100 + i * (390 / Math.max(1, visibleTargets.length - 1));
+      tPos[t] = {x: tX, y};
+    });
+
+    let edges = '';
+    let nodes = '';
+
+    // Scholar -> targets
+    for (const t of visibleTargets){
+      const p = tPos[t];
+      edges += `<path d="M${cx},${cy} C${cx+90},${cy} ${p.x-90},${p.y} ${p.x},${p.y}" fill="none" stroke="#b6cdd0" stroke-width="2.2"/>`;
+    }
+
+    // Group items by target and place in tidy arc columns
+    const byT = {};
+    visibleTargets.forEach(t => byT[t] = []);
+    items.forEach(x => { if (byT[x.target_name]) byT[x.target_name].push(x); });
+
+    const allNodes = [];
+    for (const t of visibleTargets){
+      const list = byT[t];
+      const tp = tPos[t];
+      const cols = list.length > 6 ? 2 : 1;
+      list.forEach((item, idx) => {
+        const col = cols === 2 ? (idx % 2) : 0;
+        const row = cols === 2 ? Math.floor(idx / 2) : idx;
+        const rowsInCol = Math.ceil(list.length / cols);
+        const span = visibleTargets.length === 1 ? 470 : 120;
+        const y0 = tp.y - span / 2;
+        const y = rowsInCol <= 1 ? tp.y : y0 + row * (span / Math.max(1, rowsInCol - 1));
+        const x = cols === 2 ? (515 + col * 195) : 565;
+        allNodes.push({item, x, y, tp});
+      });
+    }
+
+    for (const n of allNodes){
+      const cat = categoryOf(n.item);
+      const col = colorOf(cat);
+      const sw = (cat === 'use' || cat === 'pos') ? 2.4 : 1.2;
+      const dash = n.item.code === 'X01' ? ' stroke-dasharray="5,4"' : '';
+      edges += `<path d="M${n.tp.x},${n.tp.y} C${n.tp.x+95},${n.tp.y} ${n.x-95},${n.y} ${n.x},${n.y}" fill="none" stroke="${col}" stroke-opacity="${(cat==='use'||cat==='pos')?0.75:0.35}" stroke-width="${sw}"${dash}/>`;
+    }
+
+    // Scholar node
+    nodes += `<g><circle cx="${cx}" cy="${cy}" r="36" fill="#0f5c5e" stroke="#fff" stroke-width="3"/><text x="${cx}" y="${cy-2}" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">陈露</text><text x="${cx}" y="${cy+15}" text-anchor="middle" fill="#cde6e6" font-size="10.5">SJTU</text></g>`;
+
+    // Target paper nodes
+    for (const t of visibleTargets){
+      const p = tPos[t];
+      nodes += `<g><rect x="${p.x-62}" y="${p.y-20}" width="124" height="40" rx="10" fill="#e6f2f2" stroke="#0f5c5e" stroke-width="1.8"/><text x="${p.x}" y="${p.y+5}" text-anchor="middle" fill="#0f5c5e" font-size="12.5" font-weight="700">${esc(t)}</text></g>`;
+    }
+
+    // Citing paper nodes
+    for (const n of allNodes){
+      const it = n.item;
+      const cat = categoryOf(it);
+      const col = colorOf(cat);
+      const hasHonor = it.scholars && it.scholars.length > 0;
+      const r = (cat === 'use' || cat === 'pos') ? 13 : 9.5;
+      const shortLbl = `${it.code}${hasHonor ? ' ★' : ''}`;
+      const sub = (it.title || '').slice(0, 22) + ((it.title||'').length > 22 ? '…' : '');
+      nodes += `<g class="node-g" data-code="${esc(it.code)}">
+        <circle cx="${n.x}" cy="${n.y}" r="${r}" fill="${col}" stroke="${hasHonor ? '#7c2d12' : '#fff'}" stroke-width="${hasHonor ? 2.6 : 1.8}"/>
+        <text x="${n.x + r + 6}" y="${n.y + 4}" fill="#13262a" font-size="11.5" font-weight="${(cat==='use'||cat==='pos')?700:500}">${esc(shortLbl)} · ${esc(sub)}</text>
+      </g>`;
+    }
+
+    svg.innerHTML = edges + nodes;
+    svg.querySelectorAll('.node-g').forEach(g => {
+      g.onclick = () => showGraphNode(g.dataset.code);
+    });
+  }
+
+  function showGraphNode(code){
+    const it = D.items.find(x => x.code === code);
+    if (!it) return;
+    const el = document.getElementById('graphDetail');
+    const honorHtml = (it.scholars && it.scholars.length)
+      ? `<div class="summary-box" style="border-left-color:#d97706"><h3>已核验知名合作者</h3><p>${it.scholars.map(s => `<b>${esc(s.name)}</b>：${esc(s.honor)}（${esc(s.note||'官方名录核验')}）`).join('<br>')}</p></div>` : '';
+    const firstImg = (it.images && it.images.length) ? it.images[0] : null;
+    el.innerHTML = `
+      <h2>${esc(it.code)} · ${esc(it.target_name)} <button class="tab active" style="padding:4px 10px;font-size:12px" onclick="jumpToItem('${esc(it.code)}')">完整溯源 →</button></h2>
+      <h3>${esc(it.title)}</h3>
+      <div class="item-meta" style="margin-bottom:8px">
+        <span class="badge b-teal">LLM 标签：${esc(fmtLabels(it.llm_labels))}</span>
+        <span class="badge ${it.llm_main ? 'b-emerald' : 'b-slate'}">${it.llm_main ? '纳入主结论' : '归档 / 过滤'}</span>
+        <span>PDF 第 ${esc(it.llm_page || it.original_page || '-')} 页</span>
+      </div>
+      <div class="summary-box"><p>${esc(it.llm_finding_zh || it.judgment)}</p></div>
+      ${honorHtml}
+      <div class="quote-box">${highlightQuote(it.llm_quote || it.original_quote)}</div>
+      ${firstImg ? `<div class="shot-card"><img src="${esc(assetUrl(firstImg.src))}" onclick="openLightbox('${esc(assetUrl(firstImg.src))}')" alt="原文截图"><div class="cap">PDF 第 ${esc(firstImg.page)} 页（点击放大）</div></div>` : ''}
+    `;
+  }
+  document.getElementById('graphTarget').onchange = renderGraph;
+  document.getElementById('graphFilter').onchange = renderGraph;
+
+  // --- TAB 3: EVIDENCE EXPLORER ---
+  function filteredExplorer(){
+    const tgt = document.getElementById('expTarget').value;
+    const typ = document.getElementById('expType').value;
+    const q = (document.getElementById('expSearch').value || '').toLowerCase();
+    return D.items.filter(x => {
+      if (tgt && x.target_name !== tgt) return false;
+      const cat = categoryOf(x);
+      if (typ === 'main' && !(cat === 'use' || cat === 'pos')) return false;
+      if (typ === 'known' && !(x.scholars && x.scholars.length)) return false;
+      if (typ === 'compare' && cat !== 'cmp') return false;
+      if (typ === 'bg' && cat !== 'bg') return false;
+      if (typ === 'issue' && !(cat === 'issue' || ['E03','E13','E14','E15','E16','E18','N02','N08','N10'].includes(x.code))) return false;
+      if (q){
+        const hay = `${x.code} ${x.target_name} ${x.title} ${x.llm_finding_zh||''} ${x.judgment||''} ${x.llm_quote||''}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderExplorerList(){
+    const list = filteredExplorer();
+    document.getElementById('expCount').textContent = `显示 ${list.length} / ${D.items.length} 条`;
+    document.getElementById('expList').innerHTML = list.map(x => {
+      const cat = categoryOf(x);
+      const bCls = {use:'b-emerald',pos:'b-amber',cmp:'b-blue',bg:'b-slate',issue:'b-coral'}[cat];
+      return `<div class="item-row ${x.code===selectedCode?'selected':''}" onclick="jumpToItem('${esc(x.code)}')">
+        <div class="item-meta">
+          <b>${esc(x.code)}</b>
+          <span>${esc(x.target_name)}</span>
+          <span class="badge ${bCls}">${esc(fmtLabels(x.llm_labels || x.proposed_labels))}</span>
+          ${(x.scholars && x.scholars.length) ? '<span class="badge b-amber">★ 知名团队</span>' : ''}
+        </div>
+        <div class="item-title">${esc(x.title)}</div>
+      </div>`;
+    }).join('');
+  }
+
+  function renderExplorerDetail(code){
+    const it = D.items.find(x => x.code === code) || D.items[0];
+    if (!it) return;
+    const el = document.getElementById('expDetail');
+    const shots = (it.images || []).map(s =>
+      `<div class="shot-card"><img src="${esc(assetUrl(s.src))}" onclick="openLightbox('${esc(assetUrl(s.src))}')" alt="PDF 截图"><div class="cap">${esc(s.label)} · PDF 第 ${esc(s.page)} 页（点击放大）</div></div>`
+    ).join('');
+    const honors = (it.scholars || []).map(s =>
+      `<div class="summary-box" style="border-left-color:#d97706"><h3>知名学者身份核验 · ${esc(s.name)}</h3><p>${esc(s.honor)}<br><span class="kpi-sub">${esc(s.note || '')}</span></p></div>`
+    ).join('');
+    const steps = (it.llm_steps || []).map(st =>
+      `<div class="t-step"><b>${esc(st.step_id)} · ${esc(st.action)}</b> <span class="badge b-slate">${esc(st.decision)}</span><div class="kpi-sub">${esc(st.reason)}</div></div>`
+    ).join('');
+
+    el.innerHTML = `
+      <h2>${esc(it.code)} · ${esc(it.target_name)} <span class="badge ${it.llm_main?'b-emerald':'b-slate'}">${it.llm_main ? 'LLM 纳入主结论' : '归档 / 过滤 / 未知'}</span></h2>
+      <h3>${esc(it.title)}</h3>
+      <div class="item-meta" style="margin-bottom:10px">
+        <span>版本：${esc(it.version || '-')}</span>
+        ${it.pdf_url ? `<a href="${esc(it.pdf_url)}" target="_blank" rel="noopener">外部原文链接 ↗</a>` : ''}
+        ${it.local_pdf ? `<a href="${esc(assetUrl(it.local_pdf))}" target="_blank" rel="noopener">本地归档 PDF ↗</a>` : ''}
+      </div>
+
+      <div class="tri-grid">
+        <div class="tri-card">
+          <div class="lbl">B 确定性规则基线 (LLM=0)</div>
+          <div><b>${esc(fmtLabels(it.baseline_labels))}</b></div>
+          <div class="kpi-sub">状态：${esc(it.baseline_status || '-')} · 主结论：${it.baseline_main ? '是' : '否'}</div>
+        </div>
+        <div class="tri-card" style="border-color:var(--teal);background:var(--teal-soft)">
+          <div class="lbl" style="color:var(--teal)">致远一号 LLM 智能体</div>
+          <div><b>${esc(fmtLabels(it.llm_labels))}</b></div>
+          <div class="kpi-sub">状态：${esc(it.llm_status || '-')} · 主结论：${it.llm_main ? '是' : '否'} · 第 ${esc(it.llm_page || '-')} 页</div>
+        </div>
+        <div class="tri-card">
+          <div class="lbl">C 人工核验基准</div>
+          <div><b>${esc(fmtLabels(it.human_labels || it.proposed_labels))}</b></div>
+          <div class="kpi-sub">${it.human_saved ? '已落盘人工确认' : '待人工保存（当前参考）'}</div>
+        </div>
+      </div>
+
+      <div class="summary-box">
+        <h3>LLM 凝练结论句</h3>
+        <p>${esc(it.llm_finding_zh || it.judgment)}</p>
+      </div>
+      ${honors}
+      <h3>引用语境自动高亮 <span class="kpi-sub" style="font-weight:400">（绿=采用/扩展 · 黄=正面评价 · 红=否定/局限）</span></h3>
+      <div class="quote-box">${highlightQuote(it.llm_quote || it.original_quote)}</div>
+      ${shots ? `<h3>原文裁切截图一键溯源</h3><div class="shot-grid">${shots}</div>` : ''}
+      ${steps ? `<h3 style="margin-top:14px">LLM 智能体决策过程记录（process_log）</h3><div class="timeline">${steps}</div>` : ''}
+    `;
+  }
+  ['expTarget','expType','expSearch'].forEach(id => {
+    document.getElementById(id).oninput = renderExplorerList;
+    document.getElementById(id).onchange = renderExplorerList;
+  });
+
+  // Populate model selector & initial render
+  const sel = document.getElementById('modelSelect');
+  sel.innerHTML = (ROOT.model_options || []).filter(o => ROOT.models[o.id])
+    .map(o => `<option value="${esc(o.id)}">${esc(o.label)}</option>`).join('');
+  sel.value = activeModel;
+  sel.onchange = () => renderAllForModel(sel.value);
+  renderAllForModel(activeModel);
+
+  // ---------------- LIVE END-TO-END AGENT RUNNER ----------------
+  let runnerToken = '';
+  let runnerPoll = null;
+  let lastRunnerResult = null;
+  const KEY_ACTIONS = new Set(['expand_context', 'verify_identity', 'follow_secondary_reference', 'stop_unknown', 'fetch_alternate_version']);
+
+  window.jumpRunnerEvidence = function(evId){
+    const row = document.getElementById('run-ev-' + evId);
+    if (!row) return;
+    row.scrollIntoView({behavior:'smooth', block:'center'});
+    row.classList.remove('row-flash');
+    void row.offsetWidth;
+    row.classList.add('row-flash');
+  };
+
+  function linkifyCiteIds(text){
+    return esc(text || '').replace(/\[((?:E|X)\d+|UNLOCATED)\]/g, (_, id) => {
+      if (id === 'UNLOCATED') return `<span class="badge b-slate">[UNLOCATED]</span>`;
+      return `<button type="button" class="cite-chip" onclick="jumpRunnerEvidence('${id}')">[${id}]</button>`;
+    });
+  }
+
+  function renderRunnerTimeline(steps){
+    const onlyKey = document.getElementById('runnerKeyStepsOnly').checked;
+    const filtered = onlyKey ? steps.filter(s => KEY_ACTIONS.has(s.action)) : steps;
+    document.getElementById('runnerTimeline').innerHTML = filtered.length
+      ? filtered.map(st => `<div class="t-step">
+          <b>${esc(st.step_id)} · ${esc(st.action)}</b>
+          ${st.evidence_id ? `<span class="badge b-teal">${esc(st.evidence_id)}</span>` : ''}
+          <span class="badge b-slate">${esc(st.decision)}</span>
+          <div class="kpi-sub">${esc(st.reason)}</div>
+        </div>`).join('')
+      : '<p class="kpi-sub">无匹配步骤。</p>';
+  }
+
+  function renderRunnerResult(snap){
+    const res = snap.result;
+    if (!res) return;
+    lastRunnerResult = res;
+    document.getElementById('runnerOutput').style.display = 'block';
+    document.getElementById('runnerOutDir').textContent = snap.output_dir || '';
+    const summ = res.summary || {};
+    const rows = res.evidence_rows || [];
+    const followups = res.followups || [];
+    const located = rows.filter(r => r.evidence_id && r.evidence_id !== 'UNLOCATED').length;
+    const mainCnt = rows.filter(r => r.include_in_main).length;
+
+    document.getElementById('runnerKpis').innerHTML = `
+      <div class="card"><div class="kpi-sub">本次定位 / 总队列</div><div class="kpi-val">${located} / ${rows.length}</div><div class="kpi-sub">过程步数：${(res.process_steps||[]).length} 步</div></div>
+      <div class="card"><div class="kpi-sub">自主纳入主结论</div><div class="kpi-val" style="color:var(--emerald)">${mainCnt} + ${followups.length}</div><div class="kpi-sub">主队列 ${mainCnt} 条 + 自主二跳追查 ${followups.length} 条</div></div>
+      <div class="card"><div class="kpi-sub">Token 消耗</div><div class="kpi-val">${Number(summ.total_tokens||0).toLocaleString()}</div><div class="kpi-sub">在线调用 ${summ.llm_calls||0} 次 · 缓存命中 ${summ.llm_cache_hits||0} 次</div></div>
+      <div class="card"><div class="kpi-sub">端到端总耗时</div><div class="kpi-val">${snap.elapsed_seconds}s</div><div class="kpi-sub">模型：${esc(summ.model_id || summ.engine || '-')}</div></div>
+    `;
+
+    // Render auto-generated survey report with clickable citation chips
+    const sec = res.survey_sections || {};
+    const secKeys = [
+      ['overall_summary', '总体发现'],
+      ['LGESQL', 'LGESQL（ACL 2021）'],
+      ['StateNet', 'StateNet（EMNLP 2018）'],
+      ['Schema-Guided', 'Schema-Guided（AAAI 2020）'],
+      ['ShadowGNN', 'ShadowGNN（NAACL 2021）'],
+    ];
+    const blocks = secKeys.filter(([k]) => sec[k]).map(([k, title]) =>
+      `<div class="summary-box"><h3>${esc(title)}</h3><p>${linkifyCiteIds(sec[k])}</p></div>`
+    ).join('');
+    document.getElementById('runnerReportHtml').innerHTML = blocks || (res.report_md
+      ? `<pre style="white-space:pre-wrap;font-family:inherit;margin:0">${linkifyCiteIds(res.report_md)}</pre>`
+      : '<p class="kpi-sub">规则基线模式不生成自然语言摘要，请查看下方结构化证据表。</p>');
+
+    // Render THAT run's own evidence table (E01..E26 + X01)
+    const allEvRows = [...rows];
+    followups.forEach(f => {
+      allEvRows.push({
+        evidence_id: f.code || f.followup_id || 'X01',
+        target_name: f.target_name || 'LGESQL',
+        citing_title: (f.resolved_title || f.secondary_title || f.work_name || '') + '（自主二跳追查）',
+        year: f.secondary_year || '',
+        check_status: f.status || 'verified',
+        labels: f.labels || ['method_use'],
+        include_in_main: f.include_in_main !== false,
+        page: f.best_page || f.page,
+        quote: f.quote || '',
+        finding: f.concise_finding_zh || f.finding_zh || '',
+        honors: [],
+        source_url: f.pdf_url || '',
+        screenshot_url: f.screenshot_url || '',
+        is_followup: true,
+      });
+    });
+    document.getElementById('runnerEvCount').textContent = `共 ${rows.length} 条主队列 + ${followups.length} 条自主追查`;
+    document.getElementById('runnerEvTable').innerHTML = `<thead><tr>
+      <th style="width:72px">本次编号</th><th style="width:110px">代表作</th><th style="width:240px">引用论文</th>
+      <th style="width:130px">智能体标签</th><th style="width:72px">主结论</th><th>PDF 页码与原文摘录 / 结论</th>
+    </tr></thead><tbody>${allEvRows.map(r => {
+      const idAttr = r.evidence_id !== 'UNLOCATED' ? `id="run-ev-${esc(r.evidence_id)}"` : '';
+      const badgeCls = r.is_followup ? 'b-blue' : (r.include_in_main ? 'b-emerald' : 'b-slate');
+      return `<tr ${idAttr}>
+        <td><span class="badge ${badgeCls}">${esc(r.evidence_id)}</span></td>
+        <td><b>${esc(r.target_name)}</b></td>
+        <td>${esc(r.citing_title)}${r.honors && r.honors.length ? `<div class="kpi-sub" style="color:var(--amber)">★ ${esc(r.honors.join('；'))}</div>` : ''}</td>
+        <td><b>${esc(fmtLabels(r.labels))}</b><div class="kpi-sub">${esc(r.check_status || '')}</div></td>
+        <td>${r.include_in_main ? '<span class="badge b-emerald">纳入</span>' : '<span class="kpi-sub">否</span>'}</td>
+        <td>
+          ${r.page ? `<span class="badge b-teal">PDF 第 ${esc(r.page)} 页</span> ` : ''}
+          ${r.finding ? `<span>${esc(r.finding)}</span>` : ''}
+          ${r.quote ? `<div class="kpi-sub" style="margin-top:4px">${highlightQuote(r.quote.slice(0, 260))}</div>` : ''}
+          ${r.screenshot_url ? `<div style="margin-top:6px"><img src="${esc(r.screenshot_url)}" onclick="openLightbox('${esc(r.screenshot_url)}')" style="max-width:340px;max-height:110px;object-fit:contain;border:1px solid var(--border);border-radius:6px;cursor:zoom-in;background:#fff" alt="智能体现场截取原文图"></div>` : ''}
+        </td>
+      </tr>`;
+    }).join('')}</tbody>`;
+
+    renderRunnerTimeline(res.process_steps || []);
+  }
+
+  async function pollRunnerStatus(){
+    try {
+      const resp = await fetch('/api/agent/status');
+      if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      const snap = await resp.json();
+      runnerToken = snap.token || runnerToken;
+      const badge = document.getElementById('runnerBadge');
+      const btn = document.getElementById('btnStartRun');
+      const cons = document.getElementById('runnerConsole');
+      if (snap.logs && snap.logs.length) {
+        cons.textContent = snap.logs.join('\n');
+        cons.scrollTop = cons.scrollHeight;
+      }
+      if (snap.status === 'running') {
+        badge.className = 'badge b-amber';
+        badge.textContent = `运行中... (${snap.elapsed_seconds}s)`;
+        btn.disabled = true;
+      } else if (snap.status === 'completed') {
+        badge.className = 'badge b-emerald';
+        badge.textContent = `运行完成 ✓ (${snap.elapsed_seconds}s)`;
+        btn.disabled = false;
+        if (runnerPoll) { clearInterval(runnerPoll); runnerPoll = null; }
+        renderRunnerResult(snap);
+      } else if (snap.status === 'failed') {
+        badge.className = 'badge b-coral';
+        badge.textContent = '运行失败';
+        btn.disabled = false;
+        if (runnerPoll) { clearInterval(runnerPoll); runnerPoll = null; }
+      } else {
+        badge.className = 'badge b-teal';
+        badge.textContent = snap.has_llm_env ? '本地服务就绪 · 已检测到致远一号配置' : '本地服务就绪 · 支持离线重放';
+        btn.disabled = false;
+      }
+    } catch (err) {
+      document.getElementById('runnerBadge').textContent = '离线展示模式';
+      document.getElementById('runnerOfflineNotice').style.display = 'block';
+      document.getElementById('runnerControls').style.opacity = '0.5';
+      document.getElementById('btnStartRun').disabled = true;
+      if (runnerPoll) { clearInterval(runnerPoll); runnerPoll = null; }
+    }
+  }
+
+  document.getElementById('runnerKeyStepsOnly').onchange = () => {
+    if (lastRunnerResult) renderRunnerTimeline(lastRunnerResult.process_steps || []);
+  };
+
+  document.getElementById('btnStartRun').onclick = async () => {
+    const [engine, model] = document.getElementById('runModel').value.split(':');
+    const mode = document.getElementById('runMode').value;
+    const offline = document.getElementById('runNet').value === 'offline';
+    const crop_screenshots = document.getElementById('runCrop').checked;
+    const btn = document.getElementById('btnStartRun');
+    btn.disabled = true;
+    document.getElementById('runnerConsole').textContent = '正在向本地智能体引擎提交运行任务...';
+    try {
+      const resp = await fetch('/api/agent/run', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json', 'X-Review-Token': runnerToken},
+        body: JSON.stringify({engine, llm_model: model === 'none' ? 'qwen3.8-27b' : model, mode, offline, crop_screenshots}),
+      });
+      const data = await resp.json();
+      if (!resp.ok || !data.started) {
+        document.getElementById('runnerConsole').textContent = '启动失败：' + (data.error || ('HTTP ' + resp.status));
+        btn.disabled = false;
+        return;
+      }
+      if (runnerPoll) clearInterval(runnerPoll);
+      runnerPoll = setInterval(pollRunnerStatus, 1200);
+      pollRunnerStatus();
+    } catch (err) {
+      document.getElementById('runnerConsole').textContent = '请求异常：' + err;
+      btn.disabled = false;
+    }
+  };
+
+  if (isHttp) {
+    pollRunnerStatus();
+  } else {
+    document.getElementById('runnerBadge').textContent = '离线文件模式';
+    document.getElementById('runnerOfflineNotice').style.display = 'block';
+    document.getElementById('btnStartRun').disabled = true;
+  }
+})();
+</script>
+</body>
+</html>

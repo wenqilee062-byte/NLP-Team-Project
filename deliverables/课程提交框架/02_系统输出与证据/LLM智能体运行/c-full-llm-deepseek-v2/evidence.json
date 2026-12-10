@@ -1,0 +1,1552 @@
+{
+  "schema_version": "0.1",
+  "run_id": "20261206-enriched",
+  "created_at": "2026-12-09T17:52:52.250813Z",
+  "data": [
+    {
+      "evidence_id": "E01",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.3390/bdcc10080258",
+      "source_paper_id": "doi:10.3390/bdcc10080258",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "Additional advances such as Semi-autoregressive Bottom-up Semantic Parsing (SmBoP) and Line Graph Enhanced Text-to-SQL (LGESQL) reinforced the importance of compositional parsing and richer schema encoding [17,18].",
+      "context_summary": "引文将LGESQL列为背景进展，肯定其强化组合解析与模式编码的重要性，未实际采用。",
+      "position": {
+        "pdf_page": 3,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [3, 3]; adoption=not_used"
+      },
+      "version": "https://mdpi-res.com/d_attachment/BDCC/BDCC-10-00258/article_deploy/BDCC-10-00258.pdf",
+      "check_scope": "full_paper",
+      "source_url": "https://mdpi-res.com/d_attachment/BDCC/BDCC-10-00258/article_deploy/BDCC-10-00258.pdf",
+      "citer_identity": {
+        "author_names": [
+          "Isaac Daroch",
+          "Matías Rojas Cabrera",
+          "Rodrigo Muñoz Andrade",
+          "A. Fernández",
+          "J. Vásconez"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:46:42.645793Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=The citing paper mentions LGESQL in a literature review as one of several advances, describing its contribution without using it in their own experiments, so it is background."
+    },
+    {
+      "evidence_id": "E02",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1109/tkde.2025.3592032",
+      "source_paper_id": "doi:10.1109/tkde.2025.3592032",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "G3R [73] uses the LGESQL [107] encoder and Graph Attention Network (GAT) [108] to capture multi-source heterogeneous information.",
+      "context_summary": "综述指出G3R采用LGESQL编码器与GAT捕获异构信息，属背景性转述。",
+      "position": {
+        "pdf_page": 10,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [10, 10]; adoption=not_used"
+      },
+      "version": "arXiv 2408.05109 PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://arxiv.org/pdf/2408.05109",
+      "citer_identity": {
+        "author_names": [
+          "Xinyu Liu",
+          "Shuyu Shen",
+          "Boyan Li",
+          "Peixian Ma",
+          "Runzhi Jiang",
+          "Yuxin Zhang",
+          "Ju Fan",
+          "Guoliang Li",
+          "Nan Tang",
+          "Yuyu Luo"
+        ],
+        "institutions": [
+          "The Hong Kong University of Science and Technology (Guangzhou)",
+          "Renmin University of China",
+          "Tsinghua University"
+        ],
+        "disambiguation_status": "verified",
+        "disambiguation_note": "Matched citing byline to verified official academic profile.",
+        "honors_review_status": "verified",
+        "honors": [
+          {
+            "title": "Guoliang Li — IEEE Fellow",
+            "organization": "IEEE",
+            "year": 2022,
+            "temporal_context": "both",
+            "verified": true,
+            "evidence_url": "https://services27.ieee.org/fellowsdirectory/home.html",
+            "note": "IEEE Fellow (class 2022); later elected 2024 ACM Fellow (announced 2025)."
+          }
+        ],
+        "note": "Honors verified independently from official grantor records; current titles not back-filled."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:47:37.916813Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=The passage describes a third-party work (G3R) using the LGESQL encoder, which is a second-hand mention, so it is labeled as background with secondary follow-up needed."
+    },
+    {
+      "evidence_id": "E03",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1145/3605098.3636065",
+      "source_paper_id": "doi:10.1145/3605098.3636065",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "method_use",
+        "baseline_comparison"
+      ],
+      "unknown_reason": null,
+      "include_in_main": true,
+      "inclusion_reason": "引用论文明确采用LGESQL作为基线模型进行实验，并报告了其性能，属于方法使用。",
+      "quote": "we adopt two baseline models LGESQL [4] and S2SQL [12]",
+      "context_summary": "引用论文采用LGESQL作为基线模型，在阿拉伯语Spider数据集上评估其性能，并报告了准确率结果。",
+      "position": {
+        "pdf_page": 1,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [1, 2, 3, 4, 5, 6]; adoption=used"
+      },
+      "version": "arXiv 2402.15012 PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://arxiv.org/pdf/2402.15012",
+      "citer_identity": {
+        "author_names": [
+          "Saleh Almohaimeed",
+          "Saad Almohaimeed",
+          "Mansour Al Ghanim",
+          "Liqiang Wang"
+        ],
+        "institutions": [
+          "University of Central Florida"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:48:08.929689Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=used; rationale=引用论文明确将LGESQL作为基线模型用于其阿拉伯语text-to-SQL实验，并报告了性能，属于方法使用和基线比较。"
+    },
+    {
+      "evidence_id": "E04",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2303.13547",
+      "source_paper_id": "arxiv:2303.13547",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "positive_appraisal",
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "many classic works such as RatSQL (Wang et al., 2019) and LGESQL (Cao et al., 2021) have achieved excellent results.",
+      "context_summary": "引用论文指出LGESQL在Spider数据集上取得优异结果，但因其不生成值而未将其用作基线。",
+      "position": {
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [3, 3, 5, 5]; adoption=not_used"
+      },
+      "version": "arXiv 2303.13547 PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://arxiv.org/pdf/2303.13547",
+      "citer_identity": {
+        "author_names": [
+          "Liu, Aiwei",
+          "Hu, Xuming",
+          "Wen, Lijie",
+          "Yu, Philip S."
+        ],
+        "institutions": [
+          "Tsinghua University",
+          "University of Illinois Chicago"
+        ],
+        "disambiguation_status": "verified",
+        "disambiguation_note": "Matched citing byline to verified official academic profile.",
+        "honors_review_status": "verified",
+        "honors": [
+          {
+            "title": "Philip S. Yu — ACM Fellow & IEEE Fellow (2016 SIGKDD Innovation Award)",
+            "organization": "ACM SIGKDD / ACM / IEEE",
+            "year": 2016,
+            "temporal_context": "both",
+            "verified": true,
+            "evidence_url": "https://www.kdd.org/awards/view/2016-sigkdd-innovation-award-philip-s.-yu",
+            "note": "Official 2016 SIGKDD Innovation Award announcement records ACM Fellow and IEEE Fellow."
+          }
+        ],
+        "note": "Honors verified independently from official grantor records; current titles not back-filled."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:48:14.907019Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=Passage 3 provides positive appraisal of LGESQL as a classic work, while Passage 1 explicitly states it was not employed as a baseline, so adoption_status is 'not_used' and labels include positive_appraisal and background."
+    },
+    {
+      "evidence_id": "E05",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "arxiv:2208.13629",
+      "source_paper_id": "arxiv:2208.13629",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background",
+        "baseline_comparison"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "LGESQL [14] constructs an edge-centric graph from the node-centric graph as in RATSQL [12], which explicitly considers the topological structure of edges.",
+      "context_summary": "综述将LGESQL作为背景方法介绍，描述其边中心图构建与双RGAN结构，并在基准表中对比其性能。",
+      "position": {
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [1, 1, 2, 7, 8, 13]; adoption=not_used"
+      },
+      "version": "arXiv 2208.13629 PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://arxiv.org/pdf/2208.13629",
+      "citer_identity": {
+        "author_names": [
+          "Qin, Bowen",
+          "Hui, Binyuan",
+          "Wang, Lihan",
+          "Yang, Min",
+          "Li, Jinyang",
+          "Li, Binhua",
+          "Geng, Ruiying",
+          "Cao, Rongyu",
+          "Sun, Jian",
+          "Si, Luo",
+          "Huang, Fei",
+          "Li, Yongbin"
+        ],
+        "institutions": [
+          "Chinese Academy of Sciences",
+          "Shenzhen Institutes of Advanced Technology",
+          "Alibaba Group (China)"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:48:24.786448Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=The survey describes LGESQL's method in background sections and includes it in a performance comparison table, but does not adopt or extend it in the survey's own experiments."
+    },
+    {
+      "evidence_id": "E06",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "source_paper_id": "doi:10.18653/v1/2021.emnlp-main.779",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "baseline_comparison"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "These numbers are on par or higher than those of the closest competitor, LGESQL + ELECTRA (Cao et al., 2021) (see Table 1).",
+      "context_summary": "PICARD将LGESQL+ELECTRA作为最强基线进行性能对比，未采用其方法。",
+      "position": {
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [4, 4, 5, 5]; adoption=not_used"
+      },
+      "version": "ACL Anthology PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://aclanthology.org/2021.emnlp-main.779.pdf",
+      "citer_identity": {
+        "author_names": [
+          "Torsten Scholak",
+          "Nathan Schucher",
+          "Dzmitry Bahdanau"
+        ],
+        "institutions": [
+          "University of Toronto",
+          "McGill University"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:48:35.552103Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=The passages only compare PICARD's results against LGESQL as a baseline in tables and text, with no indication of adopting or extending the method."
+    },
+    {
+      "evidence_id": "E07",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.70267/cai.v3n6.261276",
+      "source_paper_id": "doi:10.70267/cai.v3n6.261276",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "LGESQL uses line-graph propagation and graph pruning to improve encoding discriminability [19].",
+      "context_summary": "综述指出LGESQL采用线图传播与图剪枝提升编码判别力，属背景性描述。",
+      "position": {
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [1, 6, 6, 11, 11, 13]; adoption=not_used"
+      },
+      "version": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+      "check_scope": "full_paper",
+      "source_url": "https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712",
+      "citer_identity": {
+        "author_names": [
+          "Qi-Bin He"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:48:41.416033Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=The citing paper describes LGESQL's own techniques (line-graph propagation, graph pruning) as background, not as methods used in its own experiments."
+    },
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1016/j.autcon.2026.107064",
+      "source_paper_id": "doi:10.1016/j.autcon.2026.107064",
+      "source_run_id": "20261206-enriched",
+      "check_status": "full_text_unavailable",
+      "relation_verified": false,
+      "labels": null,
+      "unknown_reason": "offline_cache_miss",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": null,
+      "check_scope": null,
+      "source_url": null,
+      "citer_identity": {
+        "author_names": [
+          "Qiujing Pan",
+          "Guang-Can Sun",
+          "Ze-Hang Qian",
+          "Xiao-Song Tang",
+          "Ming Lei",
+          "Chao Shi"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": "E08",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.65091/icicset.v3i1.104",
+      "source_paper_id": "doi:10.65091/icicset.v3i1.104",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "Other neural network-based approaches, such as graph neural models (e.g., LGESQL) used tables, columns, and question tokens as nodes and the relation of the entities as the messages between them [18].",
+      "context_summary": "引用论文将LGESQL作为图神经模型背景介绍，描述其节点与关系消息机制，未实际采用。",
+      "position": {
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [2, 2, 2]; adoption=not_used"
+      },
+      "version": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+      "check_scope": "full_paper",
+      "source_url": "https://journal.ncit.edu.np/index.php/icicset/article/download/104/94",
+      "citer_identity": {
+        "author_names": [
+          "S. Shah",
+          "Aman Sheikh",
+          "S. Nath",
+          "Nabin Paudel",
+          "Suyog Lamsal"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:48:48.430149Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=The passages describe LGESQL's approach in a related-work survey context, attributing the action to LGESQL itself, not to the citing paper's own experiments, so it is background with no adoption."
+    },
+    {
+      "evidence_id": "E09",
+      "paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "citing_id": "doi:10.1002/hpm.70106",
+      "source_paper_id": "doi:10.1002/hpm.70106",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "Examples include Shadow GNN [] and LGESQL [25].",
+      "context_summary": "引用论文将LGESQL列为图神经网络增强文本到SQL的既有方法，仅作背景介绍，未实际采用。",
+      "position": {
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [5, 5]; adoption=not_used"
+      },
+      "version": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+      "check_scope": "full_paper",
+      "source_url": "https://www.researchsquare.com/article/rs-3990012/latest.pdf",
+      "citer_identity": {
+        "author_names": [
+          "Jia-Xi Li",
+          "Yu Zhang",
+          "Jing Zhao",
+          "Sheng He",
+          "Dan-Ni Li"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:48:55.698669Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=The citing paper mentions LGESQL as an example of graph neural network approaches in related work, without using it in their own experiments, so it is background only."
+    },
+    {
+      "evidence_id": "E10",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.5210/dad.2025.305",
+      "source_paper_id": "doi:10.5210/dad.2025.305",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "The task of maintaining a representation of the current dialogue state over the course of the interaction is called dialogue state tracking (Williams et al., 2016; Ren et al., 2018; Heck et al., 2020).",
+      "context_summary": "引用论文将Ren等2018年工作列为对话状态跟踪任务的背景文献，未实际采用其方法。",
+      "position": {
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [11]; adoption=not_used"
+      },
+      "version": "arXiv 2501.00953 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2501.00953",
+      "citer_identity": {
+        "author_names": [
+          "C. Kennington",
+          "P. Lison",
+          "D. Schlangen"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:49:02.391422Z",
+      "notes": "LLM semantic analysis (citation_context); adoption_status=not_used; rationale=The passage only cites the target as a general reference for the dialogue state tracking task, with no adoption or extension by the citing paper's own system."
+    },
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1145/3676956",
+      "source_paper_id": "doi:10.1145/3676956",
+      "source_run_id": "20261206-enriched",
+      "check_status": "citation_not_located",
+      "relation_verified": false,
+      "labels": null,
+      "unknown_reason": "offline_cache_miss",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": null,
+      "check_scope": null,
+      "source_url": null,
+      "citer_identity": {
+        "author_names": [
+          "Jiahuan Pei",
+          "Guo-Jun Yan",
+          "M. de Rijke",
+          "P. Ren"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": "E11",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2302.08220",
+      "source_paper_id": "arxiv:2302.08220",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "method_use"
+      ],
+      "unknown_reason": null,
+      "include_in_main": true,
+      "inclusion_reason": "引用论文在解码器模块中明确采用Ren et al. (2018)的L2范数距离计算方法来计算槽值与候选值之间的距离，属于方法使用。",
+      "quote": "following (Ren et al. 2018; Wang et al. 2022b), we use L2 norm to obtain the distances between oSj t and candidate values of sj.",
+      "context_summary": "引用论文在解码器模块中采用Ren等人2018年提出的L2范数距离计算方法，用于槽值预测。",
+      "position": {
+        "pdf_page": 5,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [5]; adoption=used"
+      },
+      "version": "arXiv 2302.08220 PDF",
+      "check_scope": "citation_context",
+      "source_url": "http://arxiv.org/pdf/2302.08220",
+      "citer_identity": {
+        "author_names": [
+          "Jing Xu",
+          "Dandan Song",
+          "Chong Liu",
+          "Siu-Cheung Hui",
+          "Fei Li",
+          "Qi Ju",
+          "Xiaonan He",
+          "Jian Xie"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:49:11.716008Z",
+      "notes": "LLM semantic analysis (citation_context); adoption_status=used; rationale=引用论文明确说明遵循Ren et al. (2018)的方法，在自身解码器中使用L2范数计算距离，属于直接方法使用。"
+    },
+    {
+      "evidence_id": "E12",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/s10115-022-01744-y",
+      "source_paper_id": "doi:10.1007/s10115-022-01744-y",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "Most of the work carried out in the field of machine reading comprehension is based on single-turn QA which is unlikely in the real-world scenario since humans tend to seek information in a conversational context [77].",
+      "context_summary": "该综述引用StateNet以说明单轮问答不符合真实对话场景，仅作背景支撑，未采用其方法。",
+      "position": {
+        "pdf_page": 19,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [19]; adoption=not_used"
+      },
+      "version": "arXiv 2106.00874 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2106.00874",
+      "citer_identity": {
+        "author_names": [
+          "Munazza Zaib",
+          "Wei Emma Zhang",
+          "Quan Z. Sheng",
+          "Adnan Mahmood",
+          "Yang Zhang"
+        ],
+        "institutions": [
+          "Macquarie University",
+          "The University of Adelaide"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:49:24.155348Z",
+      "notes": "LLM semantic analysis (citation_context); adoption_status=not_used; rationale=The passage cites the target paper as background motivation for conversational QA, without adopting or extending its method."
+    },
+    {
+      "evidence_id": "E13",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.18653/v1/2021.acl-long.135",
+      "source_paper_id": "doi:10.18653/v1/2021.acl-long.135",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "baseline_comparison"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "Our approach is compared against the state-of-the-art methods on WOZ2.0 and DSTC2, including those using a hierarchical seq2seq model and BERT: COMER (Ren et al., 2019), BERT-DST (Chao and Lane, 2019), StateNet (Ren et al., 2018), GLAD (Zhong et al., 2018), Belief Tracking (Ramadan et al., 2018), and Neural Belief Tracker (Mrkšić et al., 2017).",
+      "context_summary": "本文在WOZ2.0与DSTC2上将StateNet列为基线进行性能比较，未采用其方法。",
+      "position": {
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [2, 3, 3, 6, 6, 7]; adoption=not_used"
+      },
+      "version": "ACL Anthology PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://aclanthology.org/2021.acl-long.135.pdf",
+      "citer_identity": {
+        "author_names": [
+          "Yue Feng",
+          "Yang Wang",
+          "Hang Li"
+        ],
+        "institutions": [
+          "University College London",
+          "ByteDance (China)"
+        ],
+        "disambiguation_status": "verified",
+        "disambiguation_note": "Matched citing byline to verified official academic profile.",
+        "honors_review_status": "verified",
+        "honors": [
+          {
+            "title": "Hang Li — ACM Fellow",
+            "organization": "ACM",
+            "year": 2022,
+            "temporal_context": "current",
+            "verified": true,
+            "evidence_url": "https://awards.acm.org/award_recipients/li_1078671",
+            "note": "Official ACM Fellow award record (2022); temporal relation checked against citing year."
+          }
+        ],
+        "note": "Honors verified independently from official grantor records; current titles not back-filled."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:49:30.812784Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=The citing paper lists StateNet as a baseline in its experimental comparison, but does not adopt or extend it, so the label is baseline_comparison and adoption_status is not_used."
+    },
+    {
+      "evidence_id": "E14",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1162/coli_a_00391",
+      "source_paper_id": "doi:10.1162/coli_a_00391",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "Examples include dialog state tracking (Mrkšić et al. 2017; Ren et al. 2018)",
+      "context_summary": "引文将Ren等2018年工作列为对话状态跟踪领域示例，仅作背景提及，未采用其方法。",
+      "position": {
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [4]; adoption=not_used"
+      },
+      "version": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+      "check_scope": "citation_context",
+      "source_url": "https://hal.science/hal-02975786v1/file/coli_a_00391.pdf",
+      "citer_identity": {
+        "author_names": [
+          "Ivan Vulić",
+          "Simon Baker",
+          "Edoardo Maria Ponti",
+          "Ulla Petti",
+          "Ira Leviant",
+          "Kelly Wing",
+          "Olga Majewska",
+          "Eden Bar",
+          "Matt Malone",
+          "Thierry Poibeau",
+          "Roi Reichart",
+          "Anna Korhonen"
+        ],
+        "institutions": [
+          "University of Cambridge",
+          "Technion – Israel Institute of Technology",
+          "Centre National de la Recherche Scientifique",
+          "Université Sorbonne Nouvelle",
+          "Université Paris Sciences et Lettres",
+          "École Normale Supérieure - PSL",
+          "Langues, Textes, Traitements Informatiques, Cognition"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:49:42.389584Z",
+      "notes": "LLM semantic analysis (citation_context); adoption_status=not_used; rationale=The passage only cites Ren et al. 2018 as an example of a task benefiting from semantic similarity, with no adoption or appraisal, so it is background."
+    },
+    {
+      "evidence_id": "E15",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.21437/interspeech.2019-1355",
+      "source_paper_id": "doi:10.21437/interspeech.2019-1355",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "baseline_comparison"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "StateNet [4] 75.5% 88.9%",
+      "context_summary": "BERT-DST在DSTC2与WOZ2.0上将StateNet作为基线进行性能对比，未采用其方法。",
+      "position": {
+        "pdf_page": 4,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [1, 4, 4]; adoption=not_used"
+      },
+      "version": "arXiv 1907.03040 PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://arxiv.org/pdf/1907.03040",
+      "citer_identity": {
+        "author_names": [
+          "Guan-Lin Chao",
+          "Ian Lane"
+        ],
+        "institutions": [
+          "Carnegie Mellon University"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:49:48.604549Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=StateNet仅出现在对比表格中作为基线，未在方法或实验中被采用，故标注为baseline_comparison且adoption_status为not_used。"
+    },
+    {
+      "evidence_id": "E16",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "source_paper_id": "doi:10.1007/978-3-031-23080-6",
+      "source_run_id": "20261206-enriched",
+      "check_status": "partial",
+      "relation_verified": false,
+      "labels": null,
+      "unknown_reason": "The cited work (Ren et al. 2018) is described as a sequence-to-sequence model for contextual question rewriting, which is a different task from dialogue state tracking. The target paper 'Towards Universal Dialogue State Tracking' is about DST, not question rewriting. The bibliography entry matches the target paper's authors and year, but the body passages describe a different task, indicating a citation mismatch or the cited work is not the target paper.",
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "Ren et al. [2018a] formulate CQR as a sequence-to-sequence (s2s) problem, and have developed four s2s models that rewrite follow-up question Q to context-independent question Q̂ by fusing context (dialog history) H from its previous question.",
+      "context_summary": "引文将Ren等2018描述为序列到序列的上下文问题改写模型，与目标论文的对话状态跟踪任务不符，引用不匹配。",
+      "position": {
+        "pdf_page": 88,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [88, 88, 89]; adoption=unknown"
+      },
+      "version": "arXiv 2201.05176 PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://arxiv.org/pdf/2201.05176",
+      "citer_identity": {
+        "author_names": [
+          "Jianfeng Gao",
+          "Chenyan Xiong",
+          "Paul Bennett",
+          "Nick Craswell"
+        ],
+        "institutions": [
+          "Microsoft (United States)"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Matched citing byline to verified official academic profile.",
+        "honors_review_status": "partial",
+        "honors": [
+          {
+            "title": "Jianfeng Gao — IEEE/ACM/ACL Fellow",
+            "organization": "Microsoft Research Official Profile",
+            "year": null,
+            "temporal_context": "unknown",
+            "verified": false,
+            "evidence_url": "https://www.microsoft.com/en-us/research/people/jfgao/",
+            "note": "Official profile lists IEEE/ACM/ACL Fellow; exact award years vary by society."
+          }
+        ],
+        "note": "Honors verified independently from official grantor records; current titles not back-filled."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:50:02.660534Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=unknown; rationale=The body passages describe the cited work as a question rewriting model, which conflicts with the target paper's task of dialogue state tracking, so the citation is not verified as referring to the target paper."
+    },
+    {
+      "evidence_id": "E17",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "arxiv:2307.09021",
+      "source_paper_id": "arxiv:2307.09021",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "dialogue management (Mrkši´c et al., 2016; Ren et al., 2018)",
+      "context_summary": "综述将Ren等2018年工作列为对话管理深度学习方法之一，仅作背景介绍，未实际采用。",
+      "position": {
+        "pdf_page": 1,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [1]; adoption=not_used"
+      },
+      "version": "arXiv 2307.09021 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2307.09021",
+      "citer_identity": {
+        "author_names": [
+          "Amogh Mannekote"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:50:06.354588Z",
+      "notes": "LLM semantic analysis (citation_context); adoption_status=not_used; rationale=The citing survey mentions Ren et al. (2018) as an example of deep learning-based dialogue management, which is a background description of the target work, not an adoption or extension by the citing authors."
+    },
+    {
+      "evidence_id": "E18",
+      "paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "source_paper_id": "doi:10.32473/flairs.36",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "Dialogue State Tracking (DST) (Ren et al. 2018;",
+      "context_summary": "引文将Ren等人2018年的工作作为对话状态跟踪领域的背景性引用，未在自身系统中采用或扩展。",
+      "position": {
+        "pdf_page": 1,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [1]; adoption=not_used"
+      },
+      "version": "arXiv 2303.16252 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2303.16252",
+      "citer_identity": {
+        "author_names": [
+          "Adib Mosharrof",
+          "Muhammad Hasan Maqbool",
+          "A.B. Siddique"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:50:17.950619Z",
+      "notes": "LLM semantic analysis (citation_context); adoption_status=not_used; rationale=The passage only mentions the target work as an example of DST in a list of modular components, with no adoption or appraisal, so it is background."
+    },
+    {
+      "evidence_id": "E19",
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ictai66417.2025.00172",
+      "source_paper_id": "doi:10.1109/ictai66417.2025.00172",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "A pipeline-based architecture is composed of three main components, each responsible for a specific task [13]–[15].",
+      "context_summary": "引用方将目标论文作为流水线架构的组成部分之一进行背景性引用，未实际采用或扩展其方法。",
+      "position": {
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [2]; adoption=not_used"
+      },
+      "version": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+      "check_scope": "citation_context",
+      "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621",
+      "citer_identity": {
+        "author_names": [
+          "Mohcine Manssouri",
+          "Sara Bouguelia",
+          "M. Bentaha"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:50:49.641760Z",
+      "notes": "LLM semantic analysis (citation_context); adoption_status=not_used; rationale=The passage only cites the target as part of a general description of pipeline architectures, without any adoption or extension by the citing paper's own work."
+    },
+    {
+      "evidence_id": "E20",
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/ickg63256.2024.00030",
+      "source_paper_id": "doi:10.1109/ickg63256.2024.00030",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "[48] developed a multi-domain dialogue state tracker using GAT-based schema graphs",
+      "context_summary": "引文在相关工作综述中描述目标论文开发了基于GAT的schema图多域对话状态追踪器，属背景介绍，未实际采用。",
+      "position": {
+        "pdf_page": 6,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [4, 6, 7]; adoption=not_used"
+      },
+      "version": "arXiv 2410.22767 PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://arxiv.org/pdf/2410.22767",
+      "citer_identity": {
+        "author_names": [
+          "Sejin Lee",
+          "Dongha Kim",
+          "Min Song"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:51:04.552179Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=Passage 2 describes what the target paper did (developed a tracker), which is background, not adoption by the citing paper."
+    },
+    {
+      "evidence_id": "E21",
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1561/9781638281436",
+      "source_paper_id": "doi:10.1561/9781638281436",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "Chen et al. (2020e) proposed a modified dot product by introducing learnable parameters",
+      "context_summary": "综述将陈等2020年提出的图注意力机制归为动态图构建的背景方法，未用于自身实验。",
+      "position": {
+        "pdf_page": 24,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [14, 23, 24, 25, 26, 28]; adoption=not_used"
+      },
+      "version": "arXiv 2106.06090 PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://arxiv.org/pdf/2106.06090",
+      "citer_identity": {
+        "author_names": [
+          "Lingfei Wu",
+          "Yu Chen",
+          "Kai Shen",
+          "Xiaojie Guo",
+          "Hanning Gao",
+          "Shucheng Li",
+          "Jian Pei",
+          "Bo Long"
+        ],
+        "institutions": [
+          "Rensselaer Polytechnic Institute",
+          "Zhejiang University",
+          "Central China Normal University",
+          "Nanjing University",
+          "Simon Fraser University",
+          "Jingdong (China)"
+        ],
+        "disambiguation_status": "verified",
+        "disambiguation_note": "Matched citing byline to verified official academic profile.",
+        "honors_review_status": "verified",
+        "honors": [
+          {
+            "title": "Jian Pei — ACM Fellow",
+            "organization": "ACM",
+            "year": 2015,
+            "temporal_context": "both",
+            "verified": true,
+            "evidence_url": "https://awards.acm.org/award_recipients/pei_1176152",
+            "note": "Official ACM Fellow award record (2015)."
+          }
+        ],
+        "note": "Honors verified independently from official grantor records; current titles not back-filled."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:51:14.617374Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=The survey describes the target paper's method as an example of dynamic graph construction, which is background description, not adoption by the citing authors."
+    },
+    {
+      "evidence_id": "E22",
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.18653/v1/2022.acl-long.10",
+      "source_paper_id": "doi:10.18653/v1/2022.acl-long.10",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background",
+        "baseline_comparison"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "Some of them introduce predefined schema graphs to incorporate prior slot-domain membership relations, which are defined based on human experience in advance (Chen et al., 2020; Zhu et al., 2020).",
+      "context_summary": "引文将目标工作归为基于预定义模式图的槽域关系建模方法，并在实验中作为基线比较，未直接采用。",
+      "position": {
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [2, 2, 5, 6, 6, 6]; adoption=not_used"
+      },
+      "version": "ACL Anthology PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://aclanthology.org/2022.acl-long.10.pdf",
+      "citer_identity": {
+        "author_names": [
+          "Yue Feng",
+          "Aldo Lipani",
+          "Fanghua Ye",
+          "Qiang Zhang",
+          "Emine Yilmaz"
+        ],
+        "institutions": [
+          "University College London",
+          "Zhejiang University"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:51:31.583845Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=The passages describe the target paper's approach as background and list it as a baseline in experiments, but the citing paper does not adopt or extend it."
+    },
+    {
+      "evidence_id": "E23",
+      "paper_id": "doi:10.1609/aaai.v34i05.6250",
+      "citing_id": "doi:10.1109/tkde.2021.3126456",
+      "source_paper_id": "doi:10.1109/tkde.2021.3126456",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "In [69], multi-dimensional attention is used to extend graph attention networks for dialogue state tracking.",
+      "context_summary": "综述指出目标论文将多维注意力扩展至图注意力网络用于对话状态跟踪，属背景描述。",
+      "position": {
+        "pdf_page": 11,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [11]; adoption=not_used"
+      },
+      "version": "arXiv 2203.14263 PDF",
+      "check_scope": "citation_context",
+      "source_url": "https://arxiv.org/pdf/2203.14263",
+      "citer_identity": {
+        "author_names": [
+          "Gianni Brauwers",
+          "Flavius Frasincar"
+        ],
+        "institutions": [
+          "Erasmus University Rotterdam"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:51:38.897381Z",
+      "notes": "LLM semantic analysis (citation_context); adoption_status=not_used; rationale=The survey describes what the target paper does (extending GAT with multi-dimensional attention), so it is background, not method use by the citing paper."
+    },
+    {
+      "evidence_id": "E24",
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1609/aaai.v40i40.40672",
+      "source_paper_id": "doi:10.1609/aaai.v40i40.40672",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "graph-based approaches—RAT-SQL (Wang et al. 2020), LGESQL (Cao et al. 2021), SADGA (Cai et al. 2021), S2SQL (Hui et al. 2022), ISESL-SQL (Liu et al. 2022), ShadowGNN (Chen et al. 2021), SchemaGraph-SQL (Safdarian et al. 2025).",
+      "context_summary": "AutoLink将ShadowGNN归类为图基模式链接方法，仅作背景综述，未实际采用或扩展。",
+      "position": {
+        "pdf_page": 2,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [2, 2]; adoption=not_used"
+      },
+      "version": "arXiv 2511.17190 PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://arxiv.org/pdf/2511.17190",
+      "citer_identity": {
+        "author_names": [
+          "Ziyang Wang",
+          "Yuanlei Zheng",
+          "Zhenbiao Cao",
+          "Xiaojin Zhang",
+          "Zhongyu Wei",
+          "Pei Fu",
+          "Zhenbo Luo",
+          "Wei Chen",
+          "Xiang Bai"
+        ],
+        "institutions": [
+          "Huazhong University of Science and Technology",
+          "Fudan University",
+          "Xiaomi (China)"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:51:52.196050Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=The citing paper lists ShadowGNN among graph-based schema linking approaches in a taxonomy, describing the target's own method category without adopting or extending it in their experiments."
+    },
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "source_paper_id": "doi:10.62762/tacs.2025.497935",
+      "source_run_id": "20261206-enriched",
+      "check_status": "citation_not_located",
+      "relation_verified": false,
+      "labels": null,
+      "unknown_reason": "offline_cache_miss",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": null,
+      "check_scope": null,
+      "source_url": null,
+      "citer_identity": {
+        "author_names": [
+          "M. Baig",
+          "Tahir Sher",
+          "A. Rehman",
+          "Saim Sheikh"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": "E25",
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2410.06011",
+      "source_paper_id": "arxiv:2410.06011",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "positive_appraisal"
+      ],
+      "unknown_reason": null,
+      "include_in_main": true,
+      "inclusion_reason": "该综述对ShadowGNN的图投影神经网络方法给予积极评价，认为其能提升模式引用和Text-to-SQL准确率，属于正面评价。",
+      "quote": "ShadowGNN [95] suggests using a graph projection neural network, which is a promising idea as it can boost schema referencing and text-to-SQL accuracy.",
+      "context_summary": "综述评价ShadowGNN提出的图投影神经网络为有前景的思路，可提升模式引用与Text-to-SQL准确率。",
+      "position": {
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [2, 8, 8, 8]; adoption=not_used"
+      },
+      "version": "arXiv 2410.06011 PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://arxiv.org/pdf/2410.06011",
+      "citer_identity": {
+        "author_names": [
+          "Zhu, Xiaohu",
+          "Li, Qian",
+          "Cui, Lizhen",
+          "Liu, Yongkang"
+        ],
+        "institutions": [],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:52:09.913486Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=Passage 2-4 explicitly describe ShadowGNN's method and give positive appraisal ('promising idea'), but the citing paper does not adopt or extend it in its own experiments, so labels are positive_appraisal and adoption_status is not_used."
+    },
+    {
+      "evidence_id": null,
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.1038/s42256-023-00729-y",
+      "source_paper_id": "doi:10.1038/s42256-023-00729-y",
+      "source_run_id": "20261206-enriched",
+      "check_status": "citation_not_located",
+      "relation_verified": true,
+      "labels": null,
+      "unknown_reason": "Bibliography matched on PDF page 59, but body citation passage was not located.",
+      "include_in_main": null,
+      "inclusion_reason": null,
+      "quote": null,
+      "context_summary": null,
+      "position": {
+        "pdf_page": null,
+        "printed_page": null,
+        "section": null,
+        "note": null
+      },
+      "version": "arXiv 2210.03050 PDF",
+      "check_scope": null,
+      "source_url": "https://arxiv.org/pdf/2210.03050",
+      "citer_identity": {
+        "author_names": [
+          "Dieuwke Hupkes",
+          "Mario Giulianelli",
+          "Verna Dankers",
+          "Mikel Artetxe",
+          "Yanai Elazar",
+          "Tiago Pimentel",
+          "Christos Christodoulopoulos",
+          "Karim Lasri",
+          "Naomi Saphra",
+          "Arabella Sinclair",
+          "Dennis Ulmer",
+          "Florian Schottmann",
+          "Khuyagbaatar Batsuren",
+          "Kaiser Sun",
+          "Koustuv Sinha",
+          "Leila Khalatbari",
+          "Maria Ryskina",
+          "Rita Frieske",
+          "Ryan Cotterell",
+          "Zhijing Jin"
+        ],
+        "institutions": [
+          "University of Amsterdam",
+          "University of Edinburgh",
+          "University of Washington",
+          "Allen Institute for Artificial Intelligence",
+          "University of Cambridge",
+          "Amazon (United Kingdom)",
+          "École Normale Supérieure - PSL",
+          "Harvard University",
+          "University of Aberdeen",
+          "University of Copenhagen",
+          "IT University of Copenhagen",
+          "ETH Zurich",
+          "National University of Mongolia",
+          "Hong Kong University of Science and Technology",
+          "Massachusetts Institute of Technology",
+          "Max Planck Institute for Intelligent Systems"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": null,
+      "reviewed_at": null,
+      "notes": null
+    },
+    {
+      "evidence_id": "E26",
+      "paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "arxiv:2208.13629",
+      "source_paper_id": "arxiv:2208.13629",
+      "source_run_id": "20261206-enriched",
+      "check_status": "verified",
+      "relation_verified": true,
+      "labels": [
+        "background"
+      ],
+      "unknown_reason": null,
+      "include_in_main": false,
+      "inclusion_reason": null,
+      "quote": "To enhance the model generalization capability for unseen or rare schemas, ShadowGNN [45] alleviates the impact of the domain information by abstracting the representations of the NL question and the SQL query before applying the relation-aware graph computation [12].",
+      "context_summary": "综述将ShadowGNN作为图投影方法进行背景介绍，描述其通过抽象表示提升泛化能力，未在自身实验中采用。",
+      "position": {
+        "pdf_page": 8,
+        "printed_page": null,
+        "section": null,
+        "note": "Read pages [7, 7, 7, 8, 8, 9]; adoption=not_used"
+      },
+      "version": "arXiv 2208.13629 PDF",
+      "check_scope": "full_paper",
+      "source_url": "https://arxiv.org/pdf/2208.13629",
+      "citer_identity": {
+        "author_names": [
+          "Qin, Bowen",
+          "Hui, Binyuan",
+          "Wang, Lihan",
+          "Yang, Min",
+          "Li, Jinyang",
+          "Li, Binhua",
+          "Geng, Ruiying",
+          "Cao, Rongyu",
+          "Sun, Jian",
+          "Si, Luo",
+          "Huang, Fei",
+          "Li, Yongbin"
+        ],
+        "institutions": [
+          "Chinese Academy of Sciences",
+          "Shenzhen Institutes of Advanced Technology",
+          "Alibaba Group (China)"
+        ],
+        "disambiguation_status": "unknown",
+        "disambiguation_note": "Name/institution copied from A's source metadata; not independently re-verified.",
+        "honors_review_status": "not_started",
+        "honors": [],
+        "note": "Honors require an official grantor source and are not inferred from a name or institution."
+      },
+      "author_overlap": "no_overlap_confirmed",
+      "chronology_status": null,
+      "chronology_note": null,
+      "reviewer": "llm:deepseek-chat",
+      "reviewed_at": "2026-12-09T17:52:22.012955Z",
+      "notes": "LLM semantic analysis (multi_page_context); adoption_status=not_used; rationale=The citing survey describes ShadowGNN's approach in background sections (structure modeling and DSL), but does not adopt it in their own experiments; hence background label and not_used status."
+    }
+  ]
+}

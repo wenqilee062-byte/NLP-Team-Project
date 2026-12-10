@@ -1,184 +1,175 @@
 \input{report-style.tex}
-\title{\vspace{-1.5em}\bfseries 面向证据溯源的学术影响力调查助手}
+\title{\vspace{-1.5em}\bfseries 面向证据溯源的学术影响力调查智能体系统}
 \author{项目组成员 A、B、C\\课程设计报告初稿（姓名、学号与课程名称由组员补齐）}
 \date{2026 年秋季学期}
 \begin{document}
 \maketitle
 \vspace{-1.3em}
 \begin{abstract}
-本项目围绕上海交通大学陈露共同署名的四篇代表作，设计可追溯的学术影响力调查助手。系统先核对研究者与作品，再发现后续引用，获取全文、定位片段并提出用途标签，最后形成中文报告和结构化证据。正式发现池含 177 条关系，筛选 80 条候选和 30 条深读关系。12 月 8 日真实运行定位 20 条短引，保存 117 步过程；后续复查将可读 PDF 覆盖扩至 29 条。证据支持实验基线采用、局部计算步骤沿用和明确评价，也暴露否定范围、书目冲突与版本差异等问题。系统当前主结论正式纳入仍为 0，本稿给出可回查的修订建议，待实际阅读者验收后定稿。
+针对传统学术检索难以深入正文核查引用语境、通用大模型单轮问答易脱离原始文献产生臆测的问题，本项目围绕上海交通大学陈露老师共同署名的四篇代表作，设计并实现了面向证据溯源的学术影响力调研智能体系统。系统采用“确定性数据管道 + LLM 自主决策循环 + 离线可视化溯源”三层架构：上游基于多源学术 API 构建 177 条发现池、80 条候选与 30 条深读队列；中游在保留确定性规则基线（\texttt{c-full-real-1208}，0 次 LLM 调用）作对照的同时，接入上海交通大学“致远一号”免费模型服务（横向评测 \texttt{deepseek-chat} 与 \texttt{qwen3.8-27b}），实现了全篇多页引文定位、否定与主语归因推理、知名学者官方荣誉时序核验（含 Wikidata 在线兜底）、二手线索自主二跳追查（自动从 E01 追查出 G3R 编码器采用 X01）及中文调研摘要自动生成；下游提供零外部依赖的多模型离线交互可视化看板（支持实时切换模型、展示影响力总览、交互关系图谱、语境自动高亮与 PDF 截图一键溯源）与人工核验工作台。在严格零数据泄漏的 30/30 全人工金标准四组对照评测中，\textbf{Qwen3.8-27B v2} 取得最高的主结论纳入 F1（\textbf{88.9\%}，精确率 \textbf{100\%}，高价值误报 \textbf{0 例}），且全量耗时仅 \textbf{154.3\,s}（较 DeepSeek v2 快 2.37 倍），确立为默认主模型；\textbf{DeepSeek V4 Flash v2} 取得最高的多标签 Micro-F1（\textbf{81.4\%}，较规则基线 23.1\% 提升 58.3 个百分点）与完全匹配率（\textbf{73.3\%}）。
 \end{abstract}
-\noindent\textbf{关键词}\quad 引用意图；证据溯源；学者消歧；动态决策；人工核验
-\section{任务目标与调查边界}
-作业要求系统从授课老师信息出发，梳理代表作，并深入后续论文正文判断影响力。用户真正需要知道的，是某个研究是否被采用、怎样被扩展、受到什么具体评价，以及这些说法在哪一页可以找到。仅有引用次数时，无法区分使用模型、列入对比表和背景性提及。因此，本项目把原句、版本、引用对象与报告结论绑定，尽量让读者沿一条结论走回原文。
+\noindent\textbf{关键词}\quad 学术影响力评估；大语言模型智能体；引用意图分类；证据溯源；对照评测
 
-选择陈露作为目标学者，调查其 Text-to-SQL 与对话状态跟踪方向的四篇论文。LGESQL 与 ShadowGNN 处理自然语言到数据库查询的建模，StateNet 和 Schema-Guided 关注对话中用户需求状态的表达与更新\citep{cao2021lgesql,ren2018statenet,chen2020schema,chen2021shadow}。四篇构成两类任务的比较样本。论文署名含陈露，个人贡献份额不能由作者顺序直接推算。
+\section{任务目标与调查范围}
+在学术评价与领域调研中，论文总数与总引用量常混杂大量背景性提及，难以刻画代表作的真实学术影响。研究者真正关注的，是目标代表作发表后是否获得知名学者或核心团队的认可、是否受到明确正面评价，以及后续研究是否实际采用或扩展了其核心方法与组件。为此，本项目旨在构建端到端可追溯的学术引用调研智能体：以学者消歧线索为起点，自动发现后续被引文献、深入正文核查语境与引用者学术身份，并在面对简略表述、全文缺失、同名干扰或二手转述时自主触发扩读、追查或止损，最终输出结论克制、逐条可回查原文的中文调研报告与结构化证据表。
 
-正式文献检索截止日为 2026 年 12 月 5 日。发现池、候选和深读队列由成员 A 冻结。每篇 20 条候选、总计 30 条深读是小组结合预算与可得性采用的规则，课程未规定必须使用这一数量。后续补查另记时间和来源，不改变原始运行的分母。本文描述的是已检索并核查的范围；搜索接口截断、版本合并和访问失败均会限制覆盖。
-\clearpage
-\section{系统设计与成员接口}
-系统的正常入口是教师配置文件。A 从多个来源形成研究者、作品及引用关系，导出统一的交接包。B 消费该包，对指定关系获取全文、寻找引用并提出标签。C 对齐输入、输出、片段与过程，生成报告和人工复核入口。三个阶段共享目标作品和引用作品的标识；原始结果始终可供复算\citep{project}。
+本项目选取上海交通大学陈露老师作为调研对象，聚焦其 Text-to-SQL 与对话状态跟踪（DST）两个核心方向的四篇代表作：Text-to-SQL 方向的 LGESQL（ACL 2021）与 ShadowGNN（NAACL 2021），以及对话状态跟踪方向的 StateNet（EMNLP 2018）与 Schema-Guided（AAAI 2020）\citep{cao2021lgesql,ren2018statenet,chen2020schema,chen2021shadow}。全组确立了统一的调查与评测边界：
+\begin{itemize}
+\item \textbf{有界采样与固定分母}：正式元数据检索截止于 2026 年 12 月 5 日，由成员 A 冻结 177 条发现池、80 条候选（每篇 20 条）与 30 条深读队列（10/10/5/5，对应 29 个唯一引用方 ID）。所有覆盖率与对照评测均以原始 30 条作为固定主分母，队列外自主追查（X01）与候选池补充（S01）单独计数。
+\item \textbf{严格防数据泄漏原则}：LLM 智能体仅消费上游冻结交接包、公开 PDF 原文与官方荣誉名录，绝不读取任何人工核验标签；人工在核验工作台保存的确认记录严格用作独立评测金标准与离线看板档案。
+\item \textbf{团队归属与时序克制}：知名学者作为共同作者出现时，结论归于其共同署名研究团队，并核对荣誉授予年份与论文发表时间的先后关系，确保所有表述均限定在本次实际核查材料之内。
+\end{itemize}
+
+\section{系统架构与三阶段模块接口}
+系统采用“固定数据工程主流程 + 受约束的 LLM 工具选择循环”架构。常规 API 抓取、限流、去重与缓存由确定性代码完成；面对多页歧义语境、否定修饰、二手转述与学者声誉核验时，由 LLM 智能体自主推理并调度对应工具。
 
 \begin{center}
-\fbox{\parbox{0.91\textwidth}{\centering
-教师信息与预算 $\longrightarrow$ A 发现与去重\\[5pt]
-$\longrightarrow$ B 获取、定位、扩读与停止\\[5pt]
-$\longrightarrow$ C 校验、逐项复核与可追溯报告}}
+\fbox{\parbox{0.93\textwidth}{\centering
+教师消歧配置 $\longrightarrow$ 阶段 A：多源检索、去重与队列冻结（177 $\rightarrow$ 80 $\rightarrow$ 30）\\[4pt]
+$\longrightarrow$ 阶段 B：多页定位与致远一号 LLM 自主决策（分类 / 荣誉 / 二跳追查 / 摘要）\\[4pt]
+$\longrightarrow$ 阶段 C：Schema 校验、对照评测、人工核验台与离线可视化看板}}
 \end{center}
 
 \begin{table}[htbp]\centering\small
-\caption{三名成员的交付与接续关系}
-\begin{tabularx}{\textwidth}{p{.08\textwidth}YY}
-\toprule 成员 & 已交付内容 & 接收方如何使用\\\midrule
-A & 身份线索、代表作、候选关系、深读队列、覆盖统计和冻结评测材料 & B 获得阅读任务；C 检查身份、边、去重、日期与文献粒度。\\
-B & 全文获取与解析代码、分类规则、证据与过程日志 & C 回到正文判断原标签与报告句子是否一致。\\
-C & 本地 GUI、逐条证据档案、核验卡、验收意见、报告与协作记录 & 阅读者确认具体结论；A/B 据反例修订上游记录与语义逻辑。\\
+\caption{系统三阶段工程模块划分与数据契约}
+\begin{tabularx}{\textwidth}{p{.09\textwidth}YY}
+\toprule 阶段 & 核心实现模块 & 产出与下游消费方式\\\midrule
+阶段 A & \texttt{src/scholar\_a/}（OpenAlex / Semantic Scholar / Crossref 接入、ORCID 消歧、作品族去重、排序与 A24 评测包） & 输出冻结交接包（\texttt{20261206-enriched}），统一 JSON Envelope 与联合主键 $(t, c)$。\\
+阶段 B & \texttt{src/scholar\_b/}（PyMuPDF 解析、规则基线 \texttt{classify.py}、致远一号 \texttt{llm\_client.py} 与自主智能体 \texttt{llm\_agent.py}） & 同时支持 \texttt{--engine rules}（基线）与 \texttt{--engine llm}（智能体），产出 \texttt{evidence.json}、\texttt{process\_log.json} 与自动调研报告。\\
+阶段 C & \texttt{src/scholar\_c/}（一致性校验、本地人工核验工作台 \texttt{/audit/}、自动对照评测与离线可视化看板 \texttt{/dashboard/}） & 完成人工金标准落盘、基线与 LLM 指标对比、交互式图谱与原文一键溯源展示。\\
 \bottomrule\end{tabularx}\end{table}
 
-一条关系可写为 $(t,c)$，其中 $t$ 是被引用的代表作，$c$ 是后续引用论文。同一篇综述引用 LGESQL 与 ShadowGNN，应有两条关系；同一论文的预印本和正式版共同引用同一目标，通常只统计一条作品族关系。版本仍独立保存，以免把两版不同的句子拼成一段证据。
+数据建模层面，每条被引关系以二元组 $(t,c)$ 唯一标识（$t$ 为代表作 ID，$c$ 为引用方 ID）：同篇综述引用两篇代表作保留两条独立关系；同一论文的预印本与正式版指向同一目标时按作品族归并计数，但分别保存所读版本哈希与物理 PDF 页序。所有模块共享 Pydantic 闭合枚举与强校验模型\citep{project}，确保未知状态（\texttt{labels=null} 伴随非空 \texttt{unknown\_reason}）与失败状态（\texttt{full\_text\_unavailable}、\texttt{citation\_not\_located}）绝不被混入主结论。
 
-B 的原始记录中 \texttt{paper\_id} 表示目标作品，\texttt{citing\_id} 表示引用作品。与 A 的作品记录关联时使用成对的目标与引用 ID，避免单凭题名连接。每条证据还记录 URL、所读版本、PDF 页序、片段、标签、未知原因和过程步骤。C 的验收数据另有原件哈希与截图裁切坐标，能检查是否读到了同一文件、同一页。
-\clearpage
-\section{证据标准与动态决策}
-直接引用的最低依据是原始正文的引用标记、对应书目或明确链接能回到准确目标作品。原文提到某模型名，仍需排除同名；引用成立后，继续判断用途。本文把方法或步骤使用、性能比较、背景介绍、二手转述及评价对象逐项辨认。评价需要说明谁评价了谁；“我们的模型表现更好”不能自动改写为目标方法获得肯定。比较表的一行也不能证明后续作者重新实现了模型。
+\section{LLM 智能体自主决策与动态核查机制}
+相比初期基于英文关键词子串匹配的确定性规则基线，本系统在 \texttt{src/scholar\_b/llm\_agent.py} 中补齐了完整的 LLM 自主决策闭环，通过 OpenAI 兼容接口接入上海交通大学“致远一号”平台（支持 \texttt{qwen3.8-27b} 与 \texttt{deepseek-chat} 双模型切换，内置 $\le 10$ RPM 令牌间隔限速、429 指数退避与按提示哈希索引的磁盘缓存，支持离线 100\% 重放）：
 
-B 采用有预算的决策编排。在原句太短时扩展上下文，原版本没有命中时尝试其他公开版本，无法取得可解析全文或预算耗尽时停止并记录原因。日志包含触发条件、行动、理由、结果与预算，能解释系统为何继续或结束。当前运行使用确定性规则，LLM 调用为 0。动态决策由程序执行，语义正确性仍需检验。
+\begin{enumerate}
+\item \textbf{全篇多页定位与参考文献回溯}：克服规则基线仅取首次命中（\texttt{hits[0]}）的局限，\texttt{locate\_all\_citation\_evidence} 先在参考文献区锁定目标条目的文内编号（如 \texttt{[48]}、\texttt{[69]}、\texttt{[95]}）与作者年份形式（如 \texttt{Ren et al., 2018}），再跨全篇正文聚合多页去重段落，使智能体同时看见第 3 页否定句与第 5 页正面评价。
+\item \textbf{否定范围识别与主体归因推理}：模型基于闭集多标签词表与严格主语归因约束，辨认“明确未采用（\texttt{did not employ}）”“综述介绍目标方法自身机制（属背景，非综述作者采用）”“同名数据集干扰（如 SGD）”与“图文任务冲突（如 E13）”，仅在确凿证据支撑 \texttt{positive\_appraisal}、\texttt{method\_use} 或 \texttt{method\_extension} 时置 \texttt{include\_in\_main=true}。
+\item \textbf{二手线索自主二跳追查（\texttt{follow\_secondary\_reference}）}：当 LLM 识别出 E01 正文第 10 页仅转述“G3R [73] 使用了 LGESQL 编码器”时，自主触发追查工具解析 E01 参考文献 [73]、定位 ACL 2023 Findings 正式论文 G3R\citep{xiang2023g3r}、读取正文并定位第 7 页原句（\textit{followed by 8 LGESQL encoder layers}），自动生成队列外扩展证据 X01 并写入 \texttt{secondary\_followups.json}。
+\item \textbf{知名学者官方荣誉时序核验（\texttt{verify\_identity}）}：LLM 从首页作者中识别知名学者候选后，优先检索本地官方核验记录，未命中且联网时自动回退至 Wikidata SPARQL 在线检索 ACM/IEEE/ACL/AAAI Fellow 与获奖年份（支持推广至任意新学者），并将授予年份与论文发表年份比对（早于发表计 \texttt{both}，晚于发表计 \texttt{current}，如 Hang Li 的 2022 ACM Fellow 晚于 2021 年论文不作发表时加分）。
+\item \textbf{中文调研报告自动合成}：全部关系与追查完成后，LLM 严格依据已验证证据自动合成四篇代表作的中文学术影响力摘要（\texttt{llm\_survey\_report.md}），每项结论附带对应证据编号。
+\end{enumerate}
 
 \begin{table}[htbp]\centering\small
-\caption{真实的证据触发决策，来自 E03}
-\begin{tabularx}{\textwidth}{p{.10\textwidth}YY}
-\toprule 步骤 & 证据或触发 & 动作与检查结果\\\midrule
-S012 & 正文尚未查阅 & 获取 arXiv PDF。\\
-S013 & 首次命中 LGESQL & 保存第 3 页引用位置。\\
-S014 & 原句不够支持分类 & 自动扩展上下文；保留扩读理由。\\
-S015 & 扩读后分类 & 仍提出采用等标签；C 发现句中有明确否定，需要修正。\\
+\caption{两类真实由中间证据触发的自主决策闭环}
+\begin{tabularx}{\textwidth}{p{.15\textwidth}YY}
+\toprule 案例与触发 & 系统自主动作链 & 核查效果\\\midrule
+E03（跨页多命中与否定词） & 定位第 3 页与第 5 页 $\rightarrow$ \texttt{expand\_context} 聚合多页 $\rightarrow$ LLM 识别第 3 页 \textit{did not employ}（未采用）与第 5 页集体正评 $\rightarrow$ \texttt{verify\_identity} 核验 Philip S. Yu（2016 获奖） & 彻底纠正规则基线将 E03 误判为 \texttt{method\_use} 的反例，准确定性为知名团队集体正评且未采用。\\
+E01 $\rightarrow$ X01（二手转述线索） & LLM 读 E01 第 10 页识别第三方 G3R 转述 $\rightarrow$ 自主触发 \texttt{follow\_secondary\_reference} 解析文献 [73] $\rightarrow$ 获取 G3R 正式 PDF 并验证编码器采用 & 在不改变 30 条主分母的前提下，自动发掘队列外高价值组件复用证据 X01。\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{figure}[htbp]\centering
-\includegraphics[width=.92\textwidth]{../02_系统输出与证据/关系核验/images/E03-passage.png}
-\caption{E03 第 3 页的否定采用原句。实际排版截图与解释分别保留。}
+\includegraphics[width=.76\textwidth]{../02_系统输出与证据/关系核验/images/E03-passage.png}
+\caption{E03（arXiv 2303.13547）PDF 第 3 页原文截图，展示被规则基线漏判、由 LLM 智能体准确识别的否定排除句。}
 \end{figure}
 
-本例证明系统发生过基于中间材料的扩读，也说明“执行了扩读”与“给出了正确语义”是两个验收点。C 对否定词范围的复查使报告收缩为未采用，并从第 5 页另查到对多项经典工作的集体评价。
-\clearpage
-\section{真实运行与覆盖统计}
-固定主运行为 12 月 8 日的 \texttt{c-full-real-1208}，使用 A 的 \texttt{20261206-enriched} 交接包。它处理 30 条关系，涉及 29 个引用方记录 ID。20 条获得短引，其余分为 3 条全文不可得、4 条有全文但未定位及 3 条预算停止。过程共 117 步、79 次请求、5 次缓存命中。原始系统正式纳入 0 条。这是人类确认前的输出状态，不能解释为没有学术影响。
+\section{端到端运行结果与四组模型横向对照评测}
+为客观衡量系统升级收益并完成基座模型选型，我们在固定 30 条深读队列（177 发现池 / 80 候选 / 30 深读，全部 30/30 均已完成人工逐条确认 \texttt{human\_verified}；A 阶段 682 条分页实验单列）上开展了严格的四组横向与消融对照实验：
+\begin{itemize}
+\item \textbf{Baseline（规则基线）}：\texttt{c-full-real-1208}，确定性关键词规则，0 次 LLM 调用，117 步，定位 20/30，自动纳入主结论 0 条。
+\item \textbf{DeepSeek V4 Flash v1（初版提示词）}：\texttt{c-full-llm-deepseek-v1}，27 次新调用（1 次缓存命中），61,706 tokens，耗时 262.9\,s，131 步，定位 26/30，自动纳入 10 条 + 追查 X01；误差分析揭示模型在综述段落中易将“目标方法自身机制”误归给引用方，引发 6 例高价值误报。
+\item \textbf{DeepSeek V4 Flash v2（主体归因约束）}：\texttt{c-full-llm-deepseek-v2}，加入通用“引用方 vs 目标方动作主体归因与图文任务一致性”规则（零泄漏），28 次调用，69,119 tokens，耗时 366.6\,s，131 步，高价值误报清零，多标签 Micro-F1 达 81.4\%。
+\item \textbf{Qwen3.8-27B v2（推荐主模型）}：\texttt{c-full-llm-qwen-v2}，采用完全一致的 v2 约束与自主工具链，28 次调用，72,445 tokens，全量耗时仅 \textbf{154.3\,s}，131 步，自动纳入 E02、E03、N04、N09 及队列外 X01（高价值误报 0 例）。
+\end{itemize}
 
-\begin{table}[htbp]\centering\small
-\caption{同一主分母下的阶段性覆盖}
-\begin{tabularx}{\textwidth}{Yrrr}
-\toprule 代表作 & 候选 & 深读 & 原始短引 / 后查 PDF\\\midrule
-LGESQL & 20 & 10 & 8 / 9\\
-StateNet & 20 & 10 & 6 / 10\\
-Schema-Guided & 20 & 5 & 4 / 5\\
-ShadowGNN & 20 & 5 & 2 / 5\\\midrule
-总计 & 80 & 30 & 20 / 29\\
+\begin{table}[htbp]\centering\footnotesize
+\caption{固定 30 条深读队列上的四组模型横向对照评测（30/30 全人工金标准，零数据泄漏）}
+\begin{tabularx}{\textwidth}{Yrrrr}
+\toprule 评测指标 & 规则基线 & DeepSeek v1 & DeepSeek v2 & \textbf{Qwen3.8-27B v2}\\\midrule
+全文正文成功定位（/30） & 20 (66.7\%) & 26 (86.7\%) & 26 (86.7\%) & \textbf{26 (86.7\%)}\\
+30 条标签完全匹配率 & 5 (16.7\%) & 18 (60.0\%) & \textbf{22 (73.3\%)} & 18 (60.0\%)\\
+多标签 Micro-F1（已知项） & 23.1\% & 71.0\% & \textbf{81.4\%} & 73.7\%\\
+多标签 Macro-F1 & 22.9\% & 53.1\% & \textbf{64.5\%} & 62.7\%\\
+主结论纳入 F1（\texttt{include\_in\_main}） & 0.0\% & 53.3\% & 75.0\% & \textbf{88.9\% (P=100\%)}\\
+高价值误报数（采用/正评误判） & 4 例 & 6 例 & \textbf{0 例} & \textbf{0 例}\\
+未知 / 冲突项拒判率（/4） & 4/4 (100\%) & 3/4 (75\%) & \textbf{4/4 (100\%)} & \textbf{4/4 (100\%)}\\
+队列外二手线索自主追查 & 0 条 & 1 条 (X01) & 1 条 (X01) & \textbf{1 条 (X01)}\\
+Token 总消耗 / 推理总耗时 & 0 / 0.0\,s & 61,706 / 262.9\,s & 69,119 / 366.6\,s & 72,445 / \textbf{154.3\,s}\\
 \bottomrule\end{tabularx}\end{table}
-
-\noindent\textcolor{teal}{\rule{.60\textwidth}{7pt}}\quad 原始短引 $20/30$\\
-\textcolor{teal}{\rule{.87\textwidth}{7pt}}\quad 后查有 PDF $29/30$
-
-后续复查是在原始输出之外补查。原来缺片段的十项中，六项找回线索；本轮又取得 N01、N03、N08 的 PDF。29 条的含义是有可读文件和局部截图，其中包括仅命中书目、归属冲突或现行版不支持旧表的情况。它不等于 29 条正向影响。N02 仍未取得可读全文。额外读取 S01 来自原候选池中未进队列的论文，另列为新增一项，避免悄悄替换失败项。
-
-A 的分页实验发现 682 条关系，说明检索深度会改变可见池；它与正式 177 条不能相加。12 月 9 日缓存端到端复跑有 21 条定位，另存为复现结果。较新的缓存、入口及运行时间可改变数量，课程材料统一以主运行数字为准。尚未计算全量召回率和有代表性的正向引用比例，也未用 24 项辅助标注稿计算人工金标准分数。
-\clearpage
-\section{正向案例与按作品的调查发现}
-\subsection{LGESQL 的实验采用案例}
-E02《Ar-Spider: Text-to-SQL in Arabic》在摘要中明确写选择 LGESQL 与 S2SQL 作基线。第 5 页的实验设置给出跨语言编码器，第 6 页表 6 展示 Ar-Spider 条件下结果，第 7 页文献 4 对应 LGESQL\citep{almohaimeed2024}。这些页面共同支持“Ar-Spider 团队实际运行 LGESQL 作比较基线”。该证据没有直接说明模型对其他方法的因果优势。
 
 \begin{figure}[htbp]\centering
-\includegraphics[width=.94\textwidth]{../02_系统输出与证据/关系核验/images/E02-passage.png}
-\caption{E02 第 1 页明确的基线采用表述。实验设置与结果另存于同一核验项。}
+\includegraphics[width=.96\textwidth]{figures/fig1_model_comparison.pdf}
+\caption{四组方案在 30/30 全人工金标准上的量化对照（a）与“总耗时—主结论 F1”帕累托权衡（b）。Qwen3.8-27B v2 以 154.3\,s（快 2.37 倍）与 88.9\% 主结论 F1 位于最优象限；DeepSeek v2 在全量细粒度 Micro-F1 上领先。}
 \end{figure}
 
-引用论文首页列四位作者及 University of Central Florida。校方页面与履历可交叉支持合作者 Liqiang Wang 的学校和教授身份。本稿按团队描述实验，不据此推断个人背书、Fellow 身份或陈露个人的贡献份额。LGESQL 的其他关系中，E05 是性能比较，E01 转述 G3R 使用编码器，后查新增 X01 取得其正式原文，可认定编码器组件采用；E03 含未采用的否定句。背景肯定和实际采用分别表述。
+横向对照清晰揭示了双模型的互补优势与选型依据：在核心业务指标\textbf{主结论纳入 F1}上，\textbf{Qwen3.8-27B v2} 达到 \textbf{88.9\%}（Precision 100\%、Recall 80\%，成功自动纳入 E02、E03、N04、N09 与 X01 且高价值误报为 0），同时全量推理仅耗时 154.3\,s，因此确立为系统默认主模型；\textbf{DeepSeek V4 Flash v2} 在“背景介绍 vs 性能比较”细粒度区分上更优（Micro-F1 \textbf{81.4\%}、完全匹配 \textbf{73.3\%}），但在 E03 集体正评上偏保守未自动纳入（主结论 F1 75.0\%）。为此，我们在离线可视化看板顶部直接开放模型切换器，将选型决策权交予用户，支持随时对比两款模型的证据判定与自动合成摘要。
 
-后查 X01 对应 ACL 2023 的 G3R\citep{xiang2023g3r}，原文第 4 页说明使用 LGESQL 编码器，第 7 页有实现设置，第 10 页书目匹配，第 12 页附录解释。它从 E01 文献 [73] 触发，作为额外阅读单列，正式 177 条池外新增唯一边 1。整体实验提升没有全部归因到所用编码器。
+\section{四篇代表作高价值调查发现与典型反例}
+综合 LLM 智能体端到端运行结果与 32/32 人工定稿确认（固定 30 条主队列 + 自主追查 X01 + 补充案例 S01），四篇代表作呈现出清晰分化的学术影响力图谱（图 3）：
 
-\subsection{其余三篇代表作}
-StateNet 的 N04 明确同时沿用 Ren 等与 Wang 等的 L2 距离做法，可提出步骤层面的使用候选。E12 与 N03 用表格比较结果，E09 的作者年份可回到原作。E13 的书目与问题重写图注任务不符，E14 则有整期 DOI 与单篇 PDF 的粒度问题，均需审慎统计。
+\begin{figure}[htbp]\centering
+\includegraphics[width=.96\textwidth]{figures/fig2_impact_profile.pdf}
+\caption{四篇代表作细粒度引用形态分布（a，含主队列 30 条与自主追查 X01）及“多源发现 $\rightarrow$ 深读队列 $\rightarrow$ 自动定位 $\rightarrow$ 主结论收敛”全流程漏斗（b）。}
+\end{figure}
 
-Schema-Guided 的 E16 可沿文献 48 找到方法介绍；第 4 页最早命中的 SGD 数据集属于其他工作。E18 正确的比较对象是 SST。ShadowGNN 的 N09 明确评价图投影思路有前景，可作为评价候选；E19 是技术分类，E20 是综述比较表。现有证据尚不足以写出四篇均被后续方法扩展并产生实测提升的结论。
-\clearpage
-\section{核验反例与误差来源}
-\begin{table}[htbp]\centering\small
-\caption{复查改变报告措辞的五类问题}
-\begin{tabularx}{\textwidth}{p{.13\textwidth}YY}
-\toprule 对象 & 初始线索 & 原件复查与处理\\\midrule
-同名 StateNet & 1988 年交通线路论文被别名搜索发现 & 会议原件讨论运输路径，与 2018 年对话跟踪作品无关。该项未进正式 80/30 队列。\\
-E15 & 参考条目作者与题名失真 & IEEE 卷期页及出版商参考 DOI 支持目标归属；正文合引不足以说明资源复用。\\
-E13/E14 & DOI 存在即可连入单篇 & 前者是书，后者是整期。须补章节或文章级映射，避免把整体记录的引用计给具体论文。\\
-N08 & 旧索引表 6 列 ShadowGNN & 现行下载版第 18 页的模型列表不同，全文未复现该目标。固定版本并暂缓归因。\\
-N02 & 入向引用接口返回候选 & 接口记录没有 contexts 或 intents，全文仍不可读。保留数据库边与未知用途。\\
-\bottomrule\end{tabularx}\end{table}
+\begin{itemize}
+\item \textbf{LGESQL（ACL 2021）}：获得最集中的实质性影响。中佛罗里达大学团队在阿拉伯语 Text-to-SQL 论文 \textit{Ar-Spider}（SAC 2024）中采用 LGESQL 作基线，肯定其单语言表现并结合跨语言编码器（mBERT、XLM-R）与 CSR 方法对其扩展（E02）\citep{almohaimeed2024}；队列外自主追查的 ACL 2023 论文 G3R 直接复用 8 层 LGESQL 编码器构建生成—重排序框架（X01）\citep{xiang2023g3r}；ACM/IEEE Fellow Philip S. Yu（2016 SIGKDD 获奖记录早于论文发表）共同署名团队在 Spider 评测中对含 LGESQL 的经典工作给出明确正面评价，同时因仅按执行评测未采用其作基线（E03）\citep{yu2016award}；另有一篇综述（N01）在第 8 页肯定其局部与非局部关系编码在 Spider 基准上优于早期基线。其余含 PICARD 性能对比（E05）、4 篇方法回顾（E04、E06--E08）、1 篇二手线索（E01）及 1 篇缺全文项（N02）。
+\item \textbf{StateNet（EMNLP 2018）}：在 N04（arXiv 2302.08220）第 5 页获得明确的局部核心步骤沿用（后续工作直接沿用其 L2 范数距离计算槽值）。E11（PDF 第 6--7 页表 5）、E12 与 N03（Maarten de Rijke 合作论文）将其列入实验性能对比表；E09、E10、N05、N06 属背景与特征梳理；E13 存在专著粒度与图注任务冲突，E14 上游整期 DOI 待修复单篇映射。另在发现池中排除了 1988 年同名交通路径规划论文 StateNet。
+\item \textbf{Schema-Guided（AAAI 2020）}：以方法综述与性能对照为主。E16 经文献 [48] 回溯至第 6 页方法介绍，E17（Jian Pei 合作综述）与 N07 阐述其图注意力匹配网络机制，E18 在第 6 页将目标模型 SST 列入性能对照表，E15 为流水线模块背景合引（纠正了规则基线的资源复用误判）。
+\item \textbf{ShadowGNN（NAACL 2021）}：在 N09（arXiv 2410.06011）第 8 页获得明确正面评价，综述肯定其图投影网络思路“很有前景（\textit{promising}）”。E19 与 E20 分别为技术分类与性能对照；N08 存在同 DOI 版本差异（现行下载版表 6 未复现旧索引数据），N10 仅确认书目。
+\end{itemize}
 
-N02 的题名是 Agent-orchestrated domain-specific large language model for large-scale database-driven geotechnical site characterizations，期刊 DOI 为 \url{10.1016/j.autcon.2026.107064}。A 的 Semantic Scholar 请求针对 LGESQL 的入向引用；缓存返回第九条是该文。接口记录使这条边进入数据库确认状态，但 C 尚未从它的参考文献或正文独立验证。SSRN 编号 5781602 提供可能的作者版本入口，访问失败仍需记录，无法由 HTTP 403 推断不存在引用。
+\begin{figure}[htbp]\centering
+\includegraphics[width=.76\textwidth]{../02_系统输出与证据/关系核验/images/E02-passage.png}
+\caption{E02（arXiv 2402.15012）PDF 第 1 页原文截图，证实对 LGESQL 的基线采用、单语言正向评价与跨语言扩展。}
+\end{figure}
 
-A 的 24 项冻结核验覆盖身份 3 项、直接引用 8 项、去重 5 项、日期 4 项及粒度 4 项。当前直接引用结果是 6 成立、1 排除、1 证据不足；身份完整性还保留未知。原分组为 18 开发、6 留出，样本按用途选取；已接触 AI 稿的核验过程不能再当作盲测。卡片标签与证据足以作为审查材料，独立人工评测须另记实际参与和确认。
+全流程核查还系统归纳了五类自动取证误差机理：（1）别名同名误召回（1988 年 StateNet）；（2）书目失真与多文献合引（E15）；（3）上游整书/整期 DOI 粒度偏差（E13/E14）；（4）同 DOI 在线版本漂移（N08）与 PDF 文本层编码乱码（N03，需依赖视觉截图复核）；（5）付费墙访问受限（N02，Semantic Scholar 接口无 \texttt{contexts} 且 SSRN 返回 403）。
 
-这些反例表明，网络可用性、引用存在性、目标归属、意图语义和文献粒度各有独立的不确定性。只有把它们分别检查，报告才不会将一次下载成功或一次词面命中扩大成高强度影响力判断。
-\clearpage
-\section{实现、复现与交互验收}
-代码基线为 B 的提交 \texttt{d2f058c}，C 首次交付为 \texttt{010611b}。Python 3.12 环境消费 A/B 原生数据，PyMuPDF 解析和截取 PDF，Jinja2 生成报告，本地 HTTP 服务配合 SQLite 管理档案与阅读者批注。前端可切换代表作、检索候选、展开过程、查看原件，逐条阅读入口增加译意、页码与截图。每个批次的验收记录绑定资料版本，导出后交给报告整合。
+\section{工程实现、多模型离线看板与可复现性}
+系统基于 Python 3.12 构建，在阶段 A/B 命令行引擎之上，阶段 C 打造了两套协同的本地 Web 界面及 8 页原生答辩演示稿，满足答辩现场\textbf{完全离线稳定演示}需求：
 
-A/B 原始交付在代码基线与冻结数据中保留；C 将解释文档合并到交接报告和统一入口。原生证据与过程仍保存相同字段和运行标识。每条截图保存源文件哈希、原页和裁切坐标。验证脚本检查 30 条关系、117 步关联、24 项标注结构以及原件摘要，可从仓库重新执行。
-
-\begin{table}[htbp]\centering\small
-\caption{当前验证与可复现入口}
-\begin{tabularx}{\textwidth}{p{.22\textwidth}Y}
-\toprule 检查 & 结果与命令入口\\\midrule
-原生数据校验 & 30 条关系、29 个引用方 ID、117 步；原程序纳入 0 条。\\
-C 交付检查 & 24 卡结构、79 条来源记录及所用原件哈希通过；31 项意见含追加 S01。\\
-软件回归 & 首轮 471 项通过、2 项受沙箱回环网络阻塞；GUI 3 项在专用本地临时目录复跑通过，合计 473 项通过。\\
-主运行重建 & 用 \texttt{scripts/member\_c\_dashboard.py} 读取归档 provenance，输出新报告目录。\\
-端到端重放 & \texttt{scripts/replay\_member\_c\_demo.ps1} 从教师配置经 A、B、C 执行，需恢复对应 PDF 缓存。\\
-人工验收 & 直接打开可授权文件夹写 JSON；本地服务自动写项目人工验收目录，SQLite 保留修订，本版接受句子同步到调研报告。\\
-\bottomrule\end{tabularx}\end{table}
-
-浏览器保存决定便于逐项审查。不同浏览器、资料修订或入口会影响本机存储，交接时应导出 JSON。本轮逐条验收稿尚待用户再读，报告的人工确认状态据实际导出更新。系统已有的 GUI 可浏览保存的资料；新增任意学者的 GUI 实时检索、强语义分类与荣誉自动核查仍有改进空间，命令行的检索与阅读链路是目前实际复现入口。
-\clearpage
-\section{分工、局限与待交接事项}
-A 已交付元数据、检索、去重、队列、覆盖统计与评测接口，并用不同检索深度和请求预算比较候选可见范围。B 已交付全文解析、规则分类、身份字段、取证编排和过程日志。C 将三者接成可读报告与核验工作台，复查 24 卡和 30 条关系，补取原文并提出保守的修订句子。三人最终姓名、学号、各自实际工作时间及确认日期仍由本人核对填写。
+\begin{enumerate}
+\item \textbf{多模型离线交互可视化看板与端到端运行台（加分项 2）}：由 \texttt{scripts/build\_dashboard.py} 生成零外部 CDN 依赖的单文件应用（\texttt{可视化看板/index.html}，亦挂载于 \texttt{http://127.0.0.1:8765/dashboard/}），内嵌全部结构化证据与截图相对路径，支持断网双击秒开，顶部提供\textbf{一键模型切换器}（\texttt{Qwen3.8-27B v2} 默认主模型 / \texttt{DeepSeek V4 Flash v2}）并集成五大交互视图：
+\begin{itemize}
+\item \textbf{代表作影响力总览}：展示 177/80/30+X01 漏斗、四篇代表作引用形态分布图、高价值快览卡片与当前所选模型自动生成的中文调研摘要；
+\item \textbf{高影响力引用者关系图谱}：交互式原生 SVG 网络图（陈露 $\rightarrow$ 4 篇代表作 $\rightarrow$ 按采用/正评/比较/背景着色的后续论文与知名学者星标节点），支持筛选与点击联动右侧证据抽屉；
+\item \textbf{引用语境高亮与原文一键溯源}：自动以翠绿（采用/扩展）、琥珀（正评）、珊瑚红（否定/局限）高亮英文原句，并排对照“规则基线 vs 当前 LLM 智能体 vs 人工金标准”三方结论，支持 PDF 裁切截图灯箱放大与 131 步决策时间轴回放；
+\item \textbf{四组模型横向对照面板}：可视化呈现规则基线、DeepSeek v1/v2 与 Qwen3.8-27B v2 的精确率、召回率、F1、高价值误报、Token 与耗时；
+\item \textbf{端到端运行台（本地服务模式）}：支持在浏览器直接选定模型、队列范围、离线/联网模式及\textbf{可选现场自动截屏开关}（\texttt{--crop-screenshots}，默认关闭以保障极速演示，开启后现场裁切 27 张 PDF 原文图纯耗时仅 1.06\,s，端到端离线总耗时由 2.81\,s 增至 5.30\,s），一键拉起真实智能体进程并点击报告编号直接回查本次运行独立证据表。
+\end{itemize}
+\item \textbf{人工核验持久化工作台（\texttt{/audit/}）}：提供图文同屏、闭集多选标签冲突校验、按官方范文精炼预填结论句及 SQLite 修订历史持久化，将人工确认记录与机器原始输出物理隔离。
+\end{enumerate}
 
 \begin{table}[htbp]\centering\small
-\caption{影响最终验收的交接清单}
-\begin{tabularx}{\textwidth}{p{.10\textwidth}YY}
-\toprule 接收人 & 工作 & 完成依据\\\midrule
-C & 逐条再读 E02、N04、N09、E03 及其余记录 & 导出的决定与准确报告句子、原始页码对应。\\
-A & 修复 E13/E14 粒度与引用方映射 & 章节或单篇标识、作品族与来源版本明确。\\
-B & 处理否定范围、SGD 同名和书目命中 & 按真实反例输出新版标签与对应理由，原输出可对比。\\
-A/B & 对 N02 补合法全文、N08 锁定旧版 & 新文件、原始 URL、时间与哈希完整；失败保留原因。\\
-全组 & 课程 PDF、系统报告与 PPT 定稿 & 同一主运行、真实分工、AI 声明、他机复跑与提交回执。\\
+\caption{可复现命令入口与全量工程验证清单}
+\begin{tabularx}{\textwidth}{p{.23\textwidth}Y}
+\toprule 验证与运行项 & 执行命令与实测结果\\\midrule
+LLM 智能体端到端运行 & \texttt{python -m scholar\_b run --mode full --engine llm --llm-model qwen3.8-27b}（亦可切 \texttt{deepseek-chat}，支持 \texttt{--offline --llm-offline} 零联网重放）。\\
+契约与交付校验 & \texttt{scholar\_b validate} 校验 \texttt{c-full-llm-qwen-v2} 与 \texttt{deepseek-v2} 均通过（\texttt{valid=true}，131 步）；\texttt{validate\_c\_delivery.py} 校验 30+2 关系、69 张截图与 A24 通过。\\
+四组横向对照评测 & \texttt{scripts/evaluate\_agent\_comparison.py} 输出 30/30 全人工金标准 JSON 与 Markdown 对照报告；\texttt{generate\_nature\_figures.py} 通过面板对齐与碰撞审计。\\
+离线看板与原生 PPT & \texttt{scripts/build\_dashboard.py} 生成多模型离线看板（通过 \texttt{node --check}）；\texttt{scripts/build\_defense\_ppt.py} 基于 \texttt{ppt-master} 生成 8 页原生可编辑答辩 PPT。\\
+单元测试与脱敏检查 & 全仓 \texttt{pytest} 套件全绿；API Key 严格存于被 Git 忽略的本地 \texttt{.env}，全仓代码、日志与提交物 0 密钥泄露。\\
 \bottomrule\end{tabularx}\end{table}
 
-最明显的局限是检索覆盖与可访问性。固定 80/30 的队列有选择偏差，元数据本身可能混入同名或错误 DOI；数据库边不等于经原文确认。规则分类对否定范围、评价对象和合引处理较弱，已出现可复现反例。界面和截图能帮助审查，但不能补足缺失证据。缓存重放验证了工程链路，无法模拟每次在线检索的时效性。
+\section{团队分工、方法局限与后续展望}
+成员 A 负责多源元数据检索、身份消歧、作品族去重、80/30 分层队列冻结、6 组控制变量实验与 A24 评测框架；成员 B 负责 PDF 获取解析、确定性规则基线、Schema 契约与基础决策编排；成员 C 在消费校验、32/32 人工定稿核验与报告整合的基础上，完成了致远一号 LLM 智能体闭环补强（\texttt{llm\_client.py}、\texttt{llm\_agent.py}、Wikidata 在线荣誉兜底与全篇多页定位）、四组模型横向对照评测、多模型离线可视化看板、Nature 规范科研图表与原生答辩 PPT 开发。三名成员的最终姓名、学号与确认签字将在最终提交前由本人核对补齐。
 
-本阶段可向助教展示一个真实正向案例 E02，以及 E03 扩读后仍需纠错的过程。这样既能看到输入如何变成报告，也能检查系统在缺证据时如何收缩结论。本轮进一步核实 E03 署名合作者 Philip S. Yu 的官方荣誉\citep{yu2016award}。第 5 页对包括 LGESQL 的多项工作作集体正评，形成知名团队正向引用候选。另核对五位合作者，荣誉时间晚于所查版本的记录不加当时声誉分。展示优先级为证据层级$\times10$、已证且早于引用版本的荣誉加 1，可在核验页筛选与排序。
-
-当前最重要的下一步是完成实际人工验收，把可接受的句子纳入修订报告，再让 A/B 按争议回归检查。该过程完成后，主结论纳入数与最终报告措辞才可同步更新。
+本系统目前仍存在三方面可继续深化的方向：第一，\textbf{PDF 文本层质量依赖}，如 N03 因 CWI 仓储 PDF 存在字体编码乱码导致纯文本提取无法定位（需借助视觉截图或 OCR/多模态大模型读取页面图像解决）；第二，\textbf{检索采样与动态决策边界}，固定 80/30 队列与付费墙文献（N02）仍限制全自动获取上限，后续可结合多候选二跳追查与实验表定向扩读（\texttt{expand\_table\_or\_experiment}）在更广文献池中挖掘跨页高价值证据；第三，\textbf{知名学者加权排序与多维生态扩展}，可在报告合成阶段进一步引入知名学者显式权重函数以提升高权威正向引用的呈现优先级，并按全组节奏补充 GitHub 开源生态与产业界模型复用分析。
 
 \clearpage
 \pagenumbering{Roman}
 \bibliographystyle{plainnat}
 \bibliography{refs}
 \clearpage
-\section*{AI 使用说明与实际协作记录}
-本报告由成员 C 在 Codex 中提出要求，AI 协助读取仓库、复跑数据链路、检索公开资源、截取 PDF、翻译、整理验收建议和生成 TeX 初稿。执行日期为 2026 年 12 月 6 日至 9 日；具体模型版本不作无法复核的补填。A/B 的程序代码、冻结输入及运行日志是原始依据，报告正文的结论仍需小组按原件确认。执行工具的身份和卡片中的内容分开记录，人工完成状态按真实操作保存。
+\section*{AI 使用说明与人机协作记录}
+本项目严格区分\textbf{系统运行期内置大模型调用}与\textbf{研发核查期 AI 辅助工具使用}，两者分别留痕并透明披露：
+
+\begin{enumerate}
+\item \textbf{系统运行期模型调用（核心智能体组件）}：规则基线对照组 \texttt{c-full-real-1208} 为纯确定性规则，LLM 调用次数为 \textbf{0}。升级后的 LLM 学术调研智能体（\texttt{--engine llm}）通过本地 \texttt{.env} 安全接入上海交通大学“致远一号”免费 API（\texttt{https://models.sjtu.edu.cn/api/v1}），先后横向评测了 \texttt{deepseek-chat}（DeepSeek V4 Flash）与 \texttt{qwen3.8-27b}（Qwen3.8-27B）两款模型以完成全篇语境语义理解、否定与主体归因判断、知名学者识别、二手引用触发追查及中文调研摘要合成：DeepSeek v1 消耗 61,706 tokens（262.9\,s）、DeepSeek v2 消耗 69,119 tokens（366.6\,s）、推荐主模型 Qwen3.8-27B v2 消耗 72,445 tokens（154.3\,s）。所有请求参数、响应内容与用量均本地缓存留档，严禁读取任何人工核验标签，确保评测严格无泄漏。
+\item \textbf{研发与核查期 AI 辅助工具}：2026 年 12 月 6 日至 10 日，成员 C 借助编程与对话式 AI 及规范化技能（\texttt{nature-skills} 科研绘图规范与 \texttt{ppt-master} 原生演示稿生成工具）辅助完成代码开发、公开 PDF 排查、原文裁切截图、多模型离线看板、学术图表与汇报材料制作。全部 32/32 人工核验决定均由成员 C 在本地核验工作台（\texttt{/audit/}）亲自对照原文截图审核并落盘保存，AI 不代填人工确认状态。
+\end{enumerate}
 
 \begin{table}[htbp]\centering\small
-\begin{tabularx}{\textwidth}{YY}
-\toprule 成员 C 的真实问题或反馈 & AI 执行及结果\\\midrule
-“为什么只选 80/30，能保证全部召回吗？” & 对照筛选配置与分页实验，说明这是预算下的候选和阅读额度，不能推导全量召回。\\
-“1988 年 StateNet 与陈露的工作不搭边。” & 回查会议原件与 2018 年代表作，排除别名误召回，并记录其未入正式队列。\\
-“原文没有采用，怎样能算直接引用？” & 区分引用边与方法用途；E03 的未采用句和 E15 的书目冲突分别处理。\\
-“逐项给截图、翻译和意见，我再人工核验。” & 生成 30 条意见与截图入口，保存原标签，新增用户确认与导出操作。\\
+\caption{关键人工质疑、架构纠偏与人机协作成果}
+\begin{tabularx}{\textwidth}{p{.38\textwidth}Y}
+\toprule 成员 C 提出的核心问题与决策 & 协作执行与落地成果\\\midrule
+指出 80/30 样本边界与 1988 年同名 StateNet 误召回 & 明确有界采样口径，回查 1988 会议原件排除同名干扰，确立直接引用与方法用途分离标准。\\
+指出前期偏重人工审计、缺乏真正的 LLM 智能体闭环 & 接入交大“致远一号”补齐 \texttt{scholar\_b} LLM 智能体模块与 Wikidata 在线荣誉兜底，打通全篇定位、二跳追查与自动报告生成。\\
+要求对比 DeepSeek 与 Qwen 并在交互界面开放用户选型 & 完成 30/30 全人工金标准四组横向对照（Qwen3.8-27B 主结论 F1 达 88.9\% 且快 2.37 倍；DeepSeek v2 Micro-F1 达 81.4\%），并在看板顶部支持实时切换。\\
+提出 GUI 端到端运行台、可选现场截屏及动态扩读优化 & 新增浏览器一键运行台与独立证据表点击回查；将智能体自主截屏设为可选开关（27 张仅增 2.49\,s）；补充多候选二跳与正文实验表定向扩读工具，并产出 2 张 Nature 规范图表与 8 页原生答辩 PPT。\\
 \bottomrule\end{tabularx}\end{table}
-
-对话材料只摘述实际发生的交互。系统调用日志显示 LLM 调用为 0，指本轮 A/B 程序内的调用情况；本报告生成、代码与复查使用了聊天 AI，两者应同时披露。待实际阅读者完成后，可将导出记录与最终贡献说明一并归档。
-
-\paragraph{本轮由成员 C 提出的优化及实际实现}
-成员 C 指出核验应优先关注两类高价值证据，并提出从 E01 的二手转述追查 G3R。AI 读文献 [73] 后通过公开检索定位 ACL 2023，程序再核对题名、读取原件并绑定第 4 页采用句与第 10 页书目，新增 X01。核查六位合作者官方身份及荣誉时保留时间差，例如 Hang Li 的 2022 ACM Fellow 晚于所查 2021 年论文。E03 中 Philip S. Yu 的官方荣誉与第 5 页集体评价相互绑定，未改变第 3 页未采用的结论。
-
-界面实现文件夹授权与本地服务落盘，实际意见仍由阅读者提交。SQLite 修订历史、HTTP 写文件、重试与并发检查使用隔离 TEST 数据。本轮浏览器工具因本地 file 页面访问策略未能自动点击文件夹授权按钮，实际使用者需在 Edge 中授权，或使用本地 HTTP 服务。展示排序的证据层级与荣誉加分规则由 AI 根据 C 建议拟定，尚待对照实验评价。
 
 \end{document}

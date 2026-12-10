@@ -1,0 +1,23 @@
+[
+  {
+    "code": "X01",
+    "parent_evidence_id": "E02",
+    "parent_citing_id": "doi:10.1109/tkde.2025.3592032",
+    "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+    "reference_number": 73,
+    "work_name": "G3R",
+    "resolved_title": "G3R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation",
+    "resolved_doi": "10.18653/v1/2023.findings-acl.23",
+    "pdf_url": "https://aclanthology.org/2023.findings-acl.23.pdf",
+    "status": "verified",
+    "labels": [
+      "method_use",
+      "baseline_comparison"
+    ],
+    "include_in_main": true,
+    "best_page": 7,
+    "quote": "we use GLOVE ... and ELECTRA ... to encode the input question and the database schema, followed by 8 LGESQL encoder layers.",
+    "concise_finding_zh": "G3R框架采用LGESQL编码器作为其生成器组件，并在Spider及Spider-DK基准上将其列为对比基线，验证了LGESQL的实用性与竞争力。",
+    "rationale": "Passage 4 explicitly states the use of 8 LGESQL encoder layers in their implementation, and passages 4-6 compare G3R against LGESQL as a baseline, confirming method_use and baseline_comparison."
+  }
+]

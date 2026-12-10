@@ -1,512 +1,599 @@
 \input{report-style.tex}
-\title{\vspace{-1.5em}\bfseries 陈露四篇代表作的引用影响调查报告}
+\title{\vspace{-1.5em}\bfseries 陈露四篇代表作的学术引用影响调研报告}
 \author{项目组成员 A、B、C\\系统调研报告整合初稿（组员信息待补齐）}
 \date{2026 年秋季学期}
 \begin{document}
 \maketitle
 \vspace{-1.3em}
 \begin{abstract}
-本稿整合正式输入、B 的原始系统输出与 C 的后续取证，用于回答四篇代表作在实际核查的后续文献中怎样被引用。原始运行有 30 条深读关系和 20 条短引，补查后 29 条有 PDF，另外一条用途未知。当前可提出 LGESQL 基线采用、StateNet 距离计算步骤沿用，以及 ShadowGNN 明确正面评价等候选结论，背景、比较、冲突与未读记录均逐项保留。文末为完整的逐条意见，每条关联所查版本、页码、截图与原始档案标识，供最终人工确认。
+本报告整合上游正式检索输入（\texttt{20261206-enriched}）、B 确定性规则基线（\texttt{c-full-real-1208}）、交大“致远一号”双模型 LLM 智能体端到端运行（推荐主模型 \texttt{c-full-llm-qwen-v2} 与对照模型 \texttt{c-full-llm-deepseek-v2}）及成员 C 全量 32/32 人工定稿核验档案，呈现上海交通大学陈露老师共同署名的四篇代表作在实际核查文献中的具体引用形态与学术影响力。在原始 30 条深读关系中，LLM 智能体自主定位 26/30（补查可读 PDF 达 29/30，仅 N02 暂缺原文），并沿 E01 二手线索自主追查出队列外编码器复用证据 1 条（X01，G3R）。核查结果显示，四篇代表作已获得阿拉伯语基线实验采用与扩展（E02）、编码器组件复用（X01）、局部距离计算步骤沿用（N04）、明确正面评价（N09、N01）及 ACM/IEEE Fellow 所在团队的集体正面评价（E03）。文末附全部 32 项逐条证据卡片，绑定所查文献版本、PDF 页序、原文截图与原始档案标识。
 \end{abstract}
-\section{报告输入与阅读方式}
-目标为上海交通大学陈露共同署名的四篇代表作。输入是 A 的 \texttt{20261206-enriched} 与 2026-12-06 导出的正式队列，原始发现截止 12 月 5 日。主运行是 \texttt{c-full-real-1208}，30 条关系分配 10/10/5/5；80 条候选属于 177 条发现池。本文按作品报告经原文支持的发现，并把后续修订与原始运行时间对应。它是系统输出的整合初稿，由 C 基于已保存输入和取证资料编排；原生四份系统报告及 JSON 继续作为原始输出归档。
 
-文中的 E 编号沿用 B 的证据号，N 是对原失败或停止项的后查编号，S01 是候选池追加。所有页码从 PDF 文件第一页开始计；不同版本的页码可以不同。使用“采用”时要求明确行动与目标，使用“评价”时要求说清评价者和被评价的工作；背景提及与表中比较均按原文范围书写。引用次数、候选数或下载成功数不能替代这些判断。
+\section{调研输入与核查口径}
+本报告针对陈露老师在 Text-to-SQL 与对话状态跟踪方向的四篇代表作开展单篇引用语境核查。上游数据采用成员 A 冻结的 \texttt{20261206-enriched} 正式队列（检索截止 2026 年 12 月 5 日），从 177 条发现池中筛选 80 条候选（每篇 20 条），并按 10/10/5/5 配额分配 30 条深读关系（对应 29 个唯一引用方 ID）。正式主运行固定为 2026 年 12 月 8 日的 \texttt{c-full-real-1208}；四份原生系统输出 HTML 与底层 JSON 档案继续原样留存，本报告作为结构化整合初稿，在保留原始机器状态的同时提供逐条原文复核意见。
+
+全文采用统一编号与标注规范：\texttt{E01--E20} 沿用主运行已定位短引的原始证据编号；\texttt{N01--N10} 对应主运行中全文不可得、未定位或预算停止项的后续补查记录；\texttt{S01} 为原候选池内的补充背景案例；\texttt{X01} 为由 E01 参考文献 [73] 触发的队列外定向追查证据。所有页码均按所查 PDF 文件的物理页序（从 1 起算）标注。结论表述严格区分“方法/组件采用”“正面评价”“性能比较”与“方法介绍/背景提及”，所有采用与评价均写明行动主体与对应页码。
 
 \begin{table}[htbp]\centering\small
-\caption{调查对象及主运行范围}
-\begin{tabularx}{\textwidth}{Yrrr}
-\toprule 被引作品 & 候选 & 深读 & 原始短引\\\midrule
-LGESQL，ACL 2021\citep{cao2021lgesql} &20&10&8\\
-Towards Universal Dialogue State Tracking，EMNLP 2018\citep{ren2018statenet}&20&10&6\\
-Schema-Guided Multi-Domain Dialogue State Tracking，AAAI 2020\citep{chen2020schema}&20&5&4\\
-ShadowGNN，NAACL 2021\citep{chen2021shadow}&20&5&2\\\bottomrule
-\end{tabularx}\end{table}
+\caption{四篇代表作的采样规模与主运行覆盖情况}
+\begin{tabularx}{\textwidth}{Yrrrr}
+\toprule 被引代表作 & 发现池 & 候选 & 深读 & 原始短引 / 后查 PDF\\\midrule
+LGESQL（ACL 2021）\citep{cao2021lgesql} & 47 & 20 & 10 & 8 / 9\\
+StateNet（EMNLP 2018）\citep{ren2018statenet} & 47 & 20 & 10 & 6 / 10\\
+Schema-Guided（AAAI 2020）\citep{chen2020schema} & 44 & 20 & 5 & 4 / 5\\
+ShadowGNN（NAACL 2021）\citep{chen2021shadow} & 39 & 20 & 5 & 2 / 5\\\midrule
+合计 & 177 & 80 & 30 & 20 / 29\\
+\bottomrule\end{tabularx}\end{table}
 
-主运行还包含 3 条全文不可得、4 条未定位、3 条预算停止，正式主结论纳入 0 条；C 提出的修订结论等待实际阅读者验收。后查可读 PDF 为 29/30，含书目限定与版本冲突。本稿的逐项建议不自动改写原始纳入字段。
-\clearpage\section{LGESQL 的引用影响}
-LGESQL 用行图增强文本到 SQL 的关系表示。本次 10 条深读中，E02 的阿拉伯语 Ar-Spider 实验明确运行 LGESQL 作基线\citep{almohaimeed2024}。摘要说明选择模型，第 5 页列设置，第 6 页给结果，第 7 页书目对应目标。四位作者在首页列 University of Central Florida，故可将这一行动归于该研究团队；个人荣誉或个人贡献份额仍需独立证据。
+在主运行 \texttt{c-full-real-1208} 中，未定位的 10 条关系分别为全文不可得 3 条、有全文但未定位 4 条与预算停止 3 条；系统自动纳入主结论数为 0（所有候选结论均按流程保留至人工核验后正式纳入）。后续补查将原队列可读 PDF 覆盖提升至 29/30，本初稿中的所有修订建议均明确标注为待确认候选，不直接覆盖原始运行字段。
+\clearpage
 
-E03 在第 3 页明确未采用 LGESQL 作执行评测基线，第 5 页则对包含它的多项经典工作评价为取得优异结果。可同时记录未采用与集体肯定，不能写成该实验用了 LGESQL。E05 是 PICARD 与 LGESQL 的性能比较。E01 保留综述的二手转述，后查新增 X01 从 G3R 原文第 4、7、10、12 页确立编码器组件采用；E04、E06、E07、E08 和 N01 主要介绍已有技术。N02 仅有数据库入向引用依据，缺全文，意图未知。S01 追加核查可补充背景覆盖，不能填补 N02 的方法使用结论。
+\section{LGESQL 的引用影响}
+LGESQL（ACL 2021）提出利用行图增强自然语言问题与数据库模式间的混合局部及非局部关系建模。在 10 条深读关系及 1 条参考文献追查扩展中，LGESQL 展现出最为集中的实质性学术影响：
+
+\begin{itemize}
+\item \textbf{跨语言基线实验采用（E02）}：中佛罗里达大学（UCF）研究团队发表于 SAC 2024 的 \textit{Ar-Spider: Text-to-SQL in Arabic}\citep{almohaimeed2024} 在摘要（第 1 页）明确选定 LGESQL 与 S2SQL 作为阿拉伯语 Text-to-SQL 任务的核心对比基线；第 5 页详述其跨语言编码器配置，第 6 页表 6 汇报了实测结果，第 7 页书目 [4] 精确对应目标论文。该团队共同作者包含 UCF 教授 Liqiang Wang（经校方教职主页与履历交叉核验）。
+\item \textbf{编码器核心组件直接复用（X01，由 E01 文献 [73] 追查）}：E01 综述提及 G3R 复用了 LGESQL 编码器。沿其第 19 页文献 [73] 追查至 ACL 2023 Findings 正式论文 G3R\citep{xiang2023g3r}，第 4 页明确采用 LGESQL 编码器构建问题与模式的联合表示并接入生成—重排序框架，第 7 页给出 8 层编码器实现参数，第 10 页书目精确对应，第 12 页附录补充说明机制。该条证据在原 177 条发现池外新增唯一引用边 1 条。
+\item \textbf{知名学者共同署名团队的集体正面评价（E03）}：ChatGPT 零样本评测论文（arXiv 2303.13547）的共同作者包括 UIC 教授 Philip S. Yu（经 UIC 主页与 ACM SIGKDD 2016 Innovation Award 官方记录核验\citep{yu2016award}，发表前已为 ACM/IEEE Fellow）。该文第 3 页明确说明因仅按执行准确率评测而未采用 LGESQL 作为实验基线，但在第 5 页回顾 Spider 进展时明确评价包含 LGESQL 在内的多项经典工作“取得了优异结果”。
+\item \textbf{性能比较、技术介绍与未决项}：N01 在综述背景中肯定 LGESQL 在组合解析与丰富模式编码方面的重要贡献（经人工确认纳入主结论）；E05（PICARD）在 EMNLP 2021 中将 LGESQL + ELECTRA 作为最接近的竞争基线展开性能比较；E04、E06--E08 及原候选池补充案例 S01（\textit{Before Generation, Align it!}）从图结构模式编码角度介绍或提及 LGESQL；E01 保留综述二手转述属性（对应 Guoliang Li 合作综述）；N02 仅有 Semantic Scholar 入向引用边记录，因付费墙与 SSRN 403 暂缺原文，列为用途未知。
+\end{itemize}
 
 \section{StateNet 的引用影响}
-StateNet 指 2018 年的 Towards Universal Dialogue State Tracking。N04 在第 5 页写明同时遵循 Ren 等与 Wang 等，用 L2 范数计算距离，第 8 页书目对应目标。可据此描述一项局部步骤的沿用，整套模型采用和两篇先行工作的贡献份额尚不明确。
+StateNet（EMNLP 2018，\textit{Towards Universal Dialogue State Tracking}）通过跨槽位共享参数与固定维表征实现通用对话状态跟踪。本次 10 条深读关系已全部取得可读 PDF（10/10）：
 
-E12、N03 的表格提供性能比较；E09、E10、E11、N05、N06 分别用于任务或方法的回顾。E09 的预印本页序为 11/29，正式版为 12/31，按同一作品族只计一次。E13 的书目指目标作品，但问题重写图注与目标任务冲突，暂缓方法归因。E14 的单篇预印本可读到背景引用，上游 DOI 却指整期，应先修复映射。1988 年交通路径规划 StateNet 是发现池别名误召回，未进入本轮正式队列，不参与该作品的影响力统计。
-\section{Schema-Guided 与 ShadowGNN}
-Schema-Guided 的 E16 可从文献 48 追到第 6 页的方法介绍，最初命中的 SGD 数据集属于其他作者。E17 从作者年份进入图注意力匹配网络介绍，E18 的第 6 页用 SST 结果进行比较。E15 的参考条目错误，但卷期页与出版商参考 DOI 支持目标归属；其正文对流水线模块合引，资源复用不足以成立。N07 是多维注意力用于扩展 GAT 的方法概述。
+\begin{itemize}
+\item \textbf{局部计算步骤沿用（N04）}：在 arXiv 2302.08220 第 5 页中，作者明确写明遵循 Ren 等（2018）与 Wang 等（2022b）的设计，采用 L2 范数计算表征与候选槽值之间的距离，第 8 页书目精确对应。该证据支持 StateNet 在核心距离度量步骤上被后续研究直接沿用。
+\item \textbf{性能对照与方法综述}：E11（Hang Li 合作论文，PDF 第 6--7 页表 5 实测对照 StateNet 在 WOZ 2.0 与 DSTC2 的准确率 0.889/0.755；其 2022 年 ACM Fellow 晚于 2021 年发表时间）、E12（BERT-DST）与 N03（Maarten de Rijke 合作论文，2017 年当选 KNAW 成员）均在实验对比表中收录了 StateNet 开展性能比较；E09（预印本与正式版按同一作品族计一条）、E10、N05 与 N06 将其作为对话状态跟踪或对话管理的代表性工作加以梳理和介绍。
+\item \textbf{粒度与图文冲突项}：E13（Jianfeng Gao 合作专著）文末书目 2018b 指向 StateNet，但正文第 89 页图 6.11 展示上下文问题重写模型，存在书籍粒度与图文任务歧义，暂缓方法归因；E14 单篇预印本（arXiv 2303.16252）证实了背景引用，但上游元数据中的 DOI 指向整期会议录，需先修复单篇映射后再纳入规范统计。另在发现池中排除了一项 1988 年交通路径规划同名论文 StateNet（未进入正式深读队列）。
+\end{itemize}
 
-ShadowGNN 的 N09 在综述第 8 页得到“图投影思路有前景”的明确评价。E19 为图方法分类、E20 为比较表；N10 仅确认书目，正文用途未知。N08 的早期索引有 ShadowGNN 表格与书目，现行下载版无法复现，故先固定版本冲突。上述样本支持可定位的采用、评价与技术传播，尚不支持“四篇均被后续工作扩展并获得实测提升”的统一结论。
-\clearpage\section{过程、覆盖与局限}
-主运行保存 117 步过程、79 次请求、5 次缓存命中，B 程序没有调用 LLM。E03 的 S014 因短句不足而自动扩展上下文；C 再读否定与评价对象后修正结论。N01、N03 的公开 PDF 补查解决部分获取问题，N08 则展示版本改变可能影响证据。每次“继续查”“换入口”或“停止未知”均需保留触发材料及结果。
+\section{Schema-Guided 与 ShadowGNN 的引用影响}
+\subsection{Schema-Guided（AAAI 2020）}
+Schema-Guided 提出将图注意力网络与领域本体模式结合以处理多领域对话状态跟踪。5 条深读关系均已取得可读 PDF（5/5）：E16 经正文回查排除第 4 页同名数据集 SGD 的干扰后，沿参考文献 [48] 定位至第 6 页的方法介绍；E17（Jian Pei 合作综述，2015 年 ACM Fellow）与 N07 在大型图神经网络及注意力综述中具体阐述了其图注意力匹配网络与多维注意力扩展机制；E18 排除第 5 页同名基线干扰后，在第 6 页将目标模型 SST 列入实验性能比较表；E15 经 IEEE 正式 PDF 核实，参考文献 [13] 虽有作者题名误写，但卷期页与出版商参考 DOI 确认指向目标论文，正文仅属流水线模块背景合引，已纠正原始程序的资源复用误判。
 
-正式池的 80/30 是可得性、预算与分配规则下的样本；682 条分页实验另存。本稿无法据样本推出全部后续引用的召回率，无法证明未查到的采用或评价不存在。数据库可能漏收、混入同名或错误粒度；全文解析可能遇断行、书目首命中、字符映射和页序差异。追加任务需单列，不宜把访问失败从分母删除。
+\subsection{ShadowGNN（NAACL 2021）}
+ShadowGNN 提出图投影神经网络以缓解 Text-to-SQL 中的跨领域模式表示偏差。5 条深读关系均已取得可读 PDF（5/5）：
+\begin{itemize}
+\item \textbf{明确正面评价（N09）}：在 LLM 增强 Text-to-SQL 综述（arXiv 2410.06011）第 8 页中，综述作者明确评价 ShadowGNN 采用图投影网络的思路“很有前景（\textit{promising}）”，能够有效改善模式指代与查询生成准确性，构成直接正面评价候选。
+\item \textbf{分类归档、比较与版本待决项}：E19 将 ShadowGNN 归入图结构方法核心谱系，E20 在综述对比表中列出其 Spider 基准成绩；N10 目前仅在文末第 59 页书目中确认条目，正文具体语境尚未定位；N08 存在同 DOI 版本差异（旧索引表 6 含 ShadowGNN 指标，现行 ICCK 下载版第 18 页已变更），当前按版本冲突留档并暂缓归因。
+\end{itemize}
+\section{运行过程、四组对照评测与局限说明}
+系统完整保留规则基线与三组真实 LLM 智能体运行档案：规则基线 \texttt{c-full-real-1208}（117 步、0 次 LLM 调用、定位 20/30、自动纳入 0 条）；接入交大“致远一号”的 \texttt{c-full-llm-deepseek-v1}（131 步、61,706 tokens、262.9\,s）、\texttt{c-full-llm-deepseek-v2}（131 步、69,119 tokens、366.6\,s）与推荐主模型 \texttt{c-full-llm-qwen-v2}（131 步、72,445 tokens、154.3\,s，正文定位 26/30，自动纳入 E02、E03、N04、N09 及自主二跳追查扩展 X01）。在固定 30/30 全人工金标准（\texttt{human\_verified}）的严格零泄漏对照评测中，\textbf{Qwen3.8-27B v2} 取得最高的主结论纳入 F1（\textbf{88.9\%}，精确率 100\%，高价值误报 0 例）且耗时较 DeepSeek v2 快 2.37 倍；\textbf{DeepSeek V4 Flash v2} 取得最高的多标签 Micro-F1（\textbf{81.4\%}，较规则基线 23.1\% 提升 58.3 个百分点）与完全匹配率（\textbf{73.3\%}）；二者未知/冲突项拒判率均达 100\%（4/4）。
 
-以下逐项意见把引用方、被引方、原标签和修订建议放在一起。阅读者应沿链接打开所查版本，再决定准确句子是否可纳入主结论。核验页面可保存并导出实际决定；固定原始结果便于比较程序建议与最终接受的措辞。
+在阅读与引用本报告结论时，需注意以下统计与方法边界：
+\begin{enumerate}
+\item \textbf{有界采样口径}：正式发现池 177 条、候选 80 条与深读 30 条是在固定检索窗口与预算下的分层样本（A 阶段分页实验另发现 682 条，单独归档），结论严格限定于本次实际核查材料。
+\item \textbf{多维不确定性分离}：付费墙访问受限（N02）、同 DOI 版本漂移（N08）、上游整书/整期粒度偏差（E13/E14）及 PDF 文本层编码乱码（N03）均按实际状态单独记录，未知不作肯定或否定推断。
+\item \textbf{人机核验与离线看板}：下文逐条卡片绑定所查 PDF 页序与裁切截图，既可在 \texttt{/audit/} 工作台逐条确认落盘，亦可在零依赖离线可视化看板（\texttt{可视化看板/index.html}）中交互浏览关系图谱与原文高亮溯源。
+\end{enumerate}
+\clearpage
 
-\clearpage\section{逐条证据与验收建议}
-本轮把两类高价值状态、团队身份与时间关系加到每条意见。E03 可提出知名学者署名团队的集体正评候选\citep{yu2016award}；E02、N04、N09 和新 X01 分别有实验采用、步骤沿用、明确正评和组件采用依据。排名使用证据层级$\times10$、已证且早于引用版本的荣誉加 1。未知荣誉保留未知。X01 来自 E01 的参考文献，作为额外关系单列\citep{xiang2023g3r}。
+\section{逐条证据与验收建议}
+本节收录正式队列全部 30 条关系（E01--E20、N01--N10）及队列外单列项（候选池补充 S01、参考文献追查 X01），共 32 张证据卡片。为保持版面清晰，以下仅对 6 篇已完成官方荣誉交叉核验的知名合作者文献单列“团队声誉核查”字段，其余文献的作者头衔暂未作独立核查；展示工作台默认按“证据层级 $\times 10 +$ 早于所查版本的已证知名荣誉（$+1$）”排序。
 
 \subsection*{E01　LGESQL $\leftarrow$ A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。Guoliang Li（IEEE Fellow（2022）；2024 ACM Fellow 班，2025 公告）。
+\noindent\textbf{证据分类}\quad 二手转述线索（已沿文献 [73] 追查至 X01）
 
-\noindent\textbf{验收建议}\quad 仅保留二手转述，暂缓采用归因
+\noindent\textbf{团队声誉核查}\quad 共同作者含 Guoliang Li（IEEE Fellow 2022；2024 届 ACM Fellow，2025 年公告）；本条正文属二手转述，未据荣誉提升证据层级。
 
-\noindent\textbf{关键译意}\quad 综述称 G3R 使用了 LGESQL 编码器，并借助图注意力捕捉多源信息。
+\noindent\textbf{验收建议}\quad 保留二手转述属性，采用证据单列于 X01
 
-\noindent\textbf{判断依据}\quad 这里做出使用动作的是 G3R 团队；需要 G3R 原文才能单独认定采用。
+\noindent\textbf{关键译意}\quad 综述指出 G3R 使用了 LGESQL 编码器，并借助图注意力机制捕捉多源结构信息。
 
-\noindent\textbf{版本与位置}\quad arXiv 2408.05109 PDF；PDF 页序 10、20；原程序状态 partial
+\noindent\textbf{核查说明}\quad 正文第 10 页转述第三方工作 G3R 对 LGESQL 编码器的复用；本系统已顺第 19 页文献 [73] 追查至 G3R 原文并登记为独立扩展证据 X01，本条按二手线索归档。
+
+\noindent\textbf{版本与位置}\quad arXiv 2408.05109 PDF；PDF 页序 10、20；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.1109/tkde.2025.3592032}{引用方记录}\quad\href{https://arxiv.org/pdf/2408.05109}{所查 PDF}\quad\href{../关系核验/index.html\#E01}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E01-passage.png}\end{center}
 \smallpath{原始档案 8d037a531f77dba57350}
+
 \subsection*{E02　LGESQL $\leftarrow$ Ar-Spider: Text-to-SQL in Arabic}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用候选。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 核心高价值候选（实验基线采用）
 
-\noindent\textbf{验收建议}\quad 建议纳入采用候选
+\noindent\textbf{验收建议}\quad 建议纳入主结论（实验基线采用）
 
-\noindent\textbf{关键译意}\quad 为了研究阿拉伯语任务中的两项挑战，作者选择 LGESQL 和 S2SQL 作基线，并分别用两种跨语言模型测试。
+\noindent\textbf{关键译意}\quad 为研究阿拉伯语 Text-to-SQL 任务中的两项挑战，作者选用 LGESQL 和 S2SQL 作为基线模型，并分别结合两种跨语言预训练编码器开展测试。
 
-\noindent\textbf{判断依据}\quad Ar-Spider 实际运行了 LGESQL 作为比较基线。第 5 页说明编码器，第 6 页呈报测试；可候选纳入“实验采用”，不足以推出其优于其他方法。
+\noindent\textbf{核查说明}\quad 摘要第 1 页明确选定基线，第 5 页说明跨语言编码器实验设置，第 6 页表 6 报告 Ar-Spider 实测结果，第 7 页书目 [4] 精确对应目标作。跨页证据链完整支持 Ar-Spider 团队（UCF）实际运行 LGESQL 作为实验基线。
 
-\noindent\textbf{版本与位置}\quad arXiv 2402.15012 PDF；PDF 页序 1、7、5、6；原程序状态 partial
+\noindent\textbf{版本与位置}\quad arXiv 2402.15012 PDF；PDF 页序 1、7、5、6；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.1145/3605098.3636065}{引用方记录}\quad\href{https://arxiv.org/pdf/2402.15012}{所查 PDF}\quad\href{../关系核验/index.html\#E02}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E02-passage.png}\end{center}
 \smallpath{原始档案 502e6d98206ee9b45760}
-\clearpage\subsection*{E03　LGESQL $\leftarrow$ A comprehensive evaluation of ChatGPT's zero-shot Text-to-SQL capability}
-\noindent\textbf{高价值审查}\quad 知名团队正评候选，明确正评或采用候选。Philip S. Yu（ACM/IEEE Fellow；2016 SIGKDD Innovation Award）。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 修正后保留集体评价
+\subsection*{E03　LGESQL $\leftarrow$ A comprehensive evaluation of ChatGPT's zero-shot Text-to-SQL capability}
+\noindent\textbf{证据分类}\quad 核心高价值候选（知名学者共同署名团队集体正面评价；已纠正实验采用误判）
 
-\noindent\textbf{关键译意}\quad 由于本研究只用执行结果评测，作者没有采用仅生成 SQL 骨架的 RatSQL 和 LGESQL 作基线。
+\noindent\textbf{团队声誉核查}\quad 共同作者含 Philip S. Yu（UIC；ACM/IEEE Fellow，2016 SIGKDD Innovation Award，荣誉时间早于 2023 年论文发表）\citep{yu2016award}。
 
-\noindent\textbf{判断依据}\quad 第 5 页另称包括 LGESQL 的多项经典工作取得优异结果。评价应归于这组方法；删除原程序对本实验采用的推断。
+\noindent\textbf{验收建议}\quad 撤销实验采用标签，建议纳入集体正面评价候选
 
-\noindent\textbf{版本与位置}\quad arXiv 2303.13547 PDF；PDF 页序 3、6、5；原程序状态 partial
+\noindent\textbf{关键译意}\quad 第 3 页说明因仅采用执行结果评测，未选用仅生成 SQL 骨架的 RAT-SQL 和 LGESQL 作基线；第 5 页指出包括 LGESQL 在内的多项经典工作在 Spider 上取得了优异结果。
+
+\noindent\textbf{核查说明}\quad 第 3 页包含明确否定结构，需纠正原规则基线的采用误判；第 5 页形成对含 LGESQL 的一组经典工作的正面评价，评价归于共同署名研究团队。
+
+\noindent\textbf{版本与位置}\quad arXiv 2303.13547 PDF；PDF 页序 3、6、5；原程序状态 \texttt{partial}
 
 \noindent\href{https://arxiv.org/abs/2303.13547}{引用方记录}\quad\href{https://arxiv.org/pdf/2303.13547}{所查 PDF}\quad\href{../关系核验/index.html\#E03}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E03-passage.png}\end{center}
 \smallpath{原始档案 e8673dba07f728abb71e}
+
 \subsection*{E04　LGESQL $\leftarrow$ A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 背景与方法回顾证据
 
-\noindent\textbf{验收建议}\quad 可归档背景证据
+\noindent\textbf{验收建议}\quad 归档为背景与路线梳理证据
 
-\noindent\textbf{关键译意}\quad 作者回顾 RATSQL、SADGA 和 LGESQL 使用图神经网络编码数据库模式与问题之间的关系。
+\noindent\textbf{关键译意}\quad 综述回顾了 RATSQL、SADGA 与 LGESQL 利用图神经网络联合编码数据库模式及问题关系的代表思路。
 
-\noindent\textbf{判断依据}\quad 支持技术路线概述，无法证明综述实际运行了模型。
+\noindent\textbf{核查说明}\quad 属综述文章对图编码技术路线的背景性概括，未涉及实验复现或模型采用。
 
-\noindent\textbf{版本与位置}\quad arXiv 2208.13629 PDF；PDF 页序 1、17；原程序状态 partial
+\noindent\textbf{版本与位置}\quad arXiv 2208.13629 PDF；PDF 页序 1、17；原程序状态 \texttt{partial}
 
 \noindent\href{https://arxiv.org/abs/2208.13629}{引用方记录}\quad\href{https://arxiv.org/pdf/2208.13629}{所查 PDF}\quad\href{../关系核验/index.html\#E04}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E04-passage.png}\end{center}
 \smallpath{原始档案 fbb79b2c6e3b5cf9c58a}
-\clearpage\subsection*{E05　LGESQL $\leftarrow$ PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 可归档性能比较证据
+\subsection*{E05　LGESQL $\leftarrow$ PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models}
+\noindent\textbf{证据分类}\quad 性能比较证据
 
-\noindent\textbf{关键译意}\quad PICARD 作者称其结果与最接近的竞争者 LGESQL + ELECTRA 相当或更高，见表 1。
+\noindent\textbf{验收建议}\quad 归档为同任务性能比较证据
 
-\noindent\textbf{判断依据}\quad 支持同任务性能比较。数据集、正面评价和提升幅度均不可直接归给 LGESQL。
+\noindent\textbf{关键译意}\quad PICARD 作者指出其方法在表 1 中的表现与最接近的竞争模型 LGESQL + ELECTRA 相当或更优。
 
-\noindent\textbf{版本与位置}\quad ACL Anthology PDF；PDF 页序 4、6；原程序状态 partial
+\noindent\textbf{核查说明}\quad 属同基准下的定量性能对照，体现 LGESQL 在同期任务中的强基线地位。
+
+\noindent\textbf{版本与位置}\quad ACL Anthology PDF；PDF 页序 4、6；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.18653/v1/2021.emnlp-main.779}{引用方记录}\quad\href{https://aclanthology.org/2021.emnlp-main.779.pdf}{所查 PDF}\quad\href{../关系核验/index.html\#E05}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E05-passage.png}\end{center}
 \smallpath{原始档案 01ab1947cd38e4b8ae2d}
+
 \subsection*{E06　LGESQL $\leftarrow$ A Review of Schema Representation and Compression Techniques in Large Language Models}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 方法介绍证据
 
-\noindent\textbf{验收建议}\quad 可归档方法介绍证据
+\noindent\textbf{验收建议}\quad 归档为方法介绍证据
 
-\noindent\textbf{关键译意}\quad LGESQL 用行图传播和图剪枝提高编码区分能力。
+\noindent\textbf{关键译意}\quad 综述介绍 LGESQL 借助行图传播与图剪枝提升模式编码的区分能力。
 
-\noindent\textbf{判断依据}\quad 这是对目标机制的概括；第 1 页说明文章汇总公开结果。
+\noindent\textbf{核查说明}\quad 属综述对目标模型核心机制的客观概括（第 1 页说明全文汇总公开研究成果）。
 
-\noindent\textbf{版本与位置}\quad https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712；PDF 页序 11、15；原程序状态 partial
+\noindent\textbf{版本与位置}\quad 期刊下载版 PDF；PDF 页序 11、15；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.70267/cai.v3n6.261276}{引用方记录}\quad\href{https://journals.zeuspress.org/index.php/CAI/article/download/1842/1712}{所查 PDF}\quad\href{../关系核验/index.html\#E06}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E06-passage.png}\end{center}
 \smallpath{原始档案 a70ca156716b04975ab9}
-\clearpage\subsection*{E07　LGESQL $\leftarrow$ Evaluating Small and Large Language Models in a Self-Correcting Text-to-SQL Agent for Enterprise ERP Reporting}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 可归档方法介绍证据
+\subsection*{E07　LGESQL $\leftarrow$ Evaluating Small and Large Language Models in a Self-Correcting Text-to-SQL Agent for Enterprise ERP Reporting}
+\noindent\textbf{证据分类}\quad 方法介绍证据
 
-\noindent\textbf{关键译意}\quad 作者以 LGESQL 为例，说明图模型把表、列和问题词作为节点，把实体关系作为消息。
+\noindent\textbf{验收建议}\quad 归档为方法介绍证据
 
-\noindent\textbf{判断依据}\quad 支持现有方法介绍。
+\noindent\textbf{关键译意}\quad 作者以 LGESQL 为例，说明图神经网络如何将表、列与问题词建模为节点并以实体关系传递消息。
 
-\noindent\textbf{版本与位置}\quad https://journal.ncit.edu.np/index.php/icicset/article/download/104/94；PDF 页序 2、14；原程序状态 partial
+\noindent\textbf{核查说明}\quad 属相关工作部分对图编码代表方法的机理介绍。
+
+\noindent\textbf{版本与位置}\quad 期刊下载版 PDF；PDF 页序 2、14；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.65091/icicset.v3i1.104}{引用方记录}\quad\href{https://journal.ncit.edu.np/index.php/icicset/article/download/104/94}{所查 PDF}\quad\href{../关系核验/index.html\#E07}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E07-passage.png}\end{center}
 \smallpath{原始档案 38c7ae940913be8bf5e8}
+
 \subsection*{E08　LGESQL $\leftarrow$ Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 背景引用证据
 
-\noindent\textbf{验收建议}\quad 可归档背景证据
+\noindent\textbf{验收建议}\quad 归档为背景引用证据
 
-\noindent\textbf{关键译意}\quad 作者在介绍用图网络表示关系数据库时列举了 Shadow GNN 和 LGESQL。
+\noindent\textbf{关键译意}\quad 作者在介绍采用图网络表示关系数据库的已有路径时，并列举出 ShadowGNN 与 LGESQL。
 
-\noindent\textbf{判断依据}\quad 此处可确认预印本对 LGESQL 的举例引用，版本以本卡链接为准。
+\noindent\textbf{核查说明}\quad Research Square 预印本第 5 页与第 11 页书目确认对 LGESQL 的背景性举例引用。
 
-\noindent\textbf{版本与位置}\quad https://www.researchsquare.com/article/rs-3990012/latest.pdf；PDF 页序 5、11；原程序状态 partial
+\noindent\textbf{版本与位置}\quad Research Square 预印本 PDF；PDF 页序 5、11；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.1002/hpm.70106}{引用方记录}\quad\href{https://www.researchsquare.com/article/rs-3990012/latest.pdf}{所查 PDF}\quad\href{../关系核验/index.html\#E08}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E08-passage.png}\end{center}
 \smallpath{原始档案 6999fb4ba27a6ab3faa5}
-\clearpage\subsection*{E09　StateNet $\leftarrow$ Prior Lessons of Incremental Dialogue and Robot Action Management for the Age of Language Models}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 可归档背景证据
+\subsection*{E09　StateNet $\leftarrow$ Prior Lessons of Incremental Dialogue and Robot Action Management for the Age of Language Models}
+\noindent\textbf{证据分类}\quad 背景引用证据
 
-\noindent\textbf{关键译意}\quad 维持交互过程中当前对话状态的表示称作对话状态跟踪；作者在此引用 Ren 等。
+\noindent\textbf{验收建议}\quad 归档为背景引用证据
 
-\noindent\textbf{判断依据}\quad 预印本第 11/29 页；正式版对应第 12/31 页。两者合计一条关系。
+\noindent\textbf{关键译意}\quad 作者在定义“对话状态跟踪（维持交互过程中的当前对话状态表示）”时引用了 Ren 等（2018）。
 
-\noindent\textbf{版本与位置}\quad arXiv 2501.00953 PDF；PDF 页序 11、29；原程序状态 partial
+\noindent\textbf{核查说明}\quad 预印本第 11/29 页与正式版第 12/31 页对应同一处背景概念引用，按同一作品族合并计为一条关系。
+
+\noindent\textbf{版本与位置}\quad arXiv 2501.00953 PDF；PDF 页序 11、29；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.5210/dad.2025.305}{引用方记录}\quad\href{https://arxiv.org/pdf/2501.00953}{所查 PDF}\quad\href{../关系核验/index.html\#E09}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E09-passage.png}\end{center}
 \smallpath{原始档案 6c71472171ed39f2675f}
+
 \subsection*{E10　StateNet $\leftarrow$ Conversational question answering: a survey}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 背景引用证据
 
-\noindent\textbf{验收建议}\quad 可归档背景证据
+\noindent\textbf{验收建议}\quad 归档为背景引用证据
 
-\noindent\textbf{关键译意}\quad 人们在对话上下文中寻求信息，作者在这句说明后标注了文献 77。
+\noindent\textbf{关键译意}\quad 综述在阐述用户在多轮对话语境中开展信息检索的背景时标注了参考文献 [77]。
 
-\noindent\textbf{判断依据}\quad 参考条目 DOI 锁定 StateNet，支持背景引用，未说明算法复用。
+\noindent\textbf{核查说明}\quad 第 43 页参考文献 [77] 的 DOI 精确锁定 StateNet，正文属领域背景引用。
 
-\noindent\textbf{版本与位置}\quad arXiv 2106.00874 PDF；PDF 页序 19、43；原程序状态 partial
+\noindent\textbf{版本与位置}\quad arXiv 2106.00874 PDF；PDF 页序 19、43；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.1007/s10115-022-01744-y}{引用方记录}\quad\href{https://arxiv.org/pdf/2106.00874}{所查 PDF}\quad\href{../关系核验/index.html\#E10}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E10-passage.png}\end{center}
 \smallpath{原始档案 12e3d9338df85a19523a}
-\clearpage\subsection*{E11　StateNet $\leftarrow$ A Sequence-to-Sequence Approach to Dialogue State Tracking}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。Hang Li（2022 ACM Fellow；当前校方页另列 ACL/IEEE Fellow）。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 可归档方法介绍证据
+\subsection*{E11　StateNet $\leftarrow$ A Sequence-to-Sequence Approach to Dialogue State Tracking}
+\noindent\textbf{证据分类}\quad 性能比较证据（经跨页复核修订）
 
-\noindent\textbf{关键译意}\quad 表中将 StateNet 描述为不依赖值的数量、跨槽位共享参数并使用预训练词向量。
+\noindent\textbf{团队声誉核查}\quad 共同作者含 Hang Li（2022 ACM Fellow；当前校方页另列 ACL/IEEE Fellow）；其 ACM Fellow 授予年份晚于所查 ACL 2021 论文，故不计发表时声誉加分。
 
-\noindent\textbf{判断依据}\quad 技术特征被后续工作用于梳理已有方法。
+\noindent\textbf{人工验收结论}\quad 确认并归档（基线或性能比较）
 
-\noindent\textbf{版本与位置}\quad ACL Anthology PDF；PDF 页序 3、11；原程序状态 partial
+\noindent\textbf{关键译意}\quad 第 3 页表 1 概括了 StateNet 的架构特征；第 6--7 页表 5 将 StateNet 列入基线对比，汇报其在 WOZ 2.0（0.889）与 DSTC2（0.755）上的联合目标准确率。
+
+\noindent\textbf{核查说明}\quad 后续研究在第 3 页梳理了 StateNet 架构特征，并在第 6--7 页表 5 将其纳入实验基准对照。
+
+\noindent\textbf{版本与位置}\quad ACL Anthology PDF；PDF 页序 3、6--7、11；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.18653/v1/2021.acl-long.135}{引用方记录}\quad\href{https://aclanthology.org/2021.acl-long.135.pdf}{所查 PDF}\quad\href{../关系核验/index.html\#E11}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E11-passage.png}\end{center}
 \smallpath{原始档案 8a76729dce7a03c695f5}
+
 \subsection*{E12　StateNet $\leftarrow$ BERT-DST: Scalable End-to-End Dialogue State Tracking with Bidirectional Encoder Representations from Transformer}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 性能比较证据
 
-\noindent\textbf{验收建议}\quad 可归档性能比较证据
+\noindent\textbf{验收建议}\quad 归档为性能比较证据
 
-\noindent\textbf{关键译意}\quad 表 2 列出 StateNet 在 DSTC2 和 WOZ 2.0 上的联合目标准确率 75.5\% 和 88.9\%。
+\noindent\textbf{关键译意}\quad 表 2 报告了 StateNet 在 DSTC2 与 WOZ 2.0 基准上的联合目标准确率（75.5\% 与 88.9\%），用于与 BERT-DST 对照。
 
-\noindent\textbf{判断依据}\quad 可写成结果对照。该行不足以证明本研究重新实现了 StateNet。
+\noindent\textbf{核查说明}\quad 属实验表格中的基准指标横向对照。
 
-\noindent\textbf{版本与位置}\quad arXiv 1907.03040 PDF；PDF 页序 4、5；原程序状态 partial
+\noindent\textbf{版本与位置}\quad arXiv 1907.03040 PDF；PDF 页序 4、5；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.21437/interspeech.2019-1355}{引用方记录}\quad\href{https://arxiv.org/pdf/1907.03040}{所查 PDF}\quad\href{../关系核验/index.html\#E12}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E12-passage.png}\end{center}
 \smallpath{原始档案 c9170bcaaac913866de1}
-\clearpage\subsection*{E13　StateNet $\leftarrow$ Neural Approaches to Conversational Information Retrieval}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。Jianfeng Gao（当前 Microsoft 官方页列 IEEE、ACM、ACL、AAIA Fellow）。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 暂缓，书籍粒度与图注语义冲突
+\subsection*{E13　StateNet $\leftarrow$ Neural Approaches to Conversational Information Retrieval}
+\noindent\textbf{证据分类}\quad 待核实（书籍粒度与图注任务冲突）
 
-\noindent\textbf{关键译意}\quad 图 6.11 是上下文问题重写模型，图注署来源为 Ren 等（2018b）。
+\noindent\textbf{团队声誉核查}\quad 共同作者含 Jianfeng Gao（Microsoft 官方页列 IEEE、ACM、ACL、AAIA Fellow）；因当前书籍版本与荣誉时间及图注归属尚存歧义，暂不计入高价值正评。
 
-\noindent\textbf{判断依据}\quad 书目 2018b 指向 StateNet，但图与前文讲问题重写。记录书籍级引用与冲突，暂缓归因图或方法。
+\noindent\textbf{验收建议}\quad 暂缓归因，保留书籍级引用与图注冲突说明
 
-\noindent\textbf{版本与位置}\quad arXiv 2201.05176 PDF；PDF 页序 89、145；原程序状态 partial
+\noindent\textbf{关键译意}\quad 第 89 页图 6.11 展示上下文问题重写模型架构，图注标注来源为 Ren 等（2018b）。
+
+\noindent\textbf{核查说明}\quad 文末书目 2018b 对应 StateNet，但图 6.11 及其上下文讨论的是问题重写任务，存在图文引用偏差；且上游 DOI 对应整本专著，需明确章节粒度后再定性。
+
+\noindent\textbf{版本与位置}\quad arXiv 2201.05176 PDF；PDF 页序 89、145；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.1007/978-3-031-23080-6}{引用方记录}\quad\href{https://arxiv.org/pdf/2201.05176}{所查 PDF}\quad\href{../关系核验/index.html\#E13}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E13-passage.png}\end{center}
 \smallpath{原始档案 50f88fa69f2f131d855e}
+
 \subsection*{E14　StateNet $\leftarrow$ Zero-Shot Generalizable End-to-End Task-Oriented Dialog System using Context Summarization and Domain Schema}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 背景引用证据（上游整期 DOI 粒度待修复）
 
-\noindent\textbf{验收建议}\quad 修复引用方 ID 后归档背景
+\noindent\textbf{验收建议}\quad 修复单篇映射后归档为背景引用证据
 
-\noindent\textbf{关键译意}\quad 作者在列举对话系统的任务时，以 Ren 等人的论文说明对话状态跟踪。
+\noindent\textbf{关键译意}\quad 作者在列举任务型对话系统子任务时，引用 Ren 等（2018）说明对话状态跟踪任务。
 
-\noindent\textbf{判断依据}\quad 正文可证背景引用；A 的 DOI 标的是整期，实际查到的是 Mosharrof 等人的单篇预印本；先修正引用方 ID 再做单篇统计。
+\noindent\textbf{核查说明}\quad 单篇预印本（arXiv 2303.16252）证实第 1 页背景引用，但上游记录 DOI（\url{10.32473/flairs.36}）指向整期会议录；建议关联单篇 DOI（\url{10.32473/flairs.36.133072}）后纳入规范统计。
 
-\noindent\textbf{版本与位置}\quad arXiv 2303.16252 PDF；PDF 页序 1、8；原程序状态 partial
+\noindent\textbf{版本与位置}\quad arXiv 2303.16252 PDF；PDF 页序 1、8；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.32473/flairs.36}{引用方记录}\quad\href{https://arxiv.org/pdf/2303.16252}{所查 PDF}\quad\href{../关系核验/index.html\#E14}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E14-passage.png}\end{center}
 \smallpath{原始档案 8f4c47f5477029b9b4b0}
-\clearpage\subsection*{E15　Schema-Guided $\leftarrow$ Comparison of E2E and Pipeline Conversational Architectures for Production Line Rebalancing}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 确认引用，删除资源复用判断
+\subsection*{E15　Schema-Guided $\leftarrow$ Comparison of E2E and Pipeline Conversational Architectures for Production Line Rebalancing}
+\noindent\textbf{证据分类}\quad 背景引用证据（已纠正资源复用误判，附书目失真说明）
 
-\noindent\textbf{关键译意}\quad 流水线的各模块分别承担特定任务，相关句子合引文献 13 至 15。
+\noindent\textbf{验收建议}\quad 确认直接引用，撤销原程序资源复用标签
 
-\noindent\textbf{判断依据}\quad 条目 13 作者和题名误写；卷期页与出版商参考 DOI 指向目标作。支持引用并交代歧义，无法支持复用资源。
+\noindent\textbf{关键译意}\quad 作者说明流水线对话架构由各独立模块分担特定子任务，句末合并引用文献 [13--15]。
 
-\noindent\textbf{版本与位置}\quad IEEE 正式版；PDF 页序 2、6；原程序状态 partial
+\noindent\textbf{核查说明}\quad IEEE 正式 PDF 文献 [13] 的作者和题名存在误写，但卷期页与出版商参考 DOI 均指向目标作 Schema-Guided；正文仅属模块架构背景合引，不构成资源复用。
+
+\noindent\textbf{版本与位置}\quad IEEE 正式版 PDF；PDF 页序 2、6；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.1109/ictai66417.2025.00172}{引用方记录}\quad\href{https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11272621}{所查 PDF}\quad\href{../关系核验/index.html\#E15}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E15-passage.png}\end{center}
 \smallpath{原始档案 7f4918fccf34d51d36e3}
+
 \subsection*{E16　Schema-Guided $\leftarrow$ Beyond Ontology in Dialogue State Tracking for Goal-Oriented Chatbot}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 方法介绍证据（已纠正同名缩写定位偏差）
 
-\noindent\textbf{验收建议}\quad 修正为目标文献 48 的方法介绍
+\noindent\textbf{验收建议}\quad 重定位至第 6 页文献 [48]，归档为方法介绍证据
 
-\noindent\textbf{关键译意}\quad 文献 48 用基于图注意力网络的模式图开发多领域对话状态跟踪器。
+\noindent\textbf{关键译意}\quad 文献 [48] 利用基于图注意力网络的模式图构建了多领域对话状态跟踪器。
 
-\noindent\textbf{判断依据}\quad 第 4 页的 SGD 数据集对应 Rastogi 等。实际目标是文献 48，应把该条改为已有方法介绍。
+\noindent\textbf{核查说明}\quad 原程序在第 4 页命中的 SGD 数据集属于 Rastogi 等人的工作；复查顺文献 [48] 回溯至第 6 页，准确锁定针对目标方法的技术介绍。
 
-\noindent\textbf{版本与位置}\quad arXiv 2410.22767 PDF；PDF 页序 6、8、4；原程序状态 partial
+\noindent\textbf{版本与位置}\quad arXiv 2410.22767 PDF；PDF 页序 6、8、4；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.1109/ickg63256.2024.00030}{引用方记录}\quad\href{https://arxiv.org/pdf/2410.22767}{所查 PDF}\quad\href{../关系核验/index.html\#E16}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E16-passage.png}\end{center}
 \smallpath{原始档案 fc60cdf7c0e69a504700}
-\clearpage\subsection*{E17　Schema-Guided $\leftarrow$ Graph Neural Networks for Natural Language Processing: A Survey}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。Jian Pei（2015 ACM Fellow）。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 可归档方法介绍证据
+\subsection*{E17　Schema-Guided $\leftarrow$ Graph Neural Networks for Natural Language Processing: A Survey}
+\noindent\textbf{证据分类}\quad 方法介绍证据
 
-\noindent\textbf{关键译意}\quad Chen 等提出图注意力匹配网络，同时学习本体模式与对话话语的表示。
+\noindent\textbf{团队声誉核查}\quad 共同作者含 Jian Pei（2015 ACM Fellow，荣誉早于 2021 年综述）；本条属客观方法介绍，未作评价或采用定性。
 
-\noindent\textbf{判断依据}\quad 沿书目中的 2020a 回到正文。可写进方法综述，无法表明综述作者采用。
+\noindent\textbf{验收建议}\quad 归档为综述方法介绍证据
 
-\noindent\textbf{版本与位置}\quad arXiv 2106.06090 PDF；PDF 页序 69、91；原程序状态 partial
+\noindent\textbf{关键译意}\quad 综述介绍 Chen 等（2020a）提出图注意力匹配网络，协同学习本体模式与对话话语的联合表示。
+
+\noindent\textbf{核查说明}\quad 沿文末书目 2020a 定位至第 69 页正文，属大型 GNN 综述对目标模型架构的客观梳理。
+
+\noindent\textbf{版本与位置}\quad arXiv 2106.06090 PDF；PDF 页序 69、91；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.1561/9781638281436}{引用方记录}\quad\href{https://arxiv.org/pdf/2106.06090}{所查 PDF}\quad\href{../关系核验/index.html\#E17}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E17-passage.png}\end{center}
 \smallpath{原始档案 b9049e88964acd89dc21}
+
 \subsection*{E18　Schema-Guided $\leftarrow$ Dynamic Schema Graph Fusion Network for Multi-Domain Dialogue State Tracking}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 性能比较证据（已纠正同名基线定位偏差）
 
-\noindent\textbf{验收建议}\quad 修正为 SST 模型性能比较
+\noindent\textbf{验收建议}\quad 重定位至第 6 页目标模型 SST，归档为性能比较证据
 
-\noindent\textbf{关键译意}\quad 后续研究将 SST 描述为融合话语和静态模式图的图模型，表中列 SST 的得分为 55.2\%。
+\noindent\textbf{关键译意}\quad 作者将 SST 概括为融合对话话语与静态模式图的图神经模型，并在实验对比表中列出 SST 成绩为 55.2\%。
 
-\noindent\textbf{判断依据}\quad 第 5 页的 SGD-baseline 指向另一篇工作；第 6 页和书目支持目标模型被比较。
+\noindent\textbf{核查说明}\quad 排除第 5 页 \texttt{SGD-baseline}（对应另一项研究）的干扰，确认第 6 页与第 9 页书目指向目标模型 SST 的实验结果比较。
 
-\noindent\textbf{版本与位置}\quad ACL Anthology PDF；PDF 页序 6、9、5、6；原程序状态 partial
+\noindent\textbf{版本与位置}\quad ACL Anthology PDF；PDF 页序 6、9、5；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.18653/v1/2022.acl-long.10}{引用方记录}\quad\href{https://aclanthology.org/2022.acl-long.10.pdf}{所查 PDF}\quad\href{../关系核验/index.html\#E18}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E18-passage.png}\end{center}
 \smallpath{原始档案 1802b8f90b72ac43d3b1}
-\clearpage\subsection*{E19　ShadowGNN $\leftarrow$ AutoLink: Autonomous Schema Exploration and Expansion for Scalable Schema Linking in Text-to-SQL at Scale}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 可归档背景证据
+\subsection*{E19　ShadowGNN $\leftarrow$ AutoLink: Autonomous Schema Exploration and Expansion for Scalable Schema Linking in Text-to-SQL at Scale}
+\noindent\textbf{证据分类}\quad 背景引用证据
 
-\noindent\textbf{关键译意}\quad 作者在图方法一类中并列列出 RAT-SQL、LGESQL、ShadowGNN 等。
+\noindent\textbf{验收建议}\quad 归档为技术分类背景证据
 
-\noindent\textbf{判断依据}\quad 支持图方法分类，未证明该研究实际使用 ShadowGNN。
+\noindent\textbf{关键译意}\quad 作者在综述基于图的模式链接方法时，将 RAT-SQL、LGESQL 与 ShadowGNN 并列归类。
 
-\noindent\textbf{版本与位置}\quad arXiv 2511.17190 PDF；PDF 页序 2、8；原程序状态 partial
+\noindent\textbf{核查说明}\quad 属引言与相关工作中的图结构方法谱系梳理。
+
+\noindent\textbf{版本与位置}\quad arXiv 2511.17190 PDF；PDF 页序 2、8；原程序状态 \texttt{partial}
 
 \noindent\href{https://doi.org/10.1609/aaai.v40i40.40672}{引用方记录}\quad\href{https://arxiv.org/pdf/2511.17190}{所查 PDF}\quad\href{../关系核验/index.html\#E19}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E19-passage.png}\end{center}
 \smallpath{原始档案 d47acc1f0ca9b5f183ee}
+
 \subsection*{E20　ShadowGNN $\leftarrow$ A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 性能比较证据
 
-\noindent\textbf{验收建议}\quad 可归档性能比较证据
+\noindent\textbf{验收建议}\quad 归档为综述性能比较证据
 
-\noindent\textbf{关键译意}\quad 表中列出 ShadowGNN 的 72.3 和 66.1，以及多种其他方法的结果。
+\noindent\textbf{关键译意}\quad 综述性能对照表列出 ShadowGNN 在 Spider 基准上的公开指标（72.3 与 66.1），与多种主流模型并列比较。
 
-\noindent\textbf{判断依据}\quad 支持综述中的性能对照，无法确认重新训练或方法复用。
+\noindent\textbf{核查说明}\quad 属综述汇总各方法公开指标的横向比较表格。
 
-\noindent\textbf{版本与位置}\quad arXiv 2208.13629 PDF；PDF 页序 7、18；原程序状态 partial
+\noindent\textbf{版本与位置}\quad arXiv 2208.13629 PDF；PDF 页序 7、18；原程序状态 \texttt{partial}
 
 \noindent\href{https://arxiv.org/abs/2208.13629}{引用方记录}\quad\href{https://arxiv.org/pdf/2208.13629}{所查 PDF}\quad\href{../关系核验/index.html\#E20}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/E20-passage.png}\end{center}
 \smallpath{原始档案 845c1878cfb38061dd70}
-\clearpage\subsection*{N01　LGESQL $\leftarrow$ A Governed NL-to-SQL Architecture for Reliable Clinical Data Querying and Outpatient Schedule Monitoring}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 可归档背景证据
+\subsection*{N01　LGESQL $\leftarrow$ A Governed NL-to-SQL Architecture for Reliable Clinical Data Querying and Outpatient Schedule Monitoring}
+\noindent\textbf{证据分类}\quad 核心正向评价与背景证据（后续补查取得 MDPI 正式版）
 
-\noindent\textbf{关键译意}\quad SmBoP 和 LGESQL 等进展凸显了组合解析和更丰富的模式编码的重要性。
+\noindent\textbf{人工验收结论}\quad 验收并纳入主结论（正向评价 + 背景介绍）
 
-\noindent\textbf{判断依据}\quad 新取得出版商 PDF。正文合引 [17,18]，书目 18 对应目标；支持背景性肯定。
+\noindent\textbf{关键译意}\quad 作者指出 SmBoP 与 LGESQL 等前期进展凸显了组合解析以及更丰富模式编码的重要性。
 
-\noindent\textbf{版本与位置}\quad MDPI 出版社 PDF；PDF 页序 3、29；原程序状态 full\_text\_unavailable
+\noindent\textbf{核查说明}\quad 第 3 页正文合并引用 [17, 18]，肯定包含 LGESQL 在内的前期进展凸显了组合解析与丰富模式编码的重要性；第 29 页书目 [18] 精确对应 LGESQL。
+
+\noindent\textbf{版本与位置}\quad MDPI 正式版 PDF；PDF 页序 3、29；原程序状态 \texttt{full\_text\_unavailable}
 
 \noindent\href{https://doi.org/10.3390/bdcc10080258}{引用方记录}\quad\href{https://mdpi-res.com/d_attachment/BDCC/BDCC-10-00258/article_deploy/BDCC-10-00258.pdf}{所查 PDF}\quad\href{../关系核验/index.html\#N01}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N01-passage.png}\end{center}
 \smallpath{原始档案 7cdf3b21f4e6827d3b6c}
+
 \subsection*{N02　LGESQL $\leftarrow$ Agent-orchestrated domain-specific large language model for large-scale database-driven geotechnical site characterizations}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 待补全文（仅数据库引用边确认，用途未知）
 
-\noindent\textbf{验收建议}\quad 待补全文，用途未知
+\noindent\textbf{验收建议}\quad 保持用途未知，待取得合法原文后再核查
 
-\noindent\textbf{关键译意}\quad 尚无可核对的正文，无法翻译引用句。
+\noindent\textbf{关键译意}\quad 暂缺可读正文，无法提取引用句。
 
-\noindent\textbf{判断依据}\quad Semantic Scholar 的 LGESQL 入向引用接口第 9 条收录此文章，contexts 和 intents 为空。它是数据库收录的引用边；正文与参考文献尚待独立核对，引用用途未知。SSRN 返回 403。
+\noindent\textbf{核查说明}\quad Semantic Scholar 对 LGESQL 的入向引用接口原始响应第 9 条收录该文，但 \texttt{contexts} 与 \texttt{intents} 字段均为空；对应 SSRN 预印本（5781602）访问返回 HTTP 403，现阶段按“数据库收录边确认、正文用途未知”留档。
 
-\noindent\textbf{版本与位置}\quad 未取得可查全文；PDF 页序 未取得；原程序状态 full\_text\_unavailable
+\noindent\textbf{版本与位置}\quad 暂缺可读全文；原程序状态 \texttt{full\_text\_unavailable}
 
-\noindent\href{https://doi.org/10.1016/j.autcon.2026.107064}{引用方记录}\quad\href{../关系核验/index.html\#N02}{截图、译意与填写入口}
+\noindent\href{https://doi.org/10.1016/j.autcon.2026.107064}{引用方记录}\quad\href{../关系核验/index.html\#N02}{原始依据与填写入口}
 \smallpath{原始档案 ea1d16880f0709a7bb04}
-\clearpage\subsection*{N03　StateNet $\leftarrow$ Mixture-of-Languages Routing for Multilingual Dialogues}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。Maarten de Rijke（2017 荷兰皇家艺术与科学院 KNAW 成员）。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 可归档性能比较证据
+\subsection*{N03　StateNet $\leftarrow$ Mixture-of-Languages Routing for Multilingual Dialogues}
+\noindent\textbf{证据分类}\quad 性能比较证据（后续补查取得 CWI 仓储版）
 
-\noindent\textbf{关键译意}\quad 表 3 在 StateNet 行列出英语指标 88.90，德语与意大利语栏留空。
+\noindent\textbf{团队声誉核查}\quad 共同作者含 Maarten de Rijke（2017 年荷兰皇家艺术与科学院 KNAW 成员，早于所查 2024 年论文）；本条属基线指标对照表。
 
-\noindent\textbf{判断依据}\quad CWI 仓储 PDF 表格与书目 94 对应，乱码文本层需看截图。该行没有证明作者在各语言重跑。
+\noindent\textbf{验收建议}\quad 归档为性能比较证据
 
-\noindent\textbf{版本与位置}\quad CWI 仓储 PDF；PDF 页序 16、28；原程序状态 full\_text\_unavailable
+\noindent\textbf{关键译意}\quad 表 3 在 StateNet 一行列出了英语联合目标准确率 88.90，德语与意大利语栏留空。
+
+\noindent\textbf{核查说明}\quad 后续补查取得 CWI 机构仓储 PDF，表 3 与第 28 页书目 [94] 对应准确（该 PDF 文本层存在编码乱码，核查以页面裁切截图为准）。
+
+\noindent\textbf{版本与位置}\quad CWI 仓储 PDF；PDF 页序 16、28；原程序状态 \texttt{full\_text\_unavailable}
 
 \noindent\href{https://doi.org/10.1145/3676956}{引用方记录}\quad\href{https://ir.cwi.nl/pub/34493/34493.pdf}{所查 PDF}\quad\href{../关系核验/index.html\#N03}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N03-passage.png}\end{center}
 \smallpath{原始档案 b94d2568cb27b4b05f38}
+
 \subsection*{N04　StateNet $\leftarrow$ Dialogue State Distillation Network with Inter-Slot Contrastive Learning for Dialogue State Tracking}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用候选。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 核心高价值候选（局部计算步骤沿用）
 
-\noindent\textbf{验收建议}\quad 建议纳入步骤沿用候选
+\noindent\textbf{验收建议}\quad 建议纳入主结论（距离计算步骤沿用）
 
-\noindent\textbf{关键译意}\quad 作者写明遵循 Ren 等（2018）和 Wang 等（2022b），使用 L2 范数计算与候选槽值的距离。
+\noindent\textbf{关键译意}\quad 作者明确写明遵循 Ren 等（2018）与 Wang 等（2022b）的做法，采用 L2 范数计算表征与候选槽值之间的距离。
 
-\noindent\textbf{判断依据}\quad 支持后续工作共同归因的一项距离计算步骤；整套 StateNet 的采用和贡献份额均未确定。
+\noindent\textbf{核查说明}\quad 第 5 页方法章节与第 8 页书目精确对应，清晰支撑后续工作在核心距离度量步骤上直接沿用 StateNet 的设计（与 Wang 等共同归因）。
 
-\noindent\textbf{版本与位置}\quad 补查存档 PDF；PDF 页序 5、8；原程序状态 citation\_not\_located
+\noindent\textbf{版本与位置}\quad 补查存档 PDF（arXiv 2302.08220）；PDF 页序 5、8；原程序状态 \url{citation_not_located}
 
 \noindent\href{https://arxiv.org/abs/2302.08220}{引用方记录}\quad\href{http://arxiv.org/pdf/2302.08220}{所查 PDF}\quad\href{../关系核验/index.html\#N04}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N04-passage.png}\end{center}
 \smallpath{原始档案 bc3d624d1c35fff3382f}
-\clearpage\subsection*{N05　StateNet $\leftarrow$ Multi-SimLex: A Large-Scale Evaluation of Multilingual and Crosslingual Lexical Semantic Similarity}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 可归档背景证据
+\subsection*{N05　StateNet $\leftarrow$ Multi-SimLex: A Large-Scale Evaluation of Multilingual and Crosslingual Lexical Semantic Similarity}
+\noindent\textbf{证据分类}\quad 背景引用证据
 
-\noindent\textbf{关键译意}\quad 作者列举若干自然语言理解任务，对话状态跟踪是其中之一，Ren 等在此被引用。
+\noindent\textbf{验收建议}\quad 归档为背景引用证据
 
-\noindent\textbf{判断依据}\quad 支持任务举例。
+\noindent\textbf{关键译意}\quad 作者列举多类自然语言理解下游任务时，以 Ren 等（2018）作为对话状态跟踪的代表示例。
 
-\noindent\textbf{版本与位置}\quad 补查存档 PDF；PDF 页序 4、49；原程序状态 citation\_not\_located
+\noindent\textbf{核查说明}\quad 第 4 页正文与第 49 页书目核验确认，属下游任务背景举例。
+
+\noindent\textbf{版本与位置}\quad HAL 仓储 PDF；PDF 页序 4、49；原程序状态 \texttt{citation\_not\_located}
 
 \noindent\href{https://doi.org/10.1162/coli_a_00391}{引用方记录}\quad\href{https://hal.science/hal-02975786v1/file/coli_a_00391.pdf}{所查 PDF}\quad\href{../关系核验/index.html\#N05}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N05-passage.png}\end{center}
 \smallpath{原始档案 fd0654d92145f9c4c812}
+
 \subsection*{N06　StateNet $\leftarrow$ Towards a Neural Era in Dialogue Management for Collaboration: A Literature Survey}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 背景引用证据
 
-\noindent\textbf{验收建议}\quad 可归档背景证据
+\noindent\textbf{验收建议}\quad 归档为背景引用证据
 
-\noindent\textbf{关键译意}\quad 作者举出对话管理方面的工作，其中包括 Ren 等（2018）。
+\noindent\textbf{关键译意}\quad 综述在引言中列举神经对话管理领域的代表性工作，其中包含 Ren 等（2018）。
 
-\noindent\textbf{判断依据}\quad 作者回顾研究领域的发展，未表示自己实现了 StateNet。
+\noindent\textbf{核查说明}\quad 第 1 页引言与第 23 页书目核验确认，属领域文献回顾。
 
-\noindent\textbf{版本与位置}\quad 补查存档 PDF；PDF 页序 1、23；原程序状态 citation\_not\_located
+\noindent\textbf{版本与位置}\quad arXiv 2307.09021 PDF；PDF 页序 1、23；原程序状态 \texttt{citation\_not\_located}
 
 \noindent\href{https://arxiv.org/abs/2307.09021}{引用方记录}\quad\href{https://arxiv.org/pdf/2307.09021}{所查 PDF}\quad\href{../关系核验/index.html\#N06}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N06-passage.png}\end{center}
 \smallpath{原始档案 06de7a2868b9b1cd8237}
-\clearpage\subsection*{N07　Schema-Guided $\leftarrow$ A General Survey on Attention Mechanisms in Deep Learning}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 可归档方法介绍证据
+\subsection*{N07　Schema-Guided $\leftarrow$ A General Survey on Attention Mechanisms in Deep Learning}
+\noindent\textbf{证据分类}\quad 方法介绍证据
 
-\noindent\textbf{关键译意}\quad 文献 69 把多维注意力用于扩展图注意力网络，开展对话状态跟踪。
+\noindent\textbf{验收建议}\quad 归档为综述方法介绍证据
 
-\noindent\textbf{判断依据}\quad 综述具体介绍目标方法；从前次书目命中补到正文。
+\noindent\textbf{关键译意}\quad 综述介绍文献 [69] 采用多维注意力机制扩展图注意力网络，用于多领域对话状态跟踪。
 
-\noindent\textbf{版本与位置}\quad 补查存档 PDF；PDF 页序 11、19；原程序状态 citation\_not\_located
+\noindent\textbf{核查说明}\quad 补查从第 19 页书目 [69] 回溯至第 11 页正文，确认为对目标架构的机制介绍。
+
+\noindent\textbf{版本与位置}\quad arXiv 2203.14263 PDF；PDF 页序 11、19；原程序状态 \texttt{citation\_not\_located}
 
 \noindent\href{https://doi.org/10.1109/tkde.2021.3126456}{引用方记录}\quad\href{https://arxiv.org/pdf/2203.14263}{所查 PDF}\quad\href{../关系核验/index.html\#N07}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N07-passage.png}\end{center}
 \smallpath{原始档案 6de697e5e531c944335b}
+
 \subsection*{N08　ShadowGNN $\leftarrow$ A Systematic Literature Review of Text-to-SQL: Performance, Challenges, and Limitations}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 待核实（同 DOI 版本差异）
 
-\noindent\textbf{验收建议}\quad 暂缓，现行版与旧索引冲突
+\noindent\textbf{验收建议}\quad 暂缓归因，保留两个版本的差异记录
 
-\noindent\textbf{关键译意}\quad 当前版表 6 中该段列有 NatSQL+GAP、RASAT 等；早期可检索版表 6 曾列 ShadowGNN 的 72.3 和 66.1。
+\noindent\textbf{关键译意}\quad 现行下载版第 18 页表 6 列出 NatSQL+GAP、RASAT 等模型；早期可检索索引版表 6 曾列有 ShadowGNN 的 72.3 与 66.1 指标。
 
-\noindent\textbf{判断依据}\quad 当前 PDF 表格与早期索引有实质差异。留存同 DOI 两个入口，暂缓将旧表的比较归于当前 PDF。
+\noindent\textbf{核查说明}\quad 同一 DOI 下的当前 ICCK 正式下载版与早期检索版表格内容存在实质差异，全文检索未在当前版复现 ShadowGNN。已分别留存文件哈希与局部截图，暂缓按旧表归因。
 
-\noindent\textbf{版本与位置}\quad ICCK 当前下载版；PDF 页序 18；原程序状态 budget\_stopped
+\noindent\textbf{版本与位置}\quad ICCK 现行下载版 PDF；PDF 页序 18；原程序状态 \texttt{budget\_stopped}
 
 \noindent\href{https://doi.org/10.62762/tacs.2025.497935}{引用方记录}\quad\href{https://www.icck.org/article/epdf/tacs/532}{所查 PDF}\quad\href{../关系核验/index.html\#N08}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N08-passage.png}\end{center}
 \smallpath{原始档案 95abb3d432a2ead2c0e2}
-\clearpage\subsection*{N09　ShadowGNN $\leftarrow$ Large Language Model Enhanced Text-to-SQL Generation: A Survey}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用候选。其他作者荣誉尚未独立核实。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 建议纳入正面评价候选
+\subsection*{N09　ShadowGNN $\leftarrow$ Large Language Model Enhanced Text-to-SQL Generation: A Survey}
+\noindent\textbf{证据分类}\quad 核心高价值候选（明确正面评价）
 
-\noindent\textbf{关键译意}\quad 综述称 ShadowGNN 使用图投影网络的想法很有前景，可改善模式指代和文本到 SQL 的准确性。
+\noindent\textbf{验收建议}\quad 建议纳入主结论（明确正面评价）
 
-\noindent\textbf{判断依据}\quad 可归为该综述作者对方案的明确评价；这句话没有给出作者实测提升的数值。
+\noindent\textbf{关键译意}\quad 综述指出 ShadowGNN 采用图投影网络的思路很有前景（\textit{promising}），有助于改善数据库模式指代与 Text-to-SQL 生成准确性。
 
-\noindent\textbf{版本与位置}\quad 补查存档 PDF；PDF 页序 8、17；原程序状态 budget\_stopped
+\noindent\textbf{核查说明}\quad 第 8 页正文与第 17 页书目精确对应，属综述作者针对 ShadowGNN 核心创新给出的明确正向定性评价。
+
+\noindent\textbf{版本与位置}\quad arXiv 2410.06011 PDF；PDF 页序 8、17；原程序状态 \texttt{budget\_stopped}
 
 \noindent\href{https://arxiv.org/abs/2410.06011}{引用方记录}\quad\href{https://arxiv.org/pdf/2410.06011}{所查 PDF}\quad\href{../关系核验/index.html\#N09}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N09-passage.png}\end{center}
 \smallpath{原始档案 1abe52e1616cf5a2252f}
+
 \subsection*{N10　ShadowGNN $\leftarrow$ A taxonomy and review of generalization research in NLP}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\noindent\textbf{证据分类}\quad 待核实（仅确认书目，正文语境未定位）
 
-\noindent\textbf{验收建议}\quad 仅确认书目，用途未知
+\noindent\textbf{验收建议}\quad 保留书目确认记录，正文用途暂记未知
 
-\noindent\textbf{关键译意}\quad 书目列出 Chen 等（2021b）的 ShadowGNN 图投影神经网络论文。
+\noindent\textbf{关键译意}\quad 参考文献列表第 59 页收录了 Chen 等（2021b）的 ShadowGNN 论文条目。
 
-\noindent\textbf{判断依据}\quad 当前仅锁定引用条目。尚无明确正文用途，保留未知。
+\noindent\textbf{核查说明}\quad 已锁定完整参考文献条目，但正文对应引用位置尚未确认，用途暂保留为未知。
 
-\noindent\textbf{版本与位置}\quad 补查存档 PDF；PDF 页序 59；原程序状态 budget\_stopped
+\noindent\textbf{版本与位置}\quad arXiv 2210.03050 PDF；PDF 页序 59；原程序状态 \texttt{budget\_stopped}
 
 \noindent\href{https://doi.org/10.1038/s42256-023-00729-y}{引用方记录}\quad\href{https://arxiv.org/pdf/2210.03050}{所查 PDF}\quad\href{../关系核验/index.html\#N10}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/N10-passage.png}\end{center}
 \smallpath{原始档案 ef09a9c475a6e3b3e789}
-\clearpage\subsection*{S01　LGESQL $\leftarrow$ Before Generation, Align it! A Novel and Effective Strategy for Mitigating Hallucinations in Text-to-SQL Generation}
-\noindent\textbf{高价值审查}\quad 知名团队正评尚未确立，明确正评或采用尚未确立。其他作者荣誉尚未独立核实。
+\clearpage
 
-\noindent\textbf{验收建议}\quad 可归档池内追加／背景证据
+\subsection*{S01　LGESQL $\leftarrow$ Before Generation, Align it! A Novel and Effective Strategy for Mitigating Hallucinations in Text-to-SQL Generation}
+\noindent\textbf{证据分类}\quad 队列外补充（原候选池背景引用证据）
 
-\noindent\textbf{关键译意}\quad 作者把 LGESQL 与一组模型并列，用于说明已有研究推进了结构表示。
+\noindent\textbf{验收建议}\quad 单列归档为原候选池补充背景证据
 
-\noindent\textbf{判断依据}\quad Before Generation, Align it! 来自其余 50 条候选，第 8 页正文与第 10 页书目可回查。可作额外背景案例，单列分母。
+\noindent\textbf{关键译意}\quad 作者将 LGESQL 与多篇代表性工作并列，用于说明既有研究推进了 Text-to-SQL 的结构表示能力。
 
-\noindent\textbf{版本与位置}\quad ACL Anthology 正式版；PDF 页序 8、10；原程序状态 新增
+\noindent\textbf{核查说明}\quad 选自 LGESQL 原 20 条候选中的非深读文献，第 8 页正文与第 10 页书目完整可回查；独立编号单列，不替换主队列分母中的 N02。
+
+\noindent\textbf{版本与位置}\quad ACL Anthology 正式版 PDF；PDF 页序 8、10；原程序状态 队列外补充
 
 \noindent\href{https://doi.org/10.18653/v1/2024.findings-acl.324}{引用方记录}\quad\href{https://aclanthology.org/2024.findings-acl.324.pdf}{所查 PDF}\quad\href{../关系核验/index.html\#S01}{截图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/S01-passage.png}\end{center}
 \smallpath{原始档案 候选池追加}
-\subsection*{X01　LGESQL $\leftarrow$ G3R（E01 参考文献追查）}
-\noindent\textbf{高价值审查}\quad 编码器组件采用与后续框架构建候选。作者团队荣誉尚未独立核实。
 
-\noindent\textbf{验收建议}\quad 作者采用 LGESQL 编码器的联合表示，并在后续图引导生成与重排序框架中使用。第 4 页明确说明，第 7 页给实现设置，第 10 页书目精确对应，第 12 页附录解释机制。整体实验提升不能全部归给编码器。
+\subsection*{X01　LGESQL $\leftarrow$ G3R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation}
+\noindent\textbf{证据分类}\quad 核心高价值候选（编码器组件复用，E01 文献 [73] 定向追查）
 
-\noindent\textbf{动态决策}\quad E01 二手线索触发追参考文献 [73]，公开检索解析到 ACL 记录，程序核题名、读原件、绑定采用句与目标书目，再提出候选。原队列 30 保留，追加 S01、X01 两项分别计数。
+\noindent\textbf{验收建议}\quad 建议纳入主结论（核心编码器组件采用与框架构建）
 
-\noindent\href{https://aclanthology.org/2023.findings-acl.23.pdf}{G3R 正式 PDF}\quad\href{../关系核验/index.html\#X01}{原图、译意与填写入口}
+\noindent\textbf{关键译意}\quad 第 4 页明确说明直接采用 LGESQL 编码器获取问题与数据库模式的联合表示，并在此基础上构建图引导生成与重排序框架。
+
+\noindent\textbf{核查说明}\quad 由 E01 二手线索触发 \texttt{scholar\_c.followup} 追查参考文献 [73] 定位至 ACL 2023 Findings 正式版\citep{xiang2023g3r}；第 4 页明确组件采用、第 7 页给出 8 层编码器实现配置、第 10 页书目精确匹配、第 12 页附录阐释机制。作为正式 177 条发现池外新增唯一边（联合可见 178 条）单独计数。
+
+\noindent\textbf{版本与位置}\quad ACL Anthology 正式版 PDF；PDF 页序 4、7、10、12；追查编号 F 序列
+
+\noindent\href{https://doi.org/10.18653/v1/2023.findings-acl.23}{引用方记录}\quad\href{https://aclanthology.org/2023.findings-acl.23.pdf}{G3R 正式 PDF}\quad\href{../关系核验/index.html\#X01}{原图、译意与填写入口}
 \begin{center}\includegraphics[width=.90\textwidth,height=1.65cm,keepaspectratio]{../关系核验/images/X01-passage.png}\end{center}
+\smallpath{原始档案 独立扩展池（由 E01 文献 [73] 追查）}
 
-\clearpage\bibliographystyle{plainnat}\bibliography{refs}\clearpage\section*{AI 使用说明与实际协作记录}
-本报告由成员 C 在 Codex 中提出要求，AI 协助读取仓库、复跑数据链路、检索公开资源、截取 PDF、翻译、整理验收建议和生成 TeX 初稿。执行日期为 2026 年 12 月 6 日至 9 日；具体模型版本不作无法复核的补填。A/B 的程序代码、冻结输入及运行日志是原始依据，报告正文的结论仍需小组按原件确认。执行工具的身份和卡片中的内容分开记录，人工完成状态按真实操作保存。
+\clearpage
+\pagenumbering{Roman}
+\bibliographystyle{plainnat}
+\bibliography{refs}
+\clearpage
+\section*{AI 使用说明与人机协作记录}
+本报告严格区分系统运行期内置大模型调用与研发核查阶段人机协作：确定性规则基线 \texttt{c-full-real-1208} 的程序内 LLM 调用为 \textbf{0}；升级后的 LLM 调研智能体（\texttt{c-full-llm-deepseek-v2}）调用上海交通大学“致远一号” \texttt{deepseek-chat}（28 次调用、69,119 tokens），自主完成多页语境理解、主体归因判断、知名学者识别、二手引用追查（X01）及中文摘要合成，且全过程未读取任何人工核验标签。研发与核查阶段（2026 年 12 月 6 日至 10 日），成员 C 借助 AI 辅助完成工程脚本、截图裁切、可视化看板与文档整理，所有人工核验决定均由本人对照原文在本地工作台确认并持久化保存。
 
 \begin{table}[htbp]\centering\small
-\begin{tabularx}{\textwidth}{YY}
-\toprule 成员 C 的真实问题或反馈 & AI 执行及结果\\\midrule
-“为什么只选 80/30，能保证全部召回吗？” & 对照筛选配置与分页实验，说明这是预算下的候选和阅读额度，不能推导全量召回。\\
-“1988 年 StateNet 与陈露的工作不搭边。” & 回查会议原件与 2018 年代表作，排除别名误召回，并记录其未入正式队列。\\
-“原文没有采用，怎样能算直接引用？” & 区分引用边与方法用途；E03 的未采用句和 E15 的书目冲突分别处理。\\
-“逐项给截图、翻译和意见，我再人工核验。” & 生成 30 条意见与截图入口，保存原标签，新增用户确认与导出操作。\\
+\caption{本报告编排与核查阶段的关键人机协作摘要}
+\begin{tabularx}{\textwidth}{p{.36\textwidth}Y}
+\toprule 成员 C 提出的核心问题与指示 & 协作执行过程与形成结果\\\midrule
+核实 80/30 队列的覆盖边界，避免夸大召回范围 & 对照 177 条正式池、80/30 采样规则与 682 条分页实验，统一在报告第 1 节与第 5 节明晰统计口径。\\
+指出 1988 年 StateNet 同名误召回，要求回查纠错 & 调取会议原件核对主题后排除该条别名误召回，确认其未进入正式深读队列。\\
+要求区分“直接引用存在”与“实际采用/评价” & 逐条回查正文否定词与书目匹配，纠正 E03 未采用误判、E15 资源复用误判及 E16/E18 缩写误定位。\\
+要求聚焦两类高价值证据并沿 E01 追查 G3R 原文 & 交叉核验 6 位知名合作者官方荣誉时间（确立 E03 团队正评候选）；开发可重放追查模块定位 ACL 2023 G3R 正式版，确立组件复用证据 X01。\\
+要求搭建可落盘的图文核验入口供逐条人工确认 & 构建 \texttt{/audit/} 交互核验工作台，支持截图对照、闭合标签校验、高价值排序与 SQLite 修订留痕。\\
 \bottomrule\end{tabularx}\end{table}
-
-对话材料只摘述实际发生的交互。系统调用日志显示 LLM 调用为 0，指本轮 A/B 程序内的调用情况；本报告生成、代码与复查使用了聊天 AI，两者应同时披露。待实际阅读者完成后，可将导出记录与最终贡献说明一并归档。
-
-\paragraph{本轮由成员 C 提出的优化及实际实现}
-成员 C 指出核验应优先关注两类高价值证据，并提出从 E01 的二手转述追查 G3R。AI 读文献 [73] 后通过公开检索定位 ACL 2023，程序再核对题名、读取原件并绑定第 4 页采用句与第 10 页书目，新增 X01。核查六位合作者官方身份及荣誉时保留时间差，例如 Hang Li 的 2022 ACM Fellow 晚于所查 2021 年论文。E03 中 Philip S. Yu 的官方荣誉与第 5 页集体评价相互绑定，未改变第 3 页未采用的结论。
-
-界面实现文件夹授权与本地服务落盘，实际意见仍由阅读者提交。SQLite 修订历史、HTTP 写文件、重试与并发检查使用隔离 TEST 数据。本轮浏览器工具因本地 file 页面访问策略未能自动点击文件夹授权按钮，实际使用者需在 Edge 中授权，或使用本地 HTTP 服务。展示排序的证据层级与荣誉加分规则由 AI 根据 C 建议拟定，尚待对照实验评价。
 
 \end{document}

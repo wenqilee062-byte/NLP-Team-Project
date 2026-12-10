@@ -25,7 +25,7 @@
 <label>目标方法实际采用情况 <select class="adoption"><option value="unknown">尚不确定</option><option value="used">有采用或扩展</option><option value="not_used">明确未采用</option></select></label>
 <label>结论所依据的页码 / 原文位置<input class="evidenceLocator" value="{{r.suggested_evidence_locator}}" placeholder="例如 PDF 第 5 页，评价包含 LGESQL 的经典工作"></label>
 <label>我的决定 <select class="decisionSelect"><option value="">待人工核验</option><option>确认并归档</option><option>验收并纳入主结论</option><option>需修正</option><option>待补原文</option></select></label>
-<label>核验理由或拟纳入的准确句子<textarea placeholder="写清原文页码、谁做了什么。纳入主结论时，这段话会原样进入导出稿。"></textarea></label>
-<label><input class="consistent" type="checkbox">我已核对最终标签、证据位置和结论措辞一致</label><br><button class="save">保存本条决定</button><p class="reviewVersion"></p></article></details>{% endfor %}</div>
+<label>核验理由或拟纳入的准确句子（已预填精炼建议句，可直接修改或保存）<textarea placeholder="写清原文页码、谁做了什么。纳入主结论时，这段话会原样进入导出稿。">{{r.judgment}}</textarea></label>
+<label><input class="consistent" type="checkbox">我已核对最终标签、证据位置和结论措辞一致</label><br><button class="save">保存本条决定</button> <button type="button" class="resetNote">恢复默认建议句</button><p class="reviewVersion"></p></article></details>{% endfor %}</div>
 <script>window.reviewDeskRevision={{revision|tojson}};window.reviewLabelNames={{label_names|tojson}};</script>
 <script src="review_desk.js"></script></html>

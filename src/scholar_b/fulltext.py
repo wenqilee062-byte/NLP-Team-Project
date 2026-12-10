@@ -352,3 +352,364 @@ def _context_window(text: str, center: int, radius: int = 600) -> str:
 
 def _clean_sentence(raw: str) -> str:
     return " ".join(raw.split())
+
+
+def _alnum(text: str) -> str:
+    import re
+    return re.sub(r"[^a-z0-9]", "", (text or "").casefold())
+
+
+def _find_bibliography_match(
+    pdf: ParsedPdf,
+    target_title: str,
+    aliases: list[str],
+    target_year: int | None,
+) -> dict[str, Any] | None:
+    """Locate the target paper's entry in the citing PDF's bibliography."""
+    import re
+
+    title_norm = _alnum(target_title)
+    title_probe = title_norm[:40] if len(title_norm) >= 24 else title_norm
+    # Scan from back to front because references appear near the end.
+    for page in reversed(pdf.pages):
+        flat = " ".join(page.text.split())
+        flat_alnum = _alnum(flat)
+        matched_via = None
+        if title_probe and title_probe in flat_alnum:
+            matched_via = "title"
+        else:
+            for alias in aliases:
+                if len(alias) >= 6 and _alnum(alias) in flat_alnum:
+                    matched_via = alias
+                    break
+        if not matched_via:
+            continue
+        # Extract surrounding snippet and possible numeric citation marker [N].
+        low = flat.casefold()
+        anchor_terms = [target_title[:28].casefold(), *(a.casefold() for a in aliases if len(a) >= 5)]
+        pos = -1
+        for term in anchor_terms:
+            pos = low.find(term)
+            if pos >= 0:
+                break
+        if pos < 0:
+            # Fallback to fuzzy prefix words
+            words = [w for w in re.findall(r"[a-z0-9]+", target_title.casefold()) if len(w) >= 4][:3]
+            if words:
+                pos = low.find(words[0])
+        if pos < 0:
+            pos = 0
+        snippet = flat[max(0, pos - 220): min(len(flat), pos + 320)]
+        before = flat[max(0, pos - 240): pos + 20]
+        ref_numbers = re.findall(r"\[(\d{1,3})\]", before)
+        ref_number = ref_numbers[-1] if ref_numbers else None
+        if ref_number is None:
+            # Numbered bibliography like "48. Lu Chen ..."
+            dot_nums = re.findall(r"(?:^|\s)(\d{1,3})\.\s+[A-Z]", before)
+            if dot_nums:
+                ref_number = dot_nums[-1]
+        return {
+            "page": page.number,
+            "ref_number": ref_number,
+            "entry_snippet": snippet,
+            "matched_via": matched_via,
+            "target_year": target_year,
+        }
+    return None
+
+
+def locate_all_citation_evidence(
+    pdf: ParsedPdf,
+    *,
+    target_title: str,
+    aliases: list[str],
+    first_author_surname: str | None = None,
+    target_year: int | None = None,
+    max_passages: int = 6,
+) -> dict[str, Any]:
+    """Collect multi-page body passages, bibliography entry, and front-page header.
+
+    Unlike ``locate_citation`` (which feeds the deterministic single-hit baseline),
+    this gathers evidence across the entire paper so an LLM agent can see both
+    negative/exclusion sentences and positive appraisals on different pages,
+    resolve numeric reference markers like ``[48]``/``[69]``, and inspect authors.
+    """
+    import re
+
+    bib = _find_bibliography_match(pdf, target_title, aliases, target_year)
+    ref_page_floor = bib["page"] if bib else len(pdf.pages) + 1
+    body_pages = [p for p in pdf.pages if p.number < ref_page_floor] or list(pdf.pages)
+
+    # Extra domain-known model abbreviations / author-year patterns
+    search_terms: list[tuple[str, str]] = []
+    for alias in aliases:
+        clean = alias.strip()
+        if clean and len(clean) >= 3:
+            search_terms.append((clean, "alias"))
+    if "schema-guided" in target_title.casefold():
+        search_terms.append(("SST", "model_abbrev"))
+
+    # Author-year regex if available
+    author_year_re = None
+    if first_author_surname and target_year:
+        author_year_re = re.compile(
+            rf"\b{re.escape(first_author_surname)}\s+et\s+al\.?\s*[\(\[,]?\s*{target_year}[a-z]?",
+            re.IGNORECASE,
+        )
+
+    ref_num_re = None
+    if bib and bib.get("ref_number"):
+        num = re.escape(str(bib["ref_number"]))
+        ref_num_re = re.compile(rf"\[(?:[^\]\n]{{0,24}}\b)?{num}(?:\b[^\]\n]{{0,24}})?\]")
+
+    raw_hits: list[dict[str, Any]] = []
+    for page in body_pages:
+        text = " ".join(page.text.split())
+        if not text:
+            continue
+        low = text.casefold()
+
+        for term, kind in search_terms:
+            if kind == "model_abbrev":
+                for m in re.finditer(rf"\b{re.escape(term)}\b", text):
+                    ctx = text[max(0, m.start() - 320): min(len(text), m.end() + 420)]
+                    # Avoid unrelated acronym matches unless dialogue/schema/Chen context present
+                    if any(w in ctx.casefold() for w in ("chen", "schema", "dialogue", "dialog", "dst", "multiwoz", "graph")):
+                        raw_hits.append({
+                            "page": page.number, "matched": term, "kind": kind,
+                            "excerpt": text[max(0, m.start() - 160): min(len(text), m.end() + 240)],
+                            "context": ctx, "priority": 2,
+                        })
+                continue
+            pos = 0
+            while True:
+                idx = low.find(term.casefold(), pos)
+                if idx < 0:
+                    break
+                raw_hits.append({
+                    "page": page.number, "matched": term, "kind": kind,
+                    "excerpt": text[max(0, idx - 160): min(len(text), idx + 240)],
+                    "context": text[max(0, idx - 360): min(len(text), idx + 480)],
+                    "priority": 1 if len(term) >= 6 else 2,
+                })
+                pos = idx + len(term)
+
+        if author_year_re is not None:
+            for m in author_year_re.finditer(text):
+                raw_hits.append({
+                    "page": page.number, "matched": m.group(0), "kind": "author_year",
+                    "excerpt": text[max(0, m.start() - 160): min(len(text), m.end() + 240)],
+                    "context": text[max(0, m.start() - 360): min(len(text), m.end() + 480)],
+                    "priority": 1,
+                })
+
+        if ref_num_re is not None:
+            for m in ref_num_re.finditer(text):
+                raw_hits.append({
+                    "page": page.number, "matched": m.group(0), "kind": "ref_number",
+                    "excerpt": text[max(0, m.start() - 160): min(len(text), m.end() + 240)],
+                    "context": text[max(0, m.start() - 360): min(len(text), m.end() + 480)],
+                    "priority": 1,
+                })
+
+    # Deduplicate overlapping snippets and maximize page diversity
+    deduped: list[dict[str, Any]] = []
+    seen_keys: set[tuple[int, str]] = set()
+    for hit in sorted(raw_hits, key=lambda h: (h["priority"], h["page"])):
+        sig = (hit["page"], hit["excerpt"][:45].casefold())
+        if sig in seen_keys:
+            continue
+        seen_keys.add(sig)
+        deduped.append(hit)
+
+    selected: list[dict[str, Any]] = []
+    seen_pages: set[int] = set()
+    # First pass: one top passage per distinct page (captures E03 p.3 & p.5, E02 p.1 & p.5 & p.6!)
+    for hit in deduped:
+        if hit["page"] not in seen_pages:
+            selected.append(hit)
+            seen_pages.add(hit["page"])
+            if len(selected) >= max_passages:
+                break
+    # Second pass: fill remaining slots if needed
+    if len(selected) < max_passages:
+        for hit in deduped:
+            if hit not in selected:
+                selected.append(hit)
+                if len(selected) >= max_passages:
+                    break
+    selected.sort(key=lambda h: h["page"])
+
+    front_page = " ".join((pdf.pages[0].text if pdf.pages else "").split())[:1600]
+    return {
+        "page_count": len(pdf.pages),
+        "front_page_header": front_page,
+        "bibliography": bib,
+        "passages": selected,
+        "total_hits": len(deduped),
+    }
+
+
+def locate_table_or_experiment_passages(
+    pdf: ParsedPdf,
+    *,
+    aliases: list[str],
+    first_author_surname: str | None = None,
+    target_year: int | None = None,
+    exclude_pages: set[int] | None = None,
+    max_body_page: int | None = None,
+    max_passages: int = 4,
+) -> list[dict[str, Any]]:
+    """Targeted second-round scan for body experiment/table pages missed by the first pass."""
+    import re
+
+    skip = set(exclude_pages or ())
+    table_cue_re = re.compile(
+        r"\b(?:table\s+\d+|experiments?|experimental\s+results?|baselines?|joint\s+goal|exact\s+match)\b",
+        re.IGNORECASE,
+    )
+    author_year_re = None
+    if first_author_surname and target_year:
+        author_year_re = re.compile(
+            rf"\b{re.escape(first_author_surname)}\b[^\n]{{0,35}}\b{target_year}\b",
+            re.IGNORECASE,
+        )
+    terms = [a.strip() for a in aliases if len(a.strip()) >= 4]
+    found: list[dict[str, Any]] = []
+    for page in pdf.pages:
+        if page.number in skip:
+            continue
+        if max_body_page is not None and page.number > max_body_page:
+            continue
+        text = " ".join(page.text.split())
+        if re.match(r"^\s*references\b", text, re.IGNORECASE):
+            continue
+        if not table_cue_re.search(text):
+            continue
+        low = text.casefold()
+        hit_pos = -1
+        matched = ""
+        for term in terms:
+            idx = low.find(term.casefold())
+            if idx >= 0:
+                hit_pos = idx
+                matched = term
+                break
+        if hit_pos < 0 and author_year_re is not None:
+            m = author_year_re.search(text)
+            if m:
+                hit_pos = m.start()
+                matched = m.group(0)
+        if hit_pos < 0:
+            continue
+        found.append({
+            "page": page.number,
+            "matched": matched,
+            "kind": "table_experiment_scan",
+            "excerpt": text[max(0, hit_pos - 220): min(len(text), hit_pos + 320)],
+            "context": text[max(0, hit_pos - 450): min(len(text), hit_pos + 550)],
+        })
+        if len(found) >= max_passages:
+            break
+    return found
+
+
+def crop_evidence_screenshot(
+    pdf_path: Path,
+    page_num: int,
+    quote: str,
+    out_path: Path,
+    *,
+    aliases: list[str] | tuple[str, ...] = (),
+    dpi: int = 160,
+) -> dict[str, Any] | None:
+    """Autonomously crop a local PNG evidence snippet from a PDF page around the located quote."""
+    if not pdf_path or not Path(pdf_path).is_file():
+        return None
+    try:
+        import fitz  # PyMuPDF
+    except ImportError:
+        return None
+
+    try:
+        doc = fitz.open(str(pdf_path))
+    except Exception:
+        return None
+    try:
+        if page_num < 1 or page_num > len(doc):
+            return None
+        page = doc[page_num - 1]
+        page_rect = page.rect
+        clean_quote = " ".join((quote or "").split())
+
+        # Build progressive search anchors from the located quote and target aliases
+        anchors: list[str] = []
+        words = clean_quote.split()
+        if len(words) >= 6:
+            anchors.append(" ".join(words[:7]))
+            anchors.append(" ".join(words[len(words) // 3: len(words) // 3 + 6]))
+        if len(words) >= 3:
+            anchors.append(" ".join(words[:4]))
+        for alias in aliases:
+            if alias and len(alias.strip()) >= 4:
+                anchors.append(alias.strip())
+
+        rects = []
+        matched_anchor = None
+        for anc in anchors:
+            try:
+                hits = page.search_for(anc)
+            except Exception:
+                hits = []
+            if hits:
+                rects = hits
+                matched_anchor = anc
+                break
+
+        if rects:
+            base = rects[0]
+            for r in rects[1:4]:
+                if abs(r.y0 - base.y0) < 120:
+                    base = base | r
+            # Expand to full column or page width with comfortable vertical context
+            margin_y_top = 75
+            margin_y_bot = 115
+            x0 = max(page_rect.x0 + 18, base.x0 - 160)
+            x1 = min(page_rect.x1 - 18, base.x1 + 220)
+            if (x1 - x0) < page_rect.width * 0.48:
+                mid = (base.x0 + base.x1) / 2.0
+                if mid < page_rect.width * 0.48:
+                    x0, x1 = page_rect.x0 + 20, page_rect.width * 0.54
+                elif mid > page_rect.width * 0.52:
+                    x0, x1 = page_rect.width * 0.46, page_rect.x1 - 20
+                else:
+                    x0, x1 = page_rect.x0 + 24, page_rect.x1 - 24
+            clip = fitz.Rect(
+                x0,
+                max(page_rect.y0 + 16, base.y0 - margin_y_top),
+                x1,
+                min(page_rect.y1 - 16, base.y1 + margin_y_bot),
+            )
+        else:
+            # Fallback: upper-middle band of the page
+            clip = fitz.Rect(
+                page_rect.x0 + 24,
+                page_rect.y0 + 36,
+                page_rect.x1 - 24,
+                min(page_rect.y1 - 24, page_rect.y0 + page_rect.height * 0.48),
+            )
+
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        pix = page.get_pixmap(clip=clip, dpi=dpi)
+        pix.save(str(out_path))
+        return {
+            "path": str(out_path),
+            "filename": out_path.name,
+            "page": page_num,
+            "rect": [round(clip.x0, 1), round(clip.y0, 1), round(clip.x1, 1), round(clip.y1, 1)],
+            "matched_anchor": matched_anchor,
+        }
+    except Exception:
+        return None
+    finally:
+        doc.close()

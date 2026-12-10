@@ -126,6 +126,13 @@ async function writeFolder() {
 }
 
 for (const card of cases) {
+  const resetBtn = card.querySelector('.resetNote');
+  if (resetBtn) {
+    resetBtn.onclick = () => {
+      card.querySelector('textarea').value = card.dataset.proposed || '';
+      message('已恢复 ' + card.id + ' 默认建议句，点击保存后生效。');
+    };
+  }
   card.querySelector('.save').onclick = async () => {
     const decision = card.querySelector('.decisionSelect').value;
     const note = card.querySelector('textarea').value.trim();

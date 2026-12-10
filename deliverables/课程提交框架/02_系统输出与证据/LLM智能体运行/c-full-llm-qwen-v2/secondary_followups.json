@@ -1,0 +1,23 @@
+[
+  {
+    "code": "X01",
+    "parent_evidence_id": "E02",
+    "parent_citing_id": "doi:10.1109/tkde.2025.3592032",
+    "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+    "reference_number": 73,
+    "work_name": "G3R",
+    "resolved_title": "G3R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation",
+    "resolved_doi": "10.18653/v1/2023.findings-acl.23",
+    "pdf_url": "https://aclanthology.org/2023.findings-acl.23.pdf",
+    "status": "verified",
+    "labels": [
+      "method_use",
+      "baseline_comparison"
+    ],
+    "include_in_main": true,
+    "best_page": 7,
+    "quote": "followed by 8 LGESQL encoder layers",
+    "concise_finding_zh": "G3R复用LGESQL编码器层构建生成器，并以其为基线验证模型有效性。",
+    "rationale": "The citing paper explicitly uses LGESQL encoder layers in its architecture and compares performance against LGESQL as a baseline."
+  }
+]
