@@ -1,0 +1,49 @@
+[
+  {
+    "request_id": 1,
+    "url": "https://api.github.com/repos/rhythmcao/text2sql-lgesql",
+    "original_url": "https://api.github.com/repos/rhythmcao/text2sql-lgesql",
+    "started_at": "2026-12-12T17:49:13.620445+00:00",
+    "http_status": 301,
+    "headers": {
+      "date": "Sat, 12 Dec 2026 17:49:14 GMT",
+      "content-type": "application/json; charset=utf-8",
+      "location": "https://api.github.com/repositories/373155611",
+      "x-ratelimit-limit": "60",
+      "x-ratelimit-remaining": "34",
+      "x-ratelimit-reset": "1797100918"
+    },
+    "path": "snapshots/original-lgesql-repository.json",
+    "bytes": 198,
+    "sha256": "551af20eee31afedb9990da61c48379325380bd0334dcdb501464a65443af6d0",
+    "key": "original-lgesql-repository",
+    "kind": "source",
+    "outcome": "redirect",
+    "finished_at": "2026-12-12T17:49:14.368328+00:00",
+    "elapsed_seconds": 0.75
+  },
+  {
+    "request_id": 2,
+    "url": "https://api.github.com/repositories/373155611",
+    "original_url": "https://api.github.com/repos/rhythmcao/text2sql-lgesql",
+    "started_at": "2026-12-12T17:49:14.368328+00:00",
+    "http_status": 200,
+    "headers": {
+      "date": "Sat, 12 Dec 2026 17:49:14 GMT",
+      "content-type": "application/json; charset=utf-8",
+      "etag": "W/\"8d7fe91abfc7d4d00b0a39047aa610d7fb60771d10e25dac212e5ee45e3ff36b\"",
+      "last-modified": "Sun, 29 Nov 2026 10:55:00 GMT",
+      "x-ratelimit-limit": "60",
+      "x-ratelimit-remaining": "33",
+      "x-ratelimit-reset": "1797100918"
+    },
+    "path": "snapshots/redirect-002.bin",
+    "bytes": 6757,
+    "sha256": "3c0e1527c2f84a9ebc946ac91717196cd36f620f1c706f357d6e381c55e1847d",
+    "key": "original-lgesql-repository",
+    "kind": "source",
+    "outcome": "success",
+    "finished_at": "2026-12-12T17:49:15.166830+00:00",
+    "elapsed_seconds": 0.797
+  }
+]

@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-12T17:49:13.404618+00:00",
+  "input_integrity": {
+    "status": "verified",
+    "snapshots_verified": 36,
+    "actual_http_attempts": 36,
+    "collection_status": "complete",
+    "network_requests_during_verification": 0,
+    "limitation": "Integrity and fixed source references checked; semantic claims are not validated."
+  },
+  "input_manifest_sha256": {
+    "config.json": "15eb5c6fcf8751416945fb406937955ad743c99a99ef480344de07a9733fc4f6",
+    "requests.json": "ff11bd02702b88c6412225073820d758043985ee0ae08731c533afa40d1c0afd",
+    "repositories.json": "bab20a4eb8fd21016a19699818e98f20b23fca92714b3b57f97d91e540d44c6c",
+    "summary.json": "d50f0e3f43d648bd90522cec5c8bbd260e38323c8f9df6b74ef343a34051eac7"
+  },
+  "file_comparisons": [
+    {
+      "upstream": "lgesql",
+      "downstream": "metasql",
+      "upstream_path": "model/encoder/lgesql.py",
+      "downstream_path": "nl2sql_models/lgesql/model/encoder/lgesql.py",
+      "status": "compared",
+      "left": {
+        "request_id": 5,
+        "source_url": "https://raw.githubusercontent.com/X-LANCE/text2sql-lgesql/841582cedbba280247cc5fe6a710970c881c1320/model/encoder/lgesql.py",
+        "snapshot": "snapshots/lgesql--file-03.txt",
+        "revision": "841582cedbba280247cc5fe6a710970c881c1320",
+        "bytes": 4907,
+        "sha256": "0ba79169fc0a8533a05cffc73eba8e72f5004110b0bcf18301f2ddc08836f19f",
+        "line_count": 98
+      },
+      "right": {
+        "request_id": 14,
+        "source_url": "https://raw.githubusercontent.com/Kaimary/MetaSQL/cf20260ce311852baab52bb8340290e52f0ca66c/nl2sql_models/lgesql/model/encoder/lgesql.py",
+        "snapshot": "snapshots/metasql--file-03.txt",
+        "revision": "cf20260ce311852baab52bb8340290e52f0ca66c",
+        "bytes": 4907,
+        "sha256": "0ba79169fc0a8533a05cffc73eba8e72f5004110b0bcf18301f2ddc08836f19f",
+        "line_count": 98
+      },
+      "byte_equal": true,
+      "text_equal_lf": true,
+      "unified_diff": ""
+    },
+    {
+      "upstream": "lgesql",
+      "downstream": "metasql",
+      "upstream_path": "model/model_constructor.py",
+      "downstream_path": "nl2sql_models/lgesql/model/model_constructor.py",
+      "status": "compared",
+      "left": {
+        "request_id": 6,
+        "source_url": "https://raw.githubusercontent.com/X-LANCE/text2sql-lgesql/841582cedbba280247cc5fe6a710970c881c1320/model/model_constructor.py",
+        "snapshot": "snapshots/lgesql--file-04.txt",
+        "revision": "841582cedbba280247cc5fe6a710970c881c1320",
+        "bytes": 1920,
+        "sha256": "cc2f98fc113920e4f72dd9fc96a6a7b18a96dd2b741a3fd6c0a10173b4411376",
+        "line_count": 41
+      },
+      "right": {
+        "request_id": 15,
+        "source_url": "https://raw.githubusercontent.com/Kaimary/MetaSQL/cf20260ce311852baab52bb8340290e52f0ca66c/nl2sql_models/lgesql/model/model_constructor.py",
+        "snapshot": "snapshots/metasql--file-04.txt",
+        "revision": "cf20260ce311852baab52bb8340290e52f0ca66c",
+        "bytes": 5342,
+        "sha256": "5d69b4e50f65b786cbb2c6f5ff307887c4fc6237fbd56de278ba199961985762",
+        "line_count": 115
+      },
+      "byte_equal": false,
+      "text_equal_lf": false,
+      "unified_diff": "--- https://raw.githubusercontent.com/X-LANCE/text2sql-lgesql/841582cedbba280247cc5fe6a710970c881c1320/model/model_constructor.py\n+++ https://raw.githubusercontent.com/Kaimary/MetaSQL/cf20260ce311852baab52bb8340290e52f0ca66c/nl2sql_models/lgesql/model/model_constructor.py\n@@ -4,6 +4,7 @@\n from model.model_utils import Registrable, PoolingFunction\n from model.encoder.graph_encoder import *\n from model.decoder.sql_parser import *\n+from model.decoder.multi_label_cls import *\n \n @Registrable.register('text2sql')\n class Text2SQL(nn.Module):\n@@ -39,3 +40,76 @@\n         Most words (starting from index) in the word vocab are also fixed except most frequent words\n         \"\"\"\n         self.encoder.input_layer.pad_embedding_grad_zero(index)\n+\n+@Registrable.register('text2sql_origin')\n+class Text2SQL1(nn.Module):\n+    def __init__(self, args, transition_system):\n+        super(Text2SQL1, self).__init__()\n+        self.encoder = Registrable.by_name('encoder_text2sql_origin')(args)\n+        self.encoder2decoder = PoolingFunction(args.gnn_hidden_size, args.lstm_hidden_size, method='attentive-pooling')\n+        self.decoder = Registrable.by_name('decoder_tranx_origin')(args, transition_system)\n+\n+    def forward(self, batch):\n+        \"\"\" This function is used during training, which returns the entire training loss\n+        \"\"\"\n+        encodings, mask, gp_loss = self.encoder(batch)\n+        h0 = self.encoder2decoder(encodings, mask=mask)\n+        loss = self.decoder.score(encodings, mask, h0, batch)\n+        return loss, gp_loss\n+\n+    def parse(self, batch, beam_size):\n+        \"\"\" This function is used for decoding, which returns a batch of [DecodeHypothesis()] * beam_size\n+        \"\"\"\n+        encodings, mask = self.encoder(batch)\n+        h0 = self.encoder2decoder(encodings, mask=mask)\n+        hyps = []\n+        for i in range(len(batch)):\n+            \"\"\" table_mappings and column_mappings are used to map original database ids to local ids,\n+            while reverse_mappings perform the opposite function, mapping local ids to database ids\n+            \"\"\"\n+            hyps.append(self.decoder.parse(encodings[i:i+1], mask[i:i+1], h0[i:i+1], batch, beam_size))\n+        return hyps\n+\n+    def pad_embedding_grad_zero(self, index=None):\n+        \"\"\" For glove.42B.300d word vectors, gradients for <pad> symbol is always 0;\n+        Most words (starting from index) in the word vocab are also fixed except most frequent words\n+        \"\"\"\n+        self.encoder.input_layer.pad_embedding_grad_zero(index)\n+\n+@Registrable.register('text2label')\n+class Text2Label(nn.Module):\n+    def __init__(self, args):\n+        super(Text2Label, self).__init__()\n+        self.encoder = Registrable.by_name('encoder_text2sql')(args)\n+        self.encoder2decoder = PoolingFunction(args.gnn_hidden_size, args.lstm_hidden_size, method='attentive-pooling')\n+        self.decoder = Registrable.by_name('multi_label_cls')(args)\n+\n+    def forward(self, batch):\n+        \"\"\" This function is used during training, which returns the entire training loss\n+        \"\"\"\n+        encodings, mask, gp_loss = self.encoder(batch)\n+        h0 = self.encoder2decoder(encodings, mask=mask)\n+        loss = self.decoder(h0, batch)\n+        return loss, gp_loss\n+\n+    def parse(self, batch):\n+        \"\"\" This function is used for decoding, which returns a batch of [DecodeHypothesis()] * beam_size\n+        \"\"\"\n+        encodings, mask = self.encoder(batch)\n+        h0 = self.encoder2decoder(encodings, mask=mask)\n+        tp, fp, tn, fn = self.decoder.inference(h0, batch)\n+        return tp, fp, tn, fn\n+\n+    def test(self, batch):\n+        \"\"\" This function is used for label prediction.\n+        \"\"\"\n+        encodings, mask = self.encoder(batch)\n+        h0 = self.encoder2decoder(encodings, mask=mask)\n+        logits = self.decoder.test(h0)\n+        return logits\n+    \n+    def pad_embedding_grad_zero(self, index=None):\n+        \"\"\" For glove.42B.300d word vectors, gradients for <pad> symbol is always 0;\n+        Most words (starting from index) in the word vocab are also fixed except most frequent words\n+        \"\"\"\n+        self.encoder.input_layer.pad_embedding_grad_zero(index)"
+    },
+    {
+      "upstream": "lgesql",
+      "downstream": "s2sql",
+      "upstream_path": "model/encoder/lgesql.py",
+      "downstream_path": "s2sql/model/encoder/lgesql.py",
+      "status": "compared",
+      "left": {
+        "request_id": 5,
+        "source_url": "https://raw.githubusercontent.com/X-LANCE/text2sql-lgesql/841582cedbba280247cc5fe6a710970c881c1320/model/encoder/lgesql.py",
+        "snapshot": "snapshots/lgesql--file-03.txt",
+        "revision": "841582cedbba280247cc5fe6a710970c881c1320",
+        "bytes": 4907,
+        "sha256": "0ba79169fc0a8533a05cffc73eba8e72f5004110b0bcf18301f2ddc08836f19f",
+        "line_count": 98
+      },
+      "right": {
+        "request_id": 19,
+        "source_url": "https://raw.githubusercontent.com/AlibabaResearch/DAMO-ConvAI/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/model/encoder/lgesql.py",
+        "snapshot": "snapshots/s2sql--file-02.txt",
+        "revision": "faf754671f5b850e1b4d1ff870db37a6a2480df6",
+        "bytes": 5283,
+        "sha256": "fed93162a79e2612276e5193af7e85797f4af7c4066a2f13c919859b970b40ef",
+        "line_count": 106
+      },
+      "byte_equal": false,
+      "text_equal_lf": false,
+      "unified_diff": "--- https://raw.githubusercontent.com/X-LANCE/text2sql-lgesql/841582cedbba280247cc5fe6a710970c881c1320/model/encoder/lgesql.py\n+++ https://raw.githubusercontent.com/AlibabaResearch/DAMO-ConvAI/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/model/encoder/lgesql.py\n@@ -1,4 +1,4 @@\n-#coding=utf8\n+\n import copy, math\n import torch, dgl\n import torch.nn as nn\n@@ -29,6 +29,14 @@\n \n     def forward(self, x, batch):\n         global_lgx = self.relation_embed(batch.graph.global_edges)\n+        \n+        arr_ten=torch.tensor([i for i in range(self.relation_num)], dtype=torch.long).to(global_lgx.device)\n+        adj_ag=self.relation_embed(arr_ten)\n+        adj_ag_T = adj_ag.transpose(0, 1) \n+        identity = torch.eye(adj_ag.size(0)).to(global_lgx.device)\n+        ortho = adj_ag @ adj_ag_T\n+        rel_loss = (torch.norm(ortho - identity)).to(global_lgx.device)\n+\n         mask = batch.graph.local_mask\n         local_lgx = global_lgx[mask]\n         local_g, global_g, lg = batch.graph.local_g, batch.graph.global_g, batch.graph.lg\n@@ -38,7 +46,7 @@\n             if self.graph_view == 'msde':\n                 # update local edge embeddings in the global edge embeddings matrix\n                 global_lgx = global_lgx.masked_scatter_(mask.unsqueeze(-1), local_lgx)\n-        return x\n+        return x, rel_loss\n \n class DualRGATLayer(nn.Module):\n "
+    },
+    {
+      "upstream": "lgesql",
+      "downstream": "s2sql",
+      "upstream_path": "model/model_constructor.py",
+      "downstream_path": "s2sql/model/model_constructor.py",
+      "status": "compared",
+      "left": {
+        "request_id": 6,
+        "source_url": "https://raw.githubusercontent.com/X-LANCE/text2sql-lgesql/841582cedbba280247cc5fe6a710970c881c1320/model/model_constructor.py",
+        "snapshot": "snapshots/lgesql--file-04.txt",
+        "revision": "841582cedbba280247cc5fe6a710970c881c1320",
+        "bytes": 1920,
+        "sha256": "cc2f98fc113920e4f72dd9fc96a6a7b18a96dd2b741a3fd6c0a10173b4411376",
+        "line_count": 41
+      },
+      "right": {
+        "request_id": 20,
+        "source_url": "https://raw.githubusercontent.com/AlibabaResearch/DAMO-ConvAI/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/model/model_constructor.py",
+        "snapshot": "snapshots/s2sql--file-03.txt",
+        "revision": "faf754671f5b850e1b4d1ff870db37a6a2480df6",
+        "bytes": 2235,
+        "sha256": "8398dfbd1eb2bd1bb00e6b07520be9f0c0635cf5fa59378703bc0fc1b41df208",
+        "line_count": 49
+      },
+      "byte_equal": false,
+      "text_equal_lf": false,
+      "unified_diff": "--- https://raw.githubusercontent.com/X-LANCE/text2sql-lgesql/841582cedbba280247cc5fe6a710970c881c1320/model/model_constructor.py\n+++ https://raw.githubusercontent.com/AlibabaResearch/DAMO-ConvAI/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/model/model_constructor.py\n@@ -4,6 +4,7 @@\n from model.model_utils import Registrable, PoolingFunction\n from model.encoder.graph_encoder import *\n from model.decoder.sql_parser import *\n+from model.loss import *\n \n @Registrable.register('text2sql')\n class Text2SQL(nn.Module):\n@@ -12,19 +13,26 @@\n         self.encoder = Registrable.by_name('encoder_text2sql')(args)\n         self.encoder2decoder = PoolingFunction(args.gnn_hidden_size, args.lstm_hidden_size, method='attentive-pooling')\n         self.decoder = Registrable.by_name('decoder_tranx')(args, transition_system)\n+        self.auto_loss = AutomaticWeightedLoss(3)\n \n     def forward(self, batch):\n         \"\"\" This function is used during training, which returns the entire training loss\n         \"\"\"\n-        encodings, mask, gp_loss = self.encoder(batch)\n+        # encodings, mask, gp_loss = self.encoder(batch)\n+        first, rel_loss = self.encoder(batch)\n+        encodings, mask, gp_loss = first\n         h0 = self.encoder2decoder(encodings, mask=mask)\n         loss = self.decoder.score(encodings, mask, h0, batch)\n-        return loss, gp_loss\n+\n+        final_loss=self.auto_loss(loss, gp_loss, rel_loss)\n+        return loss, gp_loss, final_loss\n \n     def parse(self, batch, beam_size):\n         \"\"\" This function is used for decoding, which returns a batch of [DecodeHypothesis()] * beam_size\n         \"\"\"\n-        encodings, mask = self.encoder(batch)\n+        # encodings, mask = self.encoder(batch)\n+        first, rel_loss  = self.encoder(batch)\n+        encodings, mask=first\n         h0 = self.encoder2decoder(encodings, mask=mask)\n         hyps = []\n         for i in range(len(batch)):"
+    }
+  ],
+  "author_records": {
+    "lgesql-paper": {
+      "status": "available",
+      "authors": [
+        "Ruisheng Cao",
+        "Lu Chen",
+        "Zhi Chen",
+        "Yanbin Zhao",
+        "Su Zhu",
+        "Kai Yu"
+      ],
+      "normalized_names": [
+        "ruisheng cao",
+        "lu chen",
+        "zhi chen",
+        "yanbin zhao",
+        "su zhu",
+        "kai yu"
+      ],
+      "source_url": "https://aclanthology.org/2021.acl-long.198/",
+      "request_id": 28,
+      "snapshot": "snapshots/lgesql-paper.html",
+      "sha256": "72ea8e8e81c5deaaf77eb1f1a0c739a12b328346a631638c419b12ab1adfefa7"
+    },
+    "s2sql-paper": {
+      "status": "available",
+      "authors": [
+        "Binyuan Hui",
+        "Ruiying Geng",
+        "Lihan Wang",
+        "Bowen Qin",
+        "Yanyang Li",
+        "Bowen Li",
+        "Jian Sun",
+        "Yongbin Li"
+      ],
+      "normalized_names": [
+        "binyuan hui",
+        "ruiying geng",
+        "lihan wang",
+        "bowen qin",
+        "yanyang li",
+        "bowen li",
+        "jian sun",
+        "yongbin li"
+      ],
+      "source_url": "https://aclanthology.org/2022.findings-acl.99/",
+      "request_id": 31,
+      "snapshot": "snapshots/s2sql-paper.html",
+      "sha256": "fe2cf5959a868d25652727123ebfa1261d252a543931d314309065b3da5adfc7"
+    },
+    "metasql-paper": {
+      "status": "available",
+      "authors": [
+        "Yuankai Fan",
+        "Zhenying He",
+        "Tonghui Ren",
+        "Can Huang",
+        "Yinan Jing",
+        "Kai Zhang",
+        "X. Sean Wang"
+      ],
+      "normalized_names": [
+        "yuankai fan",
+        "zhenying he",
+        "tonghui ren",
+        "can huang",
+        "yinan jing",
+        "kai zhang",
+        "x sean wang"
+      ],
+      "source_url": "https://api.crossref.org/works/10.1109/ICDE60146.2024.00143",
+      "request_id": 32,
+      "snapshot": "snapshots/metasql-paper.json",
+      "sha256": "a7da298d3d24f63b38f2dc5b6727b66186b0407df2c3c66f115d4d77cfc0aaf1"
+    }
+  },
+  "author_name_intersections": [
+    {
+      "upstream": "lgesql-paper",
+      "downstream": "s2sql-paper",
+      "status": "compared_names",
+      "normalized_name_intersection": []
+    },
+    {
+      "upstream": "lgesql-paper",
+      "downstream": "metasql-paper",
+      "status": "compared_names",
+      "normalized_name_intersection": []
+    }
+  ],
+  "network_requests": 0,
+  "limitations": [
+    "Only the listed files are compared; no project-wide reuse percentage.",
+    "LF normalization changes line endings only; unified diff is line-oriented.",
+    "Author-name overlap is not identity verification or proof of team independence.",
+    "Missing author data produces unknown, not an empty overlap.",
+    "No automated semantic reuse or performance judgments are made."
+  ]
+}

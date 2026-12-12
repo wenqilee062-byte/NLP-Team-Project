@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "started_at": "2026-12-12T17:49:13.620445+00:00",
+  "finished_at": "2026-12-12T17:49:15.169832+00:00",
+  "actual_http_attempts": 2,
+  "max_requests": 5,
+  "outcomes": {
+    "redirect": 1,
+    "success": 1
+  },
+  "skipped": [],
+  "issues": [],
+  "snapshots": 2,
+  "status": "complete",
+  "scope": "Public snapshots only; no semantic reuse judgment, no model execution or keys."
+}

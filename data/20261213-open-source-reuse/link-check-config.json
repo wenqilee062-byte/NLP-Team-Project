@@ -1,0 +1,9 @@
+{
+  "study_id": "20261213-open-source-reuse-official-link",
+  "max_requests": 5,
+  "timeout_seconds": 25,
+  "repos": [],
+  "sources": [
+    {"key": "original-lgesql-repository", "url": "https://api.github.com/repos/rhythmcao/text2sql-lgesql", "suffix": "json"}
+  ]
+}

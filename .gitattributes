@@ -13,3 +13,6 @@ evaluation/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab
 deliverables/** -text
 deliverables/**/response.html -whitespace
 deliverables/**/证据/** -whitespace
+
+# Public source snapshots for the bounded open-source reuse investigation.
+data/20261213-open-source-reuse/** -text -whitespace

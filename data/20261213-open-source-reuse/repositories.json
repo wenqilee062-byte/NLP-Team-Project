@@ -1,0 +1,230 @@
+[
+  {
+    "key": "lgesql",
+    "repository": "X-LANCE/text2sql-lgesql",
+    "head_sha": "841582cedbba280247cc5fe6a710970c881c1320",
+    "files": [
+      {
+        "repository_path": "README.md",
+        "url": "https://raw.githubusercontent.com/X-LANCE/text2sql-lgesql/841582cedbba280247cc5fe6a710970c881c1320/README.md",
+        "request_id": 3,
+        "status": "saved"
+      },
+      {
+        "repository_path": "LICENSE",
+        "url": "https://raw.githubusercontent.com/X-LANCE/text2sql-lgesql/841582cedbba280247cc5fe6a710970c881c1320/LICENSE",
+        "request_id": 4,
+        "status": "saved"
+      },
+      {
+        "repository_path": "model/encoder/lgesql.py",
+        "url": "https://raw.githubusercontent.com/X-LANCE/text2sql-lgesql/841582cedbba280247cc5fe6a710970c881c1320/model/encoder/lgesql.py",
+        "request_id": 5,
+        "status": "saved"
+      },
+      {
+        "repository_path": "model/model_constructor.py",
+        "url": "https://raw.githubusercontent.com/X-LANCE/text2sql-lgesql/841582cedbba280247cc5fe6a710970c881c1320/model/model_constructor.py",
+        "request_id": 6,
+        "status": "saved"
+      }
+    ],
+    "metadata_request_id": 1,
+    "metrics": {
+      "full_name": "X-LANCE/text2sql-lgesql",
+      "html_url": "https://github.com/X-LANCE/text2sql-lgesql",
+      "default_branch": "main",
+      "stargazers_count": 157,
+      "forks_count": 38,
+      "subscribers_count": 1,
+      "open_issues_count": 16,
+      "archived": false,
+      "fork": false,
+      "created_at": "2021-06-02T12:13:36Z",
+      "pushed_at": "2022-08-02T06:45:58Z"
+    },
+    "license_spdx": "Apache-2.0",
+    "head_request_id": 2
+  },
+  {
+    "key": "shadowgnn",
+    "repository": "WowCZ/shadowgnn",
+    "head_sha": "634252e8fd5368aadd2b4195f9cc64d3a6482247",
+    "files": [
+      {
+        "repository_path": "README.md",
+        "url": "https://raw.githubusercontent.com/WowCZ/shadowgnn/634252e8fd5368aadd2b4195f9cc64d3a6482247/README.md",
+        "request_id": 9,
+        "status": "saved"
+      }
+    ],
+    "metadata_request_id": 7,
+    "metrics": {
+      "full_name": "WowCZ/shadowgnn",
+      "html_url": "https://github.com/WowCZ/shadowgnn",
+      "default_branch": "main",
+      "stargazers_count": 4,
+      "forks_count": 0,
+      "subscribers_count": 2,
+      "open_issues_count": 2,
+      "archived": false,
+      "fork": false,
+      "created_at": "2021-04-09T13:25:03Z",
+      "pushed_at": "2022-07-29T11:38:03Z"
+    },
+    "license_spdx": null,
+    "head_request_id": 8
+  },
+  {
+    "key": "metasql",
+    "repository": "Kaimary/MetaSQL",
+    "head_sha": "cf20260ce311852baab52bb8340290e52f0ca66c",
+    "files": [
+      {
+        "repository_path": "README.md",
+        "url": "https://raw.githubusercontent.com/Kaimary/MetaSQL/cf20260ce311852baab52bb8340290e52f0ca66c/README.md",
+        "request_id": 12,
+        "status": "saved"
+      },
+      {
+        "repository_path": "LICENSE",
+        "url": "https://raw.githubusercontent.com/Kaimary/MetaSQL/cf20260ce311852baab52bb8340290e52f0ca66c/LICENSE",
+        "request_id": 13,
+        "status": "saved"
+      },
+      {
+        "repository_path": "nl2sql_models/lgesql/model/encoder/lgesql.py",
+        "url": "https://raw.githubusercontent.com/Kaimary/MetaSQL/cf20260ce311852baab52bb8340290e52f0ca66c/nl2sql_models/lgesql/model/encoder/lgesql.py",
+        "request_id": 14,
+        "status": "saved"
+      },
+      {
+        "repository_path": "nl2sql_models/lgesql/model/model_constructor.py",
+        "url": "https://raw.githubusercontent.com/Kaimary/MetaSQL/cf20260ce311852baab52bb8340290e52f0ca66c/nl2sql_models/lgesql/model/model_constructor.py",
+        "request_id": 15,
+        "status": "saved"
+      }
+    ],
+    "metadata_request_id": 10,
+    "metrics": {
+      "full_name": "Kaimary/MetaSQL",
+      "html_url": "https://github.com/Kaimary/MetaSQL",
+      "default_branch": "main",
+      "stargazers_count": 27,
+      "forks_count": 2,
+      "subscribers_count": 1,
+      "open_issues_count": 0,
+      "archived": false,
+      "fork": false,
+      "created_at": "2023-10-18T17:13:20Z",
+      "pushed_at": "2025-05-09T02:33:52Z"
+    },
+    "license_spdx": "Apache-2.0",
+    "head_request_id": 11
+  },
+  {
+    "key": "s2sql",
+    "repository": "AlibabaResearch/DAMO-ConvAI",
+    "head_sha": "faf754671f5b850e1b4d1ff870db37a6a2480df6",
+    "files": [
+      {
+        "repository_path": "s2sql/README.md",
+        "url": "https://raw.githubusercontent.com/AlibabaResearch/DAMO-ConvAI/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/README.md",
+        "request_id": 18,
+        "status": "saved"
+      },
+      {
+        "repository_path": "s2sql/model/encoder/lgesql.py",
+        "url": "https://raw.githubusercontent.com/AlibabaResearch/DAMO-ConvAI/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/model/encoder/lgesql.py",
+        "request_id": 19,
+        "status": "saved"
+      },
+      {
+        "repository_path": "s2sql/model/model_constructor.py",
+        "url": "https://raw.githubusercontent.com/AlibabaResearch/DAMO-ConvAI/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/model/model_constructor.py",
+        "request_id": 20,
+        "status": "saved"
+      }
+    ],
+    "metadata_request_id": 16,
+    "metrics": {
+      "full_name": "AlibabaResearch/DAMO-ConvAI",
+      "html_url": "https://github.com/AlibabaResearch/DAMO-ConvAI",
+      "default_branch": "main",
+      "stargazers_count": 1628,
+      "forks_count": 253,
+      "subscribers_count": 17,
+      "open_issues_count": 86,
+      "archived": false,
+      "fork": false,
+      "created_at": "2022-07-15T09:48:59Z",
+      "pushed_at": "2026-10-19T07:53:20Z"
+    },
+    "license_spdx": "MIT",
+    "head_request_id": 17
+  },
+  {
+    "key": "nl2lf",
+    "repository": "BaeSeulki/NL2LF",
+    "head_sha": "1ccae6f8df1a4068903fd1c429c3158a1d9bf720",
+    "files": [
+      {
+        "repository_path": "README.md",
+        "url": "https://raw.githubusercontent.com/BaeSeulki/NL2LF/1ccae6f8df1a4068903fd1c429c3158a1d9bf720/README.md",
+        "request_id": 23,
+        "status": "saved"
+      }
+    ],
+    "metadata_request_id": 21,
+    "metrics": {
+      "full_name": "BaeSeulki/NL2LF",
+      "html_url": "https://github.com/BaeSeulki/NL2LF",
+      "default_branch": "master",
+      "stargazers_count": 216,
+      "forks_count": 31,
+      "subscribers_count": 15,
+      "open_issues_count": 0,
+      "archived": false,
+      "fork": false,
+      "created_at": "2019-09-27T08:53:29Z",
+      "pushed_at": "2022-05-02T09:17:39Z"
+    },
+    "license_spdx": "Apache-2.0",
+    "head_request_id": 22
+  },
+  {
+    "key": "gsampler",
+    "repository": "gsampler9/gSampler",
+    "head_sha": "cb4382c34d90e6c00ad384cc3a6c85c284338911",
+    "files": [
+      {
+        "repository_path": "readme.md",
+        "url": "https://raw.githubusercontent.com/gsampler9/gSampler/cb4382c34d90e6c00ad384cc3a6c85c284338911/readme.md",
+        "request_id": 26,
+        "status": "saved"
+      },
+      {
+        "repository_path": "examples/shadowgnn/shadowgnn.py",
+        "url": "https://raw.githubusercontent.com/gsampler9/gSampler/cb4382c34d90e6c00ad384cc3a6c85c284338911/examples/shadowgnn/shadowgnn.py",
+        "request_id": 27,
+        "status": "saved"
+      }
+    ],
+    "metadata_request_id": 24,
+    "metrics": {
+      "full_name": "gsampler9/gSampler",
+      "html_url": "https://github.com/gsampler9/gSampler",
+      "default_branch": "main",
+      "stargazers_count": 29,
+      "forks_count": 3,
+      "subscribers_count": 2,
+      "open_issues_count": 2,
+      "archived": false,
+      "fork": false,
+      "created_at": "2023-04-17T13:35:43Z",
+      "pushed_at": "2024-08-14T06:23:19Z"
+    },
+    "license_spdx": "Apache-2.0",
+    "head_request_id": 25
+  }
+]

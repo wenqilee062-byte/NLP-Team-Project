@@ -1,0 +1,37 @@
+{
+  "study_id": "20261213-open-source-reuse",
+  "date": "2026-12-13",
+  "discovery_method": "Web检索与已知论文线索辅助发现，随后集中采集公开第一方证据。搜索索引不是正文证明。",
+  "exact_root_queries": [
+    "\"ShadowGNN\" \"github\" \"based on\"",
+    "\"LGESQL\" \"github\" \"acknowledgements\"",
+    "\"ShadowGNN\" \"github\" \"acknowledgement\""
+  ],
+  "parallel_search_terms": [
+    "LGESQL / MetaSQL / S2SQL / G3R + GitHub与代码承接线索",
+    "ShadowGNN / 官方仓库URL / based on / acknowledgements"
+  ],
+  "selected_candidates": [
+    "MetaSQL",
+    "S2SQL",
+    "G3R",
+    "BaeSeulki/NL2LF",
+    "gsampler9/gSampler"
+  ],
+  "not_deep_checked": [
+    {
+      "name": "Bahuia/Awesome_Text_to_SQL",
+      "reason": "同类资料目录，已有NL2LF例后停止重复扩张。"
+    }
+  ],
+  "adaptive_actions": [
+    "读到论文中的旧owner链接后补查GitHub重定向并比较仓库ID。",
+    "读到MetaSQL明确代码声明后下载固定版本编码器与上游作字节比较。",
+    "读到S2SQL同名编码器后核查实际修改及模型入口。",
+    "读到gSampler同名算法后检查任务和代码并排除。"
+  ],
+  "stopping_rule": "完成2个官方资产和5条不同证据类别的候选核查后停止；不为了每篇都有正例而继续无界搜索。",
+  "network_accounting": "主集中采集36次HTTP，旧链接补查2次HTTP（含一次301）；web检索与并行只读发现未纳入该采集器计数，不能称整个研究仅38次请求。",
+  "project_model_api_calls": 0,
+  "project_paid_api_calls": 0
+}

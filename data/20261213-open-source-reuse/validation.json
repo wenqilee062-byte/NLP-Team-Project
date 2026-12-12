@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "network_connections_during_check": 0,
+  "source_collections": [
+    {
+      "status": "verified",
+      "snapshots_verified": 36,
+      "actual_http_attempts": 36,
+      "collection_status": "complete",
+      "network_requests_during_verification": 0,
+      "limitation": "Integrity and fixed source references checked; semantic claims are not validated."
+    },
+    {
+      "status": "verified",
+      "snapshots_verified": 2,
+      "actual_http_attempts": 2,
+      "collection_status": "complete",
+      "network_requests_during_verification": 0,
+      "limitation": "Integrity and fixed source references checked; semantic claims are not validated."
+    }
+  ],
+  "snapshots_verified": 38,
+  "file_comparison_replay_identical_except_timestamp": true,
+  "source_linked_evidence_items": 16,
+  "findings": 5,
+  "code_reuse_records": 2,
+  "human_reviewed_records": 0,
+  "local_markdown_links_checked": 122,
+  "missing_local_links": [],
+  "previous_tracked_json_unchanged": 403,
+  "new_python_files_parse": 2,
+  "limitations": "Byte integrity, arithmetic and links only; does not confer human semantic approval."
+}

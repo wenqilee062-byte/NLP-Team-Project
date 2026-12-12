@@ -1,0 +1,106 @@
+{
+  "study_id": "20261213-open-source-reuse",
+  "scope": "LGESQL and ShadowGNN: bounded public-source reuse investigation; no model training or paid API calls",
+  "max_requests": 60,
+  "timeout_seconds": 25,
+  "repos": [
+    {
+      "key": "lgesql",
+      "repository": "X-LANCE/text2sql-lgesql",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "model/encoder/lgesql.py",
+        "model/model_constructor.py"
+      ]
+    },
+    {
+      "key": "shadowgnn",
+      "repository": "WowCZ/shadowgnn",
+      "files": [
+        "README.md"
+      ]
+    },
+    {
+      "key": "metasql",
+      "repository": "Kaimary/MetaSQL",
+      "files": [
+        "README.md",
+        "LICENSE",
+        "nl2sql_models/lgesql/model/encoder/lgesql.py",
+        "nl2sql_models/lgesql/model/model_constructor.py"
+      ]
+    },
+    {
+      "key": "s2sql",
+      "repository": "AlibabaResearch/DAMO-ConvAI",
+      "files": [
+        "s2sql/README.md",
+        "s2sql/model/encoder/lgesql.py",
+        "s2sql/model/model_constructor.py"
+      ]
+    },
+    {
+      "key": "nl2lf",
+      "repository": "BaeSeulki/NL2LF",
+      "files": [
+        "README.md"
+      ]
+    },
+    {
+      "key": "gsampler",
+      "repository": "gsampler9/gSampler",
+      "files": [
+        "readme.md",
+        "examples/shadowgnn/shadowgnn.py"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "key": "lgesql-paper",
+      "url": "https://aclanthology.org/2021.acl-long.198/",
+      "suffix": "html"
+    },
+    {
+      "key": "shadowgnn-paper",
+      "url": "https://aclanthology.org/2021.naacl-main.441/",
+      "suffix": "html"
+    },
+    {
+      "key": "g3r-paper",
+      "url": "https://aclanthology.org/2023.findings-acl.23/",
+      "suffix": "html"
+    },
+    {
+      "key": "s2sql-paper",
+      "url": "https://aclanthology.org/2022.findings-acl.99/",
+      "suffix": "html"
+    },
+    {
+      "key": "metasql-paper",
+      "url": "https://api.crossref.org/works/10.1109/ICDE60146.2024.00143",
+      "suffix": "json"
+    },
+    {
+      "key": "metasql-preprint",
+      "url": "https://arxiv.org/abs/2402.17144",
+      "suffix": "html"
+    },
+    {
+      "key": "lgesql-pdf",
+      "url": "https://aclanthology.org/2021.acl-long.198.pdf",
+      "suffix": "pdf"
+    },
+    {
+      "key": "g3r-pdf",
+      "url": "https://aclanthology.org/2023.findings-acl.23.pdf",
+      "suffix": "pdf"
+    },
+    {
+      "key": "nl2lf-tree",
+      "url": "https://api.github.com/repos/BaeSeulki/NL2LF/git/trees/1ccae6f8df1a4068903fd1c429c3158a1d9bf720?recursive=1",
+      "suffix": "json"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+﻿evidence_id,target,downstream,classification,include_in_code_reuse_count,claim,repository,source_url,human_reviewed
+OSR-L01,LGESQL,MetaSQL,code_reuse_with_modification,True,MetaSQL明确声明改造LGESQL代码；保存的编码器文件与上游4907字节完全相同，模型构造文件另有分类器等修改。,Kaimary/MetaSQL,https://github.com/Kaimary/MetaSQL/blob/cf20260ce311852baab52bb8340290e52f0ca66c/README.md#L126-L132,False
+OSR-L02,LGESQL,S2SQL,code_reuse_with_modification,True,S2SQL沿用LGESQL编码器结构，在关系嵌入上增加正交约束损失，并在模型入口纳入该损失。环境说明和致谢仅作辅助，代码差异提供实质证据。,AlibabaResearch/DAMO-ConvAI/s2sql,https://github.com/AlibabaResearch/DAMO-ConvAI/blob/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/README.md#L9-L9,False
+OSR-L03,LGESQL,G3R,method_adoption_code_unverified,False,论文明确使用8层LGESQL编码器；本轮未找到可核验的官方代码，不认定直接代码复用。,,https://aclanthology.org/2023.findings-acl.23.pdf,False
+OSR-S01,ShadowGNN,NL2LF资源整理,resource_listing_only,False,README列出ShadowGNN论文和官方代码链接；固定版本仓库树为资料文件，未提供对应下游实现。只作为社区资料收录线索。,BaeSeulki/NL2LF,https://github.com/BaeSeulki/NL2LF/blob/1ccae6f8df1a4068903fd1c429c3158a1d9bf720/README.md#L430-L439,False
+OSR-S02,ShadowGNN,gSampler同名算法,excluded_same_name_non_target,False,README虽列ShadowGNN，但对应代码执行图邻居采样和子图构造并加载Reddit图，不是目标Text-to-SQL方法。,gsampler9/gSampler,https://github.com/gsampler9/gSampler/blob/cb4382c34d90e6c00ad384cc3a6c85c284338911/readme.md#L79-L94,False

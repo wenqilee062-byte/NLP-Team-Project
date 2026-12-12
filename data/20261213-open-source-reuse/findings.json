@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.0",
+  "study_id": "20261213-open-source-reuse",
+  "recorded_at": "2026-12-12T17:51:09.585503+00:00",
+  "display_date": "2026-12-13",
+  "display_timezone": "Australia/Perth",
+  "formal_baseline_run_id": "20261206-enriched",
+  "formal_baseline_unchanged": true,
+  "scope": "有界目的性试查，不是穷尽搜索、独立人工评测或总体复用率估计。",
+  "counts": {
+    "official_assets": 2,
+    "repositories_captured": 6,
+    "candidate_findings": 5,
+    "code_reuse_supported": 2,
+    "method_only_code_unknown": 1,
+    "resource_listing_only": 1,
+    "same_name_excluded": 1,
+    "human_review_completed": 0
+  },
+  "assets": [
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "repository": "X-LANCE/text2sql-lgesql",
+      "revision": "841582cedbba280247cc5fe6a710970c881c1320",
+      "stars": 157,
+      "forks": 38,
+      "license_spdx_api": "Apache-2.0",
+      "metadata_request_id": 1,
+      "metrics_scope": "repository snapshot; not adoption count or unique people",
+      "official_binding": "论文直接指向该仓库；LGESQL旧owner路径的重定向另保存在link-check。"
+    },
+    {
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "repository": "WowCZ/shadowgnn",
+      "revision": "634252e8fd5368aadd2b4195f9cc64d3a6482247",
+      "stars": 4,
+      "forks": 0,
+      "license_spdx_api": null,
+      "metadata_request_id": 7,
+      "metrics_scope": "repository snapshot; not adoption count or unique people",
+      "official_binding": "论文直接指向该仓库；LGESQL旧owner路径的重定向另保存在link-check。"
+    }
+  ],
+  "findings": [
+    {
+      "evidence_id": "OSR-L01",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "target": "LGESQL",
+      "downstream": "MetaSQL",
+      "downstream_paper_id": "doi:10.1109/icde60146.2024.00143",
+      "repository": "Kaimary/MetaSQL",
+      "classification": "code_reuse_with_modification",
+      "include_in_code_reuse_count": true,
+      "claim": "MetaSQL明确声明改造LGESQL代码；保存的编码器文件与上游4907字节完全相同，模型构造文件另有分类器等修改。",
+      "evidence": [
+        {
+          "request_id": 12,
+          "url": "https://raw.githubusercontent.com/Kaimary/MetaSQL/cf20260ce311852baab52bb8340290e52f0ca66c/README.md",
+          "path": "snapshots/metasql--file-01.txt",
+          "sha256": "6df8d8d07b477b9061cbd4b6060308caa266f58827946ffbad75153b637f46f6",
+          "repository_path": "README.md",
+          "revision": "cf20260ce311852baab52bb8340290e52f0ca66c",
+          "permalink": "https://github.com/Kaimary/MetaSQL/blob/cf20260ce311852baab52bb8340290e52f0ca66c/README.md#L126-L132",
+          "line_start": 126,
+          "line_end": 132,
+          "short_quote": "we modified the corresponding source code"
+        },
+        {
+          "request_id": 14,
+          "url": "https://raw.githubusercontent.com/Kaimary/MetaSQL/cf20260ce311852baab52bb8340290e52f0ca66c/nl2sql_models/lgesql/model/encoder/lgesql.py",
+          "path": "snapshots/metasql--file-03.txt",
+          "sha256": "0ba79169fc0a8533a05cffc73eba8e72f5004110b0bcf18301f2ddc08836f19f",
+          "repository_path": "nl2sql_models/lgesql/model/encoder/lgesql.py",
+          "revision": "cf20260ce311852baab52bb8340290e52f0ca66c",
+          "permalink": "https://github.com/Kaimary/MetaSQL/blob/cf20260ce311852baab52bb8340290e52f0ca66c/nl2sql_models/lgesql/model/encoder/lgesql.py"
+        },
+        {
+          "request_id": 15,
+          "url": "https://raw.githubusercontent.com/Kaimary/MetaSQL/cf20260ce311852baab52bb8340290e52f0ca66c/nl2sql_models/lgesql/model/model_constructor.py",
+          "path": "snapshots/metasql--file-04.txt",
+          "sha256": "5d69b4e50f65b786cbb2c6f5ff307887c4fc6237fbd56de278ba199961985762",
+          "repository_path": "nl2sql_models/lgesql/model/model_constructor.py",
+          "revision": "cf20260ce311852baab52bb8340290e52f0ca66c",
+          "permalink": "https://github.com/Kaimary/MetaSQL/blob/cf20260ce311852baab52bb8340290e52f0ca66c/nl2sql_models/lgesql/model/model_constructor.py"
+        },
+        {
+          "request_id": 5,
+          "url": "https://raw.githubusercontent.com/X-LANCE/text2sql-lgesql/841582cedbba280247cc5fe6a710970c881c1320/model/encoder/lgesql.py",
+          "path": "snapshots/lgesql--file-03.txt",
+          "sha256": "0ba79169fc0a8533a05cffc73eba8e72f5004110b0bcf18301f2ddc08836f19f",
+          "repository_path": "model/encoder/lgesql.py",
+          "revision": "841582cedbba280247cc5fe6a710970c881c1320",
+          "permalink": "https://github.com/X-LANCE/text2sql-lgesql/blob/841582cedbba280247cc5fe6a710970c881c1320/model/encoder/lgesql.py"
+        },
+        {
+          "request_id": 32,
+          "url": "https://api.crossref.org/works/10.1109/ICDE60146.2024.00143",
+          "path": "snapshots/metasql-paper.json",
+          "sha256": "a7da298d3d24f63b38f2dc5b6727b66186b0407df2c3c66f115d4d77cfc0aaf1"
+        }
+      ],
+      "analysis_reference": "file-comparisons.json",
+      "author_relation": "公开论文作者姓名与LGESQL无重合；未调查完整合作网络，不据此认定组织完全独立。",
+      "limits": [
+        "静态来源与代码核查，未运行训练、下载模型权重或复现论文成绩。",
+        "单文件相同不代表整个项目相同或复用比例。"
+      ],
+      "existing_queue_note": "MetaSQL已在全项目80条候选中，归属于LGESQL的候选子集，未入30条深读；本轮新增代码证据，不新增一篇已发现论文。",
+      "assessment_origin": "AI-assisted primary-source and static-code audit",
+      "human_reviewed": false,
+      "human_reviewer": null,
+      "model_execution": false
+    },
+    {
+      "evidence_id": "OSR-L02",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "target": "LGESQL",
+      "downstream": "S2SQL",
+      "downstream_paper_id": "doi:10.18653/v1/2022.findings-acl.99",
+      "repository": "AlibabaResearch/DAMO-ConvAI/s2sql",
+      "classification": "code_reuse_with_modification",
+      "include_in_code_reuse_count": true,
+      "claim": "S2SQL沿用LGESQL编码器结构，在关系嵌入上增加正交约束损失，并在模型入口纳入该损失。环境说明和致谢仅作辅助，代码差异提供实质证据。",
+      "evidence": [
+        {
+          "request_id": 18,
+          "url": "https://raw.githubusercontent.com/AlibabaResearch/DAMO-ConvAI/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/README.md",
+          "path": "snapshots/s2sql--file-01.txt",
+          "sha256": "98e5200fd181229cadef8648b84e3e83953949cf77fa48f6567b6783216174c7",
+          "repository_path": "s2sql/README.md",
+          "revision": "faf754671f5b850e1b4d1ff870db37a6a2480df6",
+          "permalink": "https://github.com/AlibabaResearch/DAMO-ConvAI/blob/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/README.md#L9-L9",
+          "line_start": 9,
+          "line_end": 9,
+          "short_quote": "Our experimental environment is consistent with"
+        },
+        {
+          "request_id": 18,
+          "url": "https://raw.githubusercontent.com/AlibabaResearch/DAMO-ConvAI/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/README.md",
+          "path": "snapshots/s2sql--file-01.txt",
+          "sha256": "98e5200fd181229cadef8648b84e3e83953949cf77fa48f6567b6783216174c7",
+          "repository_path": "s2sql/README.md",
+          "revision": "faf754671f5b850e1b4d1ff870db37a6a2480df6",
+          "permalink": "https://github.com/AlibabaResearch/DAMO-ConvAI/blob/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/README.md#L45-L56",
+          "line_start": 45,
+          "line_end": 56
+        },
+        {
+          "request_id": 19,
+          "url": "https://raw.githubusercontent.com/AlibabaResearch/DAMO-ConvAI/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/model/encoder/lgesql.py",
+          "path": "snapshots/s2sql--file-02.txt",
+          "sha256": "fed93162a79e2612276e5193af7e85797f4af7c4066a2f13c919859b970b40ef",
+          "repository_path": "s2sql/model/encoder/lgesql.py",
+          "revision": "faf754671f5b850e1b4d1ff870db37a6a2480df6",
+          "permalink": "https://github.com/AlibabaResearch/DAMO-ConvAI/blob/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/model/encoder/lgesql.py#L10-L49",
+          "line_start": 10,
+          "line_end": 49
+        },
+        {
+          "request_id": 20,
+          "url": "https://raw.githubusercontent.com/AlibabaResearch/DAMO-ConvAI/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/model/model_constructor.py",
+          "path": "snapshots/s2sql--file-03.txt",
+          "sha256": "8398dfbd1eb2bd1bb00e6b07520be9f0c0635cf5fa59378703bc0fc1b41df208",
+          "repository_path": "s2sql/model/model_constructor.py",
+          "revision": "faf754671f5b850e1b4d1ff870db37a6a2480df6",
+          "permalink": "https://github.com/AlibabaResearch/DAMO-ConvAI/blob/faf754671f5b850e1b4d1ff870db37a6a2480df6/s2sql/model/model_constructor.py#L21-L28",
+          "line_start": 21,
+          "line_end": 28
+        },
+        {
+          "request_id": 5,
+          "url": "https://raw.githubusercontent.com/X-LANCE/text2sql-lgesql/841582cedbba280247cc5fe6a710970c881c1320/model/encoder/lgesql.py",
+          "path": "snapshots/lgesql--file-03.txt",
+          "sha256": "0ba79169fc0a8533a05cffc73eba8e72f5004110b0bcf18301f2ddc08836f19f",
+          "repository_path": "model/encoder/lgesql.py",
+          "revision": "841582cedbba280247cc5fe6a710970c881c1320",
+          "permalink": "https://github.com/X-LANCE/text2sql-lgesql/blob/841582cedbba280247cc5fe6a710970c881c1320/model/encoder/lgesql.py"
+        },
+        {
+          "request_id": 31,
+          "url": "https://aclanthology.org/2022.findings-acl.99/",
+          "path": "snapshots/s2sql-paper.html",
+          "sha256": "fe2cf5959a868d25652727123ebfa1261d252a543931d314309065b3da5adfc7"
+        }
+      ],
+      "analysis_reference": "file-comparisons.json",
+      "author_relation": "公开论文作者姓名与LGESQL无重合；未调查完整合作网络。",
+      "limits": [
+        "未运行下游模型。",
+        "DAMO-ConvAI是多项目仓库，仓库Star/Fork不能归给S2SQL子项目。",
+        "企业研究团队参与不能证明产业部署。"
+      ],
+      "existing_queue_note": "S2SQL已在冻结177条发现池的ShadowGNN引用关系下，未入80条或30条；本轮代码复用方向是LGESQL，不得串为ShadowGNN代码复用。",
+      "assessment_origin": "AI-assisted primary-source and static-code audit",
+      "human_reviewed": false,
+      "human_reviewer": null,
+      "model_execution": false
+    },
+    {
+      "evidence_id": "OSR-L03",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "target": "LGESQL",
+      "downstream": "G3R",
+      "downstream_paper_id": "doi:10.18653/v1/2023.findings-acl.23",
+      "repository": null,
+      "classification": "method_adoption_code_unverified",
+      "include_in_code_reuse_count": false,
+      "claim": "论文明确使用8层LGESQL编码器；本轮未找到可核验的官方代码，不认定直接代码复用。",
+      "evidence": [
+        {
+          "request_id": 35,
+          "url": "https://aclanthology.org/2023.findings-acl.23.pdf",
+          "path": "snapshots/g3r-pdf.pdf",
+          "sha256": "ac5f521db6e74fac937546385a990f700319ad3e99b12a244bc7cee0f9e208f8",
+          "short_quote": "followed by 8 LGESQL encoder layers",
+          "locator": {
+            "pdf_page": 7,
+            "printed_page": "344",
+            "section": "5.2 Implementations"
+          }
+        }
+      ],
+      "limits": [
+        "方法采用证据不等于从官方仓库复制或修改代码。"
+      ],
+      "existing_queue_note": "与成员C已有追加证据X01为同一论文，不能重复计作新论文或新的正式30条样本。",
+      "assessment_origin": "AI-assisted primary-source and static-code audit",
+      "human_reviewed": false,
+      "human_reviewer": null,
+      "model_execution": false
+    },
+    {
+      "evidence_id": "OSR-S01",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "target": "ShadowGNN",
+      "downstream": "NL2LF资源整理",
+      "downstream_paper_id": null,
+      "repository": "BaeSeulki/NL2LF",
+      "classification": "resource_listing_only",
+      "include_in_code_reuse_count": false,
+      "claim": "README列出ShadowGNN论文和官方代码链接；固定版本仓库树为资料文件，未提供对应下游实现。只作为社区资料收录线索。",
+      "evidence": [
+        {
+          "request_id": 23,
+          "url": "https://raw.githubusercontent.com/BaeSeulki/NL2LF/1ccae6f8df1a4068903fd1c429c3158a1d9bf720/README.md",
+          "path": "snapshots/nl2lf--file-01.txt",
+          "sha256": "c17c3cb75d151d877311e2b8d9fbc0222008dd367fc88ff302bc563345a5e3c6",
+          "repository_path": "README.md",
+          "revision": "1ccae6f8df1a4068903fd1c429c3158a1d9bf720",
+          "permalink": "https://github.com/BaeSeulki/NL2LF/blob/1ccae6f8df1a4068903fd1c429c3158a1d9bf720/README.md#L430-L439",
+          "line_start": 430,
+          "line_end": 439,
+          "short_quote": "https://github.com/WowCZ/shadowgnn"
+        },
+        {
+          "request_id": 36,
+          "url": "https://api.github.com/repos/BaeSeulki/NL2LF/git/trees/1ccae6f8df1a4068903fd1c429c3158a1d9bf720?recursive=1",
+          "path": "snapshots/nl2lf-tree.json",
+          "sha256": "e4bda050e091413cadb73d98442bb0cb60f8a314059bd9a4cd6c72e0862645c9"
+        }
+      ],
+      "limits": [
+        "未核验维护者与原作者的组织关系。",
+        "资料收录或转述性能不证明运行、采用或赞誉。"
+      ],
+      "existing_queue_note": "社区资料记录，不加入论文引用评测分母。",
+      "assessment_origin": "AI-assisted primary-source and static-code audit",
+      "human_reviewed": false,
+      "human_reviewer": null,
+      "model_execution": false
+    },
+    {
+      "evidence_id": "OSR-S02",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "target": "ShadowGNN",
+      "downstream": "gSampler同名算法",
+      "downstream_paper_id": null,
+      "repository": "gsampler9/gSampler",
+      "classification": "excluded_same_name_non_target",
+      "include_in_code_reuse_count": false,
+      "claim": "README虽列ShadowGNN，但对应代码执行图邻居采样和子图构造并加载Reddit图，不是目标Text-to-SQL方法。",
+      "evidence": [
+        {
+          "request_id": 26,
+          "url": "https://raw.githubusercontent.com/gsampler9/gSampler/cb4382c34d90e6c00ad384cc3a6c85c284338911/readme.md",
+          "path": "snapshots/gsampler--file-01.txt",
+          "sha256": "ec4a4f301b8a0c92bd559215d363d708223595923b16748510caef6cd3991172",
+          "repository_path": "readme.md",
+          "revision": "cb4382c34d90e6c00ad384cc3a6c85c284338911",
+          "permalink": "https://github.com/gsampler9/gSampler/blob/cb4382c34d90e6c00ad384cc3a6c85c284338911/readme.md#L79-L94",
+          "line_start": 79,
+          "line_end": 94,
+          "short_quote": "* ShadowGNN"
+        },
+        {
+          "request_id": 27,
+          "url": "https://raw.githubusercontent.com/gsampler9/gSampler/cb4382c34d90e6c00ad384cc3a6c85c284338911/examples/shadowgnn/shadowgnn.py",
+          "path": "snapshots/gsampler--file-02.txt",
+          "sha256": "645b87343e806f510316708feb6554296699f31196e6b84cbe7b7f505eadbf72",
+          "repository_path": "examples/shadowgnn/shadowgnn.py",
+          "revision": "cb4382c34d90e6c00ad384cc3a6c85c284338911",
+          "permalink": "https://github.com/gsampler9/gSampler/blob/cb4382c34d90e6c00ad384cc3a6c85c284338911/examples/shadowgnn/shadowgnn.py#L7-L31",
+          "line_start": 7,
+          "line_end": 31
+        }
+      ],
+      "limits": [
+        "仅排除对当前目标的错误归属，不进一步断言其具体源论文。"
+      ],
+      "existing_queue_note": "同名排除记录，不计入任何正向影响数量。",
+      "assessment_origin": "AI-assisted primary-source and static-code audit",
+      "human_reviewed": false,
+      "human_reviewer": null,
+      "model_execution": false
+    }
+  ],
+  "limitations": [
+    "复用分类是AI辅助来源核查，尚未经过成员C正式人工复核。",
+    "未执行目标或下游模型，未评估复用带来的性能收益。",
+    "未认证GitHub全站代码检索、私有仓库和完整fork网络未覆盖。",
+    "两篇样本采用可获取证据选择，不能作两种方法总体影响力排名。"
+  ]
+}

@@ -4,6 +4,8 @@
 
 最新接续材料：[20261213-member-a-followup](20261213-member-a-followup/)保存成员A对成员B/C固定提交的元数据反馈、A24接收检查、结构与成绩复算、换行兼容修复及479项测试记录。真实人工确认待补齐，暂定复算不替代正式成绩。
 
+新增拓展：[20261213-open-source-reuse](20261213-open-source-reuse/)保存LGESQL与ShadowGNN的2个官方资产、5条开源调查记录、固定源码与论文快照、4对文件比较、作者名单交集和旧仓库重定向证据。主采集36份响应，补查2份；`findings.json`为分级结果，`findings.csv`供查阅，`file-comparisons.json`为离线结果。属于AI辅助来源核查，人工复核待完成；不替换原177/80/30队列或24例评测。完整结论与复现见[交接报告第十三节](../docs/成员A交接报告.md#open-source-reuse)。
+
 ## 正式交付
 
 - [20261206-enriched](20261206-enriched/)：唯一正式来源，run_id为20261206-enriched，父运行20261205-enhanced；包含身份、四篇代表作、177条发现关系、80条候选、30条深读标记与审计记录。
