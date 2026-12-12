@@ -1,0 +1,1217 @@
+{
+  "schema_version": "0.1",
+  "generated_at": "2026-12-12T17:08:34.044742Z",
+  "ground_truth": {
+    "total_relations": 30,
+    "human_saved_count": 0,
+    "provisional_count": 30,
+    "ground_truth_mode": "provisional_audit_reference"
+  },
+  "llm_run_meta": {
+    "mode": "full",
+    "relations_attempted": 30,
+    "verified": 22,
+    "partial": 4,
+    "full_text_unavailable": 1,
+    "parse_failed": 0,
+    "citation_not_located": 3,
+    "budget_stopped": 0,
+    "not_reviewed": 0,
+    "include_in_main": 4,
+    "requests_used": 0,
+    "cache_hits": 29,
+    "provider": "sjtu_zhiyuan",
+    "base_url": "https://models.sjtu.edu.cn/api/v1",
+    "model_id": "qwen3.8-27b",
+    "llm_calls": 28,
+    "llm_cache_hits": 0,
+    "prompt_tokens": 65080,
+    "completion_tokens": 7365,
+    "total_tokens": 72445,
+    "total_latency_seconds": 154.28,
+    "engine": "llm",
+    "secondary_followups": 1,
+    "parser": "pymupdf",
+    "semantic_followup_rounds": 2,
+    "deterministic_only": false,
+    "limitation": "LLM-driven citation analysis with autonomous multi-page reading, honor verification, and secondary reference followup."
+  },
+  "secondary_followups": [
+    {
+      "code": "X01",
+      "parent_evidence_id": "E02",
+      "parent_citing_id": "doi:10.1109/tkde.2025.3592032",
+      "target_paper_id": "doi:10.18653/v1/2021.acl-long.198",
+      "reference_number": 73,
+      "work_name": "G3R",
+      "resolved_title": "G3R: A Graph-Guided Generate-and-Rerank Framework for Complex and Cross-domain Text-to-SQL Generation",
+      "resolved_doi": "10.18653/v1/2023.findings-acl.23",
+      "pdf_url": "https://aclanthology.org/2023.findings-acl.23.pdf",
+      "status": "verified",
+      "labels": [
+        "method_use",
+        "baseline_comparison"
+      ],
+      "include_in_main": true,
+      "best_page": 7,
+      "quote": "followed by 8 LGESQL encoder layers",
+      "concise_finding_zh": "G3R复用LGESQL编码器层构建生成器，并以其为基线验证模型有效性。",
+      "rationale": "The citing paper explicitly uses LGESQL encoder layers in its architecture and compares performance against LGESQL as a baseline."
+    }
+  ],
+  "baseline": {
+    "system": "deterministic_rules_c_full_real_1208",
+    "total_relations": 30,
+    "located_with_passage": 20,
+    "located_rate": 0.6667,
+    "exact_match_count": 6,
+    "exact_match_rate": 0.2,
+    "unknown_abstain_correct": 4,
+    "unknown_gt_count": 4,
+    "false_positive_high_value_labels": 4,
+    "micro_precision": 0.2727,
+    "micro_recall": 0.2222,
+    "micro_f1": 0.2449,
+    "macro_f1": 0.2311,
+    "main_inclusion": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "tn": 26,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "per_label": {
+      "positive_appraisal": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "support": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "method_use": {
+        "tp": 1,
+        "fp": 3,
+        "fn": 1,
+        "support": 2,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333
+      },
+      "method_extension": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "resource_reuse": {
+        "tp": 0,
+        "fp": 7,
+        "fn": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "baseline_comparison": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 3,
+        "support": 6,
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1": 0.6
+      },
+      "background": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 14,
+        "support": 16,
+        "precision": 1.0,
+        "recall": 0.125,
+        "f1": 0.2222
+      },
+      "limitation": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 0,
+        "support": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      }
+    },
+    "per_case": [
+      {
+        "code": "E01",
+        "target_name": "LGESQL",
+        "title": "A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "limitation",
+          "resource_reuse"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E01",
+        "pred_page": 10,
+        "exact_match": false
+      },
+      {
+        "code": "E02",
+        "target_name": "LGESQL",
+        "title": "Ar-Spider: Text-to-SQL in Arabic",
+        "gold_labels": [
+          "method_extension",
+          "method_use"
+        ],
+        "pred_labels": [
+          "method_use"
+        ],
+        "gold_main": true,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E02",
+        "pred_page": 1,
+        "exact_match": false
+      },
+      {
+        "code": "E03",
+        "target_name": "LGESQL",
+        "title": "A comprehensive evaluation of ChatGPT's zero-shot Text-to-SQL capability",
+        "gold_labels": [
+          "positive_appraisal"
+        ],
+        "pred_labels": [
+          "method_use"
+        ],
+        "gold_main": true,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E03",
+        "pred_page": 3,
+        "exact_match": false
+      },
+      {
+        "code": "E04",
+        "target_name": "LGESQL",
+        "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E04",
+        "pred_page": 1,
+        "exact_match": false
+      },
+      {
+        "code": "E05",
+        "target_name": "LGESQL",
+        "title": "PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models",
+        "gold_labels": [
+          "baseline_comparison"
+        ],
+        "pred_labels": [
+          "baseline_comparison",
+          "positive_appraisal",
+          "resource_reuse"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E05",
+        "pred_page": 4,
+        "exact_match": false
+      },
+      {
+        "code": "E06",
+        "target_name": "LGESQL",
+        "title": "A Review of Schema Representation and Compression Techniques in Large Language Models",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "baseline_comparison"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E06",
+        "pred_page": 1,
+        "exact_match": false
+      },
+      {
+        "code": "E07",
+        "target_name": "LGESQL",
+        "title": "Evaluating Small and Large Language Models in a Self-Correcting Text-to-SQL Agent for Enterprise ERP Reporting",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E07",
+        "pred_page": 2,
+        "exact_match": false
+      },
+      {
+        "code": "E08",
+        "target_name": "LGESQL",
+        "title": "Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "method_use"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E08",
+        "pred_page": 5,
+        "exact_match": false
+      },
+      {
+        "code": "E09",
+        "target_name": "StateNet",
+        "title": "Prior Lessons of Incremental Dialogue and Robot Action Management for the Age of Language Models",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E09",
+        "pred_page": 29,
+        "exact_match": true
+      },
+      {
+        "code": "E10",
+        "target_name": "StateNet",
+        "title": "Conversational question answering: a survey",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "resource_reuse"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E10",
+        "pred_page": 43,
+        "exact_match": false
+      },
+      {
+        "code": "E11",
+        "target_name": "StateNet",
+        "title": "A Sequence-to-Sequence Approach to Dialogue State Tracking",
+        "gold_labels": [
+          "baseline_comparison"
+        ],
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E11",
+        "pred_page": 3,
+        "exact_match": false
+      },
+      {
+        "code": "E12",
+        "target_name": "StateNet",
+        "title": "BERT-DST: Scalable End-to-End Dialogue State Tracking with Bidirectional Encoder Representations from Transformer",
+        "gold_labels": [
+          "baseline_comparison"
+        ],
+        "pred_labels": [
+          "baseline_comparison",
+          "resource_reuse"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E12",
+        "pred_page": 4,
+        "exact_match": false
+      },
+      {
+        "code": "E13",
+        "target_name": "StateNet",
+        "title": "Neural Approaches to Conversational Information Retrieval",
+        "gold_labels": null,
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E13",
+        "pred_page": 145,
+        "exact_match": true
+      },
+      {
+        "code": "E14",
+        "target_name": "StateNet",
+        "title": "Zero-Shot Generalizable End-to-End Task-Oriented Dialog System using Context Summarization and Domain Schema",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "method_extension"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E14",
+        "pred_page": 8,
+        "exact_match": false
+      },
+      {
+        "code": "E15",
+        "target_name": "Schema-Guided",
+        "title": "Comparison of E2E and Pipeline Conversational Architectures for Production Line Rebalancing",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "resource_reuse"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E15",
+        "pred_page": 7,
+        "exact_match": false
+      },
+      {
+        "code": "E16",
+        "target_name": "Schema-Guided",
+        "title": "Beyond Ontology in Dialogue State Tracking for Goal-Oriented Chatbot",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "resource_reuse"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E16",
+        "pred_page": 4,
+        "exact_match": false
+      },
+      {
+        "code": "E17",
+        "target_name": "Schema-Guided",
+        "title": "Graph Neural Networks for Natural Language Processing: A Survey",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E17",
+        "pred_page": 91,
+        "exact_match": true
+      },
+      {
+        "code": "E18",
+        "target_name": "Schema-Guided",
+        "title": "Dynamic Schema Graph Fusion Network for Multi-Domain Dialogue State Tracking",
+        "gold_labels": [
+          "baseline_comparison"
+        ],
+        "pred_labels": [
+          "limitation",
+          "method_use"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E18",
+        "pred_page": 5,
+        "exact_match": false
+      },
+      {
+        "code": "E19",
+        "target_name": "ShadowGNN",
+        "title": "AutoLink: Autonomous Schema Exploration and Expansion for Scalable Schema Linking in Text-to-SQL at Scale",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "limitation"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E19",
+        "pred_page": 2,
+        "exact_match": false
+      },
+      {
+        "code": "E20",
+        "target_name": "ShadowGNN",
+        "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions",
+        "gold_labels": [
+          "baseline_comparison"
+        ],
+        "pred_labels": [
+          "baseline_comparison",
+          "resource_reuse"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E20",
+        "pred_page": 7,
+        "exact_match": false
+      },
+      {
+        "code": "N01",
+        "target_name": "LGESQL",
+        "title": "A Governed NL-to-SQL Architecture for Reliable Clinical Data Querying and Outpatient Schedule Monitoring",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "full_text_unavailable",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": false
+      },
+      {
+        "code": "N02",
+        "target_name": "LGESQL",
+        "title": "Agent-orchestrated domain-specific large language model for large-scale database-driven geotechnical site characterizations",
+        "gold_labels": null,
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "full_text_unavailable",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": true
+      },
+      {
+        "code": "N03",
+        "target_name": "StateNet",
+        "title": "Mixture-of-Languages Routing for Multilingual Dialogues",
+        "gold_labels": [
+          "baseline_comparison"
+        ],
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "full_text_unavailable",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": false
+      },
+      {
+        "code": "N04",
+        "target_name": "StateNet",
+        "title": "Dialogue State Distillation Network with Inter-Slot Contrastive Learning for Dialogue State Tracking",
+        "gold_labels": [
+          "method_use"
+        ],
+        "pred_labels": null,
+        "gold_main": true,
+        "pred_main": false,
+        "pred_status": "citation_not_located",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": false
+      },
+      {
+        "code": "N05",
+        "target_name": "StateNet",
+        "title": "Multi-SimLex: A Large-Scale Evaluation of Multilingual and Crosslingual Lexical Semantic Similarity",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "citation_not_located",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": false
+      },
+      {
+        "code": "N06",
+        "target_name": "StateNet",
+        "title": "Towards a Neural Era in Dialogue Management for Collaboration: A Literature Survey",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "citation_not_located",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": false
+      },
+      {
+        "code": "N07",
+        "target_name": "Schema-Guided",
+        "title": "A General Survey on Attention Mechanisms in Deep Learning",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "citation_not_located",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": false
+      },
+      {
+        "code": "N08",
+        "target_name": "ShadowGNN",
+        "title": "A Systematic Literature Review of Text-to-SQL: Performance, Challenges, and Limitations",
+        "gold_labels": null,
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "budget_stopped",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": true
+      },
+      {
+        "code": "N09",
+        "target_name": "ShadowGNN",
+        "title": "Large Language Model Enhanced Text-to-SQL Generation: A Survey",
+        "gold_labels": [
+          "positive_appraisal"
+        ],
+        "pred_labels": null,
+        "gold_main": true,
+        "pred_main": false,
+        "pred_status": "budget_stopped",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": false
+      },
+      {
+        "code": "N10",
+        "target_name": "ShadowGNN",
+        "title": "A taxonomy and review of generalization research in NLP",
+        "gold_labels": null,
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "budget_stopped",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": true
+      }
+    ]
+  },
+  "llm_agent": {
+    "system": "llm_agent_qwen3.8-27b",
+    "total_relations": 30,
+    "located_with_passage": 26,
+    "located_rate": 0.8667,
+    "exact_match_count": 20,
+    "exact_match_rate": 0.6667,
+    "unknown_abstain_correct": 4,
+    "unknown_gt_count": 4,
+    "false_positive_high_value_labels": 0,
+    "micro_precision": 0.7778,
+    "micro_recall": 0.7778,
+    "micro_f1": 0.7778,
+    "macro_f1": 0.6984,
+    "main_inclusion": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 26,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "per_label": {
+      "positive_appraisal": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "method_use": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "support": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "method_extension": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "support": 1,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "resource_reuse": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "baseline_comparison": {
+        "tp": 4,
+        "fp": 1,
+        "fn": 2,
+        "support": 6,
+        "precision": 0.8,
+        "recall": 0.6667,
+        "f1": 0.7273
+      },
+      "background": {
+        "tp": 13,
+        "fp": 5,
+        "fn": 3,
+        "support": 16,
+        "precision": 0.7222,
+        "recall": 0.8125,
+        "f1": 0.7647
+      },
+      "limitation": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "support": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      }
+    },
+    "per_case": [
+      {
+        "code": "E01",
+        "target_name": "LGESQL",
+        "title": "A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E02",
+        "pred_page": 10,
+        "exact_match": true
+      },
+      {
+        "code": "E02",
+        "target_name": "LGESQL",
+        "title": "Ar-Spider: Text-to-SQL in Arabic",
+        "gold_labels": [
+          "method_extension",
+          "method_use"
+        ],
+        "pred_labels": [
+          "baseline_comparison",
+          "method_use"
+        ],
+        "gold_main": true,
+        "pred_main": true,
+        "pred_status": "verified",
+        "pred_evidence_id": "E03",
+        "pred_page": 2,
+        "exact_match": false
+      },
+      {
+        "code": "E03",
+        "target_name": "LGESQL",
+        "title": "A comprehensive evaluation of ChatGPT's zero-shot Text-to-SQL capability",
+        "gold_labels": [
+          "positive_appraisal"
+        ],
+        "pred_labels": [
+          "positive_appraisal"
+        ],
+        "gold_main": true,
+        "pred_main": true,
+        "pred_status": "verified",
+        "pred_evidence_id": "E04",
+        "pred_page": 5,
+        "exact_match": true
+      },
+      {
+        "code": "E04",
+        "target_name": "LGESQL",
+        "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E05",
+        "pred_page": 8,
+        "exact_match": true
+      },
+      {
+        "code": "E05",
+        "target_name": "LGESQL",
+        "title": "PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models",
+        "gold_labels": [
+          "baseline_comparison"
+        ],
+        "pred_labels": [
+          "baseline_comparison"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E06",
+        "pred_page": 4,
+        "exact_match": true
+      },
+      {
+        "code": "E06",
+        "target_name": "LGESQL",
+        "title": "A Review of Schema Representation and Compression Techniques in Large Language Models",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E07",
+        "pred_page": 11,
+        "exact_match": true
+      },
+      {
+        "code": "E07",
+        "target_name": "LGESQL",
+        "title": "Evaluating Small and Large Language Models in a Self-Correcting Text-to-SQL Agent for Enterprise ERP Reporting",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E08",
+        "pred_page": 2,
+        "exact_match": true
+      },
+      {
+        "code": "E08",
+        "target_name": "LGESQL",
+        "title": "Harnessing the Potential of LLMs in Hospital Management: Insights Into Medical Data Inquiry",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E09",
+        "pred_page": 5,
+        "exact_match": true
+      },
+      {
+        "code": "E09",
+        "target_name": "StateNet",
+        "title": "Prior Lessons of Incremental Dialogue and Robot Action Management for the Age of Language Models",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E10",
+        "pred_page": 11,
+        "exact_match": true
+      },
+      {
+        "code": "E10",
+        "target_name": "StateNet",
+        "title": "Conversational question answering: a survey",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E12",
+        "pred_page": 19,
+        "exact_match": false
+      },
+      {
+        "code": "E11",
+        "target_name": "StateNet",
+        "title": "A Sequence-to-Sequence Approach to Dialogue State Tracking",
+        "gold_labels": [
+          "baseline_comparison"
+        ],
+        "pred_labels": [
+          "background",
+          "baseline_comparison"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E13",
+        "pred_page": 6,
+        "exact_match": false
+      },
+      {
+        "code": "E12",
+        "target_name": "StateNet",
+        "title": "BERT-DST: Scalable End-to-End Dialogue State Tracking with Bidirectional Encoder Representations from Transformer",
+        "gold_labels": [
+          "baseline_comparison"
+        ],
+        "pred_labels": [
+          "background",
+          "baseline_comparison"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E15",
+        "pred_page": 4,
+        "exact_match": false
+      },
+      {
+        "code": "E13",
+        "target_name": "StateNet",
+        "title": "Neural Approaches to Conversational Information Retrieval",
+        "gold_labels": null,
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E16",
+        "pred_page": 88,
+        "exact_match": true
+      },
+      {
+        "code": "E14",
+        "target_name": "StateNet",
+        "title": "Zero-Shot Generalizable End-to-End Task-Oriented Dialog System using Context Summarization and Domain Schema",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E18",
+        "pred_page": 1,
+        "exact_match": true
+      },
+      {
+        "code": "E15",
+        "target_name": "Schema-Guided",
+        "title": "Comparison of E2E and Pipeline Conversational Architectures for Production Line Rebalancing",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E19",
+        "pred_page": 2,
+        "exact_match": false
+      },
+      {
+        "code": "E16",
+        "target_name": "Schema-Guided",
+        "title": "Beyond Ontology in Dialogue State Tracking for Goal-Oriented Chatbot",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E20",
+        "pred_page": 6,
+        "exact_match": true
+      },
+      {
+        "code": "E17",
+        "target_name": "Schema-Guided",
+        "title": "Graph Neural Networks for Natural Language Processing: A Survey",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "partial",
+        "pred_evidence_id": "E21",
+        "pred_page": 91,
+        "exact_match": false
+      },
+      {
+        "code": "E18",
+        "target_name": "Schema-Guided",
+        "title": "Dynamic Schema Graph Fusion Network for Multi-Domain Dialogue State Tracking",
+        "gold_labels": [
+          "baseline_comparison"
+        ],
+        "pred_labels": [
+          "background",
+          "baseline_comparison"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E22",
+        "pred_page": 6,
+        "exact_match": false
+      },
+      {
+        "code": "E19",
+        "target_name": "ShadowGNN",
+        "title": "AutoLink: Autonomous Schema Exploration and Expansion for Scalable Schema Linking in Text-to-SQL at Scale",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E24",
+        "pred_page": 2,
+        "exact_match": true
+      },
+      {
+        "code": "E20",
+        "target_name": "ShadowGNN",
+        "title": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions",
+        "gold_labels": [
+          "baseline_comparison"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E26",
+        "pred_page": 8,
+        "exact_match": false
+      },
+      {
+        "code": "N01",
+        "target_name": "LGESQL",
+        "title": "A Governed NL-to-SQL Architecture for Reliable Clinical Data Querying and Outpatient Schedule Monitoring",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E01",
+        "pred_page": 3,
+        "exact_match": true
+      },
+      {
+        "code": "N02",
+        "target_name": "LGESQL",
+        "title": "Agent-orchestrated domain-specific large language model for large-scale database-driven geotechnical site characterizations",
+        "gold_labels": null,
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "full_text_unavailable",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": true
+      },
+      {
+        "code": "N03",
+        "target_name": "StateNet",
+        "title": "Mixture-of-Languages Routing for Multilingual Dialogues",
+        "gold_labels": [
+          "baseline_comparison"
+        ],
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "citation_not_located",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": false
+      },
+      {
+        "code": "N04",
+        "target_name": "StateNet",
+        "title": "Dialogue State Distillation Network with Inter-Slot Contrastive Learning for Dialogue State Tracking",
+        "gold_labels": [
+          "method_use"
+        ],
+        "pred_labels": [
+          "method_use"
+        ],
+        "gold_main": true,
+        "pred_main": true,
+        "pred_status": "verified",
+        "pred_evidence_id": "E11",
+        "pred_page": 5,
+        "exact_match": true
+      },
+      {
+        "code": "N05",
+        "target_name": "StateNet",
+        "title": "Multi-SimLex: A Large-Scale Evaluation of Multilingual and Crosslingual Lexical Semantic Similarity",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E14",
+        "pred_page": 4,
+        "exact_match": true
+      },
+      {
+        "code": "N06",
+        "target_name": "StateNet",
+        "title": "Towards a Neural Era in Dialogue Management for Collaboration: A Literature Survey",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E17",
+        "pred_page": 1,
+        "exact_match": true
+      },
+      {
+        "code": "N07",
+        "target_name": "Schema-Guided",
+        "title": "A General Survey on Attention Mechanisms in Deep Learning",
+        "gold_labels": [
+          "background"
+        ],
+        "pred_labels": [
+          "background"
+        ],
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "verified",
+        "pred_evidence_id": "E23",
+        "pred_page": 11,
+        "exact_match": true
+      },
+      {
+        "code": "N08",
+        "target_name": "ShadowGNN",
+        "title": "A Systematic Literature Review of Text-to-SQL: Performance, Challenges, and Limitations",
+        "gold_labels": null,
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "citation_not_located",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": true
+      },
+      {
+        "code": "N09",
+        "target_name": "ShadowGNN",
+        "title": "Large Language Model Enhanced Text-to-SQL Generation: A Survey",
+        "gold_labels": [
+          "positive_appraisal"
+        ],
+        "pred_labels": [
+          "background",
+          "positive_appraisal"
+        ],
+        "gold_main": true,
+        "pred_main": true,
+        "pred_status": "verified",
+        "pred_evidence_id": "E25",
+        "pred_page": 8,
+        "exact_match": false
+      },
+      {
+        "code": "N10",
+        "target_name": "ShadowGNN",
+        "title": "A taxonomy and review of generalization research in NLP",
+        "gold_labels": null,
+        "pred_labels": null,
+        "gold_main": false,
+        "pred_main": false,
+        "pred_status": "citation_not_located",
+        "pred_evidence_id": null,
+        "pred_page": null,
+        "exact_match": true
+      }
+    ]
+  }
+}

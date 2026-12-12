@@ -1,0 +1,55 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_annotation_acceptance_execution",
+  "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+  "created_at": "2026-12-12T17:08:10.108749+00:00",
+  "stage": "original_windows_checkout",
+  "executions": [
+    {
+      "action": "check",
+      "argv": [
+        "D:\\NLP\\NLP-Team-Project\\.venv\\Scripts\\python.exe",
+        "scripts/evaluate_member_a.py",
+        "check",
+        "--reference",
+        "evaluation/member-a-reference-v1.json",
+        "--annotations",
+        "evaluation/member-a-review-working-20261206/annotations-ai-reviewed-1209.json",
+        "--predictions",
+        "evaluation/member-a-review-working-20261206/predictions-baseline.json",
+        "--source-root",
+        "D:\\NLP\\member-a-validation-20261213",
+        "--output",
+        "D:\\NLP\\NLP-Team-Project\\data\\20261213-member-a-followup\\a24\\checkout-check.json"
+      ],
+      "cwd": "D:\\NLP\\member-a-validation-20261213",
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "evaluation error: Annotations do not bind to the exact frozen reference and source run\r\n",
+      "output_created": false
+    },
+    {
+      "action": "score",
+      "argv": [
+        "D:\\NLP\\NLP-Team-Project\\.venv\\Scripts\\python.exe",
+        "scripts/evaluate_member_a.py",
+        "score",
+        "--reference",
+        "evaluation/member-a-reference-v1.json",
+        "--annotations",
+        "evaluation/member-a-review-working-20261206/annotations-ai-reviewed-1209.json",
+        "--predictions",
+        "evaluation/member-a-review-working-20261206/predictions-baseline.json",
+        "--source-root",
+        "D:\\NLP\\member-a-validation-20261213",
+        "--output",
+        "D:\\NLP\\NLP-Team-Project\\data\\20261213-member-a-followup\\a24\\checkout-score.json"
+      ],
+      "cwd": "D:\\NLP\\member-a-validation-20261213",
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "evaluation error: Annotations do not bind to the exact frozen reference and source run\r\n",
+      "output_created": false
+    }
+  ]
+}

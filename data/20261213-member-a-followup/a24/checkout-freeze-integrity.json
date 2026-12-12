@@ -1,0 +1,196 @@
+{
+  "schema_version": "0.1",
+  "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+  "checks": [
+    {
+      "path": "evaluation/member-a-reference-v1.json",
+      "frozen_sha256": "639f4e571e6156869b406d3d31a001e43fe7fce549be28eeea4a4c4ab68e4009",
+      "git_blob_sha256": "639f4e571e6156869b406d3d31a001e43fe7fce549be28eeea4a4c4ab68e4009",
+      "checkout_sha256": "1590fea2d521f973bc508bd7a2d6e5d257b44fa2d8f2005acc657f1125ede105",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": false,
+      "checkout_crlf_count": 1564,
+      "blob_crlf_count": 0
+    },
+    {
+      "path": "src/scholar_a/evaluation.py",
+      "frozen_sha256": "b71ba89ef64ed8c5ba36d19557c726398e160b3cb54ea64abb450b60fe626bff",
+      "git_blob_sha256": "b71ba89ef64ed8c5ba36d19557c726398e160b3cb54ea64abb450b60fe626bff",
+      "checkout_sha256": "9e878e9b88288ef8ad6a4ce1ce6de410633e088548ab109c33ef3d70edc5013f",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": false,
+      "checkout_crlf_count": 707,
+      "blob_crlf_count": 0
+    },
+    {
+      "path": "scripts/evaluate_member_a.py",
+      "frozen_sha256": "43b874ad5d05a61fca61d97f2b1503aec27ebb6453335f4326e1f51571ec3e46",
+      "git_blob_sha256": "43b874ad5d05a61fca61d97f2b1503aec27ebb6453335f4326e1f51571ec3e46",
+      "checkout_sha256": "afa7f7c942c9eeb0ab88ccb24439b19ccd74731a2f4c4ff7d5674eea671dd8ab",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": false,
+      "checkout_crlf_count": 11,
+      "blob_crlf_count": 0
+    },
+    {
+      "path": "evaluation/member-a-review-working-20261206/split-lock.json",
+      "frozen_sha256": "9ad22b49612453c5142fcc340afb4b91589b204ff6e84bcde5ddf85ae5e17efe",
+      "git_blob_sha256": "9ad22b49612453c5142fcc340afb4b91589b204ff6e84bcde5ddf85ae5e17efe",
+      "checkout_sha256": "9ad22b49612453c5142fcc340afb4b91589b204ff6e84bcde5ddf85ae5e17efe",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": true,
+      "checkout_crlf_count": 41,
+      "blob_crlf_count": 41
+    },
+    {
+      "path": "evaluation/member-a-review-working-20261206/predictions-baseline.json",
+      "frozen_sha256": "07bd3f1f857d59a67d9fdc3b157869bccf19994b36459038bd73508e3a3328d0",
+      "git_blob_sha256": "07bd3f1f857d59a67d9fdc3b157869bccf19994b36459038bd73508e3a3328d0",
+      "checkout_sha256": "33a72e609f29cf46cfe5d2f4de6bfbf265b56721fab411dad0d70077289d51ac",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": false,
+      "checkout_crlf_count": 1535,
+      "blob_crlf_count": 0
+    },
+    {
+      "path": "evaluation/member-a-review-working-20261206/annotations.json",
+      "frozen_sha256": "4f311731d5a4d32a6b2ee46d7d0a6d7f9f51e88506ef120f74e16afe8a92c654",
+      "git_blob_sha256": "4f311731d5a4d32a6b2ee46d7d0a6d7f9f51e88506ef120f74e16afe8a92c654",
+      "checkout_sha256": "4f311731d5a4d32a6b2ee46d7d0a6d7f9f51e88506ef120f74e16afe8a92c654",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": true,
+      "checkout_crlf_count": 547,
+      "blob_crlf_count": 547
+    },
+    {
+      "path": "evaluation/member-a-review-working-20261206/readiness.json",
+      "frozen_sha256": "386f54db372d6c5b23bb90e09717eb84f23254fc3170589b7d245c3fa4ed4af4",
+      "git_blob_sha256": "386f54db372d6c5b23bb90e09717eb84f23254fc3170589b7d245c3fa4ed4af4",
+      "checkout_sha256": "00bd1b4568a59462037fe1e5a7656232bd56952be962af6867688b1c641b7622",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": false,
+      "checkout_crlf_count": 27,
+      "blob_crlf_count": 0
+    },
+    {
+      "path": "evaluation/member-a-review-working-20261206/score-refusal.json",
+      "frozen_sha256": "6f7556039f1a368cb32575b8e98e81cbf4ddb22c8246ed4af21903a08e16c59b",
+      "git_blob_sha256": "6f7556039f1a368cb32575b8e98e81cbf4ddb22c8246ed4af21903a08e16c59b",
+      "checkout_sha256": "fab01ce035fd1ce552c29e12b6861465a9df5e7ac3762ed11e84472bb2caf272",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": false,
+      "checkout_crlf_count": 27,
+      "blob_crlf_count": 0
+    },
+    {
+      "path": "data/20261206-enriched/scholar.json",
+      "frozen_sha256": "6d66047a2ba5f91efb8f913f58d2e01618828ccde0756305c3f92fd9c3485b7e",
+      "git_blob_sha256": "6d66047a2ba5f91efb8f913f58d2e01618828ccde0756305c3f92fd9c3485b7e",
+      "checkout_sha256": "6d66047a2ba5f91efb8f913f58d2e01618828ccde0756305c3f92fd9c3485b7e",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": true,
+      "checkout_crlf_count": 70,
+      "blob_crlf_count": 70
+    },
+    {
+      "path": "data/20261206-enriched/representative_papers.json",
+      "frozen_sha256": "602fb99cfb6a7919dc9eb60c08e3953038780a8d513c3aedefb6c4e47b7d7904",
+      "git_blob_sha256": "602fb99cfb6a7919dc9eb60c08e3953038780a8d513c3aedefb6c4e47b7d7904",
+      "checkout_sha256": "602fb99cfb6a7919dc9eb60c08e3953038780a8d513c3aedefb6c4e47b7d7904",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": true,
+      "checkout_crlf_count": 439,
+      "blob_crlf_count": 439
+    },
+    {
+      "path": "data/20261206-enriched/citing_papers.json",
+      "frozen_sha256": "53bce4a011ed8cba44854d2f2acff0078c02a70a802f87b1a3ac5387896130f3",
+      "git_blob_sha256": "53bce4a011ed8cba44854d2f2acff0078c02a70a802f87b1a3ac5387896130f3",
+      "checkout_sha256": "53bce4a011ed8cba44854d2f2acff0078c02a70a802f87b1a3ac5387896130f3",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": true,
+      "checkout_crlf_count": 15868,
+      "blob_crlf_count": 15868
+    },
+    {
+      "path": "data/20261206-enriched/manifest.json",
+      "frozen_sha256": "8e2b6ae7e67bb2c217a692b1d7b0cfbe6995d66729aede5e82d0ab263a09a2c5",
+      "git_blob_sha256": "8e2b6ae7e67bb2c217a692b1d7b0cfbe6995d66729aede5e82d0ab263a09a2c5",
+      "checkout_sha256": "8e2b6ae7e67bb2c217a692b1d7b0cfbe6995d66729aede5e82d0ab263a09a2c5",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": true,
+      "checkout_crlf_count": 43,
+      "blob_crlf_count": 43
+    },
+    {
+      "path": "data/20261206-prehandoff-metadata/manifest.json",
+      "frozen_sha256": "127dccbebe0b299bb726459961f19c95ab8496b58775277b826ed4f4ab296538",
+      "git_blob_sha256": "127dccbebe0b299bb726459961f19c95ab8496b58775277b826ed4f4ab296538",
+      "checkout_sha256": "127dccbebe0b299bb726459961f19c95ab8496b58775277b826ed4f4ab296538",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": true,
+      "checkout_crlf_count": 40,
+      "blob_crlf_count": 40
+    },
+    {
+      "path": "data/20261206-prehandoff-metadata/abstract_supplements.json",
+      "frozen_sha256": "cfaede716be3dbb68700deefc2181209a76773be65b00a47daecdb49125bb611",
+      "git_blob_sha256": "cfaede716be3dbb68700deefc2181209a76773be65b00a47daecdb49125bb611",
+      "checkout_sha256": "cfaede716be3dbb68700deefc2181209a76773be65b00a47daecdb49125bb611",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": true,
+      "checkout_crlf_count": 67,
+      "blob_crlf_count": 67
+    },
+    {
+      "path": "data/20261206-prehandoff-metadata/publication_checks.json",
+      "frozen_sha256": "30f291a5b3e4fb71064d600de91703e8a2b9990f68dffd45dde0fe2c411dbae0",
+      "git_blob_sha256": "30f291a5b3e4fb71064d600de91703e8a2b9990f68dffd45dde0fe2c411dbae0",
+      "checkout_sha256": "30f291a5b3e4fb71064d600de91703e8a2b9990f68dffd45dde0fe2c411dbae0",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": true,
+      "checkout_crlf_count": 2339,
+      "blob_crlf_count": 2339
+    },
+    {
+      "path": "data/20261205-enhanced/source_snapshots.json",
+      "frozen_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+      "git_blob_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+      "checkout_sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": true,
+      "checkout_crlf_count": 158698,
+      "blob_crlf_count": 158698
+    },
+    {
+      "path": "data/20261206-enriched/source_snapshots.json",
+      "frozen_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+      "git_blob_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+      "checkout_sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": true,
+      "checkout_crlf_count": 88113,
+      "blob_crlf_count": 88113
+    },
+    {
+      "path": "data/20261206-prehandoff-metadata/source_snapshots.json",
+      "frozen_sha256": "3dbca46b83aaefd8db5499d62cd8a10512a363c51f2d6bd112a6318f446305fc",
+      "git_blob_sha256": "3dbca46b83aaefd8db5499d62cd8a10512a363c51f2d6bd112a6318f446305fc",
+      "checkout_sha256": "3dbca46b83aaefd8db5499d62cd8a10512a363c51f2d6bd112a6318f446305fc",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": true,
+      "checkout_crlf_count": 27847,
+      "blob_crlf_count": 27847
+    },
+    {
+      "path": "data/20261206-prehandoff-metadata/openalex_batch.json",
+      "frozen_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+      "git_blob_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+      "checkout_sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+      "git_blob_matches_frozen": true,
+      "checkout_matches_frozen": true,
+      "checkout_crlf_count": 329514,
+      "blob_crlf_count": 329514
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+diff --git a/.gitattributes b/.gitattributes
+index ae16434..1d712a9 100644
+--- a/.gitattributes
++++ b/.gitattributes
+@@ -1,3 +1,14 @@
++# Preserve frozen JSON bytes so published artifact hashes survive checkout.
++data/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
++schemas/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
++handoff/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
++evaluation/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
++evaluation/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
++*.py text eol=lf
++*.md text eol=lf
++*.toml text eol=lf
++*.lock text eol=lf
++
+ # Evidence hashes refer to original bytes, including downloaded HTML line endings.
+ deliverables/** -text
+ deliverables/**/response.html -whitespace

@@ -1,0 +1,22 @@
+{
+  "name": "validate-deepseek_v2",
+  "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+  "started_at": "2026-12-12T17:08:31.584733+00:00",
+  "command": [
+    "python",
+    "-m",
+    "scholar_b",
+    "validate",
+    "--evidence",
+    "deliverables\\课程提交框架\\02_系统输出与证据\\LLM智能体运行\\c-full-llm-deepseek-v2\\evidence.json",
+    "--process-log",
+    "deliverables\\课程提交框架\\02_系统输出与证据\\LLM智能体运行\\c-full-llm-deepseek-v2\\process_log.json",
+    "--handoff",
+    "handoff\\20261206-member-b"
+  ],
+  "network_disabled": true,
+  "dotenv_loaded": false,
+  "exit_code": 0,
+  "stdout": "{\r\n  \"valid\": true,\r\n  \"run_id\": \"20261206-enriched\",\r\n  \"evidence_count\": 30,\r\n  \"process_steps\": 131,\r\n  \"check_status_counts\": {\r\n    \"verified\": 25,\r\n    \"full_text_unavailable\": 1,\r\n    \"citation_not_located\": 3,\r\n    \"partial\": 1\r\n  },\r\n  \"verified\": 25,\r\n  \"partial\": 1,\r\n  \"include_in_main\": 3,\r\n  \"unknown_with_reason\": 5,\r\n  \"actions\": [\r\n    \"classify\",\r\n    \"expand_context\",\r\n    \"fetch\",\r\n    \"fetch_alternate_version\",\r\n    \"follow_secondary_reference\",\r\n    \"locate_citation\",\r\n    \"stop_unknown\",\r\n    \"verify_identity\"\r\n  ],\r\n  \"stop_reasons\": [\r\n    \"Bibliography only; body context not located\",\r\n    \"Unable to locate or obtain the citation; purpose unknown, not negative\"\r\n  ],\r\n  \"relations\": 30,\r\n  \"unique_citing_ids\": 29\r\n}\r\n",
+  "stderr": ""
+}

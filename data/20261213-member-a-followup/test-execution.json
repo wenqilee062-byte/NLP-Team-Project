@@ -1,0 +1,21 @@
+{
+  "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+  "local_patch": "checkout-attributes.patch",
+  "command": [
+    "D:\\NLP\\member-a-validation-20261213\\runs\\validation-env\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "--basetemp",
+    "D:\\NLP\\member-a-validation-20261213\\runs\\pytest-member-a-acceptance",
+    "--junitxml",
+    "D:\\NLP\\NLP-Team-Project\\data\\20261213-member-a-followup\\pytest-results.xml"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 96.364,
+  "external_network": "blocked by socket connect/connect_ex guard; loopback allowed for local server tests",
+  "credentials": "API key/token variables removed; no .env file in disposable worktree",
+  "environment": "Python 3.12.7, requirements-c.lock (20 packages)",
+  "output": "pytest-output.txt",
+  "junit": "pytest-results.xml"
+}

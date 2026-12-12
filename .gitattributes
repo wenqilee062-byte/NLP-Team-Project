@@ -8,3 +8,8 @@ evaluation/**/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab
 *.md text eol=lf
 *.toml text eol=lf
 *.lock text eol=lf
+
+# Evidence hashes refer to original bytes, including downloaded HTML line endings.
+deliverables/** -text
+deliverables/**/response.html -whitespace
+deliverables/**/证据/** -whitespace

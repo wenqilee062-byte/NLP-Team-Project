@@ -1,0 +1,459 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_bc_artifact_acceptance",
+  "checked_at": "2026-12-12T17:11:18.573959+00:00",
+  "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+  "source_branch": "member-c/evidence-delivery-1209",
+  "scope": "Offline acceptance of saved artifacts and public-reference rescoring; no model inference, live requests, human labeling or source changes.",
+  "network_attempts_this_acceptance": 0,
+  "llm_calls_this_acceptance": 0,
+  "executions_passed": 8,
+  "executions_total": 8,
+  "structural_validations": [
+    {
+      "arm": "rules",
+      "exit_code": 0,
+      "result": {
+        "valid": true,
+        "run_id": "20261206-enriched",
+        "evidence_count": 30,
+        "process_steps": 117,
+        "check_status_counts": {
+          "full_text_unavailable": 3,
+          "partial": 20,
+          "citation_not_located": 4,
+          "budget_stopped": 3
+        },
+        "verified": 0,
+        "partial": 20,
+        "include_in_main": 0,
+        "unknown_with_reason": 14,
+        "actions": [
+          "classify",
+          "expand_context",
+          "fetch",
+          "fetch_alternate_version",
+          "locate_citation",
+          "stop",
+          "stop_unknown"
+        ],
+        "stop_reasons": [
+          "Unable to locate or obtain the citation; purpose unknown, not negative",
+          "budget_stopped"
+        ],
+        "relations": 30,
+        "unique_citing_ids": 29
+      }
+    },
+    {
+      "arm": "deepseek_v1",
+      "exit_code": 0,
+      "result": {
+        "valid": true,
+        "run_id": "20261206-enriched",
+        "evidence_count": 30,
+        "process_steps": 131,
+        "check_status_counts": {
+          "verified": 26,
+          "full_text_unavailable": 1,
+          "citation_not_located": 3
+        },
+        "verified": 26,
+        "partial": 0,
+        "include_in_main": 10,
+        "unknown_with_reason": 4,
+        "actions": [
+          "classify",
+          "expand_context",
+          "fetch",
+          "fetch_alternate_version",
+          "follow_secondary_reference",
+          "locate_citation",
+          "stop_unknown",
+          "verify_identity"
+        ],
+        "stop_reasons": [
+          "Bibliography only; body context not located",
+          "Unable to locate or obtain the citation; purpose unknown, not negative"
+        ],
+        "relations": 30,
+        "unique_citing_ids": 29
+      }
+    },
+    {
+      "arm": "deepseek_v2",
+      "exit_code": 0,
+      "result": {
+        "valid": true,
+        "run_id": "20261206-enriched",
+        "evidence_count": 30,
+        "process_steps": 131,
+        "check_status_counts": {
+          "verified": 25,
+          "full_text_unavailable": 1,
+          "citation_not_located": 3,
+          "partial": 1
+        },
+        "verified": 25,
+        "partial": 1,
+        "include_in_main": 3,
+        "unknown_with_reason": 5,
+        "actions": [
+          "classify",
+          "expand_context",
+          "fetch",
+          "fetch_alternate_version",
+          "follow_secondary_reference",
+          "locate_citation",
+          "stop_unknown",
+          "verify_identity"
+        ],
+        "stop_reasons": [
+          "Bibliography only; body context not located",
+          "Unable to locate or obtain the citation; purpose unknown, not negative"
+        ],
+        "relations": 30,
+        "unique_citing_ids": 29
+      }
+    },
+    {
+      "arm": "qwen_v2",
+      "exit_code": 0,
+      "result": {
+        "valid": true,
+        "run_id": "20261206-enriched",
+        "evidence_count": 30,
+        "process_steps": 131,
+        "check_status_counts": {
+          "verified": 22,
+          "full_text_unavailable": 1,
+          "citation_not_located": 3,
+          "partial": 4
+        },
+        "verified": 22,
+        "partial": 4,
+        "include_in_main": 4,
+        "unknown_with_reason": 8,
+        "actions": [
+          "classify",
+          "expand_context",
+          "fetch",
+          "fetch_alternate_version",
+          "follow_secondary_reference",
+          "locate_citation",
+          "stop_unknown",
+          "verify_identity"
+        ],
+        "stop_reasons": [
+          "Bibliography only; body context not located",
+          "Unable to locate or obtain the citation; purpose unknown, not negative"
+        ],
+        "relations": 30,
+        "unique_citing_ids": 29
+      }
+    }
+  ],
+  "delivery_validation": {
+    "exit_code": 0,
+    "result": {
+      "native_validation": {
+        "valid": true,
+        "run_id": "20261206-enriched",
+        "evidence_count": 30,
+        "process_steps": 117,
+        "check_status_counts": {
+          "full_text_unavailable": 3,
+          "partial": 20,
+          "citation_not_located": 4,
+          "budget_stopped": 3
+        },
+        "verified": 0,
+        "partial": 20,
+        "include_in_main": 0,
+        "unknown_with_reason": 14,
+        "actions": [
+          "classify",
+          "expand_context",
+          "fetch",
+          "fetch_alternate_version",
+          "locate_citation",
+          "stop",
+          "stop_unknown"
+        ],
+        "stop_reasons": [
+          "Unable to locate or obtain the citation; purpose unknown, not negative",
+          "budget_stopped"
+        ],
+        "relations": 30,
+        "unique_citing_ids": 29
+      },
+      "relationships": 30,
+      "supplemental": 2,
+      "source_images": 69,
+      "cards": 24,
+      "original_short_quotes": 20
+    },
+    "limitation": "Validates declared schema, source/image existence and checked hashes; does not establish human review, semantic correctness, test-set independence or completeness of every package file hash."
+  },
+  "archived_ground_truth_declaration": {
+    "total_relations": 30,
+    "human_saved_count": 30,
+    "provisional_count": 0,
+    "ground_truth_mode": "human_verified"
+  },
+  "public_rescore_ground_truth": {
+    "total_relations": 30,
+    "human_saved_count": 0,
+    "provisional_count": 30,
+    "ground_truth_mode": "provisional_audit_reference"
+  },
+  "original_human_review_exports_in_git": [],
+  "archived_scores_reproduced_from_public_reference": false,
+  "reference_difference_file": "reference-differences.json",
+  "comparisons": [
+    {
+      "arm": "rules",
+      "archived": {
+        "total_relations": 30,
+        "located_with_passage": 20,
+        "exact_match_count": 5,
+        "micro_f1": 0.2308,
+        "macro_f1": 0.2288,
+        "main_inclusion": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tn": 25,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "unknown_gt_count": 3
+      },
+      "public_provisional_recomputed": {
+        "total_relations": 30,
+        "located_with_passage": 20,
+        "exact_match_count": 6,
+        "micro_f1": 0.2449,
+        "macro_f1": 0.2311,
+        "main_inclusion": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "tn": 26,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "unknown_gt_count": 4
+      }
+    },
+    {
+      "arm": "deepseek_v1",
+      "archived": {
+        "total_relations": 30,
+        "located_with_passage": 26,
+        "exact_match_count": 18,
+        "micro_f1": 0.7097,
+        "macro_f1": 0.5314,
+        "main_inclusion": {
+          "tp": 4,
+          "fp": 6,
+          "fn": 1,
+          "tn": 19,
+          "precision": 0.4,
+          "recall": 0.8,
+          "f1": 0.5333
+        },
+        "unknown_gt_count": 3
+      },
+      "public_provisional_recomputed": {
+        "total_relations": 30,
+        "located_with_passage": 26,
+        "exact_match_count": 20,
+        "micro_f1": 0.7458,
+        "macro_f1": 0.603,
+        "main_inclusion": {
+          "tp": 4,
+          "fp": 6,
+          "fn": 0,
+          "tn": 20,
+          "precision": 0.4,
+          "recall": 1.0,
+          "f1": 0.5714
+        },
+        "unknown_gt_count": 4
+      }
+    },
+    {
+      "arm": "deepseek_v2",
+      "archived": {
+        "total_relations": 30,
+        "located_with_passage": 26,
+        "exact_match_count": 22,
+        "micro_f1": 0.8136,
+        "macro_f1": 0.6445,
+        "main_inclusion": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 2,
+          "tn": 25,
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75
+        },
+        "unknown_gt_count": 3
+      },
+      "public_provisional_recomputed": {
+        "total_relations": 30,
+        "located_with_passage": 26,
+        "exact_match_count": 24,
+        "micro_f1": 0.8572,
+        "macro_f1": 0.7162,
+        "main_inclusion": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 1,
+          "tn": 26,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571
+        },
+        "unknown_gt_count": 4
+      }
+    },
+    {
+      "arm": "qwen_v2",
+      "archived": {
+        "total_relations": 30,
+        "located_with_passage": 26,
+        "exact_match_count": 18,
+        "micro_f1": 0.7369,
+        "macro_f1": 0.6274,
+        "main_inclusion": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 1,
+          "tn": 25,
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1": 0.8889
+        },
+        "unknown_gt_count": 3
+      },
+      "public_provisional_recomputed": {
+        "total_relations": 30,
+        "located_with_passage": 26,
+        "exact_match_count": 20,
+        "micro_f1": 0.7778,
+        "macro_f1": 0.6984,
+        "main_inclusion": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "tn": 26,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "unknown_gt_count": 4
+      }
+    }
+  ],
+  "historical_llm_run_observations": [
+    {
+      "arm": "deepseek_v1",
+      "relations": 30,
+      "located": 26,
+      "recorded_historical_llm_calls": 27,
+      "recorded_historical_tokens": 61706,
+      "recorded_historical_pdf_network_attempts": 0,
+      "recorded_historical_pdf_cache_hits": 29,
+      "successful_model_response_latency_seconds": 262.876,
+      "latency_is_end_to_end_elapsed": false
+    },
+    {
+      "arm": "deepseek_v2",
+      "relations": 30,
+      "located": 26,
+      "recorded_historical_llm_calls": 28,
+      "recorded_historical_tokens": 69119,
+      "recorded_historical_pdf_network_attempts": 0,
+      "recorded_historical_pdf_cache_hits": 29,
+      "successful_model_response_latency_seconds": 366.64,
+      "latency_is_end_to_end_elapsed": false
+    },
+    {
+      "arm": "qwen_v2",
+      "relations": 30,
+      "located": 26,
+      "recorded_historical_llm_calls": 28,
+      "recorded_historical_tokens": 72445,
+      "recorded_historical_pdf_network_attempts": 0,
+      "recorded_historical_pdf_cache_hits": 29,
+      "successful_model_response_latency_seconds": 154.28,
+      "latency_is_end_to_end_elapsed": false
+    }
+  ],
+  "limitations": [
+    {
+      "id": "reference_provenance",
+      "evidence": [
+        "deliverables/课程提交框架/02_系统输出与证据/LLM智能体运行/四组模型横向对照汇总.json",
+        "deliverables/课程提交框架/02_系统输出与证据/关系核验/关系意见.json",
+        ".gitignore"
+      ],
+      "finding": "The C archive declares human_saved_count=30, but the original human acceptance JSON/SQLite is excluded from Git. Public opinions differ on E02, N01 and N08, so the documented public-reference command cannot reproduce the archived gold and metrics."
+    },
+    {
+      "id": "latency_scope",
+      "evidence": [
+        "src/scholar_b/llm_client.py:186",
+        "src/scholar_b/llm_client.py:225"
+      ],
+      "finding": "total_latency_seconds sums successful model response latencies after rate-limit sleep; excludes waiting/retry delays and PDF/report processing. It is not end-to-end elapsed time; rules=0 represents no model-call latency."
+    },
+    {
+      "id": "development_evaluation",
+      "evidence": [
+        "src/scholar_b/llm_agent.py:157",
+        "src/scholar_b/llm_agent.py:167",
+        "scripts/evaluate_agent_comparison.py:35"
+      ],
+      "finding": "Prompts encode previously examined examples and rules, and the 30-relation comparator has no separate holdout-lock or exposure check. Runtime inputs not reading human labels does not establish an independent blind evaluation."
+    },
+    {
+      "id": "generalization_scope",
+      "evidence": [
+        "src/scholar_b/llm_agent.py:45",
+        "src/scholar_b/llm_agent.py:557"
+      ],
+      "finding": "The implementation includes a local known-scholar honor registry and a fixed G3R mapping/archive lookup; these support this queue, not demonstrated generalization to arbitrary scholars or secondary references."
+    },
+    {
+      "id": "metric_denominator",
+      "evidence": [
+        "scripts/evaluate_agent_comparison.py:47",
+        "scripts/evaluate_agent_comparison.py:119"
+      ],
+      "finding": "S01/X01 are excluded from the original-30 scores. Exact match treats unknown as an empty set; micro/macro use known label sets. Original human archive contains five main positives and three label-unknown cases."
+    }
+  ],
+  "required_followup": [
+    {
+      "owner": "成员C",
+      "action": "Export actual saved human acceptance records with reviewer/time/material-version information, or publish a versioned final label file with equivalent confirmation provenance. Verify E02/N01/N08 against the archived evaluation before choosing a canonical reference."
+    },
+    {
+      "owner": "成员A",
+      "action": "After receiving the confirmed reference, recompute and record matching input hashes. Until then retain the archive and provisional results separately, with no claimed model improvement."
+    },
+    {
+      "owner": "成员B/C",
+      "action": "Correct total-time and zero-leakage/independent-test descriptions; keep S01/X01 outside the original 30-case denominator."
+    }
+  ],
+  "ready_for_structural_handoff": true,
+  "ready_for_final_human_reference_acceptance": false,
+  "worktree_tracked_files_changed": false
+}

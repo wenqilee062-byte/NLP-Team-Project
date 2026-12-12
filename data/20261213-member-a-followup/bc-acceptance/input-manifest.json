@@ -1,0 +1,168 @@
+{
+  "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+  "files": [
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/关系核验/关系意见.json",
+      "sha256": "6270c3fd6a6bc477057d72aa01440d097dec8ddc9dd362e823ee0a8efd45ee27",
+      "git_blob_sha256": "6270c3fd6a6bc477057d72aa01440d097dec8ddc9dd362e823ee0a8efd45ee27",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/LLM智能体运行/四组模型横向对照汇总.json",
+      "sha256": "d862ef405dd39980530b63ae8641c646d8a0d15dda155165f87ddfc83bf52398",
+      "git_blob_sha256": "d862ef405dd39980530b63ae8641c646d8a0d15dda155165f87ddfc83bf52398",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "scripts/evaluate_agent_comparison.py",
+      "sha256": "0a1546f64ee0723eedaf5fb63eaadc1d6ba47596d7bda237d8677defbedbb8b9",
+      "git_blob_sha256": "2a68d76004c745a7efca29fbfd6b03f5f7ec015a5cb40ea33b68a46671e1325d",
+      "checkout_equals_git_blob": false
+    },
+    {
+      "path": "scripts/validate_c_delivery.py",
+      "sha256": "6980bfacb3a9a937c70ab27619b1130db008e8d3780e8c19b896f12f9b108e0e",
+      "git_blob_sha256": "0fbebcb1ad53eb55ef44e72720a96f651735603c795348a84511c29644d4331c",
+      "checkout_equals_git_blob": false
+    },
+    {
+      "path": "src/scholar_b/cli.py",
+      "sha256": "b08da60867e32e0c15adba4158ac1f344ddac74660400cf04a5cdf9687bf9202",
+      "git_blob_sha256": "a0d8479dc7e079915edabb1fea392e99e945fa4f7c26d57d6b3faea81d2b58be",
+      "checkout_equals_git_blob": false
+    },
+    {
+      "path": "src/scholar_b/models.py",
+      "sha256": "9ad75086689a00cddaed1e64a8952df6d3ff4f7f7fcb0a5d91a07f5bcf9c3e32",
+      "git_blob_sha256": "d7a23512623de72c6902c4a5481554fd445f5789f355e0262e314fd63c19bc77",
+      "checkout_equals_git_blob": false
+    },
+    {
+      "path": "src/scholar_b/llm_client.py",
+      "sha256": "31464ad3fef8e5d7ef201d3e596b32199c60a2c9a3a03fd7d3860c49cb5bea40",
+      "git_blob_sha256": "18fb077282f08cec56bc55f1e88f51470103c88a0ee6c3971b30f69666f6de8c",
+      "checkout_equals_git_blob": false
+    },
+    {
+      "path": "src/scholar_b/llm_agent.py",
+      "sha256": "35545d8119b4ad26bd7331f389709c966640c074d22df14ecbc361b5fde70dc9",
+      "git_blob_sha256": "98ab1a37a0e2a5741a1c883a47493ceda4b301703a7ba25b5e9f0d7eb5ec0ca7",
+      "checkout_equals_git_blob": false
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/档案/provenance/evidence.json",
+      "sha256": "944c2b5a9166b7705cbb766c56e37647017473941ba76899ed26ea66861a6427",
+      "git_blob_sha256": "944c2b5a9166b7705cbb766c56e37647017473941ba76899ed26ea66861a6427",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/档案/provenance/process_log.json",
+      "sha256": "3c1d6e728c8ffd1c8efba48566df1200bb568d3a292b5c6510e1aa79ac9f2e9b",
+      "git_blob_sha256": "3c1d6e728c8ffd1c8efba48566df1200bb568d3a292b5c6510e1aa79ac9f2e9b",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/档案/provenance/run_summary.json",
+      "sha256": "567d629e7d167825e55d058d57b311d8b4880cb2697e572bb7076e8b63cc4d91",
+      "git_blob_sha256": "567d629e7d167825e55d058d57b311d8b4880cb2697e572bb7076e8b63cc4d91",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/LLM智能体运行/c-full-llm-deepseek-v1/evidence.json",
+      "sha256": "7433ab8d5faa88e588e99238785cf07e8b65e554124e67e80d374e8e5f0f550f",
+      "git_blob_sha256": "7433ab8d5faa88e588e99238785cf07e8b65e554124e67e80d374e8e5f0f550f",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/LLM智能体运行/c-full-llm-deepseek-v1/process_log.json",
+      "sha256": "20368392b7f26460c10d5bc5383f89eae9c0aad8ee72698a53f7d833b02ebb36",
+      "git_blob_sha256": "20368392b7f26460c10d5bc5383f89eae9c0aad8ee72698a53f7d833b02ebb36",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/LLM智能体运行/c-full-llm-deepseek-v1/run_summary.json",
+      "sha256": "10576c2b57bb9522037fbc764b968310be90aefec2bd293eb09e25ad16305f6e",
+      "git_blob_sha256": "10576c2b57bb9522037fbc764b968310be90aefec2bd293eb09e25ad16305f6e",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/LLM智能体运行/c-full-llm-deepseek-v2/evidence.json",
+      "sha256": "7957c55040209e3e0d3a18c7f4522e5cdb3e5080492d5e63eaf5222cae612a6e",
+      "git_blob_sha256": "7957c55040209e3e0d3a18c7f4522e5cdb3e5080492d5e63eaf5222cae612a6e",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/LLM智能体运行/c-full-llm-deepseek-v2/process_log.json",
+      "sha256": "b8c6e4305f5c9fd3fef2e2b775f716e9b6faa16c3440bed4942b14afe06c38f6",
+      "git_blob_sha256": "b8c6e4305f5c9fd3fef2e2b775f716e9b6faa16c3440bed4942b14afe06c38f6",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/LLM智能体运行/c-full-llm-deepseek-v2/run_summary.json",
+      "sha256": "1c8765decba2024cf9f26f7686b1a0cb3b00bf5a9da85c0266503a79f8960b49",
+      "git_blob_sha256": "1c8765decba2024cf9f26f7686b1a0cb3b00bf5a9da85c0266503a79f8960b49",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/LLM智能体运行/c-full-llm-qwen-v2/evidence.json",
+      "sha256": "a53d7db27228fd0816c79e2dd31c0a2d35925329de534421a94908e625e533ae",
+      "git_blob_sha256": "a53d7db27228fd0816c79e2dd31c0a2d35925329de534421a94908e625e533ae",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/LLM智能体运行/c-full-llm-qwen-v2/process_log.json",
+      "sha256": "4b32160bbf54d50b55b1467dc34e6b219543daf83062dd277be0ca7b4604879a",
+      "git_blob_sha256": "4b32160bbf54d50b55b1467dc34e6b219543daf83062dd277be0ca7b4604879a",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/LLM智能体运行/c-full-llm-qwen-v2/run_summary.json",
+      "sha256": "6aa9d84418ce6c3c32f14a22ffc45d122060ae8321a6ba7fb3392eb0701480fa",
+      "git_blob_sha256": "6aa9d84418ce6c3c32f14a22ffc45d122060ae8321a6ba7fb3392eb0701480fa",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "handoff/20261206-member-b/chronology_reviews.json",
+      "sha256": "4673aadcfb78d7aa250559192fea84e875e4bf79ffeeaaaef001bcffb175267c",
+      "git_blob_sha256": "6424800307f64e686fa370fa7ae57fa93b81143b50d2dd9f042092ae57993a86",
+      "checkout_equals_git_blob": false
+    },
+    {
+      "path": "handoff/20261206-member-b/metadata_supplements.json",
+      "sha256": "94ff6d9e8bf1af30c27f6b52b064274bb058d2a3bd0fecd02f316c33b1578c13",
+      "git_blob_sha256": "94ff6d9e8bf1af30c27f6b52b064274bb058d2a3bd0fecd02f316c33b1578c13",
+      "checkout_equals_git_blob": true
+    },
+    {
+      "path": "handoff/20261206-member-b/pilot_queue.json",
+      "sha256": "818e775698535ca840b974fefdf8e7493f33c3590dbfb9319e7951d4cada3561",
+      "git_blob_sha256": "98075b14f9e88a4800f82f9e64822bebfb0addc82a7c36c4699abaeb61869d0e",
+      "checkout_equals_git_blob": false
+    },
+    {
+      "path": "handoff/20261206-member-b/reading_queue.json",
+      "sha256": "dba003d81e701534acbe0ce9e9264458a84308fe4d7b46f81b3b156af6fbee67",
+      "git_blob_sha256": "068e3257004aadfbe67080c36d9fc4b0e980ab32eca4c9233a19d176dd40e205",
+      "checkout_equals_git_blob": false
+    },
+    {
+      "path": "handoff/20261206-member-b/representative_papers.json",
+      "sha256": "602fb99cfb6a7919dc9eb60c08e3953038780a8d513c3aedefb6c4e47b7d7904",
+      "git_blob_sha256": "9340127951231d796e3e72e7d0a507e66acbe5386020d40ad9aa6f048f441c2e",
+      "checkout_equals_git_blob": false
+    },
+    {
+      "path": "handoff/20261206-member-b/review_template.json",
+      "sha256": "5a6de97d1649ed754bf88392aad1b2ddd50be84bbe5ca16bc626d2c0a7adb0d9",
+      "git_blob_sha256": "effed1cedbf470dbb92c8ae46b6e0f60aa750d42219c5bfc0603817ebf768627",
+      "checkout_equals_git_blob": false
+    },
+    {
+      "path": "handoff/20261206-member-b/scholar.json",
+      "sha256": "6d66047a2ba5f91efb8f913f58d2e01618828ccde0756305c3f92fd9c3485b7e",
+      "git_blob_sha256": "936a23dde20ba86b221ffc816f15b9f86d1cb4cccdad56ddeae2297d947d0bb8",
+      "checkout_equals_git_blob": false
+    }
+  ],
+  "hash_note": "sha256 is the actual checkout input byte hash used for this acceptance; git_blob_sha256 binds the canonical committed bytes. Differences caused by checkout newline conversion are explicit, not silently rewritten."
+}

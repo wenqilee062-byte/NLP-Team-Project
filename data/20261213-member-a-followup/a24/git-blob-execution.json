@@ -1,0 +1,418 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_annotation_acceptance_execution",
+  "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+  "created_at": "2026-12-12T17:09:31.273860+00:00",
+  "stage": "exact_git_blob_export",
+  "source_root_description": "Only required reference, annotation, prediction, frozen source and evidence files exported from Git blobs without line-ending conversion; original worktrees unchanged.",
+  "exported_files": [
+    {
+      "path": "data/20261205-enhanced/source_snapshots.json",
+      "sha256": "02c84eba58a0adfbd7f46c02d3d0e6ef1784fe6bab9d4673d63616b93207b52d",
+      "size_bytes": 5586610
+    },
+    {
+      "path": "data/20261206-enriched/citing_papers.json",
+      "sha256": "53bce4a011ed8cba44854d2f2acff0078c02a70a802f87b1a3ac5387896130f3",
+      "size_bytes": 701748
+    },
+    {
+      "path": "data/20261206-enriched/manifest.json",
+      "sha256": "8e2b6ae7e67bb2c217a692b1d7b0cfbe6995d66729aede5e82d0ab263a09a2c5",
+      "size_bytes": 1574
+    },
+    {
+      "path": "data/20261206-enriched/representative_papers.json",
+      "sha256": "602fb99cfb6a7919dc9eb60c08e3953038780a8d513c3aedefb6c4e47b7d7904",
+      "size_bytes": 18877
+    },
+    {
+      "path": "data/20261206-enriched/scholar.json",
+      "sha256": "6d66047a2ba5f91efb8f913f58d2e01618828ccde0756305c3f92fd9c3485b7e",
+      "size_bytes": 3001
+    },
+    {
+      "path": "data/20261206-enriched/source_snapshots.json",
+      "sha256": "cc1c7060af64b2f73e110332997a41cf9dbb931fe3e0ac0323b8a275de3f3f14",
+      "size_bytes": 3466022
+    },
+    {
+      "path": "data/20261206-prehandoff-metadata/abstract_supplements.json",
+      "sha256": "cfaede716be3dbb68700deefc2181209a76773be65b00a47daecdb49125bb611",
+      "size_bytes": 8652
+    },
+    {
+      "path": "data/20261206-prehandoff-metadata/manifest.json",
+      "sha256": "127dccbebe0b299bb726459961f19c95ab8496b58775277b826ed4f4ab296538",
+      "size_bytes": 1512
+    },
+    {
+      "path": "data/20261206-prehandoff-metadata/openalex_batch.json",
+      "sha256": "e3431296b6c354909c43790190b00f5bedd01da6acdaf3cfae33a883363c010e",
+      "size_bytes": 11491916
+    },
+    {
+      "path": "data/20261206-prehandoff-metadata/publication_checks.json",
+      "sha256": "30f291a5b3e4fb71064d600de91703e8a2b9990f68dffd45dde0fe2c411dbae0",
+      "size_bytes": 85466
+    },
+    {
+      "path": "data/20261206-prehandoff-metadata/source_snapshots.json",
+      "sha256": "3dbca46b83aaefd8db5499d62cd8a10512a363c51f2d6bd112a6318f446305fc",
+      "size_bytes": 1281767
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-1209-network/ieee-pdf-direct/response.pdf",
+      "sha256": "ab2468148132452b977372f4b55be9c5be2a1afc80a9e30fd6330e413c944e5c",
+      "size_bytes": 3033514
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-1209-network/oa-author1/response.json",
+      "sha256": "452873946e8adcdb279188d7cf769f47dfe39094510d973b769712280eb391a6",
+      "size_bytes": 18973
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-1209-network/oa-author2/response.json",
+      "sha256": "f33ac502812bb77f6bf54e0b79caff4f89f459d975100c4200a92bf9bd5f99d3",
+      "size_bytes": 49358
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-1209-network/orcid-conflict/response.html",
+      "sha256": "1d6e7a9da92d5a1ce410cea678ae98b0391585a577a24a06b919381392740c43",
+      "size_bytes": 5605
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-1209-network/orcid-works/response.html",
+      "sha256": "914be91c417b8c39febdd522a5fb38f3f14232614599107dc12d6ef4913dd599",
+      "size_bytes": 18001
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-1209-network/s2-author/response.json",
+      "sha256": "6853b0922d4cfad2370285df411829325ff2d3b37514587a0bbd6f943dc3bfc7",
+      "size_bytes": 19188
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-extra-1209-network/score-arxiv/response.html",
+      "sha256": "215bb524be6d7615126fd833029986d5a8ce2bb3fc814adeace1335fd9a63fe5",
+      "size_bytes": 703
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-extra-1209-network/score-download/response.html",
+      "sha256": "f30eddda556d86d9c9086f80f952e7e5f7d94c8a4745e5e5561a7fcf77498186",
+      "size_bytes": 5324
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-extra-1209-network/score-s2/response.json",
+      "sha256": "4d429f0da6bd318374ee6a559b0ad47897b5cbde704bacaaa00561001c35e943",
+      "size_bytes": 357
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-extra-1209-network/wm1988-index/response.html",
+      "sha256": "38d4e50e2cbf46ce33eb0ee5120bb2132726e158e4f42093ab1b68bc60de7d9a",
+      "size_bytes": 100302
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-extra-1209-network/wm1988-pdf-direct/response.pdf",
+      "sha256": "6c7486c174ddf64b5dbb06d7c7d3af171ab0bf5481fdf0d57fbac03d5a39edac",
+      "size_bytes": 455263
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b/original.pdf",
+      "sha256": "70d812cc0dea33421ebc5fe210079273a3cf62a1e956c51885dbfe35cc66095b",
+      "size_bytes": 3196725
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_1002_hpm_70106/response.json",
+      "sha256": "2f6bf9592d8b21c78566e1da6e5e1bccb47a50ab4e5e0d7cec6228b98594c456",
+      "size_bytes": 13797
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_1007_978_3_031_23080_6/response.json",
+      "sha256": "445e802f915e009e1f47fee59fe975d47a388167553901d152c0b5fac41e05f5",
+      "size_bytes": 3708
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_1109_ictai66417_2025_00172/response.json",
+      "sha256": "057a0554852a96809cb51438f94e0ad183c344131330fbfebfd1d352b749db03",
+      "size_bytes": 6164
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_1109_tkde_2025_3592032-retry1/response.json",
+      "sha256": "3658fbc3ffa23c304246c93acdc42d5300f61d31e3d581e4dad812bbe193b18c",
+      "size_bytes": 24735
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_1145_3847445_3847476/response.json",
+      "sha256": "26a466a86054051efe41263d564f5a82539d79dfee6df630726f2e7d063d7c50",
+      "size_bytes": 14731
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_14778_3749646_3749723-retry1/response.json",
+      "sha256": "01ae940bd188ba349bc2bb81e89acbb7c0dc97769ba0b2bbc542ec716683c220",
+      "size_bytes": 26393
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_32473_flairs_36/response.json",
+      "sha256": "5db615e4c0c266f5de556b942b3ffcc6c796966c083a0cf3789f737c2c0537b1",
+      "size_bytes": 1224
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/crossref-10_70267_cai_v3n6_261276-retry1/response.json",
+      "sha256": "351d03035dfb9b470559dd52fd1db7bdaa9140975b03206f69d4174661cf863a",
+      "size_bytes": 3994
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/date-01-acl/response.html",
+      "sha256": "85cf5b8b23773305823ab1702b5d4417f52864f76e83368636849a4ef88ed2c3",
+      "size_bytes": 41557
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/date-02-arxiv/response.html",
+      "sha256": "9e0d6a5198efd2ff3b9e4cb13d4cfe0ca24eb5456ab1a25658096c7e7dab36f9",
+      "size_bytes": 43961
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/date-03-acl/response.html",
+      "sha256": "4efc87080b8c5a0a413e7cb09644f60440dcdd2bbfd26cc693b2d305ae540d32",
+      "size_bytes": 45601
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/dedup-01-arxiv/response.html",
+      "sha256": "10fe912f4ac048d78c34a2fcc17170a207daabbb367fd134b406d7cd97fa67e2",
+      "size_bytes": 41784
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/dedup-03-acl-retry1/response.html",
+      "sha256": "3dd4692c96bffbe4ee24ca8dccafd323803c61987f4cb29d038d7141a86b7650",
+      "size_bytes": 42035
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/dedup-04-aaai/response.html",
+      "sha256": "35bc986bfed1935d2b09b19a4f0a0fa46c55e34a3f7ee58eb3df147b2f9ddc12",
+      "size_bytes": 27673
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/dedup-05-pdf/response.pdf",
+      "sha256": "3a964dd25b292ba9843f66aa0efdaf8cb559e3d356e37bd44902e6f93a56dfd3",
+      "size_bytes": 402049
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/dedup-05-publisher-pdf/response.pdf",
+      "sha256": "cadec8925b9bc777d8e43a00dbb9b803b19d62a311488c34f2467a1ecbc403bc",
+      "size_bytes": 1135217
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-01-web-primary/primary-excerpt.json",
+      "sha256": "37bab9b67b86a3ce1253ae081196a1f7c3575c64a33142e4ff3f3116939b8c1d",
+      "size_bytes": 868
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-02-pdf/response.html",
+      "sha256": "6182e1088e6a8cd1c3c781148f495b92b08d281a6e946780bd0a49c6119c39cc",
+      "size_bytes": 5311
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-03-pdf/response.pdf",
+      "sha256": "92f0c0e78a61d5f1fdc74fd208393b9d9e5c7b625ed6b2c6c9fa0a57080dee39",
+      "size_bytes": 654813
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-04-oa/response.json",
+      "sha256": "7b6acff491d4c2de3d1ae1eecae058953ad06f52a35650f42cca888c7bf6e0b2",
+      "size_bytes": 8053
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-04-trid/access.json",
+      "sha256": "881e9e625cdeff06cbfad6ae9c558ec71ef160d78c52ee3690b76451611fe848",
+      "size_bytes": 302
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-05-ieee-pdf/response.html",
+      "sha256": "138e9c20cf5d61784ddf7a463cb7cde82cd821285c3ba447608674cb8667356b",
+      "size_bytes": 47523
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-05-publisher/response.html",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-06-pdf/response.pdf",
+      "sha256": "0f75905ab5b7e87458354d6380ad877fdf7175b01216c5ad2234de35af017749",
+      "size_bytes": 2041790
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-07-pdf/response.pdf",
+      "sha256": "73d7c796b6d4bf3464278cc189649b296a870bc98478850951489ef1a51e8d28",
+      "size_bytes": 603928
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/direct-08-pdf-retry1/response.pdf",
+      "sha256": "2347ac49f1fc9068fee89e37cefbb3949d7d4ed15d07f93fd65578f4883360d7",
+      "size_bytes": 577976
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/identity-01-prior/crossref-anchor.json",
+      "sha256": "e8334df0c369aa83d21fd404061a631dae1fa341ec8a0fc0318fbfc51d7a8786",
+      "size_bytes": 15645
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/identity-01-prior/linked-personal-homepage.jpg",
+      "sha256": "6581cb29cd59543b6181b18385cfcb6d8c677bdbeefe587e0dc8ec91e0aceda2",
+      "size_bytes": 409063
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/identity-01-prior/orcid-person.json",
+      "sha256": "ad062291257e7e317e1121320c4f93c1a8c61e0072fb519182438ea7e764dbc0",
+      "size_bytes": 923
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/identity-01-prior/orcid-works.json",
+      "sha256": "b3237ad92a2f75dd9999114ce4deaf881f1a45a2ff0593858a791cc752dac32f",
+      "size_bytes": 9666
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/identity-01-prior/school-homepage.jpg",
+      "sha256": "1c06ba8eb004f8753d81c082a121429057315faf44d68f9b511c30735f0d9c05",
+      "size_bytes": 268805
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/oa-author-1/response.json",
+      "sha256": "54c2a012ad5f2ed31da25d441b1c1b2bb687279e37da7940da99e9429633c33e",
+      "size_bytes": 18969
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/oa-work-lgesql/response.json",
+      "sha256": "bfac155b96402b7349ec45ecd6fe85aeb9f8420867b068705d75acce7f2e3cef",
+      "size_bytes": 22674
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/oa-work-statenet/response.json",
+      "sha256": "03bce5761eadb032c083298a552d2179a0dfb528930beea4e609baeaa548c039",
+      "size_bytes": 22416
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/orcid-conflict-2/response.json",
+      "sha256": "3b97bb84d11901134ecc5cf2ecc1e5fe0e2d5a58cf07d4d63d1c6e89271c718a",
+      "size_bytes": 2580
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/s2-author/response.json",
+      "sha256": "d32a4d9ce8ba713326c8c7fec006df077ce7c84c60f99440f789996259662a0d",
+      "size_bytes": 19208
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/s2-statenet/response.json",
+      "sha256": "41497013e2a47e4f46f905410abe87060f3bd9953841a24d2a49524b589f6112",
+      "size_bytes": 474
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/scope-01-publisher/response.html",
+      "sha256": "69668ae8f1317b86001f1fb903835d18c8077e24ff73107d1b189992b1913742",
+      "size_bytes": 296977
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/scope-02-publisher/response.html",
+      "sha256": "2b1376df86d3a579d60d069e2a3b06a067540973ef2036f00c138636b9048ac7",
+      "size_bytes": 119895
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/scope-04-pdf/response.pdf",
+      "sha256": "51936d0c0e855595a9252eb9ff2926ba609c6f2a4986790d88faec7bb2444ba6",
+      "size_bytes": 918271
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-lgesql-v1/response.html",
+      "sha256": "66a2388d4f2ee4afa69032795f523faadff3f7a73f42ecce01970a6dd3b7963c",
+      "size_bytes": 41845
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-lgesql/response.html",
+      "sha256": "9f53fc08ef0cc26d6c26e2bf66780502760e03b38f5dcb835d0634dbf7fdb4ca",
+      "size_bytes": 44716
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-schema/response.html",
+      "sha256": "4edb2661b67158856005cb886d8449d7febae53fb083cf8e7bca7d563a7e5d92",
+      "size_bytes": 24125
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-shadowgnn/response.html",
+      "sha256": "0ac603b22f06ff487da66efb006223272b2d7a9c7090883fe11bbdbc834aa92a",
+      "size_bytes": 47844
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-statenet-pdf/response.pdf",
+      "sha256": "5a57f7b2182173e5d126328b44da58ff6e03dce51e2c2617905d47b0ea83b9fc",
+      "size_bytes": 316057
+    },
+    {
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/证据/target-statenet/response.html",
+      "sha256": "2157aef0efdbd2d0c906ff820b6e44d89b18fba82a5901e8afc9e765c9de839e",
+      "size_bytes": 41190
+    },
+    {
+      "path": "evaluation/member-a-reference-v1.json",
+      "sha256": "639f4e571e6156869b406d3d31a001e43fe7fce549be28eeea4a4c4ab68e4009",
+      "size_bytes": 58550
+    },
+    {
+      "path": "evaluation/member-a-review-working-20261206/annotations-ai-reviewed-1209.json",
+      "sha256": "e6f663c1e6f6e35b4cc0e2390f12b8da86f381a9bf9fa19ca5d0e836e98ec99a",
+      "size_bytes": 99864
+    },
+    {
+      "path": "evaluation/member-a-review-working-20261206/predictions-baseline.json",
+      "sha256": "07bd3f1f857d59a67d9fdc3b157869bccf19994b36459038bd73508e3a3328d0",
+      "size_bytes": 57588
+    }
+  ],
+  "executions": [
+    {
+      "action": "check",
+      "argv": [
+        "D:\\NLP\\NLP-Team-Project\\.venv\\Scripts\\python.exe",
+        "scripts/evaluate_member_a.py",
+        "check",
+        "--reference",
+        "D:\\NLP\\NLP-Team-Project\\runs\\a24-git-blob-20261213\\evaluation\\member-a-reference-v1.json",
+        "--annotations",
+        "D:\\NLP\\NLP-Team-Project\\runs\\a24-git-blob-20261213\\evaluation\\member-a-review-working-20261206\\annotations-ai-reviewed-1209.json",
+        "--predictions",
+        "D:\\NLP\\NLP-Team-Project\\runs\\a24-git-blob-20261213\\evaluation\\member-a-review-working-20261206\\predictions-baseline.json",
+        "--source-root",
+        "D:\\NLP\\NLP-Team-Project\\runs\\a24-git-blob-20261213",
+        "--output",
+        "D:\\NLP\\NLP-Team-Project\\data\\20261213-member-a-followup\\a24\\git-blob-check.json"
+      ],
+      "cwd": "D:\\NLP\\member-a-validation-20261213",
+      "returncode": 0,
+      "stdout": "{\r\n  \"schema_version\": \"0.1\",\r\n  \"artifact_type\": \"member_a_evaluation_readiness\",\r\n  \"reference_sha256\": \"639f4e571e6156869b406d3d31a001e43fe7fce549be28eeea4a4c4ab68e4009\",\r\n  \"source_run_id\": \"20261206-enriched\",\r\n  \"created_at\": \"2026-12-12T17:09:30.743846+00:00\",\r\n  \"ready\": false,\r\n  \"blockers\": [\r\n    \"human_annotations_pending\"\r\n  ],\r\n  \"counts\": {\r\n    \"reference_cases\": 24,\r\n    \"human_completed\": 0,\r\n    \"human_pending\": 24,\r\n    \"predictions_produced\": 24,\r\n    \"predictions_pending\": 0\r\n  },\r\n  \"split_counts\": {\r\n    \"development\": 18,\r\n    \"holdout\": 6\r\n  },\r\n  \"quality_metrics_computed\": false,\r\n  \"limitations\": [\r\n    \"Readiness counts are workflow state, not accuracy, precision, recall or ranking quality.\",\r\n    \"Structural checks cannot prove the truth of human judgments or verify remote URL contents; primary-source review remains a human responsibility.\"\r\n  ]\r\n}\r\n",
+      "stderr": "",
+      "output_created": true
+    },
+    {
+      "action": "score",
+      "argv": [
+        "D:\\NLP\\NLP-Team-Project\\.venv\\Scripts\\python.exe",
+        "scripts/evaluate_member_a.py",
+        "score",
+        "--reference",
+        "D:\\NLP\\NLP-Team-Project\\runs\\a24-git-blob-20261213\\evaluation\\member-a-reference-v1.json",
+        "--annotations",
+        "D:\\NLP\\NLP-Team-Project\\runs\\a24-git-blob-20261213\\evaluation\\member-a-review-working-20261206\\annotations-ai-reviewed-1209.json",
+        "--predictions",
+        "D:\\NLP\\NLP-Team-Project\\runs\\a24-git-blob-20261213\\evaluation\\member-a-review-working-20261206\\predictions-baseline.json",
+        "--source-root",
+        "D:\\NLP\\NLP-Team-Project\\runs\\a24-git-blob-20261213",
+        "--output",
+        "D:\\NLP\\NLP-Team-Project\\data\\20261213-member-a-followup\\a24\\git-blob-score.json"
+      ],
+      "cwd": "D:\\NLP\\member-a-validation-20261213",
+      "returncode": 2,
+      "stdout": "{\r\n  \"schema_version\": \"0.1\",\r\n  \"artifact_type\": \"member_a_evaluation_readiness\",\r\n  \"reference_sha256\": \"639f4e571e6156869b406d3d31a001e43fe7fce549be28eeea4a4c4ab68e4009\",\r\n  \"source_run_id\": \"20261206-enriched\",\r\n  \"created_at\": \"2026-12-12T17:09:31.233371+00:00\",\r\n  \"ready\": false,\r\n  \"blockers\": [\r\n    \"human_annotations_pending\"\r\n  ],\r\n  \"counts\": {\r\n    \"reference_cases\": 24,\r\n    \"human_completed\": 0,\r\n    \"human_pending\": 24,\r\n    \"predictions_produced\": 24,\r\n    \"predictions_pending\": 0\r\n  },\r\n  \"split_counts\": {\r\n    \"development\": 18,\r\n    \"holdout\": 6\r\n  },\r\n  \"quality_metrics_computed\": false,\r\n  \"limitations\": [\r\n    \"Readiness counts are workflow state, not accuracy, precision, recall or ranking quality.\",\r\n    \"Structural checks cannot prove the truth of human judgments or verify remote URL contents; primary-source review remains a human responsibility.\"\r\n  ]\r\n}\r\n",
+      "stderr": "",
+      "output_created": true
+    }
+  ]
+}

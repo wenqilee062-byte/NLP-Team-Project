@@ -1,0 +1,25 @@
+{
+  "name": "rescore-deepseek_v2",
+  "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+  "started_at": "2026-12-12T17:08:33.721975+00:00",
+  "command": [
+    "python",
+    "",
+    "scripts/evaluate_agent_comparison.py",
+    "--baseline",
+    "deliverables\\课程提交框架\\02_系统输出与证据\\档案\\provenance\\evidence.json",
+    "--llm-run",
+    "deliverables\\课程提交框架\\02_系统输出与证据\\LLM智能体运行\\c-full-llm-deepseek-v2",
+    "--opinions",
+    "deliverables\\课程提交框架\\02_系统输出与证据\\关系核验\\关系意见.json",
+    "--output-json",
+    "ACCEPTANCE_OUTPUT\\provisional-deepseek_v2.json",
+    "--output-md",
+    "C_SOURCE_CHECKOUT\\runs\\member-a-bc-acceptance-20261213\\deepseek_v2.md"
+  ],
+  "network_disabled": true,
+  "dotenv_loaded": false,
+  "exit_code": 0,
+  "stdout": "{\r\n  \"ground_truth_mode\": \"provisional_audit_reference\",\r\n  \"baseline_exact\": 6,\r\n  \"llm_exact\": 24,\r\n  \"baseline_micro_f1\": 0.2449,\r\n  \"llm_micro_f1\": 0.8572,\r\n  \"baseline_main_f1\": 0.0,\r\n  \"llm_main_f1\": 0.8571\r\n}\r\n",
+  "stderr": ""
+}

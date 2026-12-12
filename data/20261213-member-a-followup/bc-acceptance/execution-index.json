@@ -1,0 +1,51 @@
+{
+  "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+  "generated_at": "2026-12-12T17:08:34.060847+00:00",
+  "interpreter": {
+    "implementation": "cpython",
+    "version": "3.12.7"
+  },
+  "executions": [
+    {
+      "name": "validate-rules",
+      "exit_code": 0,
+      "record": "validate-rules.json"
+    },
+    {
+      "name": "validate-deepseek_v1",
+      "exit_code": 0,
+      "record": "validate-deepseek_v1.json"
+    },
+    {
+      "name": "validate-deepseek_v2",
+      "exit_code": 0,
+      "record": "validate-deepseek_v2.json"
+    },
+    {
+      "name": "validate-qwen_v2",
+      "exit_code": 0,
+      "record": "validate-qwen_v2.json"
+    },
+    {
+      "name": "validate-c-delivery",
+      "exit_code": 0,
+      "record": "validate-c-delivery.json"
+    },
+    {
+      "name": "rescore-deepseek_v1",
+      "exit_code": 0,
+      "record": "rescore-deepseek_v1.json"
+    },
+    {
+      "name": "rescore-deepseek_v2",
+      "exit_code": 0,
+      "record": "rescore-deepseek_v2.json"
+    },
+    {
+      "name": "rescore-qwen_v2",
+      "exit_code": 0,
+      "record": "rescore-qwen_v2.json"
+    }
+  ],
+  "note": "Generated Markdown emitted by the upstream CLI was stored only in ignored runs/ and is not part of this delivery; no additional Member A Markdown report created."
+}

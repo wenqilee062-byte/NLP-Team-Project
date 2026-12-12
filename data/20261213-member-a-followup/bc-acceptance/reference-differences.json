@@ -1,0 +1,63 @@
+{
+  "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+  "archived_reference": "deliverables/课程提交框架/02_系统输出与证据/LLM智能体运行/四组模型横向对照汇总.json",
+  "public_reference": "deliverables/课程提交框架/02_系统输出与证据/关系核验/关系意见.json",
+  "compared_relations": 30,
+  "excluded_supplemental_codes": [
+    "S01",
+    "X01"
+  ],
+  "predictions_identical_to_archived": true,
+  "changed_reference_cases": [
+    {
+      "case": "E02",
+      "differences": {
+        "gold_labels": {
+          "archived_human_reference": [
+            "method_extension",
+            "method_use",
+            "positive_appraisal"
+          ],
+          "public_provisional_reference": [
+            "method_extension",
+            "method_use"
+          ]
+        }
+      }
+    },
+    {
+      "case": "N01",
+      "differences": {
+        "gold_labels": {
+          "archived_human_reference": [
+            "background",
+            "positive_appraisal"
+          ],
+          "public_provisional_reference": [
+            "background"
+          ]
+        },
+        "gold_main": {
+          "archived_human_reference": true,
+          "public_provisional_reference": false
+        }
+      }
+    },
+    {
+      "case": "N08",
+      "differences": {
+        "gold_labels": {
+          "archived_human_reference": [
+            "background"
+          ],
+          "public_provisional_reference": null
+        }
+      }
+    }
+  ],
+  "archived_positive_main_cases": 5,
+  "public_positive_main_cases": 4,
+  "archived_unknown_label_cases": 3,
+  "public_unknown_label_cases": 4,
+  "interpretation": "Metric differences are caused by the reference version, not a new model run or performance improvement. Do not overwrite archived scores with provisional scores."
+}

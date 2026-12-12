@@ -1,0 +1,294 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_metadata_followup_review",
+  "review_date": "2026-12-13",
+  "upstream_run_id": "20261206-enriched",
+  "member_c_source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+  "member_a_source_commit": "d2f058c",
+  "method": {
+    "actor": "成员A的AI辅助复核",
+    "human_gold": false,
+    "new_network_requests": 0,
+    "source_scope": "仅使用已保存的原始数据、PDF、页面截图及C交付；未重新访问来源网站。",
+    "pdf_checks": "pdftotext提取章节/书目/表格；渲染核对E13第88、89、144、145页和N08第18页；逐页查看direct_relation-04的4页扫描图。",
+    "limits": "不替成员C填写人工确认；不把用途建议提升为独立人工金标准；未确认PDF当前在线内容。"
+  },
+  "frozen_policy": {
+    "original_ids_unchanged": true,
+    "formal_discovery_relations": 177,
+    "selected_candidate_relations": 80,
+    "deep_read_relations": 30,
+    "new_reading_allocations": 0,
+    "labels_or_predictions_modified": false,
+    "meaning": "本文件为原关系的附加核查说明，不能作为冻结主文件、工作表或人工标签的替代。"
+  },
+  "reviews": [
+    {
+      "case": "E13",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.1007/978-3-031-23080-6",
+      "a_status": "chapter_locator_completed_semantic_conflict_retained",
+      "completed": [
+        "确认DOI标识整书，保留book粒度及原联合键。",
+        "将具体正文定位到第6章 Conversational QA over Knowledge Bases，6.4.1 Contextual Question Rewriting，PDF第88-89页；相关书目为第144-145页。",
+        "核对Ren2018a为Conversational query understanding using sequence to sequence modeling；Ren2018b为Towards universal dialogue state tracking，作者并非同一组。"
+      ],
+      "locator": {
+        "book_doi": "10.1007/978-3-031-23080-6",
+        "chapter": "6",
+        "chapter_title": "Conversational QA over Knowledge Bases",
+        "section": "6.4.1 Contextual Question Rewriting",
+        "pdf_pages": [
+          88,
+          89
+        ],
+        "references_pdf_pages": [
+          144,
+          145
+        ],
+        "chapter_doi": null,
+        "read_version": "Archived arXiv:2201.05176 PDF; exact revision not independently resolved",
+        "source_sha256": "74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46"
+      },
+      "conclusion": "可确认整书中存在StateNet书目条目，并交付章节/页码定位；正文问题重写、模型4说明及图6.11的引文编号存在不一致，不能据此归因StateNet方法采用、模型提升或个人正面评价。",
+      "pending": [
+        {
+          "owner": "成员B/C",
+          "action": "按所读版本对照正文、原始模型论文和书目，保留语义歧义；需要更强结论时再补可对应的出版版本或勘误。"
+        }
+      ],
+      "do_not_do": [
+        "不生成未经来源支持的章节DOI。",
+        "不把第6章当新的独立引用论文增加计数。",
+        "不把书目出现等同于图模型采用。"
+      ],
+      "source_ids": [
+        "a_formal",
+        "c_opinions",
+        "book_pdf"
+      ]
+    },
+    {
+      "case": "E14",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "doi:10.32473/flairs.36",
+      "a_status": "identifier_mapping_already_delivered_reconfirmed",
+      "completed": [
+        "复核A在2026-12-06已交付的单篇定位DOI和其来源。",
+        "核对C所读arXiv:2303.16252v1的题名、作者和StateNet书目。"
+      ],
+      "locator": {
+        "legacy_identifier": "doi:10.32473/flairs.36",
+        "corrected_doi": "10.32473/flairs.36.133072",
+        "doi_url": "https://doi.org/10.32473/flairs.36.133072",
+        "read_version": "arxiv:2303.16252v1",
+        "pdf_pages": [
+          1,
+          8
+        ],
+        "source_sha256": "3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44"
+      },
+      "conclusion": "成员A所需单篇映射已存在，无需重做或改写冻结ID。成员B/C的展示与参考文献应使用正确单篇DOI，回传关系继续保留原联合键并关联实际所读预印本。",
+      "pending": [
+        {
+          "owner": "成员B/C",
+          "action": "消费metadata_supplements或paper_locator结果，更新展示用DOI及粒度说明；正文背景用途建议由真实复核流程确认。"
+        },
+        {
+          "owner": "成员A/B/C（仅未来正式ID迁移时）",
+          "action": "若另起新版本迁移主键，提供显式old→new映射并同步所有消费方；当前不迁移。"
+        }
+      ],
+      "do_not_do": [
+        "不将整期DOI用作规范单篇参考文献。",
+        "不把纠错已完成说成本文语义已被人工确认。"
+      ],
+      "source_ids": [
+        "a_formal",
+        "a_identifier_sidecar",
+        "c_opinions",
+        "e14_pdf"
+      ]
+    },
+    {
+      "case": "direct_relation-04",
+      "target_paper_id": "doi:10.18653/v1/d18-1299",
+      "citing_id": "openalex:W1581565558",
+      "a_status": "false_discovery_lead_exclusion_corroborated",
+      "completed": [
+        "核对1988年会议目录、原始4页扫描PDF及印刷页151-154；是Cashwell/Erickson的运输路由StateGEN/StateNET。",
+        "核对A冻结记录原本为needs_verification，candidate_selected=false、selected_for_deep_read=false。"
+      ],
+      "conclusion": "主源支持它不是对2018年对话StateNet的直接引用；新增明确的领域/年代/原文排除依据。它属于发现阶段同名线索，未污染80条候选或30条深读，不应写成数据库确认的正式队列错误。",
+      "impact": {
+        "formal_pool_entry_preserved": true,
+        "historical_relation_status": "needs_verification",
+        "candidate_selected": false,
+        "selected_for_deep_read": false,
+        "candidate_or_deep_read_count_delta": 0,
+        "human_gold_status": "in_progress; human_reviewed=false"
+      },
+      "pending": [
+        {
+          "owner": "成员C",
+          "action": "亲自复核后填写复核者、真实时间和完成状态；成员A随后按原24例协议评分。"
+        }
+      ],
+      "do_not_do": [
+        "不删除历史发现池记录或改写冻结评测参照。",
+        "不将AI辅助排除视为已经完成的人工金标准。"
+      ],
+      "source_ids": [
+        "a_formal",
+        "c_annotations",
+        "direct04_pdf",
+        "direct04_index"
+      ]
+    },
+    {
+      "case": "N08",
+      "target_paper_id": "doi:10.18653/v1/2021.naacl-main.441",
+      "citing_id": "doi:10.62762/tacs.2025.497935",
+      "a_status": "current_version_checked_historical_version_unresolved",
+      "completed": [
+        "核对C归档ICCK现行24页PDF和访问记录哈希一致。",
+        "检查第18页表6，不含ShadowGNN；全文提取文字大小写无关搜索shadow得到0次。",
+        "保留C所记历史索引入口和差异线索，未发现能对应该早期入口的已归档旧PDF哈希/完整原件配对。"
+      ],
+      "locator": {
+        "current_url": "https://www.icck.org/article/epdf/tacs/532",
+        "current_sha256": "3bb42c0d0fb04ad05008e455481a26fcc8fca878f019debcfb405d11aa56b373",
+        "current_pdf_pages": 24,
+        "table_pdf_page": 18,
+        "table": "6",
+        "historical_candidate_url": "https://www.icck.org/filebob/uploads/storage/TACS_VECeJSGpWhAOvRQMu.pdf",
+        "historical_pdf_sha256": null
+      },
+      "conclusion": "可验证当前保存版本未复现ShadowGNN命中；历史索引与当前PDF存在待核对的不一致。尚不足以声称已经核验两个完整版本的变化，也不能据当前字符串未命中断言所有版本都未引用。用途保持未知，不纳入正向主结论。",
+      "reporting_discrepancy": "C逐项验收MD将N08标签列为background；同提交关系意见.json proposed_labels=null且暂缓归因。交接报告应沿用未知/版本未决，不直接采纳该background文字。",
+      "pending": [
+        {
+          "owner": "成员B/C",
+          "action": "统一逐项表与结构化意见的未知状态；如需解决历史差异，取得来源明确的早期完整PDF并保存哈希、抓取时间、题名/作者和表格位置后再对照。"
+        },
+        {
+          "owner": "成员A",
+          "action": "在收到可追溯旧版本后补充版本定位，不改变既有正式队列或冻结统计。"
+        }
+      ],
+      "do_not_do": [
+        "不把另一篇arxiv:2208.13629（E20）的ShadowGNN性能表当作本DOI的旧版本。",
+        "不将同一DOI下的线索直接合并为版本等价。"
+      ],
+      "source_ids": [
+        "a_formal",
+        "c_opinions",
+        "n08_current_pdf",
+        "n08_access",
+        "c_review_table"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a_formal",
+      "source_commit": "d2f058c",
+      "path": "data/20261206-enriched/citing_papers.json",
+      "sha256": "53bce4a011ed8cba44854d2f2acff0078c02a70a802f87b1a3ac5387896130f3",
+      "locator": "/data/doi:10.18653~1v1~1d18-1299 and /data/doi:10.18653~1v1~12021.naacl-main.441",
+      "observation": "保存四个对象的原始关系状态、来源ID与选择标记。",
+      "repository_url": "https://github.com/wenqilee062-byte/NLP-Team-Project/blob/d2f058c/data/20261206-enriched/citing_papers.json"
+    },
+    {
+      "id": "a_identifier_sidecar",
+      "source_commit": "d2f058c",
+      "path": "data/20261206-enriched/metadata_supplements.json",
+      "sha256": "94ff6d9e8bf1af30c27f6b52b064274bb058d2a3bd0fecd02f316c33b1578c13",
+      "locator": "/data/identifier_corrections/0",
+      "observation": "已提供整期DOI到单篇DOI的定位纠错；不迁移历史联合键。",
+      "repository_url": "https://github.com/wenqilee062-byte/NLP-Team-Project/blob/d2f058c/data/20261206-enriched/metadata_supplements.json"
+    },
+    {
+      "id": "c_opinions",
+      "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+      "path": "deliverables/课程提交框架/02_系统输出与证据/关系核验/关系意见.json",
+      "sha256": "6270c3fd6a6bc477057d72aa01440d097dec8ddc9dd362e823ee0a8efd45ee27",
+      "locator": "code E13, E14, N08, E20",
+      "observation": "C的逐项意见、原文图定位、PDF哈希和建议标签；human_confirmed并非本轮人工确认依据。",
+      "repository_url": "https://github.com/wenqilee062-byte/NLP-Team-Project/blob/64cdfbb59941740202a316ca29f8451fc51e85ad/deliverables/%E8%AF%BE%E7%A8%8B%E6%8F%90%E4%BA%A4%E6%A1%86%E6%9E%B6/02_%E7%B3%BB%E7%BB%9F%E8%BE%93%E5%87%BA%E4%B8%8E%E8%AF%81%E6%8D%AE/%E5%85%B3%E7%B3%BB%E6%A0%B8%E9%AA%8C/%E5%85%B3%E7%B3%BB%E6%84%8F%E8%A7%81.json"
+    },
+    {
+      "id": "c_annotations",
+      "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+      "path": "evaluation/member-a-review-working-20261206/annotations-ai-reviewed-1209.json",
+      "sha256": "e6f663c1e6f6e35b4cc0e2390f12b8da86f381a9bf9fa19ca5d0e836e98ec99a",
+      "locator": "/cases/6 (case_id=direct_relation-04)",
+      "observation": "direct_relation-04有主源排除证据，但状态仍为in_progress，human_reviewed=false。",
+      "repository_url": "https://github.com/wenqilee062-byte/NLP-Team-Project/blob/64cdfbb59941740202a316ca29f8451fc51e85ad/evaluation/member-a-review-working-20261206/annotations-ai-reviewed-1209.json"
+    },
+    {
+      "id": "book_pdf",
+      "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+      "path": "deliverables/课程提交框架/02_系统输出与证据/档案/sources/74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46/original.pdf",
+      "sha256": "74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46",
+      "locator": "PDF pages 4, 88-89, 144-145",
+      "observation": "第6章6.4.1为问题重写；正文Ren2018a与模型4/图6.11的Ren2018b交替；书目两项对应不同论文。",
+      "repository_url": "https://github.com/wenqilee062-byte/NLP-Team-Project/blob/64cdfbb59941740202a316ca29f8451fc51e85ad/deliverables/%E8%AF%BE%E7%A8%8B%E6%8F%90%E4%BA%A4%E6%A1%86%E6%9E%B6/02_%E7%B3%BB%E7%BB%9F%E8%BE%93%E5%87%BA%E4%B8%8E%E8%AF%81%E6%8D%AE/%E6%A1%A3%E6%A1%88/sources/74a9a9f11ac841023b018b2220e369bbd0b258a6fbfba6b65231630b74f99a46/original.pdf"
+    },
+    {
+      "id": "e14_pdf",
+      "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+      "path": "deliverables/课程提交框架/02_系统输出与证据/档案/sources/3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44/original.pdf",
+      "sha256": "3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44",
+      "locator": "PDF pages 1 and 8; title-page version arXiv:2303.16252v1",
+      "observation": "所查单篇预印本题名/作者与A纠错对象一致；正文列DST背景引文，书目列Towards universal dialogue state tracking。",
+      "repository_url": "https://github.com/wenqilee062-byte/NLP-Team-Project/blob/64cdfbb59941740202a316ca29f8451fc51e85ad/deliverables/%E8%AF%BE%E7%A8%8B%E6%8F%90%E4%BA%A4%E6%A1%86%E6%9E%B6/02_%E7%B3%BB%E7%BB%9F%E8%BE%93%E5%87%BA%E4%B8%8E%E8%AF%81%E6%8D%AE/%E6%A1%A3%E6%A1%88/sources/3a610bd370d7d80123ad1c1d1907a101bfe52d1f7c01e3423987233d4589ec44/original.pdf"
+    },
+    {
+      "id": "n08_current_pdf",
+      "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+      "path": "deliverables/课程提交框架/02_系统输出与证据/补查原件/c-delivery-addendum/icck-direct/response.pdf",
+      "sha256": "3bb42c0d0fb04ad05008e455481a26fcc8fca878f019debcfb405d11aa56b373",
+      "locator": "PDF page 18, Table 6; text extraction across all 24 pages",
+      "observation": "表6未列ShadowGNN；24页提取文本中不区分大小写搜索shadow命中0次。",
+      "repository_url": "https://github.com/wenqilee062-byte/NLP-Team-Project/blob/64cdfbb59941740202a316ca29f8451fc51e85ad/deliverables/%E8%AF%BE%E7%A8%8B%E6%8F%90%E4%BA%A4%E6%A1%86%E6%9E%B6/02_%E7%B3%BB%E7%BB%9F%E8%BE%93%E5%87%BA%E4%B8%8E%E8%AF%81%E6%8D%AE/%E8%A1%A5%E6%9F%A5%E5%8E%9F%E4%BB%B6/c-delivery-addendum/icck-direct/response.pdf"
+    },
+    {
+      "id": "n08_access",
+      "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+      "path": "deliverables/课程提交框架/02_系统输出与证据/补查原件/c-delivery-addendum/icck-direct/access.json",
+      "sha256": "67fd93543398dd95973f03eac04fb648624d618cd475b9380a1fda7adf190608",
+      "locator": "url, accessed_at, sha256, pdf_pages",
+      "observation": "C于2026-12-09保存ICCK epdf入口响应，24页PDF哈希与关系意见一致。",
+      "repository_url": "https://github.com/wenqilee062-byte/NLP-Team-Project/blob/64cdfbb59941740202a316ca29f8451fc51e85ad/deliverables/%E8%AF%BE%E7%A8%8B%E6%8F%90%E4%BA%A4%E6%A1%86%E6%9E%B6/02_%E7%B3%BB%E7%BB%9F%E8%BE%93%E5%87%BA%E4%B8%8E%E8%AF%81%E6%8D%AE/%E8%A1%A5%E6%9F%A5%E5%8E%9F%E4%BB%B6/c-delivery-addendum/icck-direct/access.json"
+    },
+    {
+      "id": "direct04_pdf",
+      "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-extra-1209-network/wm1988-pdf-direct/response.pdf",
+      "sha256": "6c7486c174ddf64b5dbb06d7c7d3af171ab0bf5481fdf0d57fbac03d5a39edac",
+      "locator": "All 4 scanned pages; printed pages 151-154",
+      "observation": "作者Cashwell/Erickson，内容为运输网络路径算法；结论提到1988年春发布，无2018年目标论文引用。",
+      "repository_url": "https://github.com/wenqilee062-byte/NLP-Team-Project/blob/64cdfbb59941740202a316ca29f8451fc51e85ad/deliverables/%E8%AF%BE%E7%A8%8B%E6%8F%90%E4%BA%A4%E6%A1%86%E6%9E%B6/02_%E7%B3%BB%E7%BB%9F%E8%BE%93%E5%87%BA%E4%B8%8E%E8%AF%81%E6%8D%AE/A24%E6%A0%B8%E9%AA%8C%E8%AE%B0%E5%BD%95-1209/%E4%BA%8C%E6%AC%A1%E6%9F%A5%E9%AA%8C/%E8%AE%BF%E9%97%AE%E8%AE%B0%E5%BD%95%E4%B8%8E%E5%8E%9F%E6%96%87/c24-recheck-extra-1209-network/wm1988-pdf-direct/response.pdf"
+    },
+    {
+      "id": "direct04_index",
+      "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+      "path": "deliverables/课程提交框架/02_系统输出与证据/A24核验记录-1209/二次查验/访问记录与原文/c24-recheck-extra-1209-network/wm1988-index/response.html",
+      "sha256": "38d4e50e2cbf46ce33eb0ee5120bb2132726e158e4f42093ab1b68bc60de7d9a",
+      "locator": "1988年度目录；起始页151对应的 View Paper",
+      "observation": "1988年官方会议目录将题名与原始PDF关联。",
+      "repository_url": "https://github.com/wenqilee062-byte/NLP-Team-Project/blob/64cdfbb59941740202a316ca29f8451fc51e85ad/deliverables/%E8%AF%BE%E7%A8%8B%E6%8F%90%E4%BA%A4%E6%A1%86%E6%9E%B6/02_%E7%B3%BB%E7%BB%9F%E8%BE%93%E5%87%BA%E4%B8%8E%E8%AF%81%E6%8D%AE/A24%E6%A0%B8%E9%AA%8C%E8%AE%B0%E5%BD%95-1209/%E4%BA%8C%E6%AC%A1%E6%9F%A5%E9%AA%8C/%E8%AE%BF%E9%97%AE%E8%AE%B0%E5%BD%95%E4%B8%8E%E5%8E%9F%E6%96%87/c24-recheck-extra-1209-network/wm1988-index/response.html"
+    },
+    {
+      "id": "c_review_table",
+      "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+      "path": "docs/成员C-30条逐项验收意见.md",
+      "sha256": "e56f26ccc6d99380a4f395804425e16c20baf4c459abf434072e567350b3b24c",
+      "locator": "N08 row",
+      "observation": "表格显示background，但同提交关系意见.json的proposed_labels为null、judgment保留版本冲突。",
+      "repository_url": "https://github.com/wenqilee062-byte/NLP-Team-Project/blob/64cdfbb59941740202a316ca29f8451fc51e85ad/docs/%E6%88%90%E5%91%98C-30%E6%9D%A1%E9%80%90%E9%A1%B9%E9%AA%8C%E6%94%B6%E6%84%8F%E8%A7%81.md"
+    }
+  ],
+  "handoff_summary": "成员A已完成现有材料能够独立支持的四项回查：交付整书章节定位、确认既有单篇DOI映射、记录同名误召回排除依据、明确当前PDF与历史线索的版本边界。待完成部分是成员B/C正文或版本决策和成员C真实人工确认；不新增付费调用或网络检索。"
+}

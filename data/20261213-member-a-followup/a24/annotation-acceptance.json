@@ -1,0 +1,575 @@
+{
+  "schema_version": "0.1",
+  "artifact_type": "member_a_followup_annotation_acceptance",
+  "created_at": "2026-12-12T17:10:50.999616+00:00",
+  "review_date_local": "2026-12-13",
+  "timezone": "Australia/Perth",
+  "responsibility": {
+    "technical_acceptance": "member A",
+    "human_primary_reviewer": "member C"
+  },
+  "source_commit": "64cdfbb59941740202a316ca29f8451fc51e85ad",
+  "source_annotation": {
+    "path": "evaluation/member-a-review-working-20261206/annotations-ai-reviewed-1209.json",
+    "sha256": "e6f663c1e6f6e35b4cc0e2390f12b8da86f381a9bf9fa19ca5d0e836e98ec99a",
+    "url": "https://github.com/wenqilee062-byte/NLP-Team-Project/blob/64cdfbb59941740202a316ca29f8451fc51e85ad/evaluation/member-a-review-working-20261206/annotations-ai-reviewed-1209.json"
+  },
+  "decision": "structurally_valid_ai_assisted_proposals_human_completion_pending",
+  "quality_metrics_computed": false,
+  "summary": {
+    "reference_cases": 24,
+    "annotations_in_progress": 24,
+    "human_completed": 0,
+    "missing_reviewers": 24,
+    "missing_review_times": 24,
+    "evidence_records": 78,
+    "distinct_saved_evidence_files": 58,
+    "evidence_source_types": {
+      "primary_record": 56,
+      "primary_text": 17,
+      "access_attempt": 5
+    },
+    "cases_with_missing_support_fields": 0,
+    "cases_with_known_labels_without_primary_support": 0,
+    "frozen_predictions_produced": 24,
+    "split_counts": {
+      "development": 18,
+      "holdout": 6
+    }
+  },
+  "frozen_integrity": {
+    "files_checked": 19,
+    "git_blob_hash_matches": 19,
+    "unchanged_against_last_a_handoff_commit_b0ed262": true,
+    "original_checkout_hash_matches": 13,
+    "original_checkout_failure": "core.autocrlf=true with C branch .gitattributes no longer preserving A JSON/source line endings; reference bytes differ even though Git blobs are unchanged.",
+    "separation": "Raw original-checkout failures are retained. Second-stage validation exports required exact Git bytes to an isolated ignored directory; original worktrees and labels remain unchanged."
+  },
+  "execution_results": {
+    "original_checkout_check_exit_code": 2,
+    "original_checkout_score_exit_code": 2,
+    "exact_git_blob_check_exit_code": 0,
+    "exact_git_blob_score_exit_code": 2,
+    "ready": false,
+    "blockers": [
+      "human_annotations_pending"
+    ],
+    "source_and_evidence_hash_validation": "passed in byte-preserving export",
+    "machine_label_schema_and_identity_binding": "passed",
+    "full_human_review_truth": "not established by structural validation"
+  },
+  "reporting_corrections": [
+    "The checked annotation file contains 78 evidence records; the C handoff description of 79 is not the count of this committed file.",
+    "The 24 A metadata cases differ from the 30 original B/C citation-intent cases and their two extensions. A24 readiness cannot be inferred from the separate 32/32 assertion.",
+    "Pre-filled evidence and labels are usable review proposals, not automatically independent human gold."
+  ],
+  "next_actions": [
+    {
+      "owner": "member A / integration maintainer",
+      "action": "Restore explicit byte-preserving attributes for A frozen JSON and LF rules for source before normal Windows checkout-based acceptance; retain this diagnosis and raw failure records."
+    },
+    {
+      "owner": "member C",
+      "action": "Complete primary-source review of all 24 cases and return a new annotations-reviewed-v1.json with real reviewer/time, actual accepted or corrected labels, field-wise evidence and AI-exposure disclosure; do not backdate or change the locked groups."
+    },
+    {
+      "owner": "member A",
+      "action": "Run existing check and score on the new human-reviewed file and original frozen predictions. Until all conditions pass, publish readiness and unknown limitations only."
+    }
+  ],
+  "scope_limits": [
+    "No network or model requests were made.",
+    "No annotation, human flag, reviewer, completion time, split, frozen reference, prediction or source record was changed.",
+    "Field coverage, source hashes and JSON Pointers were validated; semantic truth of the proposed labels is not certified.",
+    "Independent human labels are still absent in this committed A24 file. No accuracy, precision, recall, F1 or performance improvement was computed from the AI proposals."
+  ],
+  "cases": [
+    {
+      "case_id": "identity-01",
+      "task": "identity",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 6,
+      "latest_recorded_evidence_access": "2026-12-09T13:35:47+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "identity-02",
+      "task": "identity",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 9,
+      "latest_recorded_evidence_access": "2026-12-09T13:35:52+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "identity-03",
+      "task": "identity",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 5,
+      "latest_recorded_evidence_access": "2026-12-09T13:35:49+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "direct_relation-01",
+      "task": "direct_relation",
+      "split": "holdout",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 2,
+      "latest_recorded_evidence_access": "2026-12-06T22:56:56.353986+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "direct_relation-02",
+      "task": "direct_relation",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 5,
+      "latest_recorded_evidence_access": "2026-12-09T13:37:21+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "direct_relation-03",
+      "task": "direct_relation",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 3,
+      "latest_recorded_evidence_access": "2026-12-06T22:51:21.351991+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "direct_relation-04",
+      "task": "direct_relation",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 4,
+      "latest_recorded_evidence_access": "2026-12-09T13:37:17+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "direct_relation-05",
+      "task": "direct_relation",
+      "split": "holdout",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 7,
+      "latest_recorded_evidence_access": "2026-12-09T13:35:43+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "direct_relation-06",
+      "task": "direct_relation",
+      "split": "holdout",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 2,
+      "latest_recorded_evidence_access": "2026-12-06T22:51:20.096194+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "direct_relation-07",
+      "task": "direct_relation",
+      "split": "holdout",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 2,
+      "latest_recorded_evidence_access": "2026-12-06T22:51:19.377856+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "direct_relation-08",
+      "task": "direct_relation",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 2,
+      "latest_recorded_evidence_access": "2026-12-06T22:54:16.938865+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "deduplication-01",
+      "task": "deduplication",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 3,
+      "latest_recorded_evidence_access": "2026-12-06T22:51:20.259335+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "deduplication-02",
+      "task": "deduplication",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 3,
+      "latest_recorded_evidence_access": "2026-12-06T22:51:16.263599+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "deduplication-03",
+      "task": "deduplication",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 3,
+      "latest_recorded_evidence_access": "2026-12-06T22:54:09.559736+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "deduplication-04",
+      "task": "deduplication",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 3,
+      "latest_recorded_evidence_access": "2026-12-06T22:51:19.958406+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "deduplication-05",
+      "task": "deduplication",
+      "split": "holdout",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 4,
+      "latest_recorded_evidence_access": "2026-12-06T22:54:15.974442+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "date_order-01",
+      "task": "date_order",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 2,
+      "latest_recorded_evidence_access": "2026-12-06T22:51:25.847077+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "date_order-02",
+      "task": "date_order",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 2,
+      "latest_recorded_evidence_access": "2026-12-06T22:51:21.631705+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "date_order-03",
+      "task": "date_order",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 2,
+      "latest_recorded_evidence_access": "2026-12-06T22:51:22.778253+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "date_order-04",
+      "task": "date_order",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 2,
+      "latest_recorded_evidence_access": "2026-12-06T22:54:07.899789+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "publication_scope-01",
+      "task": "publication_scope",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 2,
+      "latest_recorded_evidence_access": "2026-12-06T22:51:24.319616+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "publication_scope-02",
+      "task": "publication_scope",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 2,
+      "latest_recorded_evidence_access": "2026-12-06T22:51:45.926599+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "publication_scope-03",
+      "task": "publication_scope",
+      "split": "development",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 1,
+      "latest_recorded_evidence_access": "2026-12-06T22:54:08.138686+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    },
+    {
+      "case_id": "publication_scope-04",
+      "task": "publication_scope",
+      "split": "holdout",
+      "recorded_status": "in_progress",
+      "human_reviewed": false,
+      "reviewer": null,
+      "reviewed_at": null,
+      "provisional_labels_present": true,
+      "evidence_records": 2,
+      "latest_recorded_evidence_access": "2026-12-06T22:54:08.187221+08:00",
+      "unsupported_label_fields": [],
+      "known_label_fields_without_primary_support": [],
+      "required_human_completion": [
+        "Read and independently assess the specified primary sources, including whether the exact version supports each label.",
+        "Confirm or correct the proposed labels and evidence; record actual reviewer and timezone-aware completion time.",
+        "Record prior exposure to AI-assisted proposals and do not claim a new blind test.",
+        "Save a new reviewed annotation version; retain original in_progress file, split lock and predictions."
+      ]
+    }
+  ],
+  "supporting_artifacts": [
+    "checkout-execution.json",
+    "checkout-freeze-integrity.json",
+    "git-blob-execution.json",
+    "git-blob-check.json",
+    "git-blob-score.json"
+  ]
+}
